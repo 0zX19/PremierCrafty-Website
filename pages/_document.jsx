@@ -16,7 +16,7 @@ class MyDocument extends Document {
           <meta name="twitter:card" content="summary" />
           <meta name="twitter:site" content="@PremierCrafty" />
           <meta name="twitter:creator" content="@PremierCrafty" />
-          <meta property="og:url" content="https://haruka-chan.vercel.app/" />
+          <meta property="og:url" content="https://premiercrafty.vercel.app/" />
           <meta property="og:type" content="website" />
           <meta property="og:title" content="Premier Crafty" />
           <link
@@ -30,7 +30,7 @@ class MyDocument extends Document {
           />
           <meta property="og:image" content="/img/crafty.png" />
           <meta property="og:thumbnail" content="/img/crafty.png"/>
-          <meta property="og:image:alt" content="Haruka" />
+          <meta property="og:image:alt" content="Premier Crafty" />
           <meta property="og:locale" content="en_GB" />
           <meta
             property="og:site_name"
