@@ -52,6 +52,7 @@ export default function About() {
                             </div>
                         </div>
                     </div>
+                    <div className="py-10"></div>
                     <div className="flex flex-col justify-center text-white rounded">
                         <div className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200 rounded-lg w-full">
                             <div>
@@ -82,6 +83,7 @@ export default function About() {
           </div>
       </div>
   </div>
+  <div className="py-10"></div>
   <div className="flex flex-col justify-center text-white rounded">
       <div className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200 rounded-lg w-full">
           <div>
