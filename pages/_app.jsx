@@ -20,18 +20,18 @@ export default function AwardApp({ Component, pageProps }) {
   const NavItems = [
     {
       link: true,
-      name: "Home",
-      icon: "fal fa-home",
-      activeIcon: "fa fa-home",
+      name: "Bot Cathy",
+      icon: "fas fa-robot",
+      activeIcon: "fas fa-robot",
       href: "/",
     },
-    // {
-    //   link: true,
-    //   name: "Commands",
-    //   icon: "fa fa-gear",
-    //   activeIcon: "fa fa-gear",
-    //   href: "/commands",
-    // },
+    {
+      link: true,
+      name: "About Crafty",
+      icon: "fa fa-gear",
+      activeIcon: "fa fa-gear",
+      href: "/about",
+    },
     // {
     //   link: true,
     //   name: "Partners",
