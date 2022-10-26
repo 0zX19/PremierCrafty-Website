@@ -17,26 +17,6 @@ export default function Footer() {
                             </div>
                         </div>
                         <div className="col-span-1">
-                            <p className="text-white font-medium mt-3 sm:mt-0 sm:mb-3">LINKS</p>
-                            <div>
-                                <Link href="https://top.gg/bot/797688230869991456/vote">
-                                    <a className="text-white/40 hover:text-white hover:underline transform duration-200">
-                                    <i className={`fas fa-vote-yea`} /> Vote Bot
-                                    </a>
-                                </Link>
-                            </div>
-                            <div>
-                                <a href="https://discord.gg/kyGRVPh4xs" target="_blank" className="text-white/40 hover:text-white hover:underline transform duration-200">
-                                <i className={`fa fa-share-alt`} /> Support Server
-                                </a>
-                            </div>
-                            <div>
-                                <a href="https://discord.com/api/oauth2/authorize?client_id=797688230869991456&permissions=1101725223184&scope=bot%20applications.commands" target="_blank" className="text-white/40 hover:text-white hover:underline transform duration-200">
-                                <i className={`fas fa-robot`} /> Invite Bot
-                                </a>
-                            </div>
-                        </div>
-                        <div className="col-span-1">
                             <p className="text-white font-medium mt-3 sm:mt-0 sm:mb-3">Media</p>
                             <div>
                                 <Link href="https://instagram.com/andrih_19/">
