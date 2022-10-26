@@ -13,7 +13,7 @@ export default function Index() {
         <p className="animateHeader text-4xl font-extrabold text-center text-white">
         Hi, Welcome 
         </p>
-        <p className="animateHeader text-white font-weight-normal text-opacity-50 text-center mt-5">
+        <p className="animateHeader text-white font-semibold text-opacity-50 text-center mt-5">
         Multipurpose discord bot using Indonesian language, helpfull for your server events and daily activity
 	  </p>
         <div className="animateHeader mt-10 flex flex-wrap items-center justify-center gap-x-4" width="16">
