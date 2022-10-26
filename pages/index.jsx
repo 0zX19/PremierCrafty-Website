@@ -13,8 +13,8 @@ export default function Index() {
         <p className="animateHeader text-4xl font-extrabold text-center text-white">
         Hi, Welcome to Premier Crafty
         </p>
-        <p className="animateHeader text-white font-semibold font-mono text-sky-300/100 text-opacity-50 text-center mt-5">
-        <a className="underline decoration-sky-500">Multipurpose discord bot using Indonesian language</a>,helpfull for your server events and daily activity
+        <p className="animateHeader text-white font-semibold font-mono text-sky-300/100 text-opacity-50 text-center mt-5 uppercase">
+        Multipurpose discord bot using Indonesian language, helpfull for your server events and daily activity
 	  </p>
         <div className="animateHeader mt-10 flex flex-wrap items-center justify-center gap-x-4" width="50">
   
