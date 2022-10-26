@@ -40,7 +40,7 @@ export default function About() {
       <div className="lg:max-w-screen-lg mt-10 mx-auto grid grid-cols-1 md:grid-cols-2 gap-4">
 
                   <div className="flex flex-col justify-center text-white rounded">
-                  <div className="pr-0.5"></div>
+                  <div className="mr-2"></div>
                         <div className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200 rounded-lg w-full">
                             <div>
                             <img alt="Merta" src="/img/merta.png" width="1024" className="rounded-lg" height="512" />
@@ -71,7 +71,7 @@ export default function About() {
     <div className="lg:max-w-screen-lg mt-10 mx-auto grid grid-cols-1 md:grid-cols-2 gap-4">
 
 <div className="flex flex-col justify-center text-white rounded">
-  <div className="pr-0.5"></div>
+  <div className="mr-2"></div>
       <div className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200 rounded-lg w-full">
           <div>
           <img alt="Merta" src="/img/merta.png" width="1024" className="rounded-lg" height="512" />
