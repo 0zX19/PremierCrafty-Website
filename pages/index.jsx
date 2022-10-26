@@ -59,25 +59,25 @@ export default function Index() {
 
           <div className="col-span-8 grid grid-cols-1 lg:grid-cols-2 gap-6">
               <div>
-                <div className="text-white">
+                <div className="text-white-300/50">
                   <p className="text-xl font-semibold mt-5 text-sky-300/100"><i className={`fa-solid fa-calendar-days text-2xl text-amber-500`} /> Absences</p>
                   <p className="text-gray-500 line-clamp-4 text-white">This features will help you to counting your server staff activity, complettly advance.</p>
                 </div>
               </div>
               <div>
-                <div className="text-white">
+                <div className="text-white-300/50">
                   <p className="text-xl font-semibold mt-5 text-sky-300/100"><i className={`fa-solid fa-stopwatch text-2xl text-amber-500`} /> Message counter</p>
                   <p className="text-gray-500 line-clamp-4 text-white">This feature will help you to track chat activity in specified channel. Mostly used for server events.</p>
                 </div>
               </div>
               <div>
-                <div className="text-white">
+                <div className="text-white-300/50">
                   <p className="text-xl font-semibold mt-5 text-sky-300/100"><i className={`text-2xl text-amber-500 fa-solid fa-radio`} /> Radio</p>
                   <p className="text-gray-500 line-clamp-4 text-white">Who loves to listening Indonesian Radio? We have 11 different Indonesian Radio Stations with clearly sound.</p>
                 </div>
               </div>
               <div>
-                <div className="text-white">
+                <div className="text-white-300/50">
                   <p className="text-xl font-semibold mt-5 text-sky-300/100"><i className={`fa-solid fa-gamepad text-2xl text-amber-500`} /> Mini Games</p>
                   <p className="text-gray-500 line-clamp-4 text-white">Just a little Indonesian mini games like roll, truth or dare and SOS</p>
                 </div>
