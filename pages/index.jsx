@@ -11,84 +11,41 @@ export default function Index() {
       <img width="500" src="/img/bck.png" />
       </div>
         <p className="animateHeader text-4xl font-extrabold text-center text-white">
-        My Features
+        Hi, Welcome To Premier Crafty
         </p>
         <p className="animateHeader text-white text-opacity-50 text-center mt-5">
-        Haruka Multipurpose bot with 106 commands that can use for <a className="text-white">Music</a>, <a className="text-white">Radio Stations</a> and <a className="text-white">Moderation</a>, ETC
+        Indonesian Market and Developers Team. Serving everything you need for your discord server. Starting <a className="text-white 100/40">Discord Bot Commissions</a>, Server Builder, etc.
 	  </p>
         <div className="animateHeader mt-10 flex flex-wrap items-center justify-center gap-x-4" width="16">
   
-            <Link href={"https://discord.com/api/oauth2/authorize?client_id=797688230869991456&permissions=1101725223184&scope=bot%20applications.commands"}>
+            <Link href={"https://discord.com/api/oauth2/authorize?client_id=909383364555988993&permissions=1618568661073&scope=bot"}>
               <a
                 className={
                   "flex items-center px-6 justify-center gap-x-2 shadow-lg shadow-amber-600/20 rounded-xl py-4 font-medium bg-gradient-to-bl from-amber-700 to-amber-500 hover:opacity-80 transition duration-200 text-white " 
                 }
               >
-        <i className={`fas fa-robot`}/> Invite
+        <i className={`fas fa-robot`}/> Invite bot
               </a>
             </Link>
   <div className="py-10"></div>
-  <Link href={"https://top.gg/bot/797688230869991456/vote"}>
-  <a className={" px-6 justify-center gap-x-2 shadow-lg shadow-amber-600/20 rounded-xl py-4 font-medium bg-gradient-to-bl from-amber-700 to-amber-500 hover:opacity-80 transition duration-200 text-white " }>
-  <i className={`fas fa-vote-yea`}/> Vote
-</a>
-  </Link>
   <div style={{ zIndex: '-1' }} className="hidden xl:block undrag pointer-events-none opacity-10 -left-[10vw] absolute top-[8vw] h-[35vw] flex-shrink-0 grayscale rotate-[1deg]">
-        <Image width="600" height="600" src="/img/gift-left.png"  />
-        </div>
-        <div style={{ zIndex: '-1' }} className="hidden xl:block undrag opacity-10 pointer-events-none -right-[15vw] absolute top-[13vw] h-[90vw] grayscale -rotate-9">
-        <Image  width="600" height="600" src="/img/gift-right.png"  />
+        <Image width="600" height="600" href="https://imgur.com/a/F5rdgRL"  />
         </div>
         </div>
-        <div className="bg-neutral-800/10 shadow-xl rounded-lg w-full h-auto mt-6" height="300">
-                                <div className="relative">
-                                    <div className="flex flex-col lg:flex-row justify-between w-full p-6 px-8 items-center h-full">
-                                    <div className="flex flex-col lg:justify-start justify-center items-center lg:items-start mt-5 lg:mt-0 w-full">
-                                        <div className="flex items-center">
-                                        <p className="flex items-center text-white text-4xl font-semibold">
-                                        Haruka
-                                        </p>
-                                        <Tippy content={`Online`} animation="shift-away" arrow={false}>
-                                            <span className={`ml-2 text-online px-2 py-1 font-normal rounded-md text-sm`}>
-                                                <i className={`fa fa-circle text-online mr-2`} />Online
-                                            </span>
-                                        </Tippy>
-                                    
-                                        </div>
-                                        <p className="text-white/50 text-md mt-3">
-                                        <a className="text-white">Hi~ I am Haruka ! Nice to meet you. I have many fun commands which can bring a new twist to your server , I am new on Discord but i am sure you will enjoy my presence ❤ . Hope you have a great day</a>
-                                        </p>
-                                    </div>
-                                    <div className={`order-first lg:order-last flex-shrink-0 relative w-[160px] h-[160px] rounded-full pulse-avatar-online `}>
-                                        <img alt="Haruka" src={`/img/HarukaNew.png`} width="160" height="160" className={`bg-neutral-700 w-[160px] h-[160px] rounded-full`} />
-                                        <div className={`bg-[#040404] rounded-full px-[4px] py-[1px] flex items-center absolute bottom-0 right-4`}>
-                                        <Tippy content="Online" animation="shift-away" arrow={false}>
-                                            <i className={`fad fa-circle text-2xl text-online`} />
-                                        </Tippy>
-                                        </div>
-                                    </div>
-                                    
-                                    </div>
-                                </div>
-                            </div>
       </div>
-
-
-
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-y-12 lg:gap-y-0 lg:gap-x-12 py-24">
           <div className="col-span-4">
             <p className="text-white text-4xl font-bold" dangerouslySetInnerHTML={{ __html:"Haruka" }} />
             <p className="text-white text-md font-medium text-gray-500/75" dangerouslySetInnerHTML={{ __html: "How about creating the best environment to relax yourself with your own emotions?" }}/>
-            <a href="https://discord.com/api/oauth2/authorize?client_id=797688230869991456&permissions=1101725223184&scope=bot%20applications.commands" className={"mt-10 flex items-center px-4 justify-center gap-x-2 shadow-lg shadow-amber-600/20 cursor-pointer rounded-xl py-4 font-medium bg-gradient-to-r from-amber-700 to-amber-500 hover:opacity-80 transition duration-200 text-white"}>
-              <i className="fab fa-discord mr-2" /> Invite Haruka
+            <a href="https://discord.com/api/oauth2/authorize?client_id=909383364555988993&permissions=1618568661073&scope=bot" className={"mt-10 flex items-center px-4 justify-center gap-x-2 shadow-lg shadow-amber-600/20 cursor-pointer rounded-xl py-4 font-medium bg-gradient-to-r from-amber-700 to-amber-500 hover:opacity-80 transition duration-200 text-white"}>
+              <i className="fab fa-discord mr-2" /> Invite Cathy
             </a>
             <a href=" https://discord.gg/v7C7EhPa3P" className={"mt-10 flex items-center px-4 justify-center gap-x-2 shadow-lg shadow-amber-600/20 cursor-pointer rounded-xl py-4 font-medium bg-gradient-to-r from-amber-700 to-amber-500 hover:opacity-80 transition duration-200 text-white"}>
-              <i className="fa fa-share-alt" /> Support Server
+              <i className="fa fa-share-alt" /> Premier Crafty Server
             </a>
           </div>
 
           <div className="col-span-8 grid grid-cols-1 lg:grid-cols-2 gap-6">
-           
               <div>
                 <div className="text-white">
                   <p className="text-xl font-semibold mt-5"><i className={`fa fa-cogs text-2xl text-amber-500`} /> Optimization</p>
