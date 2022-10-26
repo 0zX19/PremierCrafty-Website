@@ -63,20 +63,20 @@ export default function Index() {
               </div>
               <div>
                 <div className="text-white">
-                  <p className="text-xl font-semibold mt-5"><i className={`fa fa-universal-access text-2xl text-amber-500`} /> Message counter</p>
+                  <p className="text-xl font-semibold mt-5"><i className={`fa-solid fa-stopwatch text-2xl text-amber-500`} /> Message counter</p>
                   <p className="text-gray-500 line-clamp-4">This feature will help you to track chat activity in specified channel. Mostly used for server events.</p>
                 </div>
               </div>
               <div>
                 <div className="text-white">
-                  <p className="text-xl font-semibold mt-5"><i className={`fa fa-shield text-2xl text-amber-500`} /> Security</p>
-                  <p className="text-gray-500 line-clamp-4">An open source safe bot that you can browse and help us develop.</p>
+                  <p className="text-xl font-semibold mt-5"><i className={`fa fa-shield text-2xl text-amber-500 fa-solid fa-radio`} /> Radio</p>
+                  <p className="text-gray-500 line-clamp-4">Who loves to listening Indonesian Radio? We have 11 different Indonesian Radio Stations with clearly sound.</p>
                 </div>
               </div>
               <div>
                 <div className="text-white">
-                  <p className="text-xl font-semibold mt-5"><i className={`fa fa-ticket text-2xl text-amber-500`} /> Support</p>
-                  <p className="text-gray-500 line-clamp-4">With our best teammates, we provide the fastest response to anyone who needs help.</p>
+                  <p className="text-xl font-semibold mt-5"><i className={`fa fa-ticket text-2xl text-amber-500`} /> Mini Games</p>
+                  <p className="text-gray-500 line-clamp-4">Just a little Indonesian mini games like roll, truth or dare and SOS</p>
                 </div>
               </div>
           </div>
