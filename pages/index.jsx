@@ -72,13 +72,13 @@ export default function Index() {
               </div>
               <div>
                 <div className="text-white">
-                  <p className="text-xl font-semibold mt-5"><i className={`fa fa-shield text-2xl text-amber-500 fa-solid fa-radio`} /> Radio</p>
+                  <p className="text-xl font-semibold mt-5"><i className={`text-2xl text-amber-500 fa-solid fa-radio`} /> Radio</p>
                   <p className="text-gray-500 line-clamp-4">Who loves to listening Indonesian Radio? We have 11 different Indonesian Radio Stations with clearly sound.</p>
                 </div>
               </div>
               <div>
                 <div className="text-white">
-                  <p className="text-xl font-semibold mt-5"><i className={`fa fa-ticket text-2xl text-amber-500`} /> Mini Games</p>
+                  <p className="text-xl font-semibold mt-5"><i className={`fa-solid fa-gamepad text-2xl text-amber-500`} /> Mini Games</p>
                   <p className="text-gray-500 line-clamp-4">Just a little Indonesian mini games like roll, truth or dare and SOS</p>
                 </div>
               </div>
