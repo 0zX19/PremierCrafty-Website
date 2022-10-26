@@ -8,15 +8,15 @@ export default function Index() {
     <>
       <div className="py-20 mb-30 max-w-3xl mx-auto">
         <div className="flex w-full justify-center">
-      <img width="500" src="/img/cathy.png" />
+      <img width="500" height="100" src="/img/cathy.png" />
       </div>
         <p className="animateHeader text-4xl font-extrabold text-center text-white">
-        Hi, Welcome 
+        Hi, Welcome to Premier Crafty
         </p>
         <p className="animateHeader text-white font-semibold text-opacity-50 text-center mt-5">
         Multipurpose discord bot using Indonesian language, helpfull for your server events and daily activity
 	  </p>
-        <div className="animateHeader mt-10 flex flex-wrap items-center justify-center gap-x-4" width="16">
+        <div className="animateHeader mt-10 flex flex-wrap items-center justify-center gap-x-4" width="50">
   
             <Link href={"https://discord.com/api/oauth2/authorize?client_id=909383364555988993&permissions=1618568661073&scope=bot"}>
               <a
@@ -33,12 +33,15 @@ export default function Index() {
                   "flex items-center px-6 justify-center gap-x-2 shadow-lg shadow-amber-600/20 rounded-xl py-4 font-medium bg-gradient-to-bl from-amber-700 to-amber-500 hover:opacity-80 transition duration-200 text-white " 
                 }
               >
-        <i className="fa fa-share-alt" /> Premier Crafty Server
+        <i className="fa fa-share-alt" /> Support Server
               </a>
             </Link>
   <div className="py-10"></div>
   <div style={{ zIndex: '-1' }} className="hidden xl:block undrag pointer-events-none opacity-10 -left-[10vw] absolute top-[8vw] h-[35vw] flex-shrink-0 grayscale rotate-[1deg]">
-        <Image width="600" height="600" src="https://imgur.com/a/F5rdgRL"  />
+        <Image width="600" height="600" src="/img/crafty.png"  />
+        </div>
+  <div style={{ zIndex: '-1' }} className="hidden xl:block undrag opacity-10 pointer-events-none -right-[15vw] absolute top-[13vw] h-[90vw] grayscale -rotate-9">
+        <Image  width="600" height="600" src="/img/crafty.png"  />
         </div>
         </div>
       </div>
