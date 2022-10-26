@@ -7,7 +7,7 @@ export default function Commands() {
     <>
       <div className="py-20 mb-30 max-w-3xl mx-auto">
         <div className="flex w-full justify-center">
-      <img width="500" height="100" src="/img/banner2.jpg" />
+      <img width="500" height="50" src="/img/banner2.jpg" />
       </div>
         <p className="animateHeader text-white font-semibold font-mono text-sky-300/100 text-opacity-50 text-center mt-5 uppercase">
         Indonesian Market and Developers Team. Serving everything you need for your discord server. Starting Discord Bot Commissions, Server Builder, etc.
@@ -31,6 +31,29 @@ export default function Commands() {
         </div>
         </div>
       </div>
+      <div className="w-full my-10">
+                <h1 className="py-7 animateHeader text-4xl font-extrabold text-center text-white">
+                    <i className="fa fa-handshake text-amber-400 mr-2" />
+                    Projects
+                </h1>
+      </div>
+      <div className="lg:max-w-screen-lg mt-10 mx-auto grid grid-cols-1 md:grid-cols-2 gap-4">
+
+        <div className="flex flex-col justify-center text-white rounded">
+            <div className="flex-1 gap-x-4 flex items-center bg-gradient-to-b from-neutral-900/80 to-neutral-900/20 p-3 rounded-full">
+            <img alt="Andri" src="/img/andri.jpg" width="1024" className="rounded-lg" height="512" />
+                <div>
+                    <h1 className="leading-none text-3xl font-bold text-white">BOT DEVELOPER</h1>        
+                    <div className="flex items-center mt-1">
+                        <p className="font-normal font-sm">
+                        We developing every discord bot you need. Public or private. Music, moderation, giveaway, etc.
+                        </p>
+                    </div>     
+                </div>
+            </div>
+        </div>
+    </div>
+    <div className="py-10"></div>
 
     </>
   )
