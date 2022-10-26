@@ -19,16 +19,9 @@ export default function Footer() {
                         <div className="col-span-1">
                             <p className="text-white font-medium mt-3 sm:mt-0 sm:mb-3">Media</p>
                             <div>
-                                <Link href="https://instagram.com/andrih_19/">
+                                <Link href="https://instagram.com/premiercrafty/">
                                     <a className="text-white/40 hover:text-white hover:underline transform duration-200">
                                     <i className={`fa-brands fa-instagram`}/> Instagram
-                                    </a>
-                                </Link>
-                            </div>
-                            <div>
-                                <Link href="https://github.com/andrihermawan1997">
-                                    <a className="text-white/40 hover:text-white hover:underline transform duration-200">
-                                    <i className={`fa-brands fa-github`}/> Github
                                     </a>
                                 </Link>
                             </div>
@@ -53,7 +46,7 @@ export default function Footer() {
                     </div>
                     <div className="mt-10 grid content-center grid-cols-1 sm:grid-cols-2 md:grid-cols-3">
                         <p className="text-white text-center sm:text-left text-opacity-50">
-                        Copyright &copy; {new Date().getFullYear()} Haruka.
+                        Copyright &copy; {new Date().getFullYear()} Premier Crafty.
                         All rights reserved.
                         </p>
                     </div>
