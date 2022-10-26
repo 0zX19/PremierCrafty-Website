@@ -29,13 +29,13 @@ export default function Index() {
             </Link>
   <div className="py-10"></div>
   <div style={{ zIndex: '-1' }} className="hidden xl:block undrag pointer-events-none opacity-10 -left-[10vw] absolute top-[8vw] h-[35vw] flex-shrink-0 grayscale rotate-[1deg]">
-        <Image width="600" height="600" href="https://imgur.com/a/F5rdgRL"  />
+        <Image width="600" height="600" src="https://imgur.com/a/F5rdgRL"  />
         </div>
         </div>
       </div>
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-y-12 lg:gap-y-0 lg:gap-x-12 py-24">
           <div className="col-span-4">
-            <p className="text-white text-4xl font-bold" dangerouslySetInnerHTML={{ __html:"Haruka" }} />
+            <p className="text-white text-4xl font-bold" dangerouslySetInnerHTML={{ __html:"Premier Crafty" }} />
             <p className="text-white text-md font-medium text-gray-500/75" dangerouslySetInnerHTML={{ __html: "How about creating the best environment to relax yourself with your own emotions?" }}/>
             <a href="https://discord.com/api/oauth2/authorize?client_id=909383364555988993&permissions=1618568661073&scope=bot" className={"mt-10 flex items-center px-4 justify-center gap-x-2 shadow-lg shadow-amber-600/20 cursor-pointer rounded-xl py-4 font-medium bg-gradient-to-r from-amber-700 to-amber-500 hover:opacity-80 transition duration-200 text-white"}>
               <i className="fab fa-discord mr-2" /> Invite Cathy
@@ -79,7 +79,7 @@ export default function Index() {
                   <p className="text-3xl text-white font-semibold">Best Your Bot</p>
                   <p className="text-md text-white font-medium text-gray-500 line-clamp-5">Are you ready to throw the best parties with Haruka, the best and most <a className="text-white">up-to-date</a> bot?</p>
                 </div>
-                <img src="https://media.discordapp.net/attachments/892640940286681088/1008383008983752775/Screenshot_149.png?width=383&height=439" className="hidden lg:block rounded-xl perspective-right shadow-xl shadow-black" />
+                <img src="/img/help.png" className="hidden lg:block rounded-xl perspective-right shadow-xl shadow-black" />
               </>
       
         </div>
