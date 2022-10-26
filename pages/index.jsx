@@ -57,14 +57,14 @@ export default function Index() {
           <div className="col-span-8 grid grid-cols-1 lg:grid-cols-2 gap-6">
               <div>
                 <div className="text-white">
-                  <p className="text-xl font-semibold mt-5"><i className={`fa fa-cogs text-2xl text-amber-500`} /> Absences</p>
+                  <p className="text-xl font-semibold mt-5"><i className={`fa-solid fa-calendar-days text-2xl text-amber-500`} /> Absences</p>
                   <p className="text-gray-500 line-clamp-4">This features will help you to counting your server staff activity, complettly advance.</p>
                 </div>
               </div>
               <div>
                 <div className="text-white">
-                  <p className="text-xl font-semibold mt-5"><i className={`fa fa-universal-access text-2xl text-amber-500`} /> Universal</p>
-                  <p className="text-gray-500 line-clamp-4">A bot that supports multi-platform music playback. (Spotify, Souncloud, YouTube) | (It is a bot that complies with all copyrights and licenses.)</p>
+                  <p className="text-xl font-semibold mt-5"><i className={`fa fa-universal-access text-2xl text-amber-500`} /> Message counter</p>
+                  <p className="text-gray-500 line-clamp-4">This feature will help you to track chat activity in specified channel. Mostly used for server events.</p>
                 </div>
               </div>
               <div>

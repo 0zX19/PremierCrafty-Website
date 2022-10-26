@@ -36,7 +36,7 @@ class MyDocument extends Document {
             property="og:site_name"
             content="Premier Crafty - Development"
           />
-          <meta name="theme-color" content="#ffffff" />
+          <meta name="theme-color" content="#1ff4ff" />
           <link rel="icon" href="/img/crafty.png" type="image/x-icon" />
           <link
             href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap"
