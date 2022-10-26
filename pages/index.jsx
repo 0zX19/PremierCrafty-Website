@@ -57,6 +57,9 @@ export default function Index() {
             </a>
           </div>
 
+        <div className="flex w-full justify-center">
+        <a className="text-white-300/50">Features</a>
+      </div>
           <div className="col-span-8 grid grid-cols-1 lg:grid-cols-2 gap-6">
               <div>
                 <div className="text-white-300/50">
