@@ -25,34 +25,34 @@ export default function AwardApp({ Component, pageProps }) {
       activeIcon: "fa fa-home",
       href: "/",
     },
-    {
-      link: true,
-      name: "Commands",
-      icon: "fa fa-gear",
-      activeIcon: "fa fa-gear",
-      href: "/commands",
-    },
-    {
-      link: true,
-      name: "Partners",
-      icon: "fal fa-handshake",
-      activeIcon: "fa fa-handshake",
-      href: "/partners",
-    },
-    {
-      link: true,
-      name: "Contact Me",
-      icon: "fal fa-phone",
-      activeIcon: "fal fa-phone",
-      href: "/contact",
-    },
-    {
-      link: true,
-      name: "Developer",
-      icon: "fa-sharp fa-solid fa-code",
-      activeIcon: "fa-sharp fa-solid fa-code",
-      href: "/dev",
-    }
+    // {
+    //   link: true,
+    //   name: "Commands",
+    //   icon: "fa fa-gear",
+    //   activeIcon: "fa fa-gear",
+    //   href: "/commands",
+    // },
+    // {
+    //   link: true,
+    //   name: "Partners",
+    //   icon: "fal fa-handshake",
+    //   activeIcon: "fa fa-handshake",
+    //   href: "/partners",
+    // },
+    // {
+    //   link: true,
+    //   name: "Contact Me",
+    //   icon: "fal fa-phone",
+    //   activeIcon: "fal fa-phone",
+    //   href: "/contact",
+    // },
+    // {
+    //   link: true,
+    //   name: "Developer",
+    //   icon: "fa-sharp fa-solid fa-code",
+    //   activeIcon: "fa-sharp fa-solid fa-code",
+    //   href: "/dev",
+    // }
   ]
 
   return (

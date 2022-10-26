@@ -34,7 +34,7 @@ class MyDocument extends Document {
           <meta property="og:locale" content="en_GB" />
           <meta
             property="og:site_name"
-            content="Welcome to Haruka"
+            content="Premier Crafty - Development"
           />
           <meta name="theme-color" content="#ffffff" />
           <link rel="icon" href="/img/crafty.png" type="image/x-icon" />
