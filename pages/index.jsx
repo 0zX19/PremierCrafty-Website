@@ -56,10 +56,6 @@ export default function Index() {
               <i className="fa fa-share-alt" /> Premier Crafty Server
             </a>
           </div>
-
-          <h1 className="py-7 animateHeader text-4xl font-extrabold text-center text-white">
-                    <i className="fal fa-phone text-amber-400 mr-2"/> Contact me
-                </h1>
           <div className="col-span-8 grid grid-cols-1 lg:grid-cols-2 gap-6">
               <div>
                 <div className="text-white-300/50">
