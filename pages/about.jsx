@@ -9,7 +9,7 @@ export default function About() {
         <div className="flex w-full justify-center">
       <img className="hidden lg:block rounded-xl shadow-xl shadow-black" width="509" height="90" src="/img/banner2.jpg" />
       </div>
-        <p className="animateHeader text-white font-semibold font-mono text-sky-300/100 text-opacity-50 text-center mt-5 uppercase">
+        <p className="animateHeader text-white font-semibold font-mono text-sky-300/100 text-opacity-50 text-center mt-5 uppercase" height="20">
         Indonesian Market and Developers Team. Serving everything you need for your discord server. Starting Discord Bot Commissions, Server Builder, etc.
 	  </p>
         <div className="animateHeader mt-10 flex flex-wrap items-center justify-center gap-x-4">
