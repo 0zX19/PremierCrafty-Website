@@ -27,7 +27,7 @@ export default function AwardApp({ Component, pageProps }) {
     },
     {
       link: true,
-      name: "About Crafty",
+      name: "About Premier Crafty",
       icon: "fa fa-gear",
       activeIcon: "fa fa-gear",
       href: "/about",
