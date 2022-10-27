@@ -2,7 +2,7 @@ import Head from 'next/head'
 import Image from 'next/image'
 import swr from '../lib/swr';
 export default function Staff() {
-    const { data: _projects } = swr('/api/projects');
+    const { data: _projects } = swr('/api/staff');
     const projects = _projects ? _projects : null;
 
   return (
