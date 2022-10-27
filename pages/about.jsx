@@ -43,11 +43,11 @@ export default function About() {
                   <div className="mr-2"></div>
                         <div className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200 rounded-lg w-full">
                             <div>
-                            <img alt="Merta" src="/img/merta.png" width="1024" className="rounded-lg" height="512" />
-                                <h1 className="text-white text-xl font-semibold mt-5">Bot Developer</h1>        
+                            <img alt="discordbot" src="discordbot.png" width="1024" className="rounded-lg" height="512" />
+                                <h1 className="text-white text-xl font-semibold mt-5">Discord bot</h1>        
                                 <div className="flex items-center mt-1">
                                     <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>
-                                    We developing every discord bot you need. Public or private. Music, moderation, giveaway, etc.
+                                    We serve custom discord bot with features choosen by customers.
                                     </p>
                                 </div>     
                             </div>
@@ -56,11 +56,11 @@ export default function About() {
                     <div className="flex flex-col justify-center text-white rounded">
                         <div className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200 rounded-lg w-full">
                             <div>
-                            <img alt="Merta" src="/img/merta.png" width="1024" className="rounded-lg" height="512" />
-                                <h1 className="text-white text-xl font-semibold mt-5">Server Builder</h1>        
+                            <img alt="sourcecode" src="/img/sourcecode.png" width="1024" className="rounded-lg" height="512" />
+                                <h1 className="text-white text-xl font-semibold mt-5">Source code</h1>        
                                 <div className="flex items-center mt-1">
                                     <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>
-                                    Serving every discord server you need. Community, private, market. Single portal or multi portal.
+                                    We also serve discord bot source code with features choosen by customers. Completely made by us with our licence.
                                     </p>
                                 </div>     
                             </div>
@@ -75,10 +75,10 @@ export default function About() {
       <div className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200 rounded-lg w-full">
           <div>
           <img alt="Merta" src="/img/merta.png" width="1024" className="rounded-lg" height="512" />
-              <h1 className="text-white text-xl font-semibold mt-5">Event Organizer</h1>        
+              <h1 className="text-white text-xl font-semibold mt-5">Template code</h1>        
               <div className="flex items-center mt-1">
                   <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>
-                  Help you to manage your special or weekly event like Grand Launching, Podcast, etc.
+                  Template code mean ready to use to your discord bot, you can check from our official and particular bots.
                   </p>
               </div>     
           </div>
@@ -88,10 +88,42 @@ export default function About() {
       <div className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200 rounded-lg w-full">
           <div>
           <img alt="Merta" src="/img/merta.png" width="1024" className="rounded-lg" height="512" />
-              <h1 className="text-white text-xl font-semibold mt-5">Game Top Up</h1>        
+              <h1 className="text-white text-xl font-semibold mt-5">Server builder</h1>        
               <div className="flex items-center mt-1">
                   <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>
-                  Serving every discord server you need. Community, private, market. Single portal or multi portal.
+                  You want to build a discord server but dont know how to setup? We can help you with experienced staff.
+                  </p>
+              </div>     
+          </div>
+      </div>
+  </div>
+</div>
+<div className="py-10"></div>
+
+<div className="lg:max-w-screen-lg mt-10 mx-auto grid grid-cols-1 md:grid-cols-2 gap-4">
+
+<div className="flex flex-col justify-center text-white rounded">
+  <div className="mr-2"></div>
+      <div className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200 rounded-lg w-full">
+          <div>
+          <img alt="Merta" src="/img/merta.png" width="1024" className="rounded-lg" height="512" />
+              <h1 className="text-white text-xl font-semibold mt-5">Premium app</h1>        
+              <div className="flex items-center mt-1">
+                  <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>
+                  You're watching a video or listening to a song through the media application but bothered by the number of ads? we can provide a variety of premium applications to free you from the many ads.
+                  </p>
+              </div>     
+          </div>
+      </div>
+  </div>
+  <div className="flex flex-col justify-center text-white rounded">
+      <div className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200 rounded-lg w-full">
+          <div>
+          <img alt="Merta" src="/img/merta.png" width="1024" className="rounded-lg" height="512" />
+              <h1 className="text-white text-xl font-semibold mt-5">Graphic design</h1>        
+              <div className="flex items-center mt-1">
+                  <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>
+                  If you need some graphic design for your discord server or any productions, we serve any design you need.
                   </p>
               </div>     
           </div>
