@@ -70,33 +70,33 @@ export default function About() {
     <div className="py-10"></div>
     <div className="lg:max-w-screen-lg mt-10 mx-auto grid grid-cols-1 md:grid-cols-2 gap-4">
 
-<div className="flex flex-col justify-center text-white rounded">
-  <div className="mr-2"></div>
-      <div className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200 rounded-lg w-full">
-          <div>
-          <img alt="Merta" src="/img/merta.png" width="1024" className="rounded-lg" height="512" />
-              <h1 className="text-white text-xl font-semibold mt-5">Template code</h1>        
-              <div className="flex items-center mt-1">
-                  <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>
-                  Template code mean ready to use to your discord bot, you can check from our official and particular bots.
-                  </p>
-              </div>     
-          </div>
-      </div>
-  </div>
-  <div className="flex flex-col justify-center text-white rounded">
-      <div className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200 rounded-lg w-full">
-          <div>
-          <img alt="Merta" src="/img/merta.png" width="1024" className="rounded-lg" height="512" />
-              <h1 className="text-white text-xl font-semibold mt-5">Server builder</h1>        
-              <div className="flex items-center mt-1">
-                  <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>
-                  You want to build a discord server but dont know how to setup? We can help you with experienced staff.
-                  </p>
-              </div>     
-          </div>
-      </div>
-  </div>
+        <div className="flex flex-col justify-center text-white rounded">
+        <div className="mr-2"></div>
+            <div className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200 rounded-lg w-full">
+                <div>
+                <img alt="templatecode" src="/img/templatecode.png" width="1024" className="rounded-lg" height="512" />
+                    <h1 className="text-white text-xl font-semibold mt-5">Template code</h1>        
+                    <div className="flex items-center mt-1">
+                        <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>
+                        Template code mean ready to use to your discord bot, you can check from our official and particular bots.
+                        </p>
+                    </div>     
+                </div>
+            </div>
+        </div>
+        <div className="flex flex-col justify-center text-white rounded">
+            <div className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200 rounded-lg w-full">
+                <div>
+                <img alt="serverbuilder" src="/img/serverbuilder.png" width="1024" className="rounded-lg" height="512" />
+                    <h1 className="text-white text-xl font-semibold mt-5">Server builder</h1>        
+                    <div className="flex items-center mt-1">
+                        <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>
+                        You want to build a discord server but dont know how to setup? We can help you with experienced staff.
+                        </p>
+                    </div>     
+                </div>
+            </div>
+        </div>
 </div>
 <div className="py-10"></div>
 
@@ -106,7 +106,7 @@ export default function About() {
   <div className="mr-2"></div>
       <div className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200 rounded-lg w-full">
           <div>
-          <img alt="Merta" src="/img/merta.png" width="1024" className="rounded-lg" height="512" />
+          <img alt="premiumapp" src="/img/premiumapp.png" width="1024" className="rounded-lg" height="512" />
               <h1 className="text-white text-xl font-semibold mt-5">Premium app</h1>        
               <div className="flex items-center mt-1">
                   <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>
@@ -119,7 +119,7 @@ export default function About() {
   <div className="flex flex-col justify-center text-white rounded">
       <div className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200 rounded-lg w-full">
           <div>
-          <img alt="Merta" src="/img/merta.png" width="1024" className="rounded-lg" height="512" />
+          <img alt="graphicdesign" src="/img/graphicdesign.png" width="1024" className="rounded-lg" height="512" />
               <h1 className="text-white text-xl font-semibold mt-5">Graphic design</h1>        
               <div className="flex items-center mt-1">
                   <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>
