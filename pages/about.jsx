@@ -7,7 +7,7 @@ export default function About() {
     <>
       <div className="py-20 mb-30 max-w-3xl mx-auto">
         <div className="flex w-full justify-center">
-      <img width="500" height="50" src="/img/banner2.jpg" />
+      <img className="scale-125" width="500" height="50" src="/img/banner2.jpg" />
       </div>
         <p className="animateHeader text-white font-semibold font-mono text-sky-300/100 text-opacity-50 text-center mt-5 uppercase">
         Indonesian Market and Developers Team. Serving everything you need for your discord server. Starting Discord Bot Commissions, Server Builder, etc.
@@ -150,7 +150,7 @@ export default function About() {
         <h1 className="text-white text-xl font-semibold mt-5 text-sky-300/100">Premier Crafty is a Market Server for your discord server and user needs, we also provide other services such as Top Up Diamond Mobile Legend and Premium App, please check the Product Category to see some of the services we provide. Some of the provisions that we apply include:</h1>
         <div className="py-3"></div>
   <div className="animateHeader text-white text-opacity-40 mt-5">
-        <p className="shadow md:shadow-lg bg-blue-500 shadow-lg shadow-blue-500/50"><a className="text-md font-normal text-white/40 h-24 overflow-small" style={{ "overflow": 'auto' }}>
+        <p><a className="text-md font-normal text-white/40 h-24 overflow-small" style={{ "overflow": 'auto' }}>
 1. Shop Open Order from 09.00 - 22.00 WIB
 <div className="py-2"></div>
 2. If the customer opens the ticket above our open order hours, it will be responded or worked on the next day
