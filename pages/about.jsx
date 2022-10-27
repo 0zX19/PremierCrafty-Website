@@ -147,7 +147,7 @@ export default function About() {
                 </h1>
             </div>
   <div className="animateHeader text-white text-opacity-40 mt-5">
-        <p><a className="fa-solid fa-scroll text-amber-400 mr-2 text-sky-300/100" style={{ "overflow": 'auto' }}> Premier Crafty is a Market Server for your discord server and user needs, we also provide other services such as Top Up Diamond Mobile Legend and Premium App, please check the Product Category to see some of the services we provide. Some of the provisions that we apply include:</a></p>
+        <h1 className="text-white text-xl font-semibold mt-5 text-sky-300/100">Premier Crafty is a Market Server for your discord server and user needs, we also provide other services such as Top Up Diamond Mobile Legend and Premium App, please check the Product Category to see some of the services we provide. Some of the provisions that we apply include:</h1>
         <div className="py-3"></div>
   <div className="animateHeader text-white text-opacity-40 mt-5">
         <p><a className="text-md font-normal text-white/40 h-24 overflow-small" style={{ "overflow": 'auto' }}>
