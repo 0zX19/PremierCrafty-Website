@@ -33,8 +33,8 @@ export default function About() {
       </div>
       <div className="w-full my-10">
                 <h1 className="py-7 animateHeader text-4xl font-extrabold text-center text-white">
-                    <i className="fa fa-handshake text-amber-400 mr-2" />
-                    Projects
+                    <i className="fa-solid fa-cart-shopping text-amber-400 mr-2" />
+                    Product
                 </h1>
       </div>
       <div className="lg:max-w-screen-lg mt-10 mx-auto grid grid-cols-1 md:grid-cols-2 gap-4">
@@ -44,7 +44,7 @@ export default function About() {
                         <div className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200 rounded-lg w-full">
                             <div>
                             <img alt="Merta" src="/img/merta.png" width="1024" className="rounded-lg" height="512" />
-                                <h1 className="text-white text-xl font-semibold mt-5">BOT DEVELOPER</h1>        
+                                <h1 className="text-white text-xl font-semibold mt-5">Bot Developer</h1>        
                                 <div className="flex items-center mt-1">
                                     <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>
                                     We developing every discord bot you need. Public or private. Music, moderation, giveaway, etc.
@@ -57,7 +57,7 @@ export default function About() {
                         <div className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200 rounded-lg w-full">
                             <div>
                             <img alt="Merta" src="/img/merta.png" width="1024" className="rounded-lg" height="512" />
-                                <h1 className="text-white text-xl font-semibold mt-5">SERVER BUILDER</h1>        
+                                <h1 className="text-white text-xl font-semibold mt-5">Server Builder</h1>        
                                 <div className="flex items-center mt-1">
                                     <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>
                                     Serving every discord server you need. Community, private, market. Single portal or multi portal.
@@ -75,10 +75,10 @@ export default function About() {
       <div className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200 rounded-lg w-full">
           <div>
           <img alt="Merta" src="/img/merta.png" width="1024" className="rounded-lg" height="512" />
-              <h1 className="text-white text-xl font-semibold mt-5">BOT DEVELOPER</h1>        
+              <h1 className="text-white text-xl font-semibold mt-5">Event Organizer</h1>        
               <div className="flex items-center mt-1">
                   <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>
-                  We developing every discord bot you need. Public or private. Music, moderation, giveaway, etc.
+                  Help you to manage your special or weekly event like Grand Launching, Podcast, etc.
                   </p>
               </div>     
           </div>
@@ -88,7 +88,7 @@ export default function About() {
       <div className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200 rounded-lg w-full">
           <div>
           <img alt="Merta" src="/img/merta.png" width="1024" className="rounded-lg" height="512" />
-              <h1 className="text-white text-xl font-semibold mt-5">SERVER BUILDER</h1>        
+              <h1 className="text-white text-xl font-semibold mt-5">Game Top Up</h1>        
               <div className="flex items-center mt-1">
                   <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>
                   Serving every discord server you need. Community, private, market. Single portal or multi portal.
