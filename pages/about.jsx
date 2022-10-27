@@ -7,7 +7,7 @@ export default function About() {
     <>
       <div className="py-20 mb-30 max-w-3xl mx-auto">
         <div className="flex w-full justify-center">
-      <img width="500" height="50" src="/img/banner2.jpg" />
+      <img className="hidden lg:block rounded-xl perspective-right shadow-xl shadow-black" width="356" height="50" src="/img/banner2.jpg" />
       </div>
         <p className="animateHeader text-white font-semibold font-mono text-sky-300/100 text-opacity-50 text-center mt-5 uppercase">
         Indonesian Market and Developers Team. Serving everything you need for your discord server. Starting Discord Bot Commissions, Server Builder, etc.
