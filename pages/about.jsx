@@ -135,13 +135,20 @@ export default function About() {
 <div>
             <div className="w-full my-10">
                 <h1 className="py-7 animateHeader text-4xl font-extrabold text-center text-white">
-                    <i className="fas fa-shield-alt text-amber-400 mr-2"/> Privacy Policy for Haruka
+                    <i className="fa-solid fa-scroll text-amber-400 mr-2"/> About
                 </h1>
             </div>
   <div className="animateHeader text-white text-opacity-40 mt-5 text-center">
-        <p><a className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>Premier Crafty is a Market Server for your discord server and user needs, we also provide other services such as Top Up Diamond Mobile Legend and Premium App, please check the Product Category to see some of the services we provide. Some of the provisions that we apply include:</a></p>
+        <p><a className="text-md font-normal text-white/90 h-24 overflow-small text-sky-300/100" style={{ "overflow": 'auto' }}>Premier Crafty is a Market Server for your discord server and user needs, we also provide other services such as Top Up Diamond Mobile Legend and Premium App, please check the Product Category to see some of the services we provide. Some of the provisions that we apply include:</a></p>
         <div className="py-3"></div>
-    
+  <div className="animateHeader text-white text-opacity-40 mt-5">
+        <p><a className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>
+1. Shop Open Order from 09.00 - 22.00 WIB
+2. If the customer opens the ticket above our open order hours, it will be responded or worked on the next day
+3. Especially for discord・bot we do not accept projects that harm other parties such as spamming, scamming, raids etc.
+4. Please Open Ticket if you want to ask for more details or are ready to make an order transaction.</a></p>
+        <div className="py-3"></div>
+        </div>
         </div>
             </div>
 
