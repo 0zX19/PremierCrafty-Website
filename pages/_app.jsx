@@ -28,8 +28,8 @@ export default function AwardApp({ Component, pageProps }) {
     {
       link: true,
       name: "About",
-      icon: "fa fa-gear",
-      activeIcon: "fa fa-gear",
+      icon: "fa-solid fa-clipboard",
+      activeIcon: "fa-solid fa-clipboard",
       href: "/about",
     },
     {
