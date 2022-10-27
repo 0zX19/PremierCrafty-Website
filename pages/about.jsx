@@ -44,7 +44,7 @@ export default function About() {
                         <div className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200 rounded-lg w-full">
                             <div>
                             <img alt="discordbot" src="/img/discordbot.png" width="1024" className="rounded-lg" height="512" />
-                                <h1 className="text-white text-xl font-semibold mt-5">Discord bot</h1>        
+                                <h1 className="text-white text-xl font-semibold mt-5 text-sky-300/100">Discord bot</h1>        
                                 <div className="flex items-center mt-1">
                                     <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>
                                     We serve custom discord bot with features choosen by customers.
@@ -57,7 +57,7 @@ export default function About() {
                         <div className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200 rounded-lg w-full">
                             <div>
                             <img alt="sourcecode" src="/img/sourcecode.png" width="1024" className="rounded-lg" height="512" />
-                                <h1 className="text-white text-xl font-semibold mt-5">Source code</h1>        
+                                <h1 className="text-white text-xl font-semibold mt-5 text-sky-300/100">Source code</h1>        
                                 <div className="flex items-center mt-1">
                                     <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>
                                     We also serve discord bot source code with features choosen by customers. Completely made by us with our licence.
@@ -75,7 +75,7 @@ export default function About() {
             <div className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200 rounded-lg w-full">
                 <div>
                 <img alt="templatecode" src="/img/templatecode.png" width="1024" className="rounded-lg" height="512" />
-                    <h1 className="text-white text-xl font-semibold mt-5">Template code</h1>        
+                    <h1 className="text-white text-xl font-semibold mt-5 text-sky-300/100">Template code</h1>        
                     <div className="flex items-center mt-1">
                         <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>
                         Template code mean ready to use to your discord bot, you can check from our official and particular bots.
@@ -88,7 +88,7 @@ export default function About() {
             <div className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200 rounded-lg w-full">
                 <div>
                 <img alt="serverbuilder" src="/img/serverbuilder.png" width="1024" className="rounded-lg" height="512" />
-                    <h1 className="text-white text-xl font-semibold mt-5">Server builder</h1>        
+                    <h1 className="text-white text-xl font-semibold mt-5 text-sky-300/100">Server builder</h1>        
                     <div className="flex items-center mt-1">
                         <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>
                         You want to build a discord server but dont know how to setup? We can help you with experienced staff.
@@ -107,7 +107,7 @@ export default function About() {
       <div className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200 rounded-lg w-full">
           <div>
           <img alt="premiumapp" src="/img/premiumapp.png" width="1024" className="rounded-lg" height="512" />
-              <h1 className="text-white text-xl font-semibold mt-5">Premium app</h1>        
+              <h1 className="text-white text-xl font-semibold mt-5 text-sky-300/100">Premium app</h1>        
               <div className="flex items-center mt-1">
                   <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>
                   You're watching a video or listening to a song through the media application but bothered by the number of ads? we can provide a variety of premium applications to free you from the many ads.
@@ -120,7 +120,7 @@ export default function About() {
       <div className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200 rounded-lg w-full">
           <div>
           <img alt="graphicdesign" src="/img/graphicdesign.png" width="1024" className="rounded-lg" height="512" />
-              <h1 className="text-white text-xl font-semibold mt-5">Graphic design</h1>        
+              <h1 className="text-white text-xl font-semibold mt-5 text-sky-300/100">Graphic design</h1>        
               <div className="flex items-center mt-1">
                   <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>
                   If you need some graphic design for your discord server or any productions, we serve any design you need.
@@ -131,6 +131,19 @@ export default function About() {
   </div>
 </div>
 <div className="py-10"></div>
+
+<div>
+            <div className="w-full my-10">
+                <h1 className="py-7 animateHeader text-4xl font-extrabold text-center text-white">
+                    <i className="fas fa-shield-alt text-amber-400 mr-2"/> Privacy Policy for Haruka
+                </h1>
+            </div>
+  <div className="animateHeader text-white text-opacity-40 mt-5 text-center">
+        <p><a className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>Premier Crafty is a Market Server for your discord server and user needs, we also provide other services such as Top Up Diamond Mobile Legend and Premium App, please check the Product Category to see some of the services we provide. Some of the provisions that we apply include:</a></p>
+        <div className="py-3"></div>
+    
+        </div>
+            </div>
 
     </>
   )
