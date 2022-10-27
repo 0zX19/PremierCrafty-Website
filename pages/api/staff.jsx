@@ -2,11 +2,11 @@ export default async (req, res) => {
   const data = [
     {
       id: 1,
-      image: "https://media.discordapp.net/attachments/737348411568685066/954502826791428136/codeshare_logo.png",
-      name: "Code Shop",
+      image: "/img/andri.jpg",
+      name: "Andri Hermawan",
       description:
-        "Publish your own software or images for free or for a fee. Earn money.",
-      link: "https://codeshare.me",
+        "Hi there.",
+      link: "https://discord.com/users/795708124442918913",
     },
     {
       id: 2,
