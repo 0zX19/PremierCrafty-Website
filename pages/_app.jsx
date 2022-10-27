@@ -45,14 +45,14 @@ export default function AwardApp({ Component, pageProps }) {
     //   icon: "fal fa-phone",
     //   activeIcon: "fal fa-phone",
     //   href: "/contact",
-    // },
-    // {
-    //   link: true,
-    //   name: "Developer",
-    //   icon: "fa-sharp fa-solid fa-code",
-    //   activeIcon: "fa-sharp fa-solid fa-code",
-    //   href: "/dev",
-    // }
+   // },
+    {
+      link: true,
+      name: "Staff",
+      icon: "fa-sharp fa-solid fa-code",
+      activeIcon: "fa-sharp fa-solid fa-code",
+      href: "/dev",
+    }
   ]
 
   return (

@@ -1,6 +1,6 @@
 import { Menu, Transition } from "@headlessui/react";
 import Link from "next/link";
-export default function Dev() {
+export default function Staff() {
   return (
     <>
           <h1 className="py-7 animateHeader text-4xl font-extrabold text-center text-white">
