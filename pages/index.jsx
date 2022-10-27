@@ -90,7 +90,7 @@ export default function Index() {
                   <p className="text-3xl text-white font-semibold">Cathy</p>
                   <p className="text-md text-white font-medium text-gray-500 line-clamp-5">Multipurpose discord bot using Indonesian language, helpfull for your server events and daily activity</p>
                 </div>
-                <img src="/img/help.png"  width="356" className="lg:hidden rounded-xl mb-5 shadow-xl shadow-black" />
+                <img src="/img/help.png" width="356" className="hidden lg:block rounded-xl perspective-right shadow-xl shadow-black" />
               </>
       
         </div>
