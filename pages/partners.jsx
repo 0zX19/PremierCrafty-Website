@@ -32,7 +32,7 @@ export default function Partners() {
                     </div>
 
                     <div className="flex flex-col justify-center text-white rounded">
-                        <a href="https://premiercrafty.carrd.co/">
+                        <a href="https://discord.gg/HcZQYurjE7">
                             <div className="flex-1 gap-x-4 flex items-center bg-gradient-to-b from-neutral-900/80 to-neutral-900/20 p-3 rounded-full">
                             <img className="rounded-full h-32 w-32" src="/img/eclipselogo.png" />
                             <div>
