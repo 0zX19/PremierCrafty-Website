@@ -6,6 +6,7 @@ export default async (req, res) => {
       name: "Andri Hermawan",
       description:
         "Hi there.",
+      work: "Web Developer/Front End Developer",
       link: "https://discord.com/users/795708124442918913",
     },
     {
