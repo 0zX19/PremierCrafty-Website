@@ -7,6 +7,8 @@ export default async (req, res) => {
       description:
         "Hi there.",
       work: "Web Developer/Front End Developer",
+      linkmedia: "https://instagram.com/andrih_19/",
+      namemedia: "@andrih_19",
       link: "https://discord.com/users/795708124442918913",
     },
     {
