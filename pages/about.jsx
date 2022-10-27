@@ -150,7 +150,7 @@ export default function About() {
         <h1 className="text-white text-xl font-semibold mt-5 text-sky-300/100">Premier Crafty is a Market Server for your discord server and user needs, we also provide other services such as Top Up Diamond Mobile Legend and Premium App, please check the Product Category to see some of the services we provide. Some of the provisions that we apply include:</h1>
         <div className="py-3"></div>
   <div className="animateHeader text-white text-opacity-40 mt-5">
-        <p><a className="text-md font-normal text-white/40 h-24 overflow-small" style={{ "overflow": 'auto' }}>
+        <p><a className="text-md font-normal text-white/40 h-24 overflow-small ring-2 ring-purple-500 ring-offset-4 ring-offset-slate-50 dark:ring-offset-slate-900" style={{ "overflow": 'auto' }}>
 1. Shop Open Order from 09.00 - 22.00 WIB
 <div className="py-2"></div>
 2. If the customer opens the ticket above our open order hours, it will be responded or worked on the next day
