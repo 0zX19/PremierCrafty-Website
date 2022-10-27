@@ -132,7 +132,7 @@ export default function About() {
 </div>
 <div className="py-10"></div>
 
-<div className="grid grid-cols-1 lg:grid-cols-12 gap-y-12 lg:gap-y-0 lg:gap-x-12 py-24">
+<div className="grid grid-cols-1 lg:grid-cols-12 gap-y-12 lg:gap-y-0 lg:gap-x-12 py-24 text-center justify-center">
           <div className="col-span-4">
             <p className="text-white text-4xl font-bold text-center" dangerouslySetInnerHTML={{ __html:"Premier Crafty is a Market Server for your discord server and user needs, we also provide other services such as Top Up Diamond Mobile Legend and Premium App, please check the Product Category to see some of the services we provide. Some of the provisions that we apply include:" }} />
             <p className="text-white text-md font-medium text-gray-500/75 text-center justify-center" dangerouslySetInnerHTML={{ __html: " 1. Shop Open Order from 09.00 - 22.00 WIB 2. If the customer opens the ticket above our open order hours, it will be responded or worked on the next day 3. Especially for discord・bot we do not accept projects that harm other parties such as spamming, scamming, raids etc. 4. Please Open Ticket if you want to ask for more details or are ready to make an order transaction." 
