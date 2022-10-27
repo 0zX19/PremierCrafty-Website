@@ -119,7 +119,7 @@ export default function About() {
   <div className="flex flex-col justify-center text-white rounded">
       <div className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200 rounded-lg w-full">
           <div>
-          <img alt="graphicdesign" src="/img/graphicdesign.png" width="1024" className="rounded-lg" height="512" />
+          <img alt="graphicdesign" src="/img/graphicdesgin.png" width="1024" className="rounded-lg" height="512" />
               <h1 className="text-white text-xl font-semibold mt-5 text-sky-300/100">Graphic design</h1>        
               <div className="flex items-center mt-1">
                   <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>
