@@ -36,10 +36,10 @@ export default function Partners() {
                             <div className="flex-1 gap-x-4 flex items-center bg-gradient-to-b from-neutral-900/80 to-neutral-900/20 p-3 rounded-full">
                             <img className="rounded-full h-32 w-32" src="https://cdn.discordapp.com/emojis/990711363133386802.png" />
                             <div>
-                                <h1 className="leading-none text-3xl font-bold text-white">Premier Crafty</h1>        
+                                <h1 className="leading-none text-3xl font-bold text-white">Eclipse Production</h1>        
                                 <div className="flex items-center mt-1">
                                     <p className="font-normal font-sm">
-                                    Indonesian Market and Developers Team. Serving everything you need for your discord server. Starting Discord Bot Commissions, Server Builder, etc.
+                                    Established since March 29, 2021. We have fun and exciting administrators and members. Stay tuned for interesting info from our server, we will continue to make members feel comfortable on our server.
                                     </p>
                                 </div>     
                             </div>

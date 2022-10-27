@@ -27,18 +27,18 @@ export default function AwardApp({ Component, pageProps }) {
     },
     {
       link: true,
-      name: "About Premier Crafty",
+      name: "About",
       icon: "fa fa-gear",
       activeIcon: "fa fa-gear",
       href: "/about",
     },
-    // {
-    //   link: true,
-    //   name: "Partners",
-    //   icon: "fal fa-handshake",
-    //   activeIcon: "fa fa-handshake",
-    //   href: "/partners",
-    // },
+    {
+      link: true,
+      name: "Partners",
+      icon: "fal fa-handshake",
+      activeIcon: "fa fa-handshake",
+      href: "/partners",
+    },
     // {
     //   link: true,
     //   name: "Contact Me",
