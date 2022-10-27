@@ -27,6 +27,18 @@ export default function Staff() {
                         <p className="text-white/50 hover:text-white hover:underline transform duration-200">instagram</p>
                     </div>
                 </a>
+                <a href="https://discord.com/users/795708124442918913">
+                    <div className="mt-2 flex justify-between bg-zinc-500/5 hover:bg-zinc-500/10 transition-all duration-200 px-4 py-2 rounded-lg items-center">
+                        <i className={`fa-brands fa-discord fa-2x text-white/100`} />
+                        <p className="text-white/50 hover:text-white hover:underline transform duration-200">Λndri Hermawan#8493</p>
+                    </div>
+                </a>
+                <a href="https://github.com/andrihermawan1997">
+                    <div className="mt-2 flex justify-between bg-zinc-500/5 hover:bg-zinc-500/10 transition-all duration-200 px-4 py-2 rounded-lg items-center">
+                        <i className={`fa-brands fa-github fa-2x text-white/100`} />
+                        <p className="text-white/50 hover:text-white hover:underline transform duration-200">andrihermawan1997</p>
+                    </div>
+                </a>
                 </a>
                 //==akhir Staff Andri Hermawan==\\
               ))
