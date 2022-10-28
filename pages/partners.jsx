@@ -29,7 +29,7 @@ export default function Partners() {
                 </a>
                 </div>
                 {/*  Akhir Yukkuri Studio  */}
-
+                <div className="py-4"/>
                 {/*  Eclipse Production  */}
                 <div className="max-w-md mx-auto bg-white rounded-xl shadow-md overflow-hidden md:max-w-2xl py-4">
                 <a href="https://discord.gg/HcZQYurjE7">
@@ -45,40 +45,38 @@ export default function Partners() {
                     </a>
                 </div>
                 {/*  Akhir Eclipse Production  */}
-
-            <div className="lg:max-w-screen-lg mt-10 mx-auto grid grid-cols-1 md:grid-cols-2 gap-4">
-                    <div className="flex flex-col justify-center text-white rounded">
-                        <a href="https://discord.gg/v7C7EhPa3P">
-                            <div className="flex-1 gap-x-4 flex items-center bg-gradient-to-b from-neutral-900/80 to-neutral-900/20 p-3 rounded-full">
-                            <img className="rounded-full h-32 w-32" src="https://media.discordapp.net/attachments/745619299451797567/1026778941429649489/NEW_LOGO_TNG_transparent-01.png?width=480&height=480" />
-                            <div>
-                                <h1 className="leading-none text-3xl font-bold text-white">The Next Generation</h1>        
-                                <div className="flex items-center mt-1">
-                                    <p className="font-normal font-sm">
-                                    Hi guys! Are you confused about to socialize but afraid of a foreigner? The Next Generation server wants to invite you to join us.
-                                    </p>
-                                </div>     
-                            </div>
+                <div className="py-4"/>
+                {/*  The Next Generation  */}
+                <div className="max-w-md mx-auto bg-white rounded-xl shadow-md overflow-hidden md:max-w-2xl py-4">
+                <a href="https://discord.gg/v7C7EhPa3P">
+                    <div className="md:flex">
+                        <div className="md:shrink-0">
+                        <img className="h-48 w-full object-cover md:h-full md:w-48" src="https://media.discordapp.net/attachments/745619299451797567/1026778941429649489/NEW_LOGO_TNG_transparent-01.png?width=480&height=480" alt="Modern building architecture"/>
                         </div>
-                        </a>
+                        <div className="p-8">
+                        <div className="uppercase tracking-wide text-sm text-indigo-500 font-semibold"> The Next Generation </div>
+                            <a className="mt-2 text-slate-500"> Hi guys! Are you confused about to socialize but afraid of a foreigner? The Next Generation server wants to invite you to join us.</a>
                         </div>
-
-                        <div className="flex flex-col justify-center text-white rounded">
-                        <a href="http://narberal.me/">
-                            <div className="flex-1 gap-x-4 flex items-center bg-gradient-to-b from-neutral-900/80 to-neutral-900/20 p-3 rounded-full">
-                            <img className="rounded-full h-32 w-32" src="https://media.discordapp.net/attachments/892640940286681088/1034100682137018488/fc2af3b08ceecc18e70d272a2a733be0.png?width=432&height=432" />
-                            <div>
-                                <h1 className="leading-none text-3xl font-bold text-white">Narberal Gamma</h1>        
-                                <div className="flex items-center mt-1">
-                                    <p className="font-normal font-sm">
-                                    Yo! はじみまして Im Narberal Gamma from Nazarick bring you a high quality music player for your daily production.
-                                    </p>
-                                </div>     
-                            </div>
-                        </div>
-                        </a>
-                        </div>
+                    </div>
+                    </a>
                 </div>
+                {/*  Akhir The Next Generation  */}
+                <div className="py-4"/>
+                {/*  Narberal Gamma  */}
+                <div className="max-w-md mx-auto bg-white rounded-xl shadow-md overflow-hidden md:max-w-2xl py-4">
+                <a href="http://narberal.me/">
+                    <div className="md:flex">
+                        <div className="md:shrink-0">
+                        <img className="h-48 w-full object-cover md:h-full md:w-48" src="https://media.discordapp.net/attachments/892640940286681088/1034100682137018488/fc2af3b08ceecc18e70d272a2a733be0.png?width=432&height=432" alt="Modern building architecture"/>
+                        </div>
+                        <div className="p-8">
+                        <div className="uppercase tracking-wide text-sm text-indigo-500 font-semibold"> Narberal Gamma </div>
+                            <a className="mt-2 text-slate-500"> Yo! はじみまして Im Narberal Gamma from Nazarick bring you a high quality music player for your daily production.</a>
+                        </div>
+                    </div>
+                    </a>
+                </div>
+                {/*  Akhir Narberal Gamma */}
                 <div className="py-10"></div>
         </>
     );
