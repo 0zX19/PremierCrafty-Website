@@ -142,7 +142,7 @@ I am mer. Founder of <a className="text-blue" href="https://discord.gg/CV5WQuWf9
                 </a>
                 <a href="https://felgun11@gmail.com">
                     <div className="mt-2 flex justify-between bg-zinc-500/5 hover:bg-zinc-500/10 transition-all duration-200 px-4 py-2 rounded-lg items-center">
-                        <i className={`fa-brands fa-discord fa-2x text-white/100`} />
+                        <i className={`fa-duotone fa-mailbox fa-2x text-white/100`} />
                         <p className="text-white/50 hover:text-white hover:underline transform duration-200">felgun11@gmail.com</p>
                     </div>
                 </a>
