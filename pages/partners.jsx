@@ -13,7 +13,7 @@ export default function Partners() {
                 </h1>
             </div>
 
-            <div className="max-w-md mx-auto bg-white rounded-xl shadow-md overflow-hidden md:max-w-2xl">
+            <div className="max-w-md mx-auto bg-gradient-to-b rounded-xl justify-center shadow-md overflow-hidden md:max-w-2xl">
                 <div className="md:flex">
                     <div className="md:shrink-0">
                     <img className="h-48 w-full object-cover md:h-full md:w-48" src="https://cdn.discordapp.com/attachments/892640940286681088/1009248321321316382/Yukkuri_Studio.jpg" alt="Modern building architecture"/>
