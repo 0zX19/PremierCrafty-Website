@@ -14,7 +14,7 @@ export default function Partners() {
             </div>
 
             {/*  Yukkuri Studio  */}
-            <div className="max-w-md mx-auto bg-gray-700 rounded-xl shadow-md overflow-hidden md:max-w-2xl py-4">
+            <div className="max-w-md mx-auto bg-gray-700 rounded-xl shadow-md overflow-hidden md:max-w-2xl py-4 transition-all duration-200">
             <a href="https://github.com/Yukkuri-Studio/yukkuri-lava">
                 <div className="md:flex">
                
@@ -23,7 +23,7 @@ export default function Partners() {
                     </div>
                     <div className="p-8">
                     <div className="uppercase tracking-wide text-sm text-indigo-500 font-semibold">Yukkuri Studio</div>
-                        <p class="mt-2 text-slate-500">An Community that focusing to make Open Source Project with a High Quality and Free to use</p>
+                        <p class="mt-2 text-slate-500 text-white-500/150">An Community that focusing to make Open Source Project with a High Quality and Free to use</p>
                     </div>
                 </div>
                 </a>
@@ -31,7 +31,7 @@ export default function Partners() {
                 {/*  Akhir Yukkuri Studio  */}
                 <div className="py-4"/>
                 {/*  Eclipse Production  */}
-                <div className="max-w-md mx-auto bg-gray-700 rounded-xl shadow-md overflow-hidden md:max-w-2xl py-4">
+                <div className="max-w-md mx-auto bg-gray-700 rounded-xl shadow-md overflow-hidden md:max-w-2xl py-4 transition-all duration-200">
                 <a href="https://discord.gg/HcZQYurjE7">
                     <div className="md:flex">
                         <div className="md:shrink-0">
@@ -39,7 +39,7 @@ export default function Partners() {
                         </div>
                         <div className="p-8">
                         <div className="uppercase tracking-wide text-sm text-indigo-500 font-semibold">Eclipse Production</div>
-                            <a className="mt-2 text-slate-500">Established since March 29, 2021. We have fun and exciting administrators and members. Stay tuned for interesting info from our server, we will continue to make members feel comfortable on our server.</a>
+                            <a className="mt-2 text-slate-500 text-white-500/150">Established since March 29, 2021. We have fun and exciting administrators and members. Stay tuned for interesting info from our server, we will continue to make members feel comfortable on our server.</a>
                         </div>
                     </div>
                     </a>
@@ -47,7 +47,7 @@ export default function Partners() {
                 {/*  Akhir Eclipse Production  */}
                 <div className="py-4"/>
                 {/*  The Next Generation  */}
-                <div className="max-w-md mx-auto bg-gray-700 rounded-xl shadow-md overflow-hidden md:max-w-2xl py-4">
+                <div className="max-w-md mx-auto bg-gray-700 rounded-xl shadow-md overflow-hidden md:max-w-2xl py-4 transition-all duration-200">
                 <a href="https://discord.gg/v7C7EhPa3P">
                     <div className="md:flex">
                         <div className="md:shrink-0">
@@ -55,7 +55,7 @@ export default function Partners() {
                         </div>
                         <div className="p-8">
                         <div className="uppercase tracking-wide text-sm text-indigo-500 font-semibold"> The Next Generation </div>
-                            <a className="mt-2 text-slate-500"> Hi guys! Are you confused about to socialize but afraid of a foreigner? The Next Generation server wants to invite you to join us.</a>
+                            <a className="mt-2 text-slate-500 text-white-500/150"> Hi guys! Are you confused about to socialize but afraid of a foreigner? The Next Generation server wants to invite you to join us.</a>
                         </div>
                     </div>
                     </a>
@@ -63,7 +63,7 @@ export default function Partners() {
                 {/*  Akhir The Next Generation  */}
                 <div className="py-4"/>
                 {/*  Narberal Gamma  */}
-                <div className="max-w-md mx-auto bg-gray-700 rounded-xl shadow-md overflow-hidden md:max-w-2xl py-4">
+                <div className="max-w-md mx-auto bg-gray-700 rounded-xl shadow-md overflow-hidden md:max-w-2xl py-4 transition-all duration-200 ">
                 <a href="http://narberal.me/">
                     <div className="md:flex">
                         <div className="md:shrink-0">
@@ -71,7 +71,7 @@ export default function Partners() {
                         </div>
                         <div className="p-8">
                         <div className="uppercase tracking-wide text-sm text-indigo-500 font-semibold"> Narberal Gamma </div>
-                            <a className="mt-2 text-slate-500"> Yo! はじみまして Im Narberal Gamma from Nazarick bring you a high quality music player for your daily production.</a>
+                            <a className="mt-2 text-slate-500 text-white-500/150"> Yo! はじみまして Im Narberal Gamma from Nazarick bring you a high quality music player for your daily production.</a>
                         </div>
                     </div>
                     </a>
