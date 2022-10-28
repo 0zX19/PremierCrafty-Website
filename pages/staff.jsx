@@ -127,11 +127,11 @@ I am mer. Founder of <a className="text-blue" href="https://discord.gg/CV5WQuWf9
                   <img alt="henhen" src="/img/henhen.png" width="1024" className="rounded-lg" height="512" />
                   <p className="text-white text-xl font-semibold mt-5">Hen Hen</p>
                   <a className="text-md font-normal text-white/25 h-24">Head Staff</a>
-                  <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}> hi everyone im awan, such an honor to be your assistant.</p>
-                  <a href="https://www.instagram.com/lowkeyfely/">
+                  <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>Hello, I am Hen Public Administration at Premier Crafty.  I am also part of the Design Team .  Nice to work with you.</p>
+                  <a href="https://www.instagram.com/hennyvincensia/">
                     <div className="mt-2 flex justify-between bg-zinc-500/5 hover:bg-zinc-500/10 transition-all duration-200 px-4 py-2 rounded-lg items-center">
                         <i className={`fa-brands fa-instagram fa-2x text-white/50`} />
-                        <p className="text-white/50 hover:text-white hover:underline transform duration-200">@lowkeyfely</p>
+                        <p className="text-white/50 hover:text-white hover:underline transform duration-200">@hennyvincensia</p>
                     </div>
                 </a>
                 <a href="https://discord.com/users/515872234317807617">
@@ -140,10 +140,10 @@ I am mer. Founder of <a className="text-blue" href="https://discord.gg/CV5WQuWf9
                         <p className="text-white/50 hover:text-white hover:underline transform duration-200">! ☠ | hen.#2878</p>
                     </div>
                 </a>
-                <a href="https://felgun11@gmail.com">
+                <a href="https://vincensiaaahenny@gmail.com">
                     <div className="mt-2 flex justify-between bg-zinc-500/5 hover:bg-zinc-500/10 transition-all duration-200 px-4 py-2 rounded-lg items-center">
                         <i className={`fa-duotone fa-mailbox fa-2x text-white/100`} />
-                        <p className="text-white/50 hover:text-white hover:underline transform duration-200">felgun11@gmail.com</p>
+                        <p className="text-white/50 hover:text-white hover:underline transform duration-200">vincensiaaahenny@gmail.com</p>
                     </div>
                 </a>
                 </a>
