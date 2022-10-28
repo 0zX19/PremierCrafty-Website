@@ -66,7 +66,7 @@ I am mer. Founder of <a className="text-blue" href="https://discord.gg/CV5WQuWf9
                 {/* akhir Merta */}
 
                 {/* Toki */}
-                <a href="https://discord.com/users/242969117479403520" target="_blank" rel="noreferrer" className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200  rounded-lg w-full">
+                <a href="https://discord.com/users/242969117479403520" target="_blank" rel="noreferrer" className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-center">
                   <img alt="Toki" src="/img/toki.jpg" width="1024" className="rounded-lg" height="512" />
                   <p className="text-white text-xl font-semibold mt-5">1intan99</p>
                   <a className="text-md font-normal text-white/25 h-24">Developer</a>
@@ -96,7 +96,7 @@ I am mer. Founder of <a className="text-blue" href="https://discord.gg/CV5WQuWf9
         <div className="py-20">
         <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 xl:grid-cols-3 w-full gap-4 items-center mt-2 items-center lg:items-start mt-5 lg:mt-0 w-full rounded-lg w-full h-auto justify-center">
                 {/* Awan Amora*/}
-                <a href="https://discord.com/users/515872234317807617" target="_blank" rel="noreferrer" className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200  rounded-lg w-full">
+                <a href="https://discord.com/users/515872234317807617" target="_blank" rel="noreferrer" className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-center">
                   <img alt="Awan" src="/img/awan.jpg" width="1024" className="rounded-lg" height="512" />
                   <p className="text-white text-xl font-semibold mt-5">Awan Amora</p>
                   <a className="text-md font-normal text-white/25 h-24">Digital Media</a>
@@ -126,7 +126,7 @@ I am mer. Founder of <a className="text-blue" href="https://discord.gg/CV5WQuWf9
                 <a href="https://discord.com/users/515872234317807617" target="_blank" rel="noreferrer" className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200  rounded-lg w-full">
                   <img alt="henhen" src="/img/henhen.png" width="1024" className="rounded-lg" height="512" />
                   <p className="text-white text-xl font-semibold mt-5">Hen Hen</p>
-                  <a className="text-md font-normal text-white/25 h-24">Digital Media</a>
+                  <a className="text-md font-normal text-white/25 h-24">Head Staff</a>
                   <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}> hi everyone im awan, such an honor to be your assistant.</p>
                   <a href="https://www.instagram.com/lowkeyfely/">
                     <div className="mt-2 flex justify-between bg-zinc-500/5 hover:bg-zinc-500/10 transition-all duration-200 px-4 py-2 rounded-lg items-center">
