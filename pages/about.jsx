@@ -1,6 +1,22 @@
 import { Menu, Transition } from "@headlessui/react";
 import Link from "next/link";
 import Image from "next/image";
+import Link from "next/link";
+
+const topCompaniesItems = [
+  {
+    companyName: "Discord bot",
+    category: "We serve custom discord bot with features choosen by customers.",
+    image: "/img/discordbot.png",
+    logo: "/img/crafty.png",
+  },
+  {
+    companyName: "Source code",
+    category: "We also serve discord bot source code with features choosen by customers. Completely made by us with our licence.",
+    image: "/img/sourcecode.png",
+    logo: "/img/logo.jpg",
+  }
+];
 
 export default function About() {
   return (
@@ -31,104 +47,51 @@ export default function About() {
         </div>
         </div>
       </div>
-      <div className="w-full my-10">
-                <h1 className="py-7 animateHeader text-4xl font-extrabold text-center text-white">
-                    <i className="fa-solid fa-cart-shopping text-amber-400 mr-2" />
-                    Product
-                </h1>
+      <div className="mb-8 flex items-center justify-between">
+        <h2 className="text-2xl font-bold">Top Companies</h2>
       </div>
-      <div className="py-20">
-    
-      <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 xl:grid-cols-3 w-full gap-4 items-center justify-items-center lg:items-start mt-5 lg:mt-0 w-full rounded-lg w-full h-auto justify-evenly">
-                  <div className="flex flex-col justify-center text-white rounded">
-                  <div className="mr-2"></div>
-                        <div className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200 rounded-lg w-full">
-                            <div>
-                            <img alt="discordbot" src="/img/discordbot.png" width="1024" className="rounded-lg" height="512" />
-                                <h1 className="text-white text-xl font-semibold mt-5 text-sky-300/100">Discord bot</h1>        
-                                <div className="flex items-center mt-1">
-                                    <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>
-                                    We serve custom discord bot with features choosen by customers.
-                                    </p>
-                                </div>     
-                            </div>
-                        </div>
-                    </div>
-                    <div className="flex flex-col justify-center text-white rounded">
-                        <div className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200 rounded-lg w-full">
-                            <div>
-                            <img alt="sourcecode" src="/img/sourcecode.png" width="1024" className="rounded-lg" height="512" />
-                                <h1 className="text-white text-xl font-semibold mt-5 text-sky-300/100">Source code</h1>        
-                                <div className="flex items-center mt-1">
-                                    <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>
-                                    We also serve discord bot source code with features choosen by customers. Completely made by us with our licence.
-                                    </p>
-                                </div>     
-                            </div>
-                        </div>
-                    </div>
-    </div>
-    <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 xl:grid-cols-3 w-full gap-4 items-center justify-items-center lg:items-start mt-5 lg:mt-0 w-full rounded-lg w-full h-auto justify-evenly">
 
-        <div className="flex flex-col justify-center text-white rounded">
-        <div className="mr-2"></div>
-            <div className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200 rounded-lg w-full">
-                <div>
-                <img alt="templatecode" src="/img/templatecode.png" width="1024" className="rounded-lg" height="512" />
-                    <h1 className="text-white text-xl font-semibold mt-5 text-sky-300/100">Template code</h1>        
-                    <div className="flex items-center mt-1">
-                        <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>
-                        Template code mean ready to use to your discord bot, you can check from our official and particular bots.
-                        </p>
-                    </div>     
-                </div>
-            </div>
-        </div>
-        <div className="flex flex-col justify-center text-white rounded">
-            <div className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200 rounded-lg w-full">
-                <div>
-                <img alt="serverbuilder" src="/img/serverbuilder.png" width="1024" className="rounded-lg" height="512" />
-                    <h1 className="text-white text-xl font-semibold mt-5 text-sky-300/100">Server builder</h1>        
-                    <div className="flex items-center mt-1">
-                        <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>
-                        You want to build a discord server but dont know how to setup? We can help you with experienced staff.
-                        </p>
-                    </div>     
-                </div>
-            </div>
-        </div>
-</div>
+      <div
+        id="top-companies__items"
+        className="grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-3"
+      >
+        {topCompaniesItems.map((item, i) => (
+          <Link href="/#" key={i}>
+            <a className="group block overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-md transition-all duration-150 hover:-translate-y-1 hover:shadow-lg dark:border-slate-800 dark:bg-slate-700">
+              <div className="relative block overflow-hidden  pt-[70%]">
+                <Image
+                  src={item.image}
+                  alt={item.companyName}
+                  layout="fill"
+                  objectFit="cover"
+                  className="transition-all duration-200 group-hover:scale-[102%]"
+                />
+              </div>
 
-<div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 xl:grid-cols-3 w-full gap-4 items-center justify-items-center lg:items-start mt-5 lg:mt-0 w-full rounded-lg w-full h-auto justify-evenly">
-<div className="flex flex-col justify-center text-white rounded">
-  <div className="mr-2"></div>
-      <div className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200 rounded-lg w-full">
-          <div>
-          <img alt="premiumapp" src="/img/premiumapp.png" width="1024" className="rounded-lg" height="512" />
-              <h1 className="text-white text-xl font-semibold mt-5 text-sky-300/100">Premium app</h1>        
-              <div className="flex items-center mt-1">
-                  <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>
-                  You're watching a video or listening to a song through the media application but bothered by the number of ads? we can provide a variety of premium applications to free you from the many ads.
-                  </p>
-              </div>     
-          </div>
+              <div className="relative flex flex-col border-t p-4 dark:border-slate-600">
+                <span className="absolute right-4 -top-[65px] block h-[80px] w-[80px] overflow-hidden rounded-lg border shadow-sm dark:border-slate-600">
+                  <div className="relative block overflow-hidden  bg-slate-200 pt-[100%]">
+                    <Image
+                      src={item.logo}
+                      alt={item.companyName}
+                      layout="fill"
+                      objectFit="cover"
+                    />
+                  </div>
+                </span>
+
+                <h5 className="block truncate text-xl font-semibold capitalize">
+                  {item.companyName}
+                </h5>
+                <span className="block truncate text-slate-500 dark:text-slate-400">
+                  {item.category}
+                </span>
+              </div>
+            </a>
+          </Link>
+        ))}
       </div>
-  </div>
-  <div className="flex flex-col justify-center text-white rounded">
-      <div className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200 rounded-lg w-full">
-          <div>
-          <img alt="graphicdesign" src="/img/graphicdesgin.png" width="1024" className="rounded-lg" height="512" />
-              <h1 className="text-white text-xl font-semibold mt-5 text-sky-300/100">Graphic design</h1>        
-              <div className="flex items-center mt-1">
-                  <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>
-                  If you need some graphic design for your discord server or any productions, we serve any design you need.
-                  </p>
-              </div>     
-          </div>
-      </div>
-  </div>
-</div>
-</div>
+
 <div>
            <div className="w-full my-10">
                 <h1 className="py-7 animateHeader text-4xl font-extrabold text-center text-white">
