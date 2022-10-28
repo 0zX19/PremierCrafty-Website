@@ -17,7 +17,7 @@ export default function Staff() {
               projects.map((_, __) => ( */}
                 //==Staff Andri Hermawan==\\
                 <a href="https://discord.com/users/795708124442918913" target="_blank" rel="noreferrer" className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200 rounded-lg w-full">
-                  <img alt="andrihermawan" src={_.image} width="1024" className="rounded-lg" height="512" />
+                  <img alt="andrihermawan" src="/img/andri.jpg" width="1024" className="rounded-lg" height="512" />
                   <p className="text-white text-xl font-semibold mt-5">Andri Hermawan</p>
                   <p className="text-md font-normal text-white/25 mt-5">Web Developer/Front End Developer</p>
                   <p className="text-md font-normal text-white/50 h-24 overflow-small" style={{ "overflow": 'auto' }}>Hi there 👋</p>
