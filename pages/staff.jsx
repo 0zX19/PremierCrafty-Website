@@ -92,7 +92,9 @@ I am mer. Founder of <a className="text-blue" href="https://discord.gg/CV5WQuWf9
                 </a>
                 {/* Akhir Toki */}
             </div>
-            <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 xl:grid-cols-3 w-full gap-4 items-center mt-2 items-center lg:items-start mt-5 lg:mt-0 w-full rounded-lg w-full h-auto justify-start">
+        </div>
+        <div className="py-20">
+        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 xl:grid-cols-3 w-full gap-4 items-center mt-2 items-center lg:items-start mt-5 lg:mt-0 w-full rounded-lg w-full h-auto justify-start">
                 {/* Awan Amora*/}
                 <a href="https://discord.com/users/515872234317807617" target="_blank" rel="noreferrer" className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200  rounded-lg w-full">
                   <img alt="Awan" src="/img/awan.jpg" width="1024" className="rounded-lg" height="512" />
@@ -119,6 +121,19 @@ I am mer. Founder of <a className="text-blue" href="https://discord.gg/CV5WQuWf9
                 </a>
                 </a>
                  {/* akhir Awan Amora*/}
+
+                 <div className="max-w-md mx-auto bg-white rounded-xl shadow-md overflow-hidden md:max-w-2xl">
+                    <div className="md:flex">
+                        <div className="md:shrink-0">
+                        <img className="h-48 w-full object-cover md:h-full md:w-48" src="/img/andri.jpg" alt="Modern building architecture"/>
+                        </div>
+                        <div className="p-8">
+                        <div className="uppercase tracking-wide text-sm text-indigo-500 font-semibold">Company retreats</div>
+                        <a href="#" className="block mt-1 text-lg leading-tight font-medium text-black hover:underline">Incredible accomodation for your team</a>
+                        <p className="mt-2 text-slate-500">Looking to take your team away on a retreat to enjoy awesome food and take in some sunshine? We have a list of places to do just that.</p>
+                        </div>
+                    </div>
+                    </div>
             </div>
         </div>
     </>
