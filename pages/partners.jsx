@@ -21,7 +21,7 @@ export default function Partners() {
                     <div className="p-8">
                     <div href="https://github.com/Yukkuri-Studio/yukkuri-lava" className="uppercase tracking-wide text-sm text-indigo-500 font-semibold">ukkuri Studio</div>
                     <div className="flex items-center mt-1">
-                        <p className="font-normal font-sm">
+                        <p className="mt-2 text-slate-500">
                             An Community that focusing to make Open Source Project with a High Quality and Free to use
                         </p>
                         </div>  
