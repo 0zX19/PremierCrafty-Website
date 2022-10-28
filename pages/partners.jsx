@@ -12,8 +12,9 @@ export default function Partners() {
                     Partners
                 </h1>
             </div>
-
+        
             {/*  Yukkuri Studio  */}
+        <div className="lg:max-w-screen-lg mt-10 mx-auto grid grid-cols-1 md:grid-cols-2 gap-4">
             <div className="max-w-md mx-auto bg-gray-700 rounded-xl shadow-lg hover:shadow-xl overflow-hidden md:max-w-2xl py-4 transition-all duration-200">
             <a href="https://github.com/Yukkuri-Studio/yukkuri-lava">
                 <div className="md:flex">
@@ -77,6 +78,7 @@ export default function Partners() {
                     </a>
                 </div>
                 {/*  Akhir Narberal Gamma */}
+            </div>
                 <div className="py-10"></div>
         </>
     );
