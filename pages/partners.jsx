@@ -14,7 +14,7 @@ export default function Partners() {
             </div>
 
             {/*  Yukkuri Studio  */}
-            <div className="max-w-md mx-auto bg-gradient-to-b-500/100 rounded-xl shadow-md overflow-hidden md:max-w-2xl">
+            <div className="max-w-md mx-auto bg-white rounded-xl shadow-md overflow-hidden md:max-w-2xl py-4">
                 <div className="md:flex">
                 <a href="https://github.com/Yukkuri-Studio/yukkuri-lava">
                     <div className="md:shrink-0">
@@ -22,11 +22,7 @@ export default function Partners() {
                     </div>
                     <div className="p-8">
                     <div className="uppercase tracking-wide text-sm text-indigo-500 font-semibold">Yukkuri Studio</div>
-                    <div className="flex mt-1">
-                        <p className="font-normal font-sm">
-                            An Community that focusing to make Open Source Project with a High Quality and Free to use
-                        </p>
-                        </div>  
+                        <p class="mt-2 text-slate-500">An Community that focusing to make Open Source Project with a High Quality and Free to use</p>
                     </div>
                     </a>
                 </div>
@@ -34,7 +30,7 @@ export default function Partners() {
                 {/*  Akhir Yukkuri Studio  */}
 
                 {/*  Eclipse Production  */}
-                <div className="max-w-md mx-auto bg-gradient-to-b-500/100 rounded-xl shadow-md overflow-hidden md:max-w-2xl">
+                <div className="max-w-md mx-auto bg-white rounded-xl shadow-md overflow-hidden md:max-w-2xl py-4">
                     <div className="md:flex">
                     <a href="https://discord.gg/HcZQYurjE7">
                         <div className="md:shrink-0">
@@ -42,11 +38,7 @@ export default function Partners() {
                         </div>
                         <div className="p-8">
                         <div className="uppercase tracking-wide text-sm text-indigo-500 font-semibold">Eclipse Production</div>
-                        <div className="flex mt-1">
-                            <p className="font-normal font-sm">
-                            Established since March 29, 2021. We have fun and exciting administrators and members. Stay tuned for interesting info from our server, we will continue to make members feel comfortable on our server.
-                            </p>
-                            </div>
+                            <a className="mt-2 text-slate-500">Established since March 29, 2021. We have fun and exciting administrators and members. Stay tuned for interesting info from our server, we will continue to make members feel comfortable on our server.</a>
                         </div>
                         </a>
                     </div>
