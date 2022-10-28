@@ -13,14 +13,15 @@ export default function Partners() {
                 </h1>
             </div>
 
-            <div className="max-w-md mx-auto bg-gradient-to-b rounded-xl justify-center shadow-md overflow-hidden md:max-w-2xl">
+            {/*  Yukkuri Studio  */}
+            <div className="max-w-md mx-auto bg-gradient-to-b rounded-xl shadow-md overflow-hidden md:max-w-2xl">
                 <div className="md:flex">
                 <a href="https://github.com/Yukkuri-Studio/yukkuri-lava">
                     <div className="md:shrink-0">
                     <img className="h-48 w-full object-cover md:h-full md:w-48" src="https://cdn.discordapp.com/attachments/892640940286681088/1009248321321316382/Yukkuri_Studio.jpg" alt="Modern building architecture"/>
                     </div>
                     <div className="p-8">
-                    <div className="uppercase tracking-wide text-sm text-indigo-500 font-semibold">ukkuri Studio</div>
+                    <div className="uppercase tracking-wide text-sm text-indigo-500 font-semibold">Yukkuri Studio</div>
                     <div className="flex items-center mt-1">
                         <p className="mt-2 text-slate-500">
                             An Community that focusing to make Open Source Project with a High Quality and Free to use
@@ -29,43 +30,30 @@ export default function Partners() {
                     </div>
                     </a>
                 </div>
-                
-                            {/* <div className="flex flex-col justify-center text-white rounded">
-            <a href="https://github.com/Yukkuri-Studio/yukkuri-lava">
-                        <div className="flex-1 gap-x-4 flex items-center bg-gradient-to-b from-neutral-900/80 to-neutral-900/20 p-3 rounded-full">
-                            <img className="rounded-full h-32 w-32" src="" />
-                            <div>
-                                <h1 className="leading-none text-3xl font-bold text-white">Yukkuri Studio</h1>        
-                                <div className="flex items-center mt-1">
-                                    <p className="font-normal font-sm">
-                                    An Community that focusing to make Open Source Project with a High Quality and Free to use
-                                    </p>
-                                </div>     
-                            </div>
-                        </div>
-                    </a>
-                    </div> */}
                 </div>
+                {/*  Akhir Yukkuri Studio  */}
 
-            <div className="lg:max-w-screen-lg mt-10 mx-auto grid grid-cols-1 md:grid-cols-2 gap-4">
-
-
-                    <div className="flex flex-col justify-center text-white rounded">
-                        <a href="https://discord.gg/HcZQYurjE7">
-                            <div className="flex-1 gap-x-4 flex items-center bg-gradient-to-b from-neutral-900/80 to-neutral-900/20 p-3 rounded-full">
-                            <img className="rounded-full h-32 w-32" src="/img/eclipselogo.png" />
-                            <div>
-                                <h1 className="leading-none text-3xl font-bold text-white">Eclipse Production</h1>        
-                                <div className="flex items-center mt-1">
-                                    <p className="font-normal font-sm">
-                                    Established since March 29, 2021. We have fun and exciting administrators and members. Stay tuned for interesting info from our server, we will continue to make members feel comfortable on our server.
-                                    </p>
-                                </div>     
-                            </div>
+                {/*  Eclipse Production  */}
+                <div className="max-w-md mx-auto bg-gradient-to-b rounded-xl shadow-md overflow-hidden md:max-w-2xl">
+                    <div className="md:flex">
+                    <a href="https://discord.gg/HcZQYurjE7">
+                        <div className="md:shrink-0">
+                        <img className="h-48 w-full object-cover md:h-full md:w-48" src="/img/eclipselogo.png" alt="Modern building architecture"/>
+                        </div>
+                        <div className="p-8">
+                        <div className="uppercase tracking-wide text-sm text-indigo-500 font-semibold">Eclipse Production</div>
+                        <div className="flex items-center mt-1">
+                            <p className="mt-2 text-slate-500">
+                            Established since March 29, 2021. We have fun and exciting administrators and members. Stay tuned for interesting info from our server, we will continue to make members feel comfortable on our server.
+                            </p>
+                            </div>  
                         </div>
                         </a>
-                        </div>
+                    </div>
+                </div>
+                {/*  Akhir Eclipse Production  */}
 
+            <div className="lg:max-w-screen-lg mt-10 mx-auto grid grid-cols-1 md:grid-cols-2 gap-4">
                     <div className="flex flex-col justify-center text-white rounded">
                         <a href="https://discord.gg/v7C7EhPa3P">
                             <div className="flex-1 gap-x-4 flex items-center bg-gradient-to-b from-neutral-900/80 to-neutral-900/20 p-3 rounded-full">
