@@ -46,9 +46,11 @@ export default function About() {
         </div>
         </div>
       </div>
-      <div className="mb-8 flex items-center justify-between">
-        <h2 className="text-2xl font-bold">Top Companies</h2>
-      </div>
+      <div className="w-full my-10">
+                <h1 className="py-7 animateHeader text-4xl font-extrabold text-center text-white">
+                    <i className="fa-solid fa-scroll text-amber-400 mr-2"/> About
+                </h1>
+        </div> 
 
       <div
         id="top-companies__items"
@@ -82,7 +84,7 @@ export default function About() {
                 <h5 className="block truncate text-xl font-semibold capitalize">
                   {item.companyName}
                 </h5>
-                <span className="block truncate text-slate-500 dark:text-slate-400">
+                <span className="block truncate text-slate-500 dark:text-slate-400 overflow-small" style={{ "overflow": 'auto' }}>
                   {item.category}
                 </span>
               </div>
