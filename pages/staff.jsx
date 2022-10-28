@@ -2,8 +2,6 @@ import Head from 'next/head'
 import Image from 'next/image'
 import swr from '../lib/swr';
 export default function Staff() {
-    const { data: _projects } = swr('/api/staff');
-    const projects = _projects ? _projects : null;
 
   return (
     <>
@@ -12,10 +10,6 @@ export default function Staff() {
             <i className="text-amber-400 mr-2 fa-sharp fa-solid fa-code"/> Developer
         </h1>
         <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 xl:grid-cols-3 w-full gap-4 items-center mt-2">
-          {/* {_projects ? (
-            projects ? (
-              projects.map((_, __) => ( */}
-                //==Staff Andri Hermawan==\\
                 <a href="https://discord.com/users/795708124442918913" target="_blank" rel="noreferrer" className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200 rounded-lg w-full">
                   <img alt="andrihermawan" src="/img/andri.jpg" width="1024" className="rounded-lg" height="512" />
                   <p className="text-white text-xl font-semibold mt-5">Andri Hermawan</p>
@@ -40,8 +34,6 @@ export default function Staff() {
                     </div>
                 </a>
                 </a>
-                //==akhir Staff Andri Hermawan==\\
-                ==mer.==
                 <a href="https://discord.com/users/795708124442918913" target="_blank" rel="noreferrer" className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200 rounded-lg w-full">
                   <img alt="Merta" src="/img/merta.png" width="1024" className="rounded-lg" height="512" />
                   <p className="text-white text-xl font-semibold mt-5">! ☠ | mer.</p>
@@ -67,29 +59,6 @@ I am mer. Founder of <a className="text-blue" href="https://discord.gg/CV5WQuWf9
                     </div>
                 </a>
                 </a>
-              {/* ))
-            ) : (
-              Array.from({ length: 3 }).map((_, __) => ( */}
-                <div className="bg-neutral-800/20 p-4 rounded-lg w-full">
-                  <div className="flex-shrink-0 w-[100%] h-[8.6rem]">
-                    <div className="w-full h-full bg-neutral-700/30 rounded-lg animate-pulse" />
-                  </div>
-                  <div className="bg-neutral-700/30 animate-pulse w-1/2 h-[24px] rounded-md mt-5" />
-                  <div className="mt-2 bg-neutral-700/30 animate-pulse w-full h-[96px] rounded-md" />
-                </div>
-              {/* ))
-            )
-          ) : ( */}
-            {/* Array.from({ length: 3 }).map((_, __) => ( */}
-              <div className="bg-neutral-800/20 p-4 rounded-lg w-full">
-                <div className="flex-shrink-0 w-[100%] h-[8.6rem]">
-                  <div className="w-full h-full bg-neutral-700/30 rounded-lg animate-pulse" />
-                </div>
-                <div className="bg-neutral-700/30 animate-pulse w-1/2 h-[24px] rounded-md mt-5" />
-                <div className="mt-2 bg-neutral-700/30 animate-pulse w-full h-[96px] rounded-md" />
-              </div>
-            {/* ))
-          )} */}
         </div>
       </div>
     </>
