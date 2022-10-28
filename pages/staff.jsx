@@ -121,8 +121,9 @@ I am mer. Founder of <a className="text-blue" href="https://discord.gg/CV5WQuWf9
                 </a>
                 </a>
                  {/* akhir Awan Amora*/}
-
-                 <div className="max-w-md mx-auto bg-white rounded-xl shadow-md overflow-hidden md:max-w-2xl">
+            </div>
+        </div>
+        <div className="max-w-md mx-auto bg-white rounded-xl shadow-md overflow-hidden md:max-w-2xl">
                     <div className="md:flex">
                         <div className="md:shrink-0">
                         <img className="h-48 w-full object-cover md:h-full md:w-48" src="/img/andri.jpg" alt="Modern building architecture"/>
@@ -134,8 +135,6 @@ I am mer. Founder of <a className="text-blue" href="https://discord.gg/CV5WQuWf9
                         </div>
                     </div>
                     </div>
-            </div>
-        </div>
     </>
   )
   }
