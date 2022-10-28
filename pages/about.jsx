@@ -48,7 +48,7 @@ export default function About() {
       </div>
       <div className="w-full my-10">
                 <h1 className="py-7 animateHeader text-4xl font-extrabold text-center text-white">
-                    <i className="fa-solid fa-scroll text-amber-400 mr-2"/> About
+                    <i className="fa-solid fa-cart-shopping text-amber-400 mr-2"/> Product
                 </h1>
         </div> 
 
@@ -69,7 +69,7 @@ export default function About() {
                 />
               </div>
 
-              <div className="relative flex flex-col border-t p-4 dark:border-slate-600">
+              <div className="relative flex flex-col border-t p-4 dark:border-slate-600 max-w-md mx-auto ">
                 <span className="absolute right-4 -top-[65px] block h-[80px] w-[80px] overflow-hidden rounded-lg border shadow-sm dark:border-slate-600">
                   <div className="relative block overflow-hidden  bg-slate-200 pt-[100%]">
                     <Image
