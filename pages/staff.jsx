@@ -63,7 +63,7 @@ I am mer. Founder of <a className="text-blue" href="https://discord.gg/CV5WQuWf9
                   <img alt="Toki" src="/img/toki.jpg" width="1024" className="rounded-lg" height="412" />
                   <p className="text-white text-xl font-semibold mt-5">1intan99</p>
                   <a className="text-md font-normal text-white/25 h-24">IT Support</a>
-                  <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>Just a simple person.</p>
+                  <p className="text-md font-normal text-white/90 h-8 md:h-full overflow-small" style={{ "overflow": 'auto' }}>Just a simple person.</p>
                 <a target="_blank" rel="norefferer" href="https://discord.com/users/294048373969911819">
                     <div className="flex justify-between bg-zinc-500/5 hover:bg-zinc-500/10 transition-all duration-200 px-4 py-2 rounded-lg items-center">
                         <i className={`fa-brands fa-discord fa-2x text-white/100`} />
