@@ -37,8 +37,9 @@ export default function About() {
                     Product
                 </h1>
       </div>
-      <div className="lg:max-w-screen-lg mt-10 mx-auto grid grid-cols-1 md:grid-cols-2 gap-4">
-
+      <div className="py-20">
+    
+      <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 xl:grid-cols-3 w-full gap-4 items-center justify-items-center lg:items-start mt-5 lg:mt-0 w-full rounded-lg w-full h-auto justify-evenly">
                   <div className="flex flex-col justify-center text-white rounded">
                   <div className="mr-2"></div>
                         <div className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200 rounded-lg w-full">
@@ -67,8 +68,7 @@ export default function About() {
                         </div>
                     </div>
     </div>
-    <div className="py-10"></div>
-    <div className="lg:max-w-screen-lg mt-10 mx-auto grid grid-cols-1 md:grid-cols-2 gap-4">
+    <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 xl:grid-cols-3 w-full gap-4 items-center justify-items-center lg:items-start mt-5 lg:mt-0 w-full rounded-lg w-full h-auto justify-evenly">
 
         <div className="flex flex-col justify-center text-white rounded">
         <div className="mr-2"></div>
@@ -98,10 +98,8 @@ export default function About() {
             </div>
         </div>
 </div>
-<div className="py-10"></div>
 
-<div className="lg:max-w-screen-lg mt-10 mx-auto grid grid-cols-1 md:grid-cols-2 gap-4">
-
+<div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 xl:grid-cols-3 w-full gap-4 items-center justify-items-center lg:items-start mt-5 lg:mt-0 w-full rounded-lg w-full h-auto justify-evenly">
 <div className="flex flex-col justify-center text-white rounded">
   <div className="mr-2"></div>
       <div className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200 rounded-lg w-full">
@@ -130,19 +128,18 @@ export default function About() {
       </div>
   </div>
 </div>
-<div className="py-10"></div>
+</div>
 <div>
-            {/* <div className="w-full my-10">
+           <div className="w-full my-10">
                 <h1 className="py-7 animateHeader text-4xl font-extrabold text-center text-white">
                     <i className="fa-solid fa-scroll text-amber-400 mr-2"/> About
                 </h1>
-            </div> */}
+            </div> 
             <div class="max-w-md mx-auto bg-white rounded-xl shadow-md overflow-hidden md:max-w-2xl">
                 <div class="md:flex">
                     <div class="md:shrink-0">
                     </div>
                     <div class="p-8">
-                    <div class="uppercase tracking-wide text-sm text-indigo-500 font-semibold fa-solid fa-scroll">About</div>
                     <a class="block mt-1 text-lg leading-tight font-medium text-black hover:underline text-center">Premier Crafty is a Market Server for your discord server and user needs, we also provide other services such as Top Up Diamond Mobile Legend and Premium App, please check the Product Category to see some of the services we provide. Some of the provisions that we apply include:</a>
                     <p class="mt-2 text-left list-inside text-slate-500">
                     1. Shop Open Order from 09.00 - 22.00 WIB
