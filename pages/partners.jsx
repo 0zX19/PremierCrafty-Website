@@ -15,18 +15,21 @@ export default function Partners() {
 
             <div className="max-w-md mx-auto bg-gradient-to-b rounded-xl justify-center shadow-md overflow-hidden md:max-w-2xl">
                 <div className="md:flex">
+                <a href="https://github.com/Yukkuri-Studio/yukkuri-lava">
                     <div className="md:shrink-0">
                     <img className="h-48 w-full object-cover md:h-full md:w-48" src="https://cdn.discordapp.com/attachments/892640940286681088/1009248321321316382/Yukkuri_Studio.jpg" alt="Modern building architecture"/>
                     </div>
                     <div className="p-8">
-                    <div href="https://github.com/Yukkuri-Studio/yukkuri-lava" className="uppercase tracking-wide text-sm text-indigo-500 font-semibold">ukkuri Studio</div>
+                    <div className="uppercase tracking-wide text-sm text-indigo-500 font-semibold">ukkuri Studio</div>
                     <div className="flex items-center mt-1">
                         <p className="mt-2 text-slate-500">
                             An Community that focusing to make Open Source Project with a High Quality and Free to use
                         </p>
                         </div>  
                     </div>
+                    </a>
                 </div>
+                
                             {/* <div className="flex flex-col justify-center text-white rounded">
             <a href="https://github.com/Yukkuri-Studio/yukkuri-lava">
                         <div className="flex-1 gap-x-4 flex items-center bg-gradient-to-b from-neutral-900/80 to-neutral-900/20 p-3 rounded-full">
