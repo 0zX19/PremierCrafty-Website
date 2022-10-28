@@ -10,6 +10,7 @@ export default function Staff() {
             <i className="text-amber-400 mr-2 fa-sharp fa-solid fa-code"/> Developer
         </h1>
         <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 xl:grid-cols-3 w-full gap-4 items-center mt-2 items-center lg:items-start mt-5 lg:mt-0 w-full rounded-lg w-full h-auto justify-start">
+                {/* Andri Hermawan */}
                 <a href="https://discord.com/users/795708124442918913" target="_blank" rel="noreferrer" className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200  rounded-lg w-full">
                   <img alt="Andri" src="/img/andri.jpg" width="1024" className="rounded-lg" height="512" />
                   <p className="text-white text-xl font-semibold mt-5">Andri Hermawan</p>
@@ -34,6 +35,9 @@ export default function Staff() {
                     </div>
                 </a>
                 </a>
+                 {/* akhir Andri Hermawan */}
+                
+                {/* Merta */}
                 <a href="https://discord.com/users/795708124442918913" target="_blank" rel="noreferrer" className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200  rounded-lg w-full">
                   <img alt="Merta" src="/img/merta.png" width="1024" className="rounded-lg" height="512" />
                   <p className="text-white text-xl font-semibold mt-5">! ☠ | mer.</p>
@@ -59,10 +63,13 @@ I am mer. Founder of <a className="text-blue" href="https://discord.gg/CV5WQuWf9
                     </div>
                 </a>
                 </a>
+                {/* akhir Merta */}
+
+                {/* Toki */}
                 <a href="https://discord.com/users/242969117479403520" target="_blank" rel="noreferrer" className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200  rounded-lg w-full">
                   <img alt="Toki" src="/img/toki.jpg" width="1024" className="rounded-lg" height="412" />
                   <p className="text-white text-xl font-semibold mt-5">1intan99</p>
-                  <a className="text-md font-normal text-white/25 h-24">IT Support</a>
+                  <a className="text-md font-normal text-white/25 h-24">Developer</a>
                   <p className="text-md font-normal text-white/90 h-8 md:h-full overflow-small" style={{ "overflow": 'auto' }}>Just a simple person.</p>
                 <a target="_blank" rel="norefferer" href="https://discord.com/users/294048373969911819">
                     <div className="mt-2 flex justify-between bg-zinc-500/5 hover:bg-zinc-500/10 transition-all duration-200 px-4 py-2 rounded-lg items-center">
@@ -83,6 +90,35 @@ I am mer. Founder of <a className="text-blue" href="https://discord.gg/CV5WQuWf9
                     </div>
                 </a>
                 </a>
+                {/* Akhir Toki */}
+            </div>
+            <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 xl:grid-cols-3 w-full gap-4 items-center mt-2 items-center lg:items-start mt-5 lg:mt-0 w-full rounded-lg w-full h-auto justify-start">
+                {/* Awan Amora*/}
+                <a href="https://discord.com/users/515872234317807617" target="_blank" rel="noreferrer" className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200  rounded-lg w-full">
+                  <img alt="Awan" src="/img/awan.jpg" width="1024" className="rounded-lg" height="512" />
+                  <p className="text-white text-xl font-semibold mt-5">Awan Amora</p>
+                  <a className="text-md font-normal text-white/25 h-24">Digital Media</a>
+                  <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}> hi everyone im awan, such an honor to be your assistant.</p>
+                  <a href="https://www.instagram.com/lowkeyfely/">
+                    <div className="mt-2 flex justify-between bg-zinc-500/5 hover:bg-zinc-500/10 transition-all duration-200 px-4 py-2 rounded-lg items-center">
+                        <i className={`fa-brands fa-instagram fa-2x text-white/50`} />
+                        <p className="text-white/50 hover:text-white hover:underline transform duration-200">Instagram</p>
+                    </div>
+                </a>
+                <a href="https://discord.com/users/515872234317807617">
+                    <div className="mt-2 flex justify-between bg-zinc-500/5 hover:bg-zinc-500/10 transition-all duration-200 px-4 py-2 rounded-lg items-center">
+                        <i className={`fa-brands fa-discord fa-2x text-white/100`} />
+                        <p className="text-white/50 hover:text-white hover:underline transform duration-200">Discord</p>
+                    </div>
+                </a>
+                <a href="https://felgun11@gmail.com">
+                    <div className="mt-2 flex justify-between bg-zinc-500/5 hover:bg-zinc-500/10 transition-all duration-200 px-4 py-2 rounded-lg items-center">
+                        <i className={`fa-brands fa-discord fa-2x text-white/100`} />
+                        <p className="text-white/50 hover:text-white hover:underline transform duration-200">Email</p>
+                    </div>
+                </a>
+                </a>
+                 {/* akhir Awan Amora*/}
             </div>
         </div>
     </>
