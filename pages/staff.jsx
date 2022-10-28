@@ -132,9 +132,27 @@ I am mer. Founder of <a className="text-blue" href="https://discord.gg/CV5WQuWf9
                         <div className="uppercase tracking-wide text-sm text-indigo-500 font-semibold">Company retreats</div>
                         <a href="#" className="block mt-1 text-lg leading-tight font-medium text-black hover:underline">Incredible accomodation for your team</a>
                         <p className="mt-2 text-slate-500">Looking to take your team away on a retreat to enjoy awesome food and take in some sunshine? We have a list of places to do just that.</p>
+                        <a href=" https://instagram.com/andrih_19/">
+                            <div className="mt-2 flex justify-between bg-zinc-500/5 hover:bg-zinc-500/10 transition-all duration-200 px-4 py-2 rounded-lg items-center">
+                                <i className={`fa-brands fa-instagram fa-2x text-white/50`} />
+                                <p className="text-white/50 hover:text-white hover:underline transform duration-200">Instagram</p>
+                            </div>
+                        </a>
+                        <a href="https://discord.com/users/795708124442918913">
+                            <div className="mt-2 flex justify-between bg-zinc-500/5 hover:bg-zinc-500/10 transition-all duration-200 px-4 py-2 rounded-lg items-center">
+                                <i className={`fa-brands fa-discord fa-2x text-white/100`} />
+                                <p className="text-white/50 hover:text-white hover:underline transform duration-200">Discord</p>
+                            </div>
+                        </a>
+                        <a href="https://github.com/andrihermawan1997">
+                            <div className="mt-2 flex justify-between bg-zinc-500/5 hover:bg-zinc-500/10 transition-all duration-200 px-4 py-2 rounded-lg items-center">
+                                <i className={`fa-brands fa-github fa-2x text-white/100`} />
+                                <p className="text-white/50 hover:text-white hover:underline transform duration-200">Github</p>
+                            </div>
+                        </a>
                         </div>
                     </div>
-                    </div>
+        </div>
     </>
   )
   }
