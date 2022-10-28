@@ -18,23 +18,23 @@ export default function Staff() {
                   <a href=" https://instagram.com/andrih_19/">
                     <div className="flex justify-between bg-zinc-500/5 hover:bg-zinc-500/10 transition-all duration-200 px-4 py-2 rounded-lg items-center">
                         <i className={`fa-brands fa-instagram fa-2x text-white/50`} />
-                        <p className="text-white/50 hover:text-white hover:underline transform duration-200">@andrih_19</p>
+                        <p className="text-white/50 hover:text-white hover:underline transform duration-200">Instagram</p>
                     </div>
                 </a>
                 <a href="https://discord.com/users/795708124442918913">
                     <div className="mt-2 flex justify-between bg-zinc-500/5 hover:bg-zinc-500/10 transition-all duration-200 px-4 py-2 rounded-lg items-center">
                         <i className={`fa-brands fa-discord fa-2x text-white/100`} />
-                        <p className="text-white/50 hover:text-white hover:underline transform duration-200">Λndri Hermawan#8493</p>
+                        <p className="text-white/50 hover:text-white hover:underline transform duration-200">Discord</p>
                     </div>
                 </a>
                 <a href="https://github.com/andrihermawan1997">
                     <div className="mt-2 flex justify-between bg-zinc-500/5 hover:bg-zinc-500/10 transition-all duration-200 px-4 py-2 rounded-lg items-center">
                         <i className={`fa-brands fa-github fa-2x text-white/100`} />
-                        <p className="text-white/50 hover:text-white hover:underline transform duration-200">andrihermawan1997</p>
+                        <p className="text-white/50 hover:text-white hover:underline transform duration-200">Github</p>
                     </div>
                 </a>
                 </a>
-                <a href="https://discord.com/users/795708124442918913" target="_blank" rel="noreferrer" className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200 rounded-lg w-full">
+                <a href="https://discord.com/users/795708124442918913" target="_blank" rel="noreferrer" className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200  rounded-lg w-full">
                   <img alt="Merta" src="/img/merta.png" width="1024" className="rounded-lg" height="512" />
                   <p className="text-white text-xl font-semibold mt-5">! ☠ | mer.</p>
                   <a className="text-md font-normal text-white/25 h-24">IT Support</a>
@@ -43,13 +43,13 @@ I am mer. Founder of <a className="text-blue" href="https://discord.gg/CV5WQuWf9
                 <a target="_blank" rel="norefferer" href="https://discord.com/users/294048373969911819">
                     <div className="mt-2 flex justify-between bg-zinc-500/5 hover:bg-zinc-500/10 transition-all duration-200 px-4 py-2 rounded-lg items-center">
                         <i className={`fa-brands fa-discord fa-2x text-white/100`} />
-                        <p className="text-white/50 hover:text-white hover:underline transform duration-200">! ☠ | mer.#2878</p>
+                        <p className="text-white/50 hover:text-white hover:underline transform duration-200">Discord</p>
                     </div>
                 </a>
                 <a href="https://github.com/mertaperdana">
                     <div className="mt-2 flex justify-between bg-zinc-500/5 hover:bg-zinc-500/10 transition-all duration-200 px-4 py-2 rounded-lg items-center">
                         <i className={`fa-brands fa-github fa-2x text-white/100`} />
-                        <p className="text-white/50 hover:text-white hover:underline transform duration-200">mertaperdana</p>
+                        <p className="text-white/50 hover:text-white hover:underline transform duration-200">Github</p>
                     </div>
                 </a>
                 <a href="https://discord.gg/CV5WQuWf9G">
@@ -59,7 +59,7 @@ I am mer. Founder of <a className="text-blue" href="https://discord.gg/CV5WQuWf9
                     </div>
                 </a>
                 </a>
-                <a href="https://discord.com/users/242969117479403520" target="_blank" rel="noreferrer" className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200 rounded-lg w-full">
+                <a href="https://discord.com/users/242969117479403520" target="_blank" rel="noreferrer" className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200  rounded-lg w-full">
                   <img alt="Toki" src="/img/toki.jpg" width="1024" className="rounded-lg" height="512" />
                   <p className="text-white text-xl font-semibold mt-5">1intan99</p>
                   <a className="text-md font-normal text-white/25 h-24">IT Support</a>
@@ -67,19 +67,19 @@ I am mer. Founder of <a className="text-blue" href="https://discord.gg/CV5WQuWf9
                 <a target="_blank" rel="norefferer" href="https://discord.com/users/294048373969911819">
                     <div className="mt-2 flex justify-between bg-zinc-500/5 hover:bg-zinc-500/10 transition-all duration-200 px-4 py-2 rounded-lg items-center">
                         <i className={`fa-brands fa-discord fa-2x text-white/100`} />
-                        <p className="text-white/50 hover:text-white hover:underline transform duration-200">1intan99#0157</p>
+                        <p className="text-white/50 hover:text-white hover:underline transform duration-200">Discord</p>
                     </div>
                 </a>
                 <a href="https://github.com/ameliakiara">
                     <div className="mt-2 flex justify-between bg-zinc-500/5 hover:bg-zinc-500/10 transition-all duration-200 px-4 py-2 rounded-lg items-center">
                         <i className={`fa-brands fa-github fa-2x text-white/100`} />
-                        <p className="text-white/50 hover:text-white hover:underline transform duration-200">mertaperdana</p>
+                        <p className="text-white/50 hover:text-white hover:underline transform duration-200">Github</p>
                     </div>
                 </a>
                 <a href="https://discord.gg/CV5WQuWf9G">
                     <div className="mt-2 flex justify-between bg-zinc-500/5 hover:bg-zinc-500/10 transition-all duration-200 px-4 py-2 rounded-lg items-center">
                         <i className={`fa-solid fa-briefcase fa-2x text-white/100`}/>
-                        <p className="text-white/50 hover:text-white hover:underline transform duration-200">Devreiden</p>
+                        <p className="text-white/50 hover:text-white hover:underline transform duration-200">Dev Raiden</p>
                     </div>
                 </a>
                 </a>
