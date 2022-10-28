@@ -57,7 +57,7 @@ export default function About() {
         className="grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-3"
       >
         {topCompaniesItems.map((item, i) => (
-          <Link href="/#" key={i}>
+          <Link key={i}>
             <a className="group block overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-md transition-all duration-150 hover:-translate-y-1 hover:shadow-lg dark:border-slate-800 dark:bg-slate-700">
               <div className="relative block overflow-hidden  pt-[70%]">
                 <Image
@@ -84,9 +84,9 @@ export default function About() {
                 <h5 className="block truncate text-xl font-semibold capitalize">
                   {item.companyName}
                 </h5>
-                <span className="block truncate text-slate-500 dark:text-slate-400 overflow-small" style={{ "overflow": 'auto' }}>
+                <p className="text-md font-normal text-white/45 h-20 overflow-small" style={{ "overflow": 'auto' }}>
                   {item.category}
-                </span>
+                </p>
               </div>
             </a>
           </Link>
