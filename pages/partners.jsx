@@ -19,7 +19,7 @@ export default function Partners() {
                 <div className="md:flex">
                
                     <div className="md:shrink-0">
-                    <img className="h-48 w-full object-cover md:h-full md:w-48" src="https://cdn.discordapp.com/attachments/892640940286681088/1009248321321316382/Yukkuri_Studio.jpg" alt="Modern building architecture"/>
+                    <img className="h-48 w-full object-cover md:h-full md:w-48 rounded-lg" src="https://cdn.discordapp.com/attachments/892640940286681088/1009248321321316382/Yukkuri_Studio.jpg" alt="Modern building architecture"/>
                     </div>
                     <div className="p-8">
                     <div className="uppercase tracking-wide text-sm text-indigo-500 font-semibold">Yukkuri Studio</div>
@@ -35,7 +35,7 @@ export default function Partners() {
                 <a href="https://discord.gg/HcZQYurjE7">
                     <div className="md:flex">
                         <div className="md:shrink-0">
-                        <img className="h-48 w-full object-cover md:h-full md:w-48" src="/img/eclipselogo.png" alt="Modern building architecture"/>
+                        <img className="h-48 w-full object-cover md:h-full md:w-48 rounded-lg" src="/img/eclipselogo.png" alt="Modern building architecture"/>
                         </div>
                         <div className="p-8">
                         <div className="uppercase tracking-wide text-sm text-indigo-500 font-semibold">Eclipse Production</div>
@@ -51,7 +51,7 @@ export default function Partners() {
                 <a href="https://discord.gg/v7C7EhPa3P">
                     <div className="md:flex">
                         <div className="md:shrink-0">
-                        <img className="h-48 w-full object-cover md:h-full md:w-48" src="https://media.discordapp.net/attachments/745619299451797567/1026778941429649489/NEW_LOGO_TNG_transparent-01.png?width=480&height=480" alt="Modern building architecture"/>
+                        <img className="h-48 w-full object-cover md:h-full md:w-48 rounded-lg" src="https://media.discordapp.net/attachments/745619299451797567/1026778941429649489/NEW_LOGO_TNG_transparent-01.png?width=480&height=480" alt="Modern building architecture"/>
                         </div>
                         <div className="p-8">
                         <div className="uppercase tracking-wide text-sm text-indigo-500 font-semibold"> The Next Generation </div>
@@ -67,7 +67,7 @@ export default function Partners() {
                 <a href="http://narberal.me/">
                     <div className="md:flex">
                         <div className="md:shrink-0">
-                        <img className="h-48 w-full object-cover md:h-full md:w-48" src="https://media.discordapp.net/attachments/892640940286681088/1034100682137018488/fc2af3b08ceecc18e70d272a2a733be0.png?width=432&height=432" alt="Modern building architecture"/>
+                        <img className="h-48 w-full object-cover md:h-full md:w-48 rounded-lg" src="https://media.discordapp.net/attachments/892640940286681088/1034100682137018488/fc2af3b08ceecc18e70d272a2a733be0.png?width=432&height=432" alt="Modern building architecture"/>
                         </div>
                         <div className="p-8">
                         <div className="uppercase tracking-wide text-sm text-indigo-500 font-semibold"> Narberal Gamma </div>
