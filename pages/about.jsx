@@ -142,9 +142,9 @@ export default function About() {
                     <div class="md:shrink-0">
                     </div>
                     <div class="p-8">
-                    <div class="uppercase tracking-wide text-sm text-indigo-500 font-semibold">Premier Crafty is a Market Server for your discord server and user needs, we also provide other services such as Top Up Diamond Mobile Legend and Premium App, please check the Product Category to see some of the services we provide. Some of the provisions that we apply include:</div>
-                    <a href="#" class="block mt-1 text-lg leading-tight font-medium text-black hover:underline">Incredible accomodation for your team</a>
-                    <p class="mt-2 text-left text-slate-500">
+                    <div class="uppercase tracking-wide text-sm text-indigo-500 font-semibold"></div>
+                    <a class="block mt-1 text-lg leading-tight font-medium text-black hover:underline fa-solid fa-scroll">Premier Crafty is a Market Server for your discord server and user needs, we also provide other services such as Top Up Diamond Mobile Legend and Premium App, please check the Product Category to see some of the services we provide. Some of the provisions that we apply include:</a>
+                    <p class="mt-2 text-left list-inside text-slate-500">
                     1. Shop Open Order from 09.00 - 22.00 WIB
                     <div className="py-2"></div>
                     2. If the customer opens the ticket above our open order hours, it will be responded or worked on the next day
