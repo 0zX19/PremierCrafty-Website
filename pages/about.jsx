@@ -146,8 +146,11 @@ export default function About() {
                     <a href="#" class="block mt-1 text-lg leading-tight font-medium text-black hover:underline">Incredible accomodation for your team</a>
                     <p class="mt-2 text-slate-500">
                     1. Shop Open Order from 09.00 - 22.00 WIB
+                    <div className="py-2"></div>
                     2. If the customer opens the ticket above our open order hours, it will be responded or worked on the next day
+                    <div className="py-2"></div>
                     3. Especially for discord・bot we do not accept projects that harm other parties such as spamming, scamming, raids etc.
+                    <div className="py-2"></div>
                     4. Please Open Ticket if you want to ask for more details or are ready to make an order transaction
                     </p>
                     </div>
