@@ -38,8 +38,6 @@ export default function Staff() {
                         </a>
                         </div>
                     </div>
-        </div>
-        <div className="max-w-md mx-auto bg-white rounded-xl shadow-md overflow-hidden md:max-w-2xl justify-start">
                     <div className="md:flex">
                         <div className="md:shrink-0">
                         <img className="h-48 w-full object-cover md:h-full md:w-48" src="/img/andri.jpg" alt="Modern building architecture"/>
