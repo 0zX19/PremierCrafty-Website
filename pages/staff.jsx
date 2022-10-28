@@ -66,11 +66,11 @@ I am mer. Founder of <a className="text-blue" href="https://discord.gg/CV5WQuWf9
                 {/* akhir Merta */}
 
                 {/* Toki */}
-                <a href="https://discord.com/users/242969117479403520" target="_blank" rel="noreferrer" className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-center">
+                <a href="https://discord.com/users/242969117479403520" target="_blank" rel="noreferrer" height="312" className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-center">
                   <img alt="Toki" src="/img/toki.jpg" width="1024" className="rounded-lg" height="512" />
                   <p className="text-white text-xl font-semibold mt-5">1intan99</p>
                   <a className="text-md font-normal text-white/25 h-24">Developer</a>
-                  <p className="text-md font-normal text-white/90 h-8 md:h-full overflow-small" height="312" style={{ "overflow": 'auto' }}>Just a simple person.</p>
+                  <p className="text-md font-normal text-white/90 h-8 md:h-full overflow-small" style={{ "overflow": 'auto' }}>Just a simple person.</p>
                 <a target="_blank" rel="norefferer" href="https://discord.com/users/242969117479403520">
                     <div className="mt-2 flex justify-between bg-zinc-500/5 hover:bg-zinc-500/10 transition-all duration-200 px-4 py-2 rounded-lg items-center">
                         <i className={`fa-brands fa-discord fa-2x text-white/100`} />
