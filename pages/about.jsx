@@ -81,12 +81,12 @@ export default function About() {
                   </div>
                 </span>
 
-                <h5 className="block truncate text-xl font-semibold capitalize">
+                <h5 className="block truncate text-xl font-semibold capitalize text-sky-300/100">
                   {item.companyName}
                 </h5>
-                <p className="text-md font-normal text-white/45 h-20 overflow-small" style={{ "overflow": 'auto' }}>
+                <span className="block truncate text-slate-500 dark:text-slate-400 overflow-small" style={{ "overflow": 'auto' }}>
                   {item.category}
-                </p>
+                </span>
               </div>
             </a>
           </Link>
