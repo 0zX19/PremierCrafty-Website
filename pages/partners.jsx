@@ -15,8 +15,9 @@ export default function Partners() {
 
             {/*  Yukkuri Studio  */}
             <div className="max-w-md mx-auto bg-white rounded-xl shadow-md overflow-hidden md:max-w-2xl py-4">
+            <a href="https://github.com/Yukkuri-Studio/yukkuri-lava">
                 <div className="md:flex">
-                <a href="https://github.com/Yukkuri-Studio/yukkuri-lava">
+               
                     <div className="md:shrink-0">
                     <img className="h-48 w-full object-cover md:h-full md:w-48" src="https://cdn.discordapp.com/attachments/892640940286681088/1009248321321316382/Yukkuri_Studio.jpg" alt="Modern building architecture"/>
                     </div>
@@ -24,15 +25,15 @@ export default function Partners() {
                     <div className="uppercase tracking-wide text-sm text-indigo-500 font-semibold">Yukkuri Studio</div>
                         <p class="mt-2 text-slate-500">An Community that focusing to make Open Source Project with a High Quality and Free to use</p>
                     </div>
-                    </a>
                 </div>
+                </a>
                 </div>
                 {/*  Akhir Yukkuri Studio  */}
 
                 {/*  Eclipse Production  */}
                 <div className="max-w-md mx-auto bg-white rounded-xl shadow-md overflow-hidden md:max-w-2xl py-4">
+                <a href="https://discord.gg/HcZQYurjE7">
                     <div className="md:flex">
-                    <a href="https://discord.gg/HcZQYurjE7">
                         <div className="md:shrink-0">
                         <img className="h-48 w-full object-cover md:h-full md:w-48" src="/img/eclipselogo.png" alt="Modern building architecture"/>
                         </div>
@@ -40,8 +41,8 @@ export default function Partners() {
                         <div className="uppercase tracking-wide text-sm text-indigo-500 font-semibold">Eclipse Production</div>
                             <a className="mt-2 text-slate-500">Established since March 29, 2021. We have fun and exciting administrators and members. Stay tuned for interesting info from our server, we will continue to make members feel comfortable on our server.</a>
                         </div>
-                        </a>
                     </div>
+                    </a>
                 </div>
                 {/*  Akhir Eclipse Production  */}
 
