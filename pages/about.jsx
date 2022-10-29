@@ -1,11 +1,39 @@
 import React from "react";
+import Image from "next/image";
+import Link from "next/link";
 
 export default function About() {
   return (
     <>
- <div className="w-full my-10">
+      <div className="py-20 mb-30 max-w-3xl mx-auto">
+        <div className="flex w-full justify-center">
+      <img className="hidden lg:block rounded-xl shadow-xl shadow-black" width="509" height="90" src="/img/banner2.jpg" />
+      </div>
+        <p className="animateHeader text-white font-semibold font-mono text-sky-300/100 text-opacity-50 text-center mt-5 uppercase" height="20">
+        Indonesian Market and Developers Team. Serving everything you need for your discord server. Starting Discord Bot Commissions, Server Builder, etc.
+	  </p>
+        <div className="animateHeader mt-10 flex flex-wrap items-center justify-center gap-x-4">
+            <Link href={"https://discord.gg/v7C7EhPa3P"}>
+              <a
+                className={
+                  "flex items-center px-6 justify-center gap-x-2 shadow-lg shadow-amber-600/20 rounded-xl py-4 font-medium bg-gradient-to-bl from-amber-700 to-amber-500 hover:opacity-80 transition duration-200 text-white" 
+                }
+              >
+        <i className="fa fa-share-alt" /> Join our Server
+              </a>
+            </Link>
+  <div className="py-10"></div>
+  <div style={{ zIndex: '-1' }} className="hidden xl:block undrag pointer-events-none opacity-10 -left-[10vw] absolute top-[8vw] h-[35vw] flex-shrink-0 grayscale rotate-[1deg]">
+        <Image width="600" height="600" src="/img/crafty.png"  />
+        </div>
+  <div style={{ zIndex: '-1' }} className="hidden xl:block undrag opacity-10 pointer-events-none -right-[15vw] absolute top-[13vw] h-[90vw] grayscale -rotate-9">
+        <Image  width="600" height="600" src="/img/crafty.png"  />
+        </div>
+        </div>
+      </div>
+      <div className="w-full my-10">
                 <h1 className="py-7 animateHeader text-4xl font-extrabold text-center text-white">
-                    <i className="fa-solid fa-cart-shopping text-amber-400 mr-2"/>
+                    <i className="fa-solid fa-cart-shopping text-amber-400 mr-2" />
                     Product
                 </h1>
       </div>
