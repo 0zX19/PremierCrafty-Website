@@ -9,7 +9,7 @@ export default function Staff() {
         <h1 className="py-7 animateHeader text-4xl font-extrabold text-center text-white">
             <i className="text-amber-400 mr-2 fa-solid fa-users"/> Staff & Teams
         </h1>
-        <div className="py-20"/>
+ <div className="py-20"/>
 
 {/* Owner */}
 <div className="animateHeader text-4xl mb-8 flex items-center font-extrabold justify-between text-center text-white">
@@ -86,7 +86,7 @@ I am mer. Founder of <a className="text-blue" href="https://discord.gg/CV5WQuWf9
 </div>
 {/* Akhir Administrator */}
 
-
+<div className="py-20"/>
 {/* Developer */}
 <div className="py-4 justify-items-center items-center w-full h-auto place-content-center">
         <div className="animateHeader text-4xl mb-8 flex items-center font-extrabold justify-between text-white text-center">
@@ -151,6 +151,7 @@ I am mer. Founder of <a className="text-blue" href="https://discord.gg/CV5WQuWf9
 {/* Akhir Developer */}
 
 
+<div className="py-20"/>
 {/* Staff */}
 <div className="py-4 justify-items-center items-center w-full h-auto place-content-center">
         <div className="animateHeader text-4xl mb-8 flex items-center font-extrabold justify-between text-white text-center">
@@ -217,6 +218,7 @@ I am mer. Founder of <a className="text-blue" href="https://discord.gg/CV5WQuWf9
 {/* Akhir Staff */}
 
 
+<div className="py-20"/>
 {/* Graphic Design */}
 <div className="py-4 justify-items-center items-center w-full h-auto place-content-center">
         <div className="animateHeader text-4xl mb-8 flex items-center font-extrabold justify-between text-white text-center">
