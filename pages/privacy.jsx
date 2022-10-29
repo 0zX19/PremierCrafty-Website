@@ -7,23 +7,24 @@ export default function Privacy() {
       <img width="500" src="/img/bck4.png" />
       </div>
                 <h1 className="py-7 animateHeader text-4xl font-extrabold text-center text-white">
-                    <i className="fas fa-shield-alt text-amber-400 mr-2"/> Privacy Policy for Haruka
+                    <i className="fas fa-shield-alt text-amber-400 mr-2"/> Privacy Policy
                 </h1>
             </div>
-  <div className="animateHeader text-white text-opacity-40 mt-5 text-center">
-        <p>1️⃣ To use the Haruka, you must define the necessary permissions when adding it to your discord server. <a className="text-white">(READ MESSAGES, SEND MESSAGES, EMBED LINKS, ATTACH FILES, READ MESSAGE HISTORY, CONNECT, SPEAK, USE VOICE ACTIVITY, PRIORITY SPEAKER)</a></p>
-        <div className="py-3"></div>
-        <p>2️⃣ You have to vote for the <a className="text-white" href="https://top.gg/bot/797688230869991456/vote">Haruka</a> bot when using certain commands from the bot commands.</p>
-        <div className="py-3"></div>
-        <p>3️⃣ Every user can use the Haruka however they want, as long as they do not intend to harm.</p>
-        <div className="py-3"></div>
-        <p>4️⃣ You cannot use certain commands at the same time while using Haruka.</p>   
-        <div className="py-3"></div>
-        <p>5️⃣ Haruka does not save any data based on users.</p>
-        <div className="py-3"></div>
-        <p>6️⃣ While using the bot, your user ID is saved and deleted in the system for 60 seconds for once.</p> 
-    
-        </div>
+            <div>
+            <div class="max-w-md mx-auto bg-white rounded-xl shadow-md overflow-hidden md:max-w-2xl">
+                <div class="md:flex">
+                    <div class="md:shrink-0">
+                    </div>
+                    <div class="p-8">
+                    <p class="mt-2 text-left list-inside text-slate-500">
+                    • Access to Data is only permitted to Bot's developers, and only in the scope required for the development, testing, and implementation of features for Bot. Data is not sold, provided to, or shared with any third party, except where required by law or a Terms of Service agreement.
+                    • All data is stored in the database depending on the features ordered by the customer. And we're not going to do anything bad to that data.
+                    • Orders other than discord bot, we only store sales data, never store user data.
+                    </p>
+                    </div>
+                </div>
+                </div>
+            </div>
             </div>
     );
 };

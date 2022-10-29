@@ -14,7 +14,7 @@ export default function Partners() {
             </div>
         
             {/*  Yukkuri Studio  */}
-        <div className="lg:max-w-screen-lg mt-10 mx-auto grid grid-cols-1 md:grid-cols-2 gap-4">
+        <div className="lg:max-w-screen-lg mt-10 mx-auto grid grid-cols-1 md:grid-cols-2 gap-4 flex w-full justify-center">
             <div className="max-w-md mx-auto bg-gray-700 rounded-xl shadow-lg hover:shadow-xl overflow-hidden md:max-w-2xl py-4 transition-all duration-200">
             <a href="https://github.com/Yukkuri-Studio/yukkuri-lava">
                 <div className="md:flex">
@@ -32,7 +32,7 @@ export default function Partners() {
                 {/*  Akhir Yukkuri Studio  */}
                 <div className="py-4"/>
                 {/*  Eclipse Production  */}
-                <div className="max-w-md mx-auto bg-gray-700 rounded-xl shadow-lg hover:shadow-xl overflow-hidden md:max-w-2xl py-4 transition-all duration-200">
+                <div className="max-w-md mx-auto bg-gray-700 rounded-xl shadow-lg hover:shadow-xl overflow-hidden md:max-w-2xl py-4 transition-all duration-200 flex w-full justify-center">
                 <a href="https://discord.gg/HcZQYurjE7">
                     <div className="md:flex">
                         <div className="md:shrink-0">
@@ -48,7 +48,7 @@ export default function Partners() {
                 {/*  Akhir Eclipse Production  */}
                 <div className="py-4"/>
                 {/*  The Next Generation  */}
-                <div className="max-w-md mx-auto bg-gray-700 rounded-xl shadow-lg hover:shadow-xl overflow-hidden md:max-w-2xl py-4 transition-all duration-200">
+                <div className="max-w-md mx-auto bg-gray-700 rounded-xl shadow-lg hover:shadow-xl overflow-hidden md:max-w-2xl py-4 transition-all duration-200 flex w-full justify-center">
                 <a href="https://discord.gg/v7C7EhPa3P">
                     <div className="md:flex">
                         <div className="md:shrink-0">
@@ -64,7 +64,7 @@ export default function Partners() {
                 {/*  Akhir The Next Generation  */}
                 <div className="py-4"/>
                 {/*  Narberal Gamma  */}
-                <div className="max-w-md mx-auto bg-gray-700 rounded-xl shadow-lg hover:shadow-xl overflow-hidden md:max-w-2xl py-4 transition-all duration-200 ">
+                <div className="max-w-md mx-auto bg-gray-700 rounded-xl shadow-lg hover:shadow-xl overflow-hidden md:max-w-2xl py-4 transition-all duration-200 flex w-full justify-center">
                 <a href="http://narberal.me/">
                     <div className="md:flex">
                         <div className="md:shrink-0">

@@ -10,19 +10,25 @@ export default function Tos() {
                     Terms of Services
                 </h1>
             </div>
-  <div className="animateHeader text-white text-opacity-40 mt-5 text-center">
-<p>1️⃣ Every discord server can use the Haruka for free, it is completely prohibited to sell or market for a fee.</p>
-<div className="py-3"></div>
-<p>2️⃣ You cannot use bot commands to harm the bot.</p>
-<div className="py-3"></div>
-<p>3️⃣ You may not use open source codes to harm other servers.</p>
-<div className="py-3"></div>
-<p>4️⃣ You may not sell or market open source codes through other platforms.</p>
-<div className="py-3"></div>
-<p>5️⃣ While using the bot, you cannot use it in a way that harms other users for troll purposes.</p>
-<div className="py-3"></div>
-<p>6️⃣ To use certain discord bot commands, you need to vote for the <a className="text-white" href="https://top.gg/bot/924325576095973426/vote">Haruka</a> bot at certain intervals.</p>
-</div>
+            <div>
+            <div class="max-w-md mx-auto bg-white rounded-xl shadow-md overflow-hidden md:max-w-2xl">
+                <div class="md:flex">
+                    <div class="md:shrink-0">
+                    </div>
+                    <div class="p-8">
+                    <p class="mt-2 text-left list-inside text-slate-500">
+                    • By ordering in our shop, you agree that you have read, understood, and accepted these terms. 
+                      • You are strictly prohibited to use our bot or any features against the ToS of discord or for illegal purposes
+                      • Especially for discord bots, we refuse to work on projects that harm other parties, such as spamming, scamming, and others
+                      • All source code that we sell is entirely made by the Premier Crafty's team and licensed.
+                      • We are not responsible for errors or bugs if the customer modifies the previously agreed code.
+                      • All source code that we sell is not for resale.
+                      • We will take strict action against users who violate this term of services.
+                    </p>
+                    </div>
+                </div>
+                </div>
+            </div>
     </div>
   );
 }
