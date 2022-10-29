@@ -6,9 +6,10 @@ export default function Staff() {
   return (
     <>
 <div className="py-20">
-        <h1 width="300" height="100" className="py-7 animateHeader text-4xl font-extrabold text-center text-white">
+        <h1 className="py-7 animateHeader text-4xl font-extrabold text-center text-white">
             <i className="text-amber-400 mr-2 fa-solid fa-users"/> Staff & Teams
         </h1>
+        <div className="py-7"/>
 
         <div className="animateHeader text-4xl mb-8 flex items-center font-extrabold justify-between text-white">
         <h2 className="text-amber-400 mr-2">Owner</h2>
