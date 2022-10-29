@@ -7,7 +7,7 @@ export default function Staff() {
     <>
 <div className="py-20">
         <h1 className="py-7 animateHeader text-4xl font-extrabold text-center text-white">
-            <i className="text-amber-400 mr-2 fa-solid fa-users"/> Teams
+            <i className="text-amber-400 mr-2 fa-solid fa-users"/> Staff & Teams
         </h1>
         <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 xl:grid-cols-3 w-full gap-4 items-center justify-items-center lg:items-start mt-5 lg:mt-0 w-full rounded-lg w-full h-auto justify-evenly">
                 {/* Andri Hermawan */}
@@ -93,9 +93,6 @@ I am mer. Founder of <a className="text-blue" href="https://discord.gg/CV5WQuWf9
                 {/* Akhir Toki */}
             </div>
         </div>
-        <h1 className="py-7 animateHeader text-4xl font-extrabold text-center text-white">
-            <i className="text-amber-400 mr-2 fa-solid fa-photo-film"/> Media
-        </h1>
         <div className="py-4 justify-items-center items-center w-full h-auto">
         <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 xl:grid-cols-3 w-full gap-4 items-center justify-items-center lg:items-start mt-5 lg:mt-0 w-full rounded-lg w-full h-auto justify-evenly">
                 {/* Awan Amora*/}
