@@ -64,7 +64,7 @@ export default function About() {
       >
         {topCompaniesItems.map((item, i) => (
           <Link href="/#" key={i}>
-            <a className="group block overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-md transition-all duration-150 hover:-translate-y-1 hover:shadow-lg dark:border-slate-800 dark:bg-slate-700">
+            <a className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 xl:grid-cols-3 w-full gap-4 items-center justify-items-center block overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-md transition-all duration-150 hover:-translate-y-1 hover:shadow-lg dark:border-slate-800 dark:bg-slate-700">
               <div className="relative block overflow-hidden pt-[100%]">
                 <Image
                   src={item.image}
