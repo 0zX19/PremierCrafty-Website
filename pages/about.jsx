@@ -13,7 +13,13 @@ const topCompaniesItems = [
     companyName: "Source code",
     category: "We also serve discord bot source code with features choosen by customers. Completely made by us with our licence.",
     image: "/img/sourcecode.png",
-    logo: "/img/logo.jpg",
+    logo: "/img/crafty.png",
+  },
+    {
+    companyName: "Source code",
+    category: "We also serve discord bot source code with features choosen by customers. Completely made by us with our licence.",
+    image: "/img/sourcecode.png",
+    logo: "/img/crafty.png",
   }
 ];
 
@@ -59,13 +65,13 @@ export default function About() {
         {topCompaniesItems.map((item, i) => (
           <Link href="/#" key={i}>
             <a className="group block overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-md transition-all duration-150 hover:-translate-y-1 hover:shadow-lg dark:border-slate-800 dark:bg-slate-700">
-              <div className="relative block overflow-hidden  pt-[70%]">
+              <div className="relative block overflow-hidden pt-[100%]">
                 <Image
                   src={item.image}
                   alt={item.companyName}
                   layout="fill"
                   objectFit="cover"
-                  className="transition-all duration-200 group-hover:scale-[102%]"
+                  className="transition-all duration-200 group-hover:scale-[104%]"
                 />
               </div>
 
