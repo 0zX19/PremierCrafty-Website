@@ -42,7 +42,7 @@ export default function About() {
       <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 xl:grid-cols-3 w-full gap-4 items-center justify-items-center lg:items-start mt-5 lg:mt-0 w-full rounded-lg w-full h-auto justify-evenly">
                   <div className="flex flex-col justify-center text-white rounded">
                   <div className="mr-2"></div>
-                        <div className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200 rounded-lg w-full">
+                        <div className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200 rounded-lg w-full items-center justify-items-center h-auto justify-evenly">
                             <div>
                             <img alt="discordbot" src="/img/discordbot.png" width="1024" className="rounded-lg" height="512" />
                                 <h1 className="text-white text-xl font-semibold mt-5 text-sky-300/100">Discord bot</h1>        
@@ -55,7 +55,7 @@ export default function About() {
                         </div>
                     </div>
                     <div className="flex flex-col justify-center text-white rounded">
-                        <div className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200 rounded-lg w-full">
+                        <div className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200 rounded-lg w-full items-center justify-items-center h-auto justify-evenly">
                             <div>
                             <img alt="sourcecode" src="/img/sourcecode.png" width="1024" className="rounded-lg" height="512" />
                                 <h1 className="text-white text-xl font-semibold mt-5 text-sky-300/100">Source code</h1>        
@@ -72,7 +72,7 @@ export default function About() {
 
         <div className="flex flex-col justify-center text-white rounded">
         <div className="mr-2"></div>
-            <div className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200 rounded-lg w-full">
+            <div className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200 rounded-lg w-full items-center justify-items-center h-auto justify-evenly">
                 <div>
                 <img alt="templatecode" src="/img/templatecode.png" width="1024" className="rounded-lg" height="512" />
                     <h1 className="text-white text-xl font-semibold mt-5 text-sky-300/100">Template code</h1>        
@@ -85,7 +85,7 @@ export default function About() {
             </div>
         </div>
         <div className="flex flex-col justify-center text-white rounded">
-            <div className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200 rounded-lg w-full">
+            <div className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200 rounded-lg w-full items-center justify-items-center h-auto justify-evenly">
                 <div>
                 <img alt="serverbuilder" src="/img/serverbuilder.png" width="1024" className="rounded-lg" height="512" />
                     <h1 className="text-white text-xl font-semibold mt-5 text-sky-300/100">Server builder</h1>        
@@ -102,7 +102,7 @@ export default function About() {
 <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 xl:grid-cols-3 w-full gap-4 items-center justify-items-center lg:items-start mt-5 lg:mt-0 w-full rounded-lg w-full h-auto justify-evenly">
 <div className="flex flex-col justify-center text-white rounded">
   <div className="mr-2"></div>
-      <div className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200 rounded-lg w-full">
+      <div className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200 rounded-lg w-full items-center justify-items-center h-auto justify-evenly">
           <div>
           <img alt="premiumapp" src="/img/premiumapp.png" width="1024" className="rounded-lg" height="512" />
               <h1 className="text-white text-xl font-semibold mt-5 text-sky-300/100">Premium app</h1>        
@@ -115,7 +115,7 @@ export default function About() {
       </div>
   </div>
   <div className="flex flex-col justify-center text-white rounded">
-      <div className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200 rounded-lg w-full">
+      <div className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200 rounded-lg w-full items-center justify-items-center h-auto justify-evenly">
           <div>
           <img alt="graphicdesign" src="/img/graphicdesgin.png" width="1024" className="rounded-lg" height="512" />
               <h1 className="text-white text-xl font-semibold mt-5 text-sky-300/100">Graphic design</h1>        
