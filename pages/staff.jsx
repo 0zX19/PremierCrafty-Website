@@ -12,8 +12,8 @@ export default function Staff() {
  <div className="py-20"/>
 
 {/* Owner */}
+<i className="animateHeader text-4xl mb-8 flex items-center font-extrabol justify-between text-center text-whitefa-duotone fa-chess-king"/>
 <div className="animateHeader text-4xl mb-8 flex items-center font-extrabold justify-between text-center text-white">
-        <i className="fa-duotone fa-chess-king"/>
         <p className="text-amber-400 mr-2">Owner</p>
       </div>
         <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 xl:grid-cols-3 w-full gap-4 items-center justify-items-center lg:items-start mt-5 lg:mt-0 w-full rounded-lg w-full h-auto justify-evenly place-content-center">
