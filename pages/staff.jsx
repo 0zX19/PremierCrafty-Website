@@ -13,7 +13,7 @@ export default function Staff() {
 
 {/* Owner */}
 <div className="animateHeader text-4xl mb-8 flex items-center font-extrabold justify-between text-center text-white">
-        <i className="text-amber-400 mr-2 fa-duotone fa-chess-king"/>Owner
+        <i className="text-left text-amber-400 mr-2 fa-duotone fa-chess-king"/>Owner
       </div>
         <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 xl:grid-cols-3 w-full gap-4 items-center justify-items-center lg:items-start mt-5 lg:mt-0 w-full rounded-lg w-full h-auto justify-evenly place-content-center">
 
@@ -53,7 +53,7 @@ I am mer. Founder of <a className="text-blue" href="https://discord.gg/CV5WQuWf9
 {/* Administrator */}      
 <div className="py-4 justify-items-center items-center w-full h-auto place-content-center">
         <div className="animateHeader text-4xl mb-8 flex items-center font-extrabold justify-between text-white text-center">
-        <h2 className="text-amber-400 mr-2 fa-solid fa-user-gear">Administrator</h2>
+        <h2 className="text-left text-amber-400 mr-2 fa-solid fa-user-gear">Administrator</h2>
       </div>
         <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 xl:grid-cols-3 w-full gap-4 items-center justify-items-center lg:items-start mt-5 lg:mt-0 w-full rounded-lg w-full h-auto justify-evenly">
                  {/* HEN HEN */}
@@ -90,7 +90,7 @@ I am mer. Founder of <a className="text-blue" href="https://discord.gg/CV5WQuWf9
 {/* Developer */}
 <div className="py-4 justify-items-center items-center w-full h-auto place-content-center">
         <div className="animateHeader text-4xl mb-8 flex items-center font-extrabold justify-between text-white text-center">
-        <i className="text-amber-400 mr-2 fa-solid fa-code"/>Developer
+        <i className="text-left text-amber-400 mr-2 fa-solid fa-code"/>Developer
       </div>
         <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 xl:grid-cols-3 w-full gap-4 items-center justify-items-center lg:items-start mt-5 lg:mt-0 w-full rounded-lg w-full h-auto justify-evenly">
                 {/* Toki */}
@@ -155,7 +155,7 @@ I am mer. Founder of <a className="text-blue" href="https://discord.gg/CV5WQuWf9
 {/* Staff */}
 <div className="py-4 justify-items-center items-center w-full h-auto place-content-center">
         <div className="animateHeader text-4xl mb-8 flex items-center font-extrabold justify-between text-white text-center">
-        <i className="text-amber-400 mr-2 fa-duotone fa-users"/>Staff
+        <i className="text-left text-amber-400 mr-2 fa-duotone fa-users"/>Staff
       </div>
         <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 xl:grid-cols-3 w-full gap-4 items-center justify-items-center lg:items-start mt-5 lg:mt-0 w-full rounded-lg w-full h-auto justify-evenly">
           
@@ -222,7 +222,7 @@ I am mer. Founder of <a className="text-blue" href="https://discord.gg/CV5WQuWf9
 {/* Graphic Design */}
 <div className="py-4 justify-items-center items-center w-full h-auto place-content-center">
         <div className="animateHeader text-4xl mb-8 flex items-center font-extrabold justify-between text-white text-center">
-        <i className="text-amber-400 mr-2 fa-duotone fa-wand-magic-sparkles"/>Graphic Design
+        <i className="text-left text-amber-400 mr-2 fa-duotone fa-wand-magic-sparkles"/>Graphic Design
       </div>
         <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 xl:grid-cols-3 w-full gap-4 items-center justify-items-center lg:items-start mt-5 lg:mt-0 w-full rounded-lg w-full h-auto justify-evenly">
           
