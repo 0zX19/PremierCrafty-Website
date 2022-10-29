@@ -18,7 +18,9 @@ export default function Privacy() {
                     <div class="p-8">
                     <p class="mt-2 text-left list-inside text-slate-500">
                     • Access to Data is only permitted to Bot's developers, and only in the scope required for the development, testing, and implementation of features for Bot. Data is not sold, provided to, or shared with any third party, except where required by law or a Terms of Service agreement.
+                    <div class="p-4"/>
                     • All data is stored in the database depending on the features ordered by the customer. And we're not going to do anything bad to that data.
+                    <div class="p-4"/>
                     • Orders other than discord bot, we only store sales data, never store user data.
                     </p>
                     </div>
