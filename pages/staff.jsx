@@ -10,8 +10,8 @@ export default function Staff() {
             <i className="text-amber-400 mr-2 fa-solid fa-users"/> Staff & Teams
         </h1>
 
-        <div className="mb-8 flex items-center justify-between">
-        <h2 className="text-2xl font-bold">Owner</h2>
+        <div className="py-7 animateHeader text-4xl mb-8 flex items-center font-extrabold justify-between text-white">
+        <h2 className="text-amber-400 mr-2">Owner</h2>
       </div>
         <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 xl:grid-cols-3 w-full gap-4 items-center justify-items-center lg:items-start mt-5 lg:mt-0 w-full rounded-lg w-full h-auto justify-evenly">
 
@@ -46,9 +46,9 @@ I am mer. Founder of <a className="text-blue" href="https://discord.gg/CV5WQuWf9
         </div>
       
         <div className="py-4 justify-items-center items-center w-full h-auto">
-        <div className="mb-8 flex items-center justify-between">
-        <h2 className="text-2xl font-bold">Owner</h2>
-         </div>
+        <div className="py-7 animateHeader text-4xl mb-8 flex items-center font-extrabold justify-between text-white">
+        <h2 className="text-amber-400 mr-2">Administrator</h2>
+      </div>
         <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 xl:grid-cols-3 w-full gap-4 items-center justify-items-center lg:items-start mt-5 lg:mt-0 w-full rounded-lg w-full h-auto justify-evenly">
                  {/* HEN HEN */}
                  <a href="https://discord.com/users/751662041034522685" target="_blank" rel="noreferrer" className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-evenly">
