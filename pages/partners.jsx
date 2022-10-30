@@ -5,14 +5,13 @@ export default function Partners() {
         <>
 <div className="py-20 mb-30 max-w-3xl mx-auto">
         <div className="flex w-full justify-center">
-      <img className="shadow-xl shadow-black rounded-lg" width="500" height="100" src="/img/bck2.png" />
+      <img width="500" height="100" src="/img/bck2.png" />
       </div>
       
       <h1 className="py-7 animateHeader text-4xl font-extrabold text-center text-white">
                     <i className="fa fa-handshake text-amber-400 mr-2" />
                     Partners
                 </h1>
-  <div className="py-10"></div>
   <div style={{ zIndex: '-1' }} className="hidden xl:block undrag pointer-events-none opacity-10 -left-[10vw] absolute top-[8vw] h-[35vw] flex-shrink-0 grayscale rotate-[1deg]">
         <Image width="600" height="600" src="/img/crafty.png"  />
         </div>
