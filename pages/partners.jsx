@@ -21,10 +21,10 @@ export default function Partners() {
 </div>
 <div className="py-4 place-content-center">
  <div className="py-20"/>
-        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 xl:grid-cols-3 w-full gap-4 items-center justify-items-center lg:items-start mt-5 lg:mt-0 w-full rounded-lg w-full h-auto justify-evenly place-content-center ease-out duration-300 border-4 border-sky-500">
+        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 xl:grid-cols-3 w-full gap-4 items-center justify-items-center lg:items-start mt-5 lg:mt-0 w-full rounded-lg w-full h-auto justify-evenly place-content-center ease-out duration-300">
 
                 {/* Yukkuri Studio */}
-                <a href="https://github.com/Yukkuri-Studio/yukkuri-lava" target="_blank" rel="noreferrer" className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-evenly place-content-center">
+                <a href="https://github.com/Yukkuri-Studio/yukkuri-lava" target="_blank" rel="noreferrer" className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-evenly place-content-center border-4 border-sky-500">
                   <img alt="Yukkuri Studio" src="https://cdn.discordapp.com/attachments/892640940286681088/1009248321321316382/Yukkuri_Studio.jpg" width="1024" className="rounded-lg" height="512" />
                   <div className="uppercase tracking-wide text-sm text-indigo-500 font-semibold">Yukkuri Studio</div>
                   <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>An Community that focusing to make Open Source Project with a High Quality and Free to use</p>
@@ -32,7 +32,7 @@ export default function Partners() {
                 {/* akhir Yukkuri Studio */}
 
                {/*  Eclipse Production  */}
-                <a href="https://discord.gg/HcZQYurjE7" target="_blank" rel="noreferrer" className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-evenly place-content-center">
+                <a href="https://discord.gg/HcZQYurjE7" target="_blank" rel="noreferrer" className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-evenly place-content-center border-4 border-sky-500">
                   <img alt="Eclipse Production" src="/img/eclipselogo.png" width="1024" className="rounded-lg" height="512" />
                   <div className="uppercase tracking-wide text-sm text-indigo-500 font-semibold">Eclipse Production</div>
                   <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>Established since March 29, 2021. We have fun and exciting administrators and members. Stay tuned for interesting info from our server, we will continue to make members feel comfortable on our server.</p>
@@ -40,7 +40,7 @@ export default function Partners() {
                 {/* akhir Eclipse Production */}
 
                  {/*  The Next Generation  */}
-                <a href="https://discord.gg/v7C7EhPa3P" target="_blank" rel="noreferrer" className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-evenly place-content-center">
+                <a href="https://discord.gg/v7C7EhPa3P" target="_blank" rel="noreferrer" className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-evenly place-content-center border-4 border-sky-500">
                   <img alt="The Next Generation" src="https://media.discordapp.net/attachments/745619299451797567/1026778941429649489/NEW_LOGO_TNG_transparent-01.png?width=480&height=480" width="1024" className="rounded-lg" height="512" />
                   <div className="uppercase tracking-wide text-sm text-indigo-500 font-semibold">The Next Generation</div>
                   <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>Hi guys! Are you confused about to socialize but afraid of a foreigner? The Next Generation server wants to invite you to join us.</p>
@@ -48,7 +48,7 @@ export default function Partners() {
                  {/*  akhir The Next Generation  */}
           
                 {/*  Narberal Gamma  */}
-                <a href="https://discord.gg/v7C7EhPa3P" target="_blank" rel="noreferrer" className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-evenly place-content-center">
+                <a href="https://discord.gg/v7C7EhPa3P" target="_blank" rel="noreferrer" className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-evenly place-content-center border-4 border-sky-500">
                   <img alt="Eclipse Production" src="https://media.discordapp.net/attachments/892640940286681088/1034100682137018488/fc2af3b08ceecc18e70d272a2a733be0.png?width=432&height=432" width="1024" className="rounded-lg" height="512" />
                   <div className="uppercase tracking-wide text-sm text-indigo-500 font-semibold">Narberal Gamma</div>
                   <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>Yo! はじみまして Im Narberal Gamma from Nazarick bring you a high quality music player for your daily production.</p>
