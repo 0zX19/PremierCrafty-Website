@@ -3,7 +3,7 @@ export default function Partners() {
 
     return (
         <>
-<div className="py-20 mb-30 max-w-3xl mx-auto">
+<div className="py-4 mb-30 max-w-3xl mx-auto">
         <div className="flex w-full justify-center">
       <img width="500" height="100" src="/img/bck2.png" />
       </div>
