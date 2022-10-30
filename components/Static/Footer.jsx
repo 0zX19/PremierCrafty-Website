@@ -16,7 +16,7 @@ export default function Footer() {
                                 <p className="font-semibold text-xl text-white">Powered By Premier Crafty</p>
                             </div>
                         </div>
-                        <div className="col-span-1">
+                        <div className="col-span-1 justify-start">
                             <p className="text-white font-medium mt-3 sm:mt-0 sm:mb-3">Media</p>
                             <div>
                                 <Link href="https://instagram.com/premiercrafty/">
@@ -26,7 +26,7 @@ export default function Footer() {
                                 </Link>
                             </div>
                         </div>
-                        <div className="col-span-1">
+                        <div className="col-span-1 justify-start">
                             <p className="text-white font-medium mt-3 sm:mt-0 sm:mb-3">LEGAL</p>
                             <div>
                                 <Link href="/tos">

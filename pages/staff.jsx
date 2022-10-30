@@ -149,7 +149,6 @@ I am mer. Founder of <a className="text-blue" href="https://discord.gg/CV5WQuWf9
 </div>
 {/* Akhir Developer */}
 
-
 <div className="py-10"/>
 {/* Staff */}
 <div className="py-4 justify-items-center items-center w-full h-auto place-content-center">
