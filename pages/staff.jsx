@@ -28,19 +28,19 @@ I am mer. Founder of <a className="text-blue" href="https://discord.gg/CV5WQuWf9
                 <a target="_blank" rel="norefferer" href="https://discord.com/users/294048373969911819">
                     <div className="mt-2 flex justify-between bg-zinc-500/5 hover:bg-zinc-500/10 transition-all duration-200 px-4 py-2 rounded-lg items-center">
                         <i className={`fa-brands fa-discord fa-2x text-white/100`} />
-                        <p className="text-white/50 hover:text-white hover:underline transform duration-200 items-center">Discord</p>
+                        <p className="text-white/50 hover:text-white hover:underline transform duration-200 items-center text-justify">Discord</p>
                     </div>
                 </a>
                 <a  target="_blank" rel="norefferer" href="https://github.com/mertaperdana">
                     <div className="mt-2 flex justify-between bg-zinc-500/5 hover:bg-zinc-500/10 transition-all duration-200 px-4 py-2 rounded-lg items-center">
                         <i className={`fa-brands fa-github fa-2x text-white/100`} />
-                        <p className="text-white/50 hover:text-white hover:underline transform duration-200 items-center">Github</p>
+                        <p className="text-white/50 hover:text-white hover:underline transform duration-200 items-center text-justify">Github</p>
                     </div>
                 </a>
                 <a  target="_blank" rel="norefferer" href="https://discord.gg/CV5WQuWf9G">
                     <div className="mt-2 flex justify-between bg-zinc-500/5 hover:bg-zinc-500/10 transition-all duration-200 px-4 py-2 rounded-lg items-center">
                         <i className={`fa-solid fa-briefcase fa-2x text-white/100`}/>
-                        <p className="text-white/50 hover:text-white hover:underline transform duration-200 items-center">Premier Crafty</p>
+                        <p className="text-white/50 hover:text-white hover:underline transform duration-200 items-center text-justify">Premier Crafty</p>
                     </div>
                 </a>
                 </a>
