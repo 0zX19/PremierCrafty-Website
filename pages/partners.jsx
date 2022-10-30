@@ -38,7 +38,7 @@ export default function Partners() {
                 </a>
                  {/*  akhir The Next Generation  */}
 
-                 <div className="py-4"/>
+                 <div className="py-20"/>
                 {/*  Narberal Gamma  */}
                 <a href="https://discord.gg/v7C7EhPa3P" target="_blank" rel="noreferrer" className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-evenly place-content-center">
                   <img alt="Eclipse Production" src="https://media.discordapp.net/attachments/892640940286681088/1034100682137018488/fc2af3b08ceecc18e70d272a2a733be0.png?width=432&height=432" width="1024" className="rounded-lg" height="512" />
