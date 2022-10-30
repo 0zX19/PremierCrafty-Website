@@ -206,7 +206,7 @@ I am mer. Founder of <a className="text-blue" href="https://discord.gg/CV5WQuWf9
                         <p className="flex items-center px-4 justify-center text-white/50 hover:text-white hover:underline transform duration-200">Discord</p>
                     </div>
                 </a>
-                <a target="_blank" rel="norefferer" href="claracathrine09@gmail.com">
+                <a target="_blank" rel="norefferer" src="https://claracathrine09@gmail.com">
                     <div className="mt-2 flex justify-between bg-zinc-500/5 hover:bg-zinc-500/10 transition-all duration-200 px-4 py-2 rounded-lg items-center">
                         <i className={`fa-duotone fa-mailbox fa-2x text-white/100`} />
                         <p className="flex items-center px-4 justify-center text-white/50 hover:text-white hover:underline transform duration-200">Email</p>
@@ -245,7 +245,7 @@ I am mer. Founder of <a className="text-blue" href="https://discord.gg/CV5WQuWf9
                         <p className="text-white/50 hover:text-white hover:underline transform duration-200">Discord</p>
                     </div>
                 </a>
-                <a target="_blank" rel="norefferer" href="https://testgigan@gmail.com">
+                <a target="_blank" rel="norefferer" src="https://testgigan@gmail.com">
                     <div className="mt-2 flex justify-between bg-zinc-500/5 hover:bg-zinc-500/10 transition-all duration-200 px-4 py-2 rounded-lg items-center">
                         <i className={`fa-duotone fa-mailbox fa-2x text-white/100`} />
                         <p className="text-white/50 hover:text-white hover:underline transform duration-200">Email</p>
