@@ -75,7 +75,7 @@ I am mer. Founder of <a className="text-blue" href="https://discord.gg/CV5WQuWf9
                         <p className="text-white/50 hover:text-white hover:underline transform duration-200">Discord</p>
                     </div>
                 </a>
-                <a  target="_blank" rel="norefferer" href="https://vincensiaaahenny@gmail.com">
+                <a  target="_blank" rel="norefferer" href="vincensiaaahenny@gmail.com">
                     <div className="mt-2 flex justify-between bg-zinc-500/5 hover:bg-zinc-500/10 transition-all duration-200 px-4 py-2 rounded-lg items-center">
                         <i className={`fa-duotone fa-mailbox fa-2x text-white/100`} />
                         <p className="text-white/50 hover:text-white hover:underline transform duration-200">Email</p>
@@ -178,7 +178,7 @@ I am mer. Founder of <a className="text-blue" href="https://discord.gg/CV5WQuWf9
                         <p className="text-white/50 hover:text-white hover:underline transform duration-200">Discord</p>
                     </div>
                 </a>
-                <a target="_blank" rel="norefferer" href="https://felgun11@gmail.com">
+                <a target="_blank" rel="norefferer" href="felgun11@gmail.com">
                     <div className="mt-2 flex justify-between bg-zinc-500/5 hover:bg-zinc-500/10 transition-all duration-200 px-4 py-2 rounded-lg items-center">
                         <i className={`fa-duotone fa-mailbox fa-2x text-white/100`} />
                         <p className="text-white/50 hover:text-white hover:underline transform duration-200">Email</p>
@@ -197,19 +197,19 @@ I am mer. Founder of <a className="text-blue" href="https://discord.gg/CV5WQuWf9
                   <a target="_blank" rel="norefferer" href="https://www.instagram.com/lowkeyfely/">
                     <div className="mt-2 flex justify-between bg-zinc-500/5 hover:bg-zinc-500/10 transition-all duration-200 px-4 py-2 rounded-lg items-center">
                         <i className={`fa-brands fa-instagram fa-2x text-white/50`} />
-                        <p className="text-white/50 hover:text-white hover:underline transform duration-200">Instagram</p>
+                        <p className="flex items-center px-4 justify-center text-white/50 hover:text-white hover:underline transform duration-200">Instagram</p>
                     </div>
                 </a>
                 <a target="_blank" rel="norefferer" href="https://discord.com/users/750393138249465937">
                     <div className="mt-2 flex justify-between bg-zinc-500/5 hover:bg-zinc-500/10 transition-all duration-200 px-4 py-2 rounded-lg items-center">
                         <i className={`fa-brands fa-discord fa-2x text-white/100`} />
-                        <p className="text-white/50 hover:text-white hover:underline transform duration-200">Discord</p>
+                        <p className="flex items-center px-4 justify-center text-white/50 hover:text-white hover:underline transform duration-200">Discord</p>
                     </div>
                 </a>
-                <a target="_blank" rel="norefferer" href="https://claracathrine09@gmail.com">
+                <a target="_blank" rel="norefferer" href="claracathrine09@gmail.com">
                     <div className="mt-2 flex justify-between bg-zinc-500/5 hover:bg-zinc-500/10 transition-all duration-200 px-4 py-2 rounded-lg items-center">
                         <i className={`fa-duotone fa-mailbox fa-2x text-white/100`} />
-                        <p className="text-white/50 hover:text-white hover:underline transform duration-200">Email</p>
+                        <p className="flex items-center px-4 justify-center text-white/50 hover:text-white hover:underline transform duration-200">Email</p>
                     </div>
                 </a>
                 </a>
