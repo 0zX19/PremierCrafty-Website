@@ -56,7 +56,7 @@ export default function Index() {
               <i className="fa fa-share-alt" /> Premier Crafty Server
             </a>
           </div>
-          <div className="col-span-8 grid grid-cols-1 lg:grid-cols-2 gap-6 border-4 border-sky-500">
+          <div className="col-span-8 grid grid-cols-1 lg:grid-cols-2 gap-6">
               <div>
                 <div className="text-white-300/50">
                   <p className="text-xl font-semibold mt-5 text-sky-300/100"><i className={`fa-solid fa-calendar-days text-2xl text-amber-500`} /> Absences</p>
