@@ -45,8 +45,8 @@ I am mer. Founder of <a className="text-blue" href="https://discord.gg/CV5WQuWf9
                 </a>
                 </a>
                 {/* akhir Merta */}
-
-{/* Administrator */}      
+            </div>
+            {/* Administrator */}      
 <div className="py-4 justify-items-center items-center w-full h-auto place-content-center">
         <div className="animateHeader text-4xl mb-8 flex items-center font-extrabold justify-between text-white text-center">
         <h2 className="text-amber-400 mr-2">Administrator</h2>
@@ -79,7 +79,6 @@ I am mer. Founder of <a className="text-blue" href="https://discord.gg/CV5WQuWf9
                  {/* akhir HEN HEN */}
 </div>
 {/* Akhir Administrator */}
-            </div>
         </div>
 {/* Akhir Staff */}
 
