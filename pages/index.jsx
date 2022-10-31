@@ -85,7 +85,7 @@ export default function Index() {
       </div>
 
       
-      <div className="hidden lg:block rounded-xl shadow-xl shadow-black">
+      <div className="hidden flex w-full justify-center lg:block rounded-xl shadow-xl shadow-black">
               <img width="500" height="100" src="/img/help.png" />
       </div>
       <div className="flex flex-row w-full h-auto lg:h-56 my-14 lg:my-40 bg-gradient-to-br lg:px-30 from-neutral-900/90 flex items-center justify-start to-neutral-900/50 rounded-lg p-1 shadow-md">
