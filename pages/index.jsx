@@ -85,20 +85,32 @@ export default function Index() {
       </div>
 
       
-      <div className="hidden flex w-full justify-center lg:block rounded-xl shadow-xl shadow-black">
+      {/* <div className="hidden flex w-full justify-center lg:block rounded-xl shadow-xl shadow-black">
               <img width="500" height="100" src="/img/help.png" />
       </div>
       <div className="flex flex-row w-full h-auto lg:h-56 my-14 lg:my-40 bg-gradient-to-br lg:px-30 from-neutral-900/90 flex items-center justify-start to-neutral-900/50 rounded-lg p-1 shadow-md">
               <>
-              {/* <img src="/img/help.png" width="356" className="hidden lg:block rounded-xl perspective-right shadow-xl shadow-black" /> */}
+              <img src="/img/help.png" width="356" className="hidden lg:block rounded-xl perspective-right shadow-xl shadow-black" />
                 <div className="lg:mx-4 lg:p-8 py-4 lg:py-16 flex items-center justify-center flex-col text-center w-full lg:w-auto lg:text-left lg:flex-none">
                   <img src="/img/help.png"  width="356" className="lg:hidden rounded-xl mb-5 shadow-xl shadow-black" />
                   <p className="text-3xl text-white font-semibold">Cathy</p>
-                  <p className="text-md text-white font-medium text-gray-500 line-clamp-5">Multipurpose discord bot using Indonesian language, helpfull for your server events and daily activity</p>
+                  <p className="text-md text-white font-medium text-gray-500 line-clamp-5"></p>
                 </div>
               </>
-      
-        </div>
+        </div> */}
+        <div>
+            <div class="max-w-md mx-auto bg-white rounded-xl shadow-md overflow-hidden md:max-w-2xl">
+                <div class="md:flex">
+                    <div class="md:shrink-0">
+                    </div>
+                    <img src="/img/help.png"  width="356" className="lg:hidden rounded-xl mb-5 shadow-xl shadow-black" />
+                    <div class="p-8">
+                    <a class="block mt-1 text-lg leading-tight font-medium text-black hover:underline text-center">Cathy</a>
+                    <p class="mt-2 text-left list-inside text-slate-500">Multipurpose discord bot using Indonesian language, helpfull for your server events and daily activity</p>
+                    </div>
+                </div>
+                </div>
+            </div>
       </>
   )
 }
