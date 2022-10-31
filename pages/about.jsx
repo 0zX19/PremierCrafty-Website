@@ -93,13 +93,16 @@ export default function About() {
                 <h1 className="py-7 animateHeader text-4xl font-extrabold text-center text-white">
                     <i className="fa-solid fa-scroll text-amber-400 mr-2"/> About
                 </h1>
-            </div> 
+           </div> 
+
+           <div className="py-4 w-full my-10">
+           <a class="block mt-1 leading-tight text-2xl text-indigo-500 hover:underline left list-inside text-slate-500">Premier Crafty is a Market Server for your discord server and user needs, we also provide other services such as Top Up Diamond Mobile Legend and Premium App, please check the Product Category to see some of the services we provide. Some of the provisions that we apply include:</a>
+          </div>
             <div class="max-w-md mx-auto bg-gradient-to-br from-neutral-900/90 to-neutral-900/50 rounded-xl shadow-md overflow-hidden md:max-w-2xl">
                 <div class="md:flex">
                     <div class="md:shrink-0">
                     </div>
                     <div class="p-8">
-                    <a class="block mt-1 leading-tight text-2xl text-indigo-500 hover:underline left list-inside text-slate-500">Premier Crafty is a Market Server for your discord server and user needs, we also provide other services such as Top Up Diamond Mobile Legend and Premium App, please check the Product Category to see some of the services we provide. Some of the provisions that we apply include:</a>
                     <p class="mt-2 text-left list-inside text-slate-500">
                     1. Shop Open Order from 09.00 - 22.00 WIB
                     <div className="py-2"></div>
