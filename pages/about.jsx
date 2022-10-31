@@ -89,13 +89,13 @@ export default function About() {
             </div>
     </div>
 <div>
-           <div className="w-full my-10">
+           <div className="w-full my-10 mx-auto">
                 <h1 className="py-7 animateHeader text-4xl font-extrabold text-center text-white">
-                    <i className="fa-solid fa-scroll text-amber-400 mr-2"/> About
-                </h1>
+                  <i className="text-amber-400 mr-2 fa-solid fa-scroll"/> About
+              </h1>
            </div> 
 
-           <div className="py-4 w-full my-10">
+           <div className="py-4 w-full my-10 mx-auto">
            <a class="max-w-md mx-auto animateHeader text-white font-semibold font-mono text-sky-300/100 text-opacity-50 text-center mt-5">Premier Crafty is a Market Server for your discord server and user needs, we also provide other services such as Top Up Diamond Mobile Legend and Premium App, please check the Product Category to see some of the services we provide. Some of the provisions that we apply include:</a>
           </div>
             <div class="max-w-md mx-auto bg-gradient-to-br from-neutral-900/90 to-neutral-900/50 rounded-xl shadow-md overflow-hidden md:max-w-2xl">
