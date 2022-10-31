@@ -28,8 +28,10 @@ export default function Staff() {
                 <div class="md:flex">
                     {/* <div class="md:shrink-0">
                     </div> */}
+                    <div class="p-8">
                     <img src="/img/merta.png"  width="356" className="lg:hidden rounded-xl mb-5 shadow-xl shadow-black max-w-md mx-auto" />
-                    <div class="p-20">
+                    </div>
+                    <div class="p-8">
                     <a class="mt-1 leading-tight text-2xl text-indigo-500 hover:underline text-center">! ☠ | mer.</a>
                     <a className="text-md font-normal text-white/25 h-24"> | IT Support</a>
                     <p class="mt-2 text-left text-white-500/150 list-inside text-slate-500 overflow-small" style={{ "overflow": 'auto' }}> Hi people.
