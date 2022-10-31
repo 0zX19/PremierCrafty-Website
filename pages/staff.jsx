@@ -29,9 +29,9 @@ export default function Staff() {
                     {/* <div class="md:shrink-0">
                     </div> */}
                     <img src="/img/merta.png"  width="356" className="lg:hidden rounded-xl mb-5 shadow-xl shadow-black max-w-md mx-auto" />
-                    <div class="p-8">
+                    <div class="p-20">
                     <a class="mt-1 leading-tight text-2xl text-indigo-500 hover:underline text-center">! ☠ | mer.</a>
-                    <a className="text-md font-normal text-white/25 h-24">IT Support</a>
+                    <a className="text-md font-normal text-white/25 h-24"> | IT Support</a>
                     <p class="mt-2 text-left text-white-500/150 list-inside text-slate-500 overflow-small" style={{ "overflow": 'auto' }}> Hi people.
 I am mer. Founder of <a className="text-blue" href="https://discord.gg/CV5WQuWf9G">Premier Crafty</a> and engineer of any discord servers. I am using discord since 2016 and start to be a server engineer since 2018. Currently starting a shop for custom discord bot, server engineer, etc. You can join our official server to check more details of us ❤</p>
                     </div>
