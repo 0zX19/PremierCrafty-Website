@@ -96,8 +96,8 @@ export default function About() {
            </div>
             <div class="max-w-md mx-auto bg-gradient-to-br from-neutral-900/90 to-neutral-900/50 rounded-xl shadow-md overflow-hidden md:max-w-2xl">
                 <div class="md:flex">
-                <a class="animateHeader text-white font-semibold font-mono text-sky-300/100 text-opacity-50 text-center mt-5">Premier Crafty is a Market Server for your discord server and user needs, we also provide other services such as Top Up Diamond Mobile Legend and Premium App, please check the Product Category to see some of the services we provide. Some of the provisions that we apply include:</a>
                     <div class="p-8">
+                    <a class="animateHeader text-white font-semibold font-mono text-sky-300/100 text-opacity-50 text-center mt-5">Premier Crafty is a Market Server for your discord server and user needs, we also provide other services such as Top Up Diamond Mobile Legend and Premium App, please check the Product Category to see some of the services we provide. Some of the provisions that we apply include:</a>
                     <p class="mt-2 text-left list-inside text-slate-500">
                     1. Shop Open Order from 09.00 - 22.00 WIB
                     <div className="py-2"></div>
