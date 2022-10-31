@@ -23,7 +23,9 @@ export default function Staff() {
 </div>
 <div>
             <div class="max-w-md mx-auto bg-gradient-to-br from-neutral-900/90 to-neutral-900/50 rounded-xl shadow-md overflow-hidden md:max-w-2xl">
+            <div class="p-8">
             <img src="/img/merta.png"  width="356" className="hidden bg-no-repeat bg-center rounded-xl mb-5 shadow-xl shadow-black max-w-md mx-auto lg:block rounded-xl shadow-xl shadow-black" />
+            </div>
             <a href="https://discord.com/users/294048373969911819" target="_blank" rel="noreferrer">
                 <div class="md:flex">
                     {/* <div class="md:shrink-0">
@@ -36,6 +38,24 @@ export default function Staff() {
                     <a className="text-md font-normal text-white/25 h-24"> | IT Support</a>
                     <p class="mt-2 text-left text-white-500/150 list-inside text-slate-500 overflow-small" style={{ "overflow": 'auto' }}> Hi people.
 I am mer. Founder of <a className="text-blue" href="https://discord.gg/CV5WQuWf9G">Premier Crafty</a> and engineer of any discord servers. I am using discord since 2016 and start to be a server engineer since 2018. Currently starting a shop for custom discord bot, server engineer, etc. You can join our official server to check more details of us ❤</p>
+                <a target="_blank" rel="norefferer" href="https://discord.com/users/294048373969911819">
+                    <div className="mt-2 flex justify-between bg-zinc-500/5 hover:bg-zinc-500/10 transition-all duration-200 px-4 py-2 rounded-lg items-center text-center">
+                        <i className={`fa-brands fa-discord fa-2x text-white/100`} />
+                        <p className="text-white/50 hover:text-white hover:underline transform duration-200 items-center text-justify">Discord</p>
+                    </div>
+                </a>
+                <a  target="_blank" rel="norefferer" href="https://github.com/mertaperdana">
+                    <div className="mt-2 flex justify-between bg-zinc-500/5 hover:bg-zinc-500/10 transition-all duration-200 px-4 py-2 rounded-lg items-center text-center">
+                        <i className={`fa-brands fa-github fa-2x text-white/100`} />
+                        <p className="text-white/50 hover:text-white hover:underline transform duration-200 items-center text-justify">Github</p>
+                    </div>
+                </a>
+                <a  target="_blank" rel="norefferer" href="https://discord.gg/CV5WQuWf9G">
+                    <div className="mt-2 flex justify-between bg-zinc-500/5 hover:bg-zinc-500/10 transition-all duration-200 px-4 py-2 rounded-lg items-center text-center">
+                        <i className={`fa-solid fa-briefcase fa-2x text-white/100`}/>
+                        <p className="text-white/50 hover:text-white hover:underline transform duration-200 items-center text-justify">Premier Crafty</p>
+                    </div>
+                </a>
                     </div>
                 </div>
                 </a>
