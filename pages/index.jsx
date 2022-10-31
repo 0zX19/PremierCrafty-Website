@@ -99,15 +99,15 @@ export default function Index() {
               </>
         </div> */}
         <div>
-            <div class="max-w-md mx-auto bg-white rounded-xl shadow-md overflow-hidden md:max-w-2xl">
+            <div class="max-w-md mx-auto bg-gradient-to-br rounded-xl shadow-md overflow-hidden md:max-w-2xl">
             <img src="/img/help.png"  width="356" className="hidden rounded-xl mb-5 shadow-xl shadow-black max-w-md mx-auto lg:block rounded-xl shadow-xl shadow-black" />
                 <div class="md:flex">
                     <div class="md:shrink-0">
                     </div>
                     <img src="/img/help.png"  width="356" className="lg:hidden rounded-xl mb-5 shadow-xl shadow-black max-w-md mx-auto" />
                     <div class="p-8">
-                    <a class="block mt-1 text-lg leading-tight font-medium text-black hover:underline text-center">Cathy</a>
-                    <p class="mt-2 text-left list-inside text-slate-500">Multipurpose discord bot using Indonesian language, helpfull for your server events and daily activity</p>
+                    <a class="block mt-1 text-lg leading-tight font-medium text-indigo-500 hover:underline text-center">Cathy</a>
+                    <p class="mt-2 text-left text-white-500/150 list-inside text-slate-500">Multipurpose discord bot using Indonesian language, helpfull for your server events and daily activity</p>
                     </div>
                 </div>
                 </div>
