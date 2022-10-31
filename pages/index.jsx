@@ -104,7 +104,7 @@ export default function Index() {
                 <div class="md:flex">
                     <div class="md:shrink-0">
                     </div>
-                    <img src="/img/help.png"  width="356" className="lg:hidden rounded-xl mb-5 shadow-xl shadow-black max-w-md mx-auto h-48 w-full object-cover md:h-full md:w-48" />
+                    <img src="/img/help.png"  width="356" className="lg:hidden rounded-xl mb-5 shadow-xl shadow-black max-w-md mx-auto" />
                     <div class="p-8">
                     <a class="block mt-1 text-lg leading-tight text-2xl text-sm text-indigo-500 hover:underline text-center">Cathy</a>
                     <p class="mt-2 text-left text-white-500/150 list-inside text-slate-500">Multipurpose discord bot using Indonesian language, helpfull for your server events and daily activity</p>
