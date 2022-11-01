@@ -25,7 +25,7 @@ export default function Staff() {
 <div className="py-4 place-content-center">
 
  <div className="py-4"/>
- <div className="flex text-center text-indio-500 px-20 mx-8 w-full w-auto">
+ <div className="flex items-center text-center text-indio-500 px-20 mx-8 w-full w-auto">
     <p className="place-items-start text-xl text-center text-amber-400 mr-2">Owner</p>
     </div>
         <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 xl:grid-cols-3 w-full gap-4 items-center justify-items-center lg:items-start mt-5 lg:mt-0 w-full rounded-lg w-full h-auto justify-evenly hover:place-content-center place-items-center ease-out duration-300">
