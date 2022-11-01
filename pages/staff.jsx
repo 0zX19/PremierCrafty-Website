@@ -11,7 +11,7 @@ export default function Staff() {
       </div>
       
       <h1 className="py-7 animateHeader text-4xl font-extrabold text-center text-white">
-                    <i className="fa fa-handshake text-amber-400 mr-2"/> 
+                    <i className="fa-solid fa-user-tie text-amber-400 mr-2"/> 
                     Staff & Teams
                 </h1>
   <div style={{ zIndex: '-1' }} className="hidden xl:block undrag pointer-events-none opacity-10 -left-[10vw] absolute top-[8vw] h-[35vw] flex-shrink-0 grayscale rotate-[1deg]">
