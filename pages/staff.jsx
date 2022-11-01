@@ -27,7 +27,7 @@ export default function Staff() {
  <div className="py-4"/>
         <div className="max-w-4xl flex items-center h-auto lg:h-screen flex-wrap mx-auto my-32 lg:my-0">
                 {/* Merta */}
-                <a href="https://discord.com/users/294048373969911819" target="_blank" rel="noreferrer" className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-evenly hover:place-content-center border-4 border-sky-500">
+                <a href="https://discord.com/users/294048373969911819" target="_blank" rel="noreferrer" className="w-full lg:w-3/5 rounded-lg lg:rounded-l-lg lg:rounded-r-none shadow-2xl bg-white opacity-75 mx-6 lg:mx-0">
                 <h2 className="place-items-start text-2xl text-center text-amber-400 mr-2">Owner</h2>
                   <img alt="Merta" src="/img/merta.png" width="1024" className="rounded-lg" height="512" />
                   <p className="text-xl font-semibold mt-5 text-white">! ☠ | mer.</p>
