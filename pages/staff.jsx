@@ -23,10 +23,11 @@ export default function Staff() {
 </div>
 
 <div className="py-4 place-content-center">
-    <div className="flex text-center text-indio-500 px-20">
+
+ <div className="py-4"/>
+ <div className="flex text-center text-indio-500 px-20 mx-8 w-48">
     <p className="place-items-start text-xl text-center text-amber-400 mr-2">Owner</p>
     </div>
- <div className="py-4"/>
         <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 xl:grid-cols-3 w-full gap-4 items-center justify-items-center lg:items-start mt-5 lg:mt-0 w-full rounded-lg w-full h-auto justify-evenly hover:place-content-center place-items-center ease-out duration-300">
                 {/* Merta */}
                 <a href="https://discord.com/users/294048373969911819" target="_blank" rel="noreferrer" className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-evenly hover:place-content-center border-4 border-sky-500">
