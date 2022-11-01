@@ -28,7 +28,7 @@ export default function Staff() {
                 {/* Merta */}
                 <a href="https://discord.com/users/294048373969911819" target="_blank" rel="noreferrer" className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-evenly hover:place-content-center border-4 border-sky-500">
                 <i className={`fa-solid fa-crown fa-2x text-white/100`} />
-                <p className="place-items-start text-amber-400 mr-2">Owner</p>
+                <p className="place-items-start text-center text-amber-400 mr-2">Owner</p>
                   <img alt="Merta" src="/img/merta.png" width="1024" className="rounded-lg" height="512" />
                   <p className="text-xl font-semibold mt-5 text-white">! ☠ | mer.</p>
                   <a className="text-md font-normal text-indigo-500 h-24">IT Support</a>
@@ -64,7 +64,7 @@ I am mer. Founder of <a className="text-blue" href="https://discord.gg/CV5WQuWf9
                 {/* Merta */}
                 <a href="https://discord.com/users/751662041034522685" target="_blank" rel="noreferrer" className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-evenly place-content-center border-4 border-sky-500">
                 <i className={`fa-solid fa-crown fa-2x text-white/100`} />
-                <p className="place-items-start text-amber-400 mr-2">Administrator</p>
+                <p className="place-items-start text-center text-amber-400 mr-2">Administrator</p>
                 <img alt="henhen" src="/img/henhen.png" width="1024" className="rounded-lg" height="512" />
                   <p className="text-white text-xl font-semibold mt-5">Hen Hen</p>
                   <a className="text-md font-normal text-indigo-500 h-24">Head Staff</a>
