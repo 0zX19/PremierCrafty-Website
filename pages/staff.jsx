@@ -214,7 +214,7 @@ I am mer. Founder of <a className="text-blue" href="https://discord.gg/CV5WQuWf9
           
                 {/* Awan Amora*/}
                 <a href="https://discord.com/users/515872234317807617" target="_blank" rel="noreferrer" className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-evenly border-4 border-sky-500">
-                  <img alt="Awan" src="/img/awan.jpg" width="1024" className="rounded-lg" height="512" />
+                  <img alt="Awan" src="/img/awan2.jpg" width="1024" className="rounded-lg" height="512" />
                   <p className="text-white text-xl font-semibold mt-5">Awan Amora</p>
                   <a className="text-md font-normal text-white/25 h-24">Media Digital</a>
                   <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}> hi everyone im awan, such an honor to be your assistant.</p>
