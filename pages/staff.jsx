@@ -35,9 +35,9 @@ export default function Staff() {
                   <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}> Hi people.
 I am mer. Founder of <a className="text-blue" href="https://discord.gg/CV5WQuWf9G">Premier Crafty</a> and engineer of any discord servers. I am using discord since 2016 and start to be a server engineer since 2018. Currently starting a shop for custom discord bot, server engineer, etc. You can join our official server to check more details of us ❤</p>
             <div class="mt-6 pb-16 lg:pb-0 w-4/5 lg:w-full mx-auto flex flex-wrap items-center justify-between">
-            <a href="https://discord.com/users/294048373969911819" className={`fa-brands fa-discord fa-2x h-6 fill-current text-gray-600 hover:text-green-700`}/>
-            <a href="https://github.com/mertaperdana" className={`fa-brands fa-instagram fa-2x h-3 fill-current text-gray-600 hover:text-sky-800 transform duration-200`}/>
-            <a href="https://discord.gg/CV5WQuWf9G" className={`fa-solid fa-briefcase fa-2x h-5 fill-current text-gray-600 hover:text-sky-800 transform duration-200`}/>
+            <a href="https://discord.com/users/294048373969911819" className={`fa-brands items-start fa-discord fa-2x h-6 fill-current text-gray-600 hover:text-green-700`}/>
+            <a href="https://github.com/mertaperdana" className={`fa-brands fa-instagram items-start fa-2x h-3 fill-current text-gray-600 hover:text-sky-800 transform duration-200`}/>
+            <a href="https://discord.gg/CV5WQuWf9G" className={`fa-solid fa-briefcase items-start fa-2x h-5 fill-current text-gray-600 hover:text-sky-800 transform duration-200`}/>
 			</div>
                 </a>
                 {/* akhir Merta */}
