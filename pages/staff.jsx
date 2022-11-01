@@ -61,11 +61,11 @@ I am mer. Founder of <a className="text-blue" href="https://discord.gg/CV5WQuWf9
 
         <div className="py-4 place-content-center">
  <div className="py-4"/>
- <div className="animateHeader text-4xl mb-8 flex items-center font-extrabold justify-between text-white text-center">
+        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 xl:grid-cols-3 w-full gap-4 items-center justify-items-center lg:items-start mt-5 lg:mt-0 w-full rounded-lg w-full h-auto justify-evenly place-items-center ease-out duration-300">
+        <div className="animateHeader text-4xl mb-8 flex items-center font-extrabold justify-between text-white text-center">
         <i className={`fa-solid fa-crown fa-2x text-white/100`} />
         <p className="place-items-start text-amber-400 mr-2">Administrator</p>
       </div>
-        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 xl:grid-cols-3 w-full gap-4 items-center justify-items-center lg:items-start mt-5 lg:mt-0 w-full rounded-lg w-full h-auto justify-evenly place-items-center ease-out duration-300">
                 {/* Merta */}
                 <a href="https://discord.com/users/751662041034522685" target="_blank" rel="noreferrer" className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-evenly place-content-center border-4 border-sky-500">
                 <img alt="henhen" src="/img/henhen.png" width="1024" className="rounded-lg" height="512" />
