@@ -22,14 +22,12 @@ export default function Staff() {
         </div>
 </div>
 
-<div className="py-4 place-content-center">
- <div className="py-4"/>
-        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 xl:grid-cols-3 w-full gap-4 items-center justify-items-center lg:items-start mt-5 lg:mt-0 w-full rounded-lg w-full h-auto justify-evenly hover:place-content-center place-items-center ease-out duration-300">
-                {/* Merta */}
-                <a href="https://discord.com/users/294048373969911819" target="_blank" rel="noreferrer" className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-evenly hover:place-content-center border-4 border-sky-500">
-                <p className="place-items-start text-xl text-center text-amber-400 mr-2 fa-solid fa-crown">Owner</p>
-                  <img alt="Merta" src="/img/merta.png" width="1024" className="rounded-lg" height="512" />
-                  <p className="text-xl font-semibold mt-5 text-white">! ☠ | mer.</p>
+        <div className="container mx-auto px-6 font-inter">
+            <div className="rounded shadow-lg">
+                <img src="/img/merta.png" alt="Merta" className="w-full"/>
+                <div className="px-6 py-4">
+                <a href="https://discord.com/users/751662041034522685" target="_blank" rel="noreferrer">
+                <p className="text-xl font-semibold mt-5 text-white">! ☠ | mer.</p>
                   <a className="text-md font-normal text-indigo-500 h-24">IT Support</a>
                   <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}> Hi people.
 I am mer. Founder of <a className="text-blue" href="https://discord.gg/CV5WQuWf9G">Premier Crafty</a> and engineer of any discord servers. I am using discord since 2016 and start to be a server engineer since 2018. Currently starting a shop for custom discord bot, server engineer, etc. You can join our official server to check more details of us ❤</p>
@@ -51,40 +49,8 @@ I am mer. Founder of <a className="text-blue" href="https://discord.gg/CV5WQuWf9
                         <p className="text-sm text-white/50 hover:text-white hover:underline transform duration-200 items-center text-justify">Premier Crafty</p>
                     </div>
                 </a>
-                </a>
-                {/* akhir Merta */}
-            </div>
-        </div>
-
-        <div className="py-4 place-content-center">
- <div className="py-4"/>
-        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 xl:grid-cols-3 w-full gap-4 items-center justify-items-center lg:items-start mt-5 lg:mt-0 w-full rounded-lg w-full h-auto justify-evenly place-items-center ease-out duration-300">
-
-                {/* Merta */}
-                <a href="https://discord.com/users/751662041034522685" target="_blank" rel="noreferrer" className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-evenly place-content-center border-4 border-sky-500">
-                <p className="place-items-start text-xl text-center text-amber-400 mr-2">Administrator</p>
-                <img alt="henhen" src="/img/henhen.png" width="1024" className="rounded-lg" height="512" />
-                  <p className="text-white text-xl font-semibold mt-5">Hen Hen</p>
-                  <a className="text-md font-normal text-indigo-500 h-24">Head Staff</a>
-                  <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>Hello, I am Hen Public Administration at Premier Crafty.  I am also part of the Design Team .  Nice to work with you.</p>
-                <a  target="_blank" rel="norefferer" href="https://www.instagram.com/hennyvincensia/">
-                    <div className="mt-2 flex justify-between bg-zinc-500/5 hover:bg-zinc-500/10 transition-all duration-200 px-4 py-2 rounded-lg items-center">
-                        <i className={`fa-brands fa-instagram fa-2x text-white/50`} />
-                        <p className="text-sm text-white/50 hover:text-white hover:underline transform duration-200">Instagram</p>
-                    </div>
-                </a>
-                <a  target="_blank" rel="norefferer" href="https://discord.com/users/751662041034522685">
-                    <div className="mt-2 flex justify-between bg-zinc-500/5 hover:bg-zinc-500/10 transition-all duration-200 px-4 py-2 rounded-lg items-center">
-                        <i className={`fa-brands fa-discord fa-2x text-white/100`} />
-                        <p className="text-sm text-white/50 hover:text-white hover:underline transform duration-200">Discord</p>
-                    </div>
-                </a>
-                    <div className="mt-2 flex justify-between bg-zinc-500/5 hover:bg-zinc-500/10 transition-all duration-200 px-4 py-2 rounded-lg items-center">
-                        <i className={`fa-duotone fa-mailbox fa-2x text-white/100`} />
-                        <p className="text-sm text-white/50 hover:text-white hover:underline transform duration-200">vincensiaaahenny@gmail.com</p>
-                    </div>
-                </a>
-                {/* akhir Merta */}
+                 </a>
+                </div>
             </div>
         </div>
 
