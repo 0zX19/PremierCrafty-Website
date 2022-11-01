@@ -9,7 +9,7 @@ export default function Partners() {
       </div>
       
       <h1 className="py-7 animateHeader text-4xl font-extrabold text-center text-white">
-                    <i src="https://cdn.discordapp.com/attachments/1036934375947915264/1036934659352821760/partners.gif" className="text-amber-400 mr-2"/> 
+                    <i href="https://cdn.discordapp.com/attachments/1036934375947915264/1036934659352821760/partners.gif" className="text-amber-400 mr-2"/> 
                     Partners
                 </h1>
   <div style={{ zIndex: '-1' }} className="hidden xl:block undrag pointer-events-none opacity-10 -left-[10vw] absolute top-[8vw] h-[35vw] flex-shrink-0 grayscale rotate-[1deg]">
