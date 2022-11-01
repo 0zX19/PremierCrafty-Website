@@ -26,7 +26,7 @@ export default function Staff() {
             <div className="rounded shadow-lg">
                 <img src="/img/merta.png" alt="Merta" className="w-full"/>
                 <div className="px-6 py-4">
-                <a href="https://discord.com/users/751662041034522685" target="_blank" rel="noreferrer">
+                <a href="https://discord.com/users/751662041034522685" target="_blank" rel="noreferrer" className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-evenly place-content-center border-4 border-sky-500">
                 <p className="text-xl font-semibold mt-5 text-white">! ☠ | mer.</p>
                   <a className="text-md font-normal text-indigo-500 h-24">IT Support</a>
                   <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}> Hi people.
