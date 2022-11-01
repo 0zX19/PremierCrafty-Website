@@ -83,19 +83,19 @@ I am mer. Founder of <a className="text-blue" href="https://discord.gg/CV5WQuWf9
                 <a target="_blank" rel="norefferer" href="https://discord.com/users/294048373969911819">
                     <div className="mt-2 flex justify-between bg-zinc-500/5 hover:bg-zinc-500/10 transition-all duration-200 px-4 py-2 rounded-lg items-center text-center">
                         <i className={`fa-brands fa-discord fa-2x text-white/100`} />
-                        <p className="text-lg text-white/50 hover:text-white hover:underline transform duration-200 items-center text-justify">Discord</p>
+                        <p className="text-base text-white/50 hover:text-white hover:underline transform duration-200 items-center text-justify">Discord</p>
                     </div>
                 </a>
                 <a  target="_blank" rel="norefferer" href="https://github.com/mertaperdana">
                     <div className="mt-2 flex justify-between bg-zinc-500/5 hover:bg-zinc-500/10 transition-all duration-200 px-4 py-2 rounded-lg items-center text-center">
                         <i className={`fa-brands fa-github fa-2x text-white/100`} />
-                        <p className="text-lg text-white/50 hover:text-white hover:underline transform duration-200 items-center text-justify">Github</p>
+                        <p className="text-base text-white/50 hover:text-white hover:underline transform duration-200 items-center text-justify">Github</p>
                     </div>
                 </a>
                 <a  target="_blank" rel="norefferer" href="https://discord.gg/CV5WQuWf9G">
                     <div className="mt-2 flex justify-between bg-zinc-500/5 hover:bg-zinc-500/10 transition-all duration-200 px-4 py-2 rounded-lg items-center text-center">
                         <i className={`fa-solid fa-briefcase fa-2x text-white/100`}/>
-                        <p className="text-lg text-white/50 hover:text-white hover:underline transform duration-200 items-center text-justify">Premier Crafty</p>
+                        <p className="text-base text-white/50 hover:text-white hover:underline transform duration-200 items-center text-justify">Premier Crafty</p>
                     </div>
                 </a>
                 </a>
@@ -121,18 +121,18 @@ I am mer. Founder of <a className="text-blue" href="https://discord.gg/CV5WQuWf9
                   <a  target="_blank" rel="norefferer" href="https://www.instagram.com/hennyvincensia/">
                     <div className="mt-2 flex justify-between bg-zinc-500/5 hover:bg-zinc-500/10 transition-all duration-200 px-4 py-2 rounded-lg items-center">
                         <i className={`fa-brands fa-instagram fa-2x text-white/50`} />
-                        <p className="text-lg text-white/50 hover:text-white hover:underline transform duration-200">Instagram</p>
+                        <p className="text-base text-white/50 hover:text-white hover:underline transform duration-200">Instagram</p>
                     </div>
                 </a>
                 <a  target="_blank" rel="norefferer" href="https://discord.com/users/751662041034522685">
                     <div className="mt-2 flex justify-between bg-zinc-500/5 hover:bg-zinc-500/10 transition-all duration-200 px-4 py-2 rounded-lg items-center">
                         <i className={`fa-brands fa-discord fa-2x text-white/100`} />
-                        <p className="text-lg text-white/50 hover:text-white hover:underline transform duration-200">Discord</p>
+                        <p className="text-base text-white/50 hover:text-white hover:underline transform duration-200">Discord</p>
                     </div>
                 </a>
                     <div className="mt-2 flex justify-between bg-zinc-500/5 hover:bg-zinc-500/10 transition-all duration-200 px-4 py-2 rounded-lg items-center">
                         <i className={`fa-duotone fa-mailbox fa-2x text-white/100`} />
-                        <p className="text-lg text-white/50 hover:text-white hover:underline transform duration-200">vincensiaaahenny@gmail.com</p>
+                        <p className="text-base text-white/50 hover:text-white hover:underline transform duration-200">vincensiaaahenny@gmail.com</p>
                     </div>
                 </a>
                  {/* akhir HEN HEN */}
@@ -156,19 +156,19 @@ I am mer. Founder of <a className="text-blue" href="https://discord.gg/CV5WQuWf9
                 <a target="_blank" rel="norefferer" href="https://discord.com/users/242969117479403520">
                     <div className="mt-2 flex justify-between bg-zinc-500/5 hover:bg-zinc-500/10 transition-all duration-200 px-4 py-2 rounded-lg items-center">
                         <i className={`fa-brands fa-discord fa-2x text-white/100`} />
-                        <p className="text-lg text-white/50 hover:text-white hover:underline transform duration-200">Discord</p>
+                        <p className="text-base text-white/50 hover:text-white hover:underline transform duration-200">Discord</p>
                     </div>
                 </a>
                 <a target="_blank" rel="norefferer" href="https://github.com/ameliakiara">
                     <div className="mt-2 flex justify-between bg-zinc-500/5 hover:bg-zinc-500/10 transition-all duration-200 px-4 py-2 rounded-lg items-center">
                         <i className={`fa-brands fa-github fa-2x text-white/100`} />
-                        <p className="text-lg text-white/50 hover:text-white hover:underline transform duration-200">Github</p>
+                        <p className="text-base text-white/50 hover:text-white hover:underline transform duration-200">Github</p>
                     </div>
                 </a>
                 <a target="_blank" rel="norefferer" href="https://discord.gg/CV5WQuWf9G">
                     <div className="mt-2 flex justify-between bg-zinc-500/5 hover:bg-zinc-500/10 transition-all duration-200 px-4 py-2 rounded-lg items-center">
                         <i className={`fa-solid fa-briefcase fa-2x text-white/100`}/>
-                        <p className="text-lg text-white/50 hover:text-white hover:underline transform duration-200">Dev Raiden</p>
+                        <p className="text-base text-white/50 hover:text-white hover:underline transform duration-200">Dev Raiden</p>
                     </div>
                 </a>
                 </a>
@@ -183,19 +183,19 @@ I am mer. Founder of <a className="text-blue" href="https://discord.gg/CV5WQuWf9
                   <a  target="_blank" rel="norefferer" href=" https://instagram.com/andrih_19/">
                     <div className="mt-2 flex justify-between bg-zinc-500/5 hover:bg-zinc-500/10 transition-all duration-200 px-4 py-2 rounded-lg items-center">
                         <i className={`fa-brands fa-instagram fa-2x text-white/50`} />
-                        <p className="text-lg text-white/50 hover:text-white hover:underline transform duration-200">Instagram</p>
+                        <p className="text-base text-white/50 hover:text-white hover:underline transform duration-200">Instagram</p>
                     </div>
                 </a>
                 <a target="_blank" rel="norefferer" href="https://discord.com/users/795708124442918913">
                     <div className="mt-2 flex justify-between bg-zinc-500/5 hover:bg-zinc-500/10 transition-all duration-200 px-4 py-2 rounded-lg items-center">
                         <i className={`fa-brands fa-discord fa-2x text-white/100`} />
-                        <p className="text-lg text-white/50 hover:text-white hover:underline transform duration-200">Discord</p>
+                        <p className="text-base text-white/50 hover:text-white hover:underline transform duration-200">Discord</p>
                     </div>
                 </a>
                 <a target="_blank" rel="norefferer" href="https://github.com/andrihermawan1997">
                     <div className="mt-2 flex justify-between bg-zinc-500/5 hover:bg-zinc-500/10 transition-all duration-200 px-4 py-2 rounded-lg items-center">
                         <i className={`fa-brands fa-github fa-2x text-white/100`} />
-                        <p className="text-lg text-white/50 hover:text-white hover:underline transform duration-200">Github</p>
+                        <p className="text-base text-white/50 hover:text-white hover:underline transform duration-200">Github</p>
                     </div>
                 </a>
                 </a>
@@ -221,19 +221,19 @@ I am mer. Founder of <a className="text-blue" href="https://discord.gg/CV5WQuWf9
                   <a target="_blank" rel="norefferer" href="https://www.instagram.com/lowkeyfely/">
                     <div className="mt-2 flex justify-between bg-zinc-500/5 hover:bg-zinc-500/10 transition-all duration-200 px-4 py-2 rounded-lg items-center">
                         <i className={`fa-brands fa-instagram fa-2x text-white/50`} />
-                        <p className="text-lg text-white/50 hover:text-white hover:underline transform duration-200">Instagram</p>
+                        <p className="text-base text-white/50 hover:text-white hover:underline transform duration-200">Instagram</p>
                     </div>
                 </a>
                 <a target="_blank" rel="norefferer" href="https://discord.com/users/515872234317807617">
                     <div className="mt-2 flex justify-between bg-zinc-500/5 hover:bg-zinc-500/10 transition-all duration-200 px-4 py-2 rounded-lg items-center">
                         <i className={`fa-brands fa-discord fa-2x text-white/100`} />
-                        <p className="text-lg text-white/50 hover:text-white hover:underline transform duration-200">Discord</p>
+                        <p className="text-base text-white/50 hover:text-white hover:underline transform duration-200">Discord</p>
                     </div>
                 </a>
                 <a target="_blank" rel="norefferer" href="felgun11@gmail.com">
                     <div className="mt-2 flex justify-between bg-zinc-500/5 hover:bg-zinc-500/10 transition-all duration-200 px-4 py-2 rounded-lg items-center">
                         <i className={`fa-duotone fa-mailbox fa-2x text-white/100`} />
-                        <p className="text-lg text-white/50 hover:text-white hover:underline transform duration-200">felgun11@gmail.com</p>
+                        <p className="text-base text-white/50 hover:text-white hover:underline transform duration-200">felgun11@gmail.com</p>
                     </div>
                 </a>
                 </a>
@@ -249,18 +249,18 @@ I am mer. Founder of <a className="text-blue" href="https://discord.gg/CV5WQuWf9
                   <a target="_blank" rel="norefferer" href="https://www.instagram.com/lowkeyfely/">
                     <div className="mt-2 flex justify-between bg-zinc-500/5 hover:bg-zinc-500/10 transition-all duration-200 px-4 py-2 rounded-lg items-center">
                         <i className={`fa-brands fa-instagram fa-2x text-white/50`} />
-                        <p className="text-lg flex items-center px-4 justify-center text-white/50 hover:text-white hover:underline transform duration-200">Instagram</p>
+                        <p className="text-base flex items-center px-4 justify-center text-white/50 hover:text-white hover:underline transform duration-200">Instagram</p>
                     </div>
                 </a>
                 <a target="_blank" rel="norefferer" href="https://discord.com/users/750393138249465937">
                     <div className="mt-2 flex justify-between bg-zinc-500/5 hover:bg-zinc-500/10 transition-all duration-200 px-4 py-2 rounded-lg items-center">
                         <i className={`fa-brands fa-discord fa-2x text-white/100`} />
-                        <p className="text-lg flex items-center px-4 justify-center text-white/50 hover:text-white hover:underline transform duration-200">Discord</p>
+                        <p className="text-base flex items-center px-4 justify-center text-white/50 hover:text-white hover:underline transform duration-200">Discord</p>
                     </div>
                 </a>
                     <div className="mt-2 flex justify-between bg-zinc-500/5 hover:bg-zinc-500/10 transition-all duration-200 px-4 py-2 rounded-lg items-center">
                         <i className={`fa-duotone fa-mailbox fa-2x text-white/100`} />
-                        <p className="text-lg flex items-center px-4 justify-center text-white/50 hover:text-white hover:underline transform duration-200">claracathrine09@gmail.com</p>
+                        <p className="text-base flex items-center px-4 justify-center text-white/50 hover:text-white hover:underline transform duration-200">claracathrine09@gmail.com</p>
                     </div>
                 </a>
                  {/* akhir Claraaa*/}
@@ -286,18 +286,18 @@ I am mer. Founder of <a className="text-blue" href="https://discord.gg/CV5WQuWf9
                   <a target="_blank" rel="norefferer" href="https://www.instagram.com/artanaputra22/">
                     <div className="mt-2 flex justify-between bg-zinc-500/5 hover:bg-zinc-500/10 transition-all duration-200 px-4 py-2 rounded-lg items-center">
                         <i className={`fa-brands fa-instagram fa-2x text-white/50`} />
-                        <p className="text-lg text-white/50 hover:text-white hover:underline transform duration-200">Instagram</p>
+                        <p className="text-base text-white/50 hover:text-white hover:underline transform duration-200">Instagram</p>
                     </div>
                 </a>
                 <a target="_blank" rel="norefferer" href="https://discord.com/users/371163910805520386">
                     <div className="mt-2 flex justify-between bg-zinc-500/5 hover:bg-zinc-500/10 transition-all duration-200 px-4 py-2 rounded-lg items-center">
                         <i className={`fa-brands fa-discord fa-2x text-white/100`} />
-                        <p className="text-lg text-white/50 hover:text-white hover:underline transform duration-200">Discord</p>
+                        <p className="text-base text-white/50 hover:text-white hover:underline transform duration-200">Discord</p>
                     </div>
                 </a>
                     <div className="mt-2 flex justify-between bg-zinc-500/5 hover:bg-zinc-500/10 transition-all duration-200 px-4 py-2 rounded-lg items-center">
                         <i className={`fa-duotone fa-mailbox fa-2x text-white/100`} />
-                        <p className="text-lg text-white/50 hover:text-white hover:underline transform duration-200">testgigan@gmail.com</p>
+                        <p className="text-base text-white/50 hover:text-white hover:underline transform duration-200">testgigan@gmail.com</p>
                     </div>
                 </a>
                  {/* akhir Artana Putra */}
