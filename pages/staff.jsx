@@ -56,9 +56,9 @@ I am mer. Founder of <a className="text-blue" href="https://discord.gg/CV5WQuWf9
                   <a className="text-md font-normal text-indigo-500 h-24">Head Staff</a>
                   <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>Hello, I am Hen Public Administration at Premier Crafty.  I am also part of the Design Team .  Nice to work with you.</p>
                   <div class="mt-6 pb-16 lg:pb-0 w-4/5 lg:w-full mx-auto flex flex-wrap items-center justify-between">
-                <a href="https://discord.com/users/294048373969911819" className={`fa-brands items-start fa-discord fa-2x h-2 ease-out fill-current text-gray-600 hover:text-sky-800 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300`}/>
-                <a href="https://github.com/mertaperdana" className={`fa-brands fa-instagram items-start fa-2x h-2 fill-current ease-out text-gray-600 hover:text-sky-800 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300`}/>
-                <a href="https://discord.gg/CV5WQuWf9G" className={`fa-solid fa-briefcase items-start fa-2x h-2 fill-current ease-out text-gray-600 hover:text-sky-800 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300`}/>
+                <a href="https://discord.com/users/294048373969911819" className={`fa-brands items-start fa-discord fa-2x h-7 ease-out fill-current text-gray-600 hover:text-sky-800 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300`}/>
+                <a href="https://github.com/mertaperdana" className={`fa-brands fa-instagram items-start fa-2x h-7 fill-current ease-out text-gray-600 hover:text-sky-800 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300`}/>
+                <a href="https://discord.gg/CV5WQuWf9G" className={`fa-solid fa-briefcase items-start fa-2x h-7 fill-current ease-out text-gray-600 hover:text-sky-800 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300`}/>
                 </div>
                 </a>
                 {/* akhir Merta */}
