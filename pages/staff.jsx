@@ -27,7 +27,7 @@ export default function Staff() {
 
 <div className="max-w-sm bg-white rounded-lg border border-gray-200 shadow-md dark:bg-gray-800 dark:border-gray-700">
     <a href="#">
-        <img className="rounded-t-lg" src="/img/merta.png" alt="merta"/>
+        <img className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg place-items-center hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-evenly hover:place-content-center border-4 border-sky-500rounded-t-lg" src="/img/merta.png" alt="merta"/>
     </a>
     <div className="p-5">
         <a>
