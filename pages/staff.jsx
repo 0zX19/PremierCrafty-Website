@@ -85,7 +85,7 @@ export default function Staff() {
                 {/* akhir 1intan99 */}
             </div>
           <div className="py-4"/>
-            <div className="grid sm:grid-cols-2 md:grid-cols-2 xl:grid-cols-3 w-full gap-4 items-center place-items-center justify-items-center lg:items-start mt-5 lg:mt-0 w-full rounded-lg w-full h-auto">
+            <div className="grid sm:grid-cols-2 md:grid-cols-2 xl:grid-cols-3 w-full gap-4 items-center justify-center lg:items-start mt-5 lg:mt-0 w-full rounded-lg w-full h-auto">
                 {/* Andri Hermawan */}
                 <a href="https://discord.com/users/795708124442918913" target="_blank" rel="noreferrer" className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl place-items-center transition-all duration-200  rounded-lg w-full justify-evenly place-content-center border-4 border-sky-500">
                 <img alt="Andri Hermawan" src="/img/andri.jpg" width="1024" className="rounded-lg" height="512" />
