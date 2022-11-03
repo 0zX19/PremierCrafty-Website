@@ -26,7 +26,7 @@ export default function Staff() {
  <h2 className="place-items-start text-xl text-2xl text-center text-amber-400 p-5 py-4">Owner</h2>
         <div className="grid sm:grid-cols-2 md:grid-cols-2 xl:grid-cols-3 w-full gap-4 items-center place-items-center justify-items-center lg:items-start mt-5 lg:mt-0 w-full rounded-lg w-full h-auto justify-evenly hover:place-content-center place-items-center ease-out duration-300">
                 {/* Merta */}
-                <a href="https://discord.com/users/294048373969911819" target="_blank" rel="noreferrer" className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-evenly hover:place-content-center border-4 border-sky-500">
+                <a href="https://discord.com/users/294048373969911819" target="_blank" rel="noreferrer" className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg place-items-center hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-evenly hover:place-content-center border-4 border-sky-500">
                   <img alt="Merta" src="/img/merta.png" width="1024" className="rounded-lg" height="512" />
                   <p className="text-xl font-semibold mt-5 text-white">! ☠ | mer.</p>
                   <a className="text-md font-normal text-indigo-500 h-24">IT Support</a>
@@ -48,7 +48,7 @@ export default function Staff() {
      <h2 className="place-items-start text-xl text-2xl text-center text-amber-400 p-5 py-4">Administrator</h2>
         <div className="grid sm:grid-cols-2 md:grid-cols-2 xl:grid-cols-3 w-full gap-4 items-center place-items-center justify-items-center lg:items-start mt-5 lg:mt-0 w-full rounded-lg w-full h-auto">
                 {/* Hen Hen */}
-                <a href="https://discord.com/users/751662041034522685" target="_blank" rel="noreferrer" className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-evenly place-content-center border-4 border-sky-500">
+                <a href="https://discord.com/users/751662041034522685" target="_blank" rel="noreferrer" className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl place-items-center transition-all duration-200  rounded-lg w-full justify-evenly place-content-center border-4 border-sky-500">
                 <img alt="henhen" src="/img/henhen.png" width="1024" className="rounded-lg" height="512" />
                   <p className="text-white text-xl font-semibold mt-5">Hen Hen</p>
                   <a className="text-md font-normal text-indigo-500 h-24">Head Staff</a>
