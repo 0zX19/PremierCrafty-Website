@@ -109,9 +109,9 @@ export default function Staff() {
                   <a className="text-md font-normal text-indigo-500 h-24">Media Digital</a>
                   <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>hi everyone im awan, such an honor to be your assistant.</p>
                   <div class="mt-6 pb-16 lg:pb-0 w-4/5 lg:w-full mx-auto flex flex-wrap items-center justify-between">
-                <a href="https://discord.com/users/515872234317807617" className={`fa-brands fa-discord fa-2x h-7 ease-out fill-current text-gray-600 hover:text-sky-800 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300`}/>
-                <a href="https://www.instagram.com/lowkeyfely/" className={`fa-brands fa-instagram fa-2x fa-2x h-7 ease-out fill-current text-gray-600 hover:text-sky-800 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300`}/>
-                <a href="https://felgun11@gmail.com" className={`fa-duotone fa-mailbox fa-2x fa-2x h-7 ease-out fill-current text-gray-600 hover:text-sky-800 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300`}/>
+                <a href="https://discord.com/users/515872234317807617" className={`fa-brands fa-discord m-8 fa-2x h-7 ease-out fill-current text-gray-600 hover:text-sky-800 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300`}/>
+                <a href="https://www.instagram.com/lowkeyfely/" className={`fa-brands fa-instagram m-8 fa-2x h-7 ease-out fill-current text-gray-600 hover:text-sky-800 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300`}/>
+                <a href="https://felgun11@gmail.com" className={`fa-duotone fa-mailbox m-8 fa-2x h-7 ease-out fill-current text-gray-600 hover:text-sky-800 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300`}/>
                 </div>
                 </a>
                  {/* akhir Awan Amora*/}
@@ -123,8 +123,8 @@ export default function Staff() {
                   <a className="text-md font-normal text-indigo-500 h-24">Marketing</a>
                   <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>im Claraa, from Vietnam. Part of Premier Crafty as a marketing staff.</p>
                   <div class="mt-6 pb-16 lg:pb-0 w-4/5 lg:w-full mx-auto flex flex-wrap items-center justify-between">
-                <a href="https://laracathrine09@gmail.com" className={`fa-duotone fa-mailbox fa-2x fa-2x h-7 ease-out fill-current text-gray-600 hover:text-sky-800 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300`}/>
-                <a href="https://discord.com/users/750393138249465937" className={`fa-brands fa-discord fa-2x fa-2x h-7 ease-out fill-current text-gray-600 hover:text-sky-800 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300`}/>
+                <a href="https://laracathrine09@gmail.com" className={`fa-duotone fa-mailbox m-8 fa-2x h-7 ease-out fill-current text-gray-600 hover:text-sky-800 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300`}/>
+                <a href="https://discord.com/users/750393138249465937" className={`fa-brands fa-discord m-8 fa-2x h-7 ease-out fill-current text-gray-600 hover:text-sky-800 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300`}/>
                 </div>
                 </a>
                 {/* akhir Claraaa */}
@@ -142,9 +142,9 @@ export default function Staff() {
                   <a className="text-md font-normal text-indigo-500 h-24">Designer</a>
                   <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}> Emotions can be described by arts </p>
             <div class="mt-6 pb-16 lg:pb-0 w-4/5 lg:w-full mx-auto flex flex-wrap items-center justify-between">
-            <a href="https://discord.com/users/371163910805520386" className={`fa-brands items-start fa-discord fa-2x h-7 ease-out fill-current text-gray-600 hover:text-sky-800 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300`}/>
-            <a href="https://www.instagram.com/artanaputra22/" className={`fa-brands fa-instagram items-start fa-2x h-7 fill-current ease-out text-gray-600 hover:text-sky-800 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300`}/>
-            <a href="https://testgigan@gmail.com" className={`fa-duotone fa-mailbox items-start fa-2x h-7 fill-current ease-out text-gray-600 hover:text-sky-800 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300`}/>
+            <a href="https://discord.com/users/371163910805520386" className={`fa-brands items-start fa-discord m-8 fa-2x h-7 ease-out fill-current text-gray-600 hover:text-sky-800 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300`}/>
+            <a href="https://www.instagram.com/artanaputra22/" className={`fa-brands fa-instagram items-start m-8 fa-2x h-7 fill-current ease-out text-gray-600 hover:text-sky-800 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300`}/>
+            <a href="https://testgigan@gmail.com" className={`fa-duotone fa-mailbox items-start m-8 fa-2x h-7 fill-current ease-out text-gray-600 hover:text-sky-800 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300`}/>
 			</div>
                 </a>
                 {/* akhir Artana Putra */}
