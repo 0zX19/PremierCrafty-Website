@@ -27,18 +27,20 @@ export default function Staff() {
 
 <div className="max-w-sm bg-white rounded-lg border border-gray-200 shadow-md dark:bg-gray-800 dark:border-gray-700">
     <a href="#">
-        <img className="rounded-t-lg" src="/docs/images/blog/image-1.jpg" alt=""/>
+        <img className="rounded-t-lg" src="/img/merta.png" alt="merta"/>
     </a>
     <div className="p-5">
         <a>
             <h5 className="mb-2 text-2xl font-bold tracking-tight text-gray-900 dark:text-white">! ☠ | mer.</h5>
         </a>
+        <a className="text-md font-normal text-indigo-500 h-24">IT Support</a>
         <p className="mb-3 font-normal text-gray-700 dark:text-gray-400 overflow-small" style={{ "overflow": 'auto' }}>Hi people.
                   I am mer. Founder of <a className="text-blue" href="https://discord.gg/CV5WQuWf9G">Premier Crafty</a> and engineer of any discord servers. I am using discord since 2016 and start to be a server engineer since 2018. Currently starting a shop for custom discord bot, server engineer, etc. You can join our official server to check more details of us ❤</p>
-        <a href="https://discord.com/users/294048373969911819" className="inline-flex items-center py-2 px-3 text-sm font-medium text-center text-white bg-blue-700 rounded-lg hover:bg-blue-800 focus:ring-4 focus:outline-none focus:ring-blue-300 dark:bg-blue-600 dark:hover:bg-blue-700 dark:focus:ring-blue-800">
-            Discord
-            <svg aria-hidden="true" className="ml-2 -mr-1 w-4 h-4" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" d="M10.293 3.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z" clip-rule="evenodd"></path></svg>
-        </a>
+                  <div class="mt-6 pb-16 lg:pb-0 w-4/5 lg:w-full mx-auto flex flex-wrap items-center justify-between">
+                  <a href="https://discord.com/users/294048373969911819" className={`fa-brands items-start fa-discord m-8 fa-2x h-7 ease-out fill-current text-gray-600 hover:text-sky-800 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300`}/>
+                  <a href="https://github.com/mertaperdana" className={`fa-brands fa-github items-start m-8 fa-2x h-7 fill-current ease-out text-gray-600 hover:text-sky-800 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300`}/>
+                  <a href="https://discord.gg/CV5WQuWf9G" className={`fa-solid fa-briefcase items-start m-8 fa-2x h-7 fill-current ease-out text-gray-600 hover:text-sky-800 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300`}/>
+                </div>
     </div>
 </div>
 
