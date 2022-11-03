@@ -69,7 +69,7 @@ export default function Staff() {
 <div className="py-4 place-items-center h-screnn grid justify-items-center justify-self-center">
      <div className="py-4"/>
      <h2 className="place-items-start text-xl text-2xl text-center text-amber-400 p-5 py-4">Developer</h2>
-        <div className="grid sm:grid-cols-2 md:grid-cols-2 justify-self-center xl:grid-cols-3 w-full gap-4 items-center place-items-center justify-items-center lg:items-start mt-5 lg:mt-0 w-full rounded-lg w-full h-auto">
+        <div className="grid sm:grid-cols-2 md:grid-cols-2 xl:grid-cols-3 w-full gap-4 items-center place-items-center justify-items-center lg:items-start mt-5 lg:mt-0 w-full rounded-lg w-full h-auto justify-evenly hover:place-content-center place-items-center ease-out duration-300">
                 {/* 1intan99 */}
                 <a href="https://discord.com/users/242969117479403520" target="_blank" rel="noreferrer" className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl place-items-center transition-all duration-200  rounded-lg w-full justify-evenly place-content-center border-4 border-sky-500">
                 <img alt="henhen" src="/img/toki.jpg" width="1024" className="rounded-lg" height="512" />
@@ -101,7 +101,7 @@ export default function Staff() {
           <div className="py-4"/>
           {/*  Staff  */}
           <h2 className="place-items-start text-xl text-2xl text-center text-amber-400 p-5 py-4">Staff</h2>
-            <div className="grid sm:grid-cols-2 md:grid-cols-2 justify-self-center xl:grid-cols-3 w-full gap-4 items-center place-items-center justify-items-center lg:items-start mt-5 lg:mt-0 w-full rounded-lg w-full h-auto">
+            <div className="grid sm:grid-cols-2 md:grid-cols-2 xl:grid-cols-3 w-full gap-4 items-center place-items-center justify-items-center lg:items-start mt-5 lg:mt-0 w-full rounded-lg w-full h-auto justify-evenly hover:place-content-center place-items-center ease-out duration-300">
             {/* Awan Amora*/}
             <a href="https://discord.com/users/515872234317807617" target="_blank" rel="noreferrer" className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl place-items-center transition-all duration-200  rounded-lg w-full justify-evenly place-content-center border-4 border-sky-500">
                 <img alt="awan" src="/img/awan.jpg" width="1024" className="rounded-lg" height="512" />
