@@ -104,7 +104,7 @@ export default function Staff() {
             <div className="grid sm:grid-cols-2 md:grid-cols-2 justify-self-center xl:grid-cols-3 w-full gap-4 items-center place-items-center justify-items-center lg:items-start mt-5 lg:mt-0 w-full rounded-lg w-full h-auto">
             {/* Awan Amora*/}
             <a href="https://discord.com/users/515872234317807617" target="_blank" rel="noreferrer" className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl place-items-center transition-all duration-200  rounded-lg w-full justify-evenly place-content-center border-4 border-sky-500">
-                <img alt="henhen" src="/img/toki.jpg" width="1024" className="rounded-lg" height="512" />
+                <img alt="awan" src="/img/awan.jpg" width="1024" className="rounded-lg" height="512" />
                   <p className="text-white text-xl font-semibold mt-5">Awan Amora</p>
                   <a className="text-md font-normal text-indigo-500 h-24">Media Digital</a>
                   <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>hi everyone im awan, such an honor to be your assistant.</p>
@@ -137,7 +137,7 @@ export default function Staff() {
         <div className="grid sm:grid-cols-2 md:grid-cols-2 xl:grid-cols-3 w-full gap-4 items-center place-items-center justify-items-center lg:items-start mt-5 lg:mt-0 w-full rounded-lg w-full h-auto justify-evenly hover:place-content-center place-items-center ease-out duration-300">
                 {/* Artana Putra */}
                 <a href="https://discord.com/users/371163910805520386" target="_blank" rel="noreferrer" className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg place-items-center hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-evenly hover:place-content-center border-4 border-sky-500">
-                  <img alt="Merta" src="/img/merta.png" width="1024" className="rounded-lg" height="512" />
+                  <img alt="Artana Putra" src="/img/artana.jpg" width="1024" className="rounded-lg" height="512" />
                   <p className="text-xl font-semibold mt-5 text-white">Artana Putra</p>
                   <a className="text-md font-normal text-indigo-500 h-24">Designer</a>
                   <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}> Emotions can be described by arts </p>
