@@ -83,11 +83,9 @@ export default function Staff() {
                 </div>
                 </a>
                 {/* akhir 1intan99 */}
-            </div>
-          <div className="py-4"/>
-            <div className="grid sm:grid-cols-2 md:grid-cols-2 justify-self-center xl:grid-cols-3 w-full gap-4 items-center place-items-center justify-items-center lg:items-start mt-5 lg:mt-0 w-full rounded-lg w-full h-auto">
-                {/* Andri Hermawan */}
-                <a href="https://discord.com/users/795708124442918913" target="_blank" rel="noreferrer" className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl place-items-center transition-all duration-200  rounded-lg w-full justify-evenly place-content-center border-4 border-sky-500">
+
+            {/* Andri Hermawan */}
+            <a href="https://discord.com/users/795708124442918913" target="_blank" rel="noreferrer" className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl place-items-center transition-all duration-200  rounded-lg w-full justify-evenly place-content-center border-4 border-sky-500">
                 <img alt="Andri Hermawan" src="/img/andri.jpg" width="1024" className="rounded-lg" height="512" />
                   <p className="text-white text-xl font-semibold mt-5">Andri Hermawan</p>
                   <a className="text-md font-normal text-indigo-500 h-24">Web Developer/Front End Developer</a>
@@ -100,6 +98,10 @@ export default function Staff() {
                 </a>
                 {/* akhir Andri Hermawan */}
             </div>
+          {/* <div className="py-4"/>
+            <div className="grid sm:grid-cols-2 md:grid-cols-2 justify-self-center xl:grid-cols-3 w-full gap-4 items-center place-items-center justify-items-center lg:items-start mt-5 lg:mt-0 w-full rounded-lg w-full h-auto">
+
+            </div> */}
         </div>
 {/* akhir Developer */}
 
