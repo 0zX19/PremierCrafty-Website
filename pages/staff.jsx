@@ -21,6 +21,29 @@ export default function Staff() {
         <Image  width="600" height="600" src="/img/crafty.png"  />
         </div>
 </div>
+
+
+<div  className='py-4'/>
+
+<div className="max-w-sm bg-white rounded-lg border border-gray-200 shadow-md dark:bg-gray-800 dark:border-gray-700">
+    <a href="#">
+        <img className="rounded-t-lg" src="/docs/images/blog/image-1.jpg" alt=""/>
+    </a>
+    <div className="p-5">
+        <a>
+            <h5 className="mb-2 text-2xl font-bold tracking-tight text-gray-900 dark:text-white">! ☠ | mer.</h5>
+        </a>
+        <p className="mb-3 font-normal text-gray-700 dark:text-gray-400 overflow-small" style={{ "overflow": 'auto' }}>Hi people.
+                  I am mer. Founder of <a className="text-blue" href="https://discord.gg/CV5WQuWf9G">Premier Crafty</a> and engineer of any discord servers. I am using discord since 2016 and start to be a server engineer since 2018. Currently starting a shop for custom discord bot, server engineer, etc. You can join our official server to check more details of us ❤</p>
+        <a href="https://discord.com/users/294048373969911819" className="inline-flex items-center py-2 px-3 text-sm font-medium text-center text-white bg-blue-700 rounded-lg hover:bg-blue-800 focus:ring-4 focus:outline-none focus:ring-blue-300 dark:bg-blue-600 dark:hover:bg-blue-700 dark:focus:ring-blue-800">
+            Discord
+            <svg aria-hidden="true" className="ml-2 -mr-1 w-4 h-4" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" d="M10.293 3.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z" clip-rule="evenodd"></path></svg>
+        </a>
+    </div>
+</div>
+
+
+
 <div className="py-4 grid place-items-center text-left h-screnn">
  <div className="py-4"/>
  <h2 className="place-items-start text-xl text-2xl text-left text-amber-400 p-5 py-4">Owner</h2>
