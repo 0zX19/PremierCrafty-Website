@@ -64,6 +64,47 @@ export default function Staff() {
         </div>
 {/* akhir Administrator */}
 
+
+{/* Developer */}
+<div className="py-4 grid place-items-center h-screnn">
+     <div className="py-4"/>
+     <h2 className="place-items-start text-xl text-2xl text-center text-amber-400 p-5 py-4">Developer</h2>
+        <div className="grid sm:grid-cols-2 md:grid-cols-2 xl:grid-cols-3 w-full gap-4 items-center place-items-center justify-items-center lg:items-start mt-5 lg:mt-0 w-full rounded-lg w-full h-auto">
+                {/* 1intan99 */}
+                <a href="https://discord.com/users/242969117479403520" target="_blank" rel="noreferrer" className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl place-items-center transition-all duration-200  rounded-lg w-full justify-evenly place-content-center border-4 border-sky-500">
+                <img alt="henhen" src="/img/henhen.png" width="1024" className="rounded-lg" height="512" />
+                  <p className="text-white text-xl font-semibold mt-5">1intan99</p>
+                  <a className="text-md font-normal text-indigo-500 h-24">Developer</a>
+                  <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>Just a simple person.</p>
+                  <div class="mt-6 pb-16 lg:pb-0 w-4/5 lg:w-full mx-auto flex flex-wrap items-center justify-between">
+                <a href="https://discord.com/users/242969117479403520" className={`fa-brands fa-discord fa-2x h-7 ease-out fill-current text-gray-600 hover:text-sky-800 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300`}/>
+                <a href="https://github.com/ameliakiara" className={`fa-brands fa-github fa-2x fa-2x h-7 ease-out fill-current text-gray-600 hover:text-sky-800 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300`}/>
+                <a href="https://discord.gg/CV5WQuWf9G" className={`fa-duotone fa-mailbox fa-2x fa-2x h-7 ease-out fill-current text-gray-600 hover:text-sky-800 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300`}/>
+                </div>
+                </a>
+                {/* akhir 1intan99 */}
+            </div>
+
+            <div className="grid sm:grid-cols-2 md:grid-cols-2 xl:grid-cols-3 w-full gap-4 items-center place-items-center justify-items-center lg:items-start mt-5 lg:mt-0 w-full rounded-lg w-full h-auto">
+                {/* Andri Hermawan */}
+                <a href="https://discord.com/users/795708124442918913" target="_blank" rel="noreferrer" className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl place-items-center transition-all duration-200  rounded-lg w-full justify-evenly place-content-center border-4 border-sky-500">
+                <img alt="henhen" src="/img/henhen.png" width="1024" className="rounded-lg" height="512" />
+                  <p className="text-white text-xl font-semibold mt-5">Andri Hermawan</p>
+                  <a className="text-md font-normal text-indigo-500 h-24">Web Developer/Front End Developer</a>
+                  <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>Hi there 👋</p>
+                  <div class="mt-6 pb-16 lg:pb-0 w-4/5 lg:w-full mx-auto flex flex-wrap items-center justify-between">
+                <a href="https://instagram.com/andrih_19/" className={`fa-brands fa-instagram fa-2x h-7 ease-out fill-current text-gray-600 hover:text-sky-800 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300`}/>
+                <a href="https://github.com/andrihermawan1997" className={`fa-brands fa-github fa-2x fa-2x h-7 ease-out fill-current text-gray-600 hover:text-sky-800 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300`}/>
+                <a href="https://discord.com/users/795708124442918913" className={`fa-brands fa-discord fa-2x fa-2x h-7 ease-out fill-current text-gray-600 hover:text-sky-800 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300`}/>
+                </div>
+                </a>
+                {/* akhir Andri Hermawan */}
+            </div>
+
+
+        </div>
+{/* akhir Developer */}
+
     </>
   )
   }
