@@ -23,12 +23,6 @@ export default function About() {
               </a>
             </Link>
   <div className="py-10"></div>
-  <div style={{ zIndex: '-1' }} className="hidden xl:block undrag pointer-events-none opacity-10 -left-[10vw] absolute top-[8vw] h-[35vw] flex-shrink-0 grayscale rotate-[1deg]">
-        <Image width="600" height="600" src="/img/crafty.png"  />
-        </div>
-  <div style={{ zIndex: '-1' }} className="hidden xl:block undrag opacity-10 pointer-events-none -right-[15vw] absolute top-[13vw] h-[90vw] grayscale -rotate-9">
-        <Image  width="600" height="600" src="/img/crafty.png"  />
-        </div>
         </div>
       </div>
       <div className="py-20">
