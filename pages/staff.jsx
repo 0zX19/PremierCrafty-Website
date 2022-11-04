@@ -118,9 +118,9 @@ export default function Staff() {
                 {/* akhir Claraaa */}
             </div>
         </div>
-        
+        <div className="py-20"/>  
         <div className="py-4 grid place-items-center h-screnn">
-      <div className="py-4"/>
+      
       <h2 className="place-items-start text-xl text-2xl text-left text-amber-400 p-5 py-4">Graphic Design</h2>
         <div className="flex grid sm:grid-cols-2 md:grid-cols-2 xl:grid-cols-2 gap-4 items-center place-items-center lg:items-start mt-5 lg:mt-0 w-full rounded-lg h-auto hover:place-content-center place-items-center ease-out duration-300">
                 {/* Artana Putra */}
