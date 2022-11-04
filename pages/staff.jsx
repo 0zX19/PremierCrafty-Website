@@ -54,7 +54,7 @@ export default function Staff() {
         </div>
 
 {/* Developer */}
-<div className="py-4 place-items-center h-screnn grid justify-items-center justify-self-center">
+<div className="py-4 grid place-items-center text-left h-screnn">
      <div className="py-4"/>
      <h2 className="place-items-start text-2xl text-center font-extrabold text-amber-400 p-5 py-4">Developer</h2>
         <div className="flex grid sm:grid-cols-2 md:grid-cols-2 xl:grid-cols-2 gap-4 items-center place-items-center lg:items-start mt-5 lg:mt-0 w-full rounded-lg h-auto hover:place-content-center place-items-center ease-out duration-300">
@@ -97,9 +97,9 @@ export default function Staff() {
                   <a className="text-md font-normal text-indigo-500 h-24">Media Digital</a>
                   <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>hi everyone im awan, such an honor to be your assistant.</p>
                   <div class="mt-6 pb-16 lg:pb-0 w-4/5 lg:w-full mx-auto flex flex-wrap items-center justify-between">
-                <a href="https://discord.com/users/515872234317807617" className={`fa-brands fa-discorditems-start  m-8 fa-2x h-7 ease-out fill-current text-gray-600 hover:text-sky-800 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300`}/>
-                <a href="https://www.instagram.com/lowkeyfely/" className={`fa-brands fa-instagramitems-start  m-8 fa-2x h-7 ease-out fill-current text-gray-600 hover:text-sky-800 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300`}/>
-                <a href="https://felgun11@gmail.com" className={`fa-duotone fa-mailboxitems-start  m-8 fa-2x h-7 ease-out fill-current text-gray-600 hover:text-sky-800 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300`}/>
+                <a href="https://discord.com/users/515872234317807617" className={`fa-brands fa-discorditems-start m-8 fa-2x h-7 ease-out fill-current text-gray-600 hover:text-sky-800 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300`}/>
+                <a href="https://www.instagram.com/lowkeyfely/" className={`fa-brands fa-instagramitems-start m-8 fa-2x h-7 ease-out fill-current text-gray-600 hover:text-sky-800 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300`}/>
+                <a href="https://felgun11@gmail.com" className={`fa-duotone fa-mailboxitems-start m-8 fa-2x h-7 ease-out fill-current text-gray-600 hover:text-sky-800 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300`}/>
                 </div>
                 </a>
                  {/* akhir Awan Amora*/}
