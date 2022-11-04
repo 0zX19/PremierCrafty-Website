@@ -13,7 +13,7 @@ export default function Index() {
         <p className="animateHeader text-4xl font-extrabold text-center text-white">
         Hi, Welcome to Premier Crafty
         </p>
-        <p className="animateHeader text-white font-semibold font-mono text-sky-300/100 text-opacity-50 text-center mt-5 uppercase">
+        <p className="animateHeader text-white text-opacity-50 text-center mt-5">
         Multipurpose discord bot using Indonesian language, helpfull for your server events and daily activity
 	  </p>
         <div className="animateHeader mt-10 flex flex-wrap items-center justify-center gap-x-4">
@@ -44,10 +44,10 @@ export default function Index() {
             <p className="text-white text-4xl font-bold" dangerouslySetInnerHTML={{ __html:"Cathy" }} />
             <p className="text-white text-md font-medium text-gray-500/75" dangerouslySetInnerHTML={{ __html: "How about creating the best environment to relax yourself with your own emotions?" }}/>
             <a href="https://discord.com/api/oauth2/authorize?client_id=909383364555988993&permissions=1618568661073&scope=bot" className={"mt-10 flex items-center px-4 justify-center gap-x-2 shadow-lg shadow-amber-600/20 cursor-pointer rounded-xl py-4 font-medium bg-gradient-to-r from-amber-700 to-amber-500 hover:opacity-80 transition duration-200 text-white"}>
-              <i className="fab fa-discord mr-2" /> Invite Cathy
+              <i className="fas fa-robot mr-2" /> Invite Cathy
             </a>
             <a href="https://discord.gg/v7C7EhPa3P" className={"mt-10 flex items-center px-4 justify-center gap-x-2 shadow-lg shadow-amber-600/20 cursor-pointer rounded-xl py-4 font-medium bg-gradient-to-r from-amber-700 to-amber-500 hover:opacity-80 transition duration-200 text-white"}>
-              <i className="fa fa-share-alt" /> Premier Crafty Server
+              <i className="fa fa-share-alt" /> Join Our Server
             </a>
           </div>
           <div className="col-span-8 grid grid-cols-1 lg:grid-cols-2 gap-6">
@@ -77,31 +77,16 @@ export default function Index() {
               </div>
           </div>
       </div>
-
-      
-      {/* <div className="hidden flex w-full justify-center lg:block rounded-xl shadow-xl shadow-black">
-              <img width="500" height="100" src="/img/help.png" />
-      </div>
-      <div className="flex flex-row w-full h-auto lg:h-56 my-14 lg:my-40 bg-gradient-to-br lg:px-30 from-neutral-900/90 flex items-center justify-start to-neutral-900/50 rounded-lg p-1 shadow-md">
-              <>
-              <img src="/img/help.png" width="356" className="hidden lg:block rounded-xl perspective-right shadow-xl shadow-black" />
-                <div className="lg:mx-4 lg:p-8 py-4 lg:py-16 flex items-center justify-center flex-col text-center w-full lg:w-auto lg:text-left lg:flex-none">
-                  <img src="/img/help.png"  width="356" className="lg:hidden rounded-xl mb-5 shadow-xl shadow-black" />
-                  <p className="text-3xl text-white font-semibold">Cathy</p>
-                  <p className="text-md text-white font-medium text-gray-500 line-clamp-5"></p>
-                </div>
-              </>
-        </div> */}
         <div>
-            <div class="max-w-md mx-auto bg-gradient-to-br from-neutral-900/90 to-neutral-900/50 rounded-xl shadow-md overflow-hidden md:max-w-2xl">
-            <img src="/img/help.png"  width="356" className="hidden bg-no-repeat bg-center rounded-xl mb-5 shadow-xl shadow-black max-w-md mx-auto lg:block rounded-xl shadow-xl shadow-black" />
+            <div class="flex flex-row w-full h-auto lg:h-56 my-14 lg:my-40 bg-gradient-to-br lg:px-30 from-neutral-900/90 items-center justify-start to-neutral-900/50 rounded-lg p-1 shadow-md">
+            <img src="/img/help.png"  width="356" className="hidden lg:block rounded-xl perspective-right shadow-xl shadow-black" />
                 <div class="md:flex">
                     <div class="md:shrink-0">
                     </div>
-                    <img src="/img/help.png"  width="356" className="lg:hidden rounded-xl mb-5 shadow-xl shadow-black max-w-md mx-auto" />
+                    <img src="/img/help.png"  width="256" className="lg:hidden rounded-xl mb-5 shadow-xl shadow-black" />
                     <div class="p-8">
-                    <a class="mt-1 leading-tight text-2xl text-indigo-500 hover:underline text-center">Cathy</a>
-                    <p class="mt-2 text-left text-white-500/150 list-inside text-slate-500">Multipurpose discord bot using Indonesian language, helpfull for your server events and daily activity</p>
+                    <p class="text-3xl text-white font-semibold">Cathy</p>
+                    <p class="text-md text-white font-medium line-clamp-5">Multipurpose discord bot using Indonesian language, helpfull for your server events and daily activity</p>
                     </div>
                 </div>
                 </div>
