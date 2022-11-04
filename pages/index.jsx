@@ -77,16 +77,17 @@ export default function Index() {
               </div>
           </div>
       </div>
+
         <div>
-            <div class="flex flex-row w-full h-auto lg:h-56 my-14 lg:my-40 bg-gradient-to-br lg:px-30 from-neutral-900/90 items-center justify-start to-neutral-900/50 rounded-lg p-1 shadow-md">
-            <img src="/img/help.png"  width="356" className="hidden lg:block rounded-xl perspective-right shadow-xl shadow-black" />
+            <div class="max-w-md mx-auto bg-gradient-to-br from-neutral-900/90 to-neutral-900/50 rounded-xl shadow-md overflow-hidden md:max-w-2xl">
+            <img src="/img/help.png"  width="356" className="hidden bg-no-repeat bg-center rounded-xl mb-5 shadow-xl shadow-black max-w-md mx-auto lg:block rounded-xl shadow-xl shadow-black" />
                 <div class="md:flex">
                     <div class="md:shrink-0">
                     </div>
-                    <img src="/img/help.png"  width="256" className="lg:hidden rounded-xl mb-5 shadow-xl shadow-black" />
+                    <img src="/img/help.png"  width="356" className="lg:hidden rounded-xl mb-5 shadow-xl shadow-black max-w-md mx-auto" />
                     <div class="p-8">
-                    <p class="text-3xl text-white font-semibold">Cathy</p>
-                    <p class="text-md text-white font-medium line-clamp-5">Multipurpose discord bot using Indonesian language, helpfull for your server events and daily activity</p>
+                    <a class="mt-1 leading-tight text-2xl text-indigo-500 hover:underline text-center">Cathy</a>
+                    <p class="mt-2 text-left text-white-500/150 list-inside text-slate-500">Multipurpose discord bot using Indonesian language, helpfull for your server events and daily activity</p>
                     </div>
                 </div>
                 </div>
