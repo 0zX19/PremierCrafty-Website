@@ -18,7 +18,7 @@ export default function Staff() {
 
 <div className="py-4 grid place-items-center text-left h-screnn">
  <div className="py-4"/>
-        <div className="flex grid sm:grid-cols-2 md:grid-cols-2 xl:grid-cols-3 w-full gap-4 items-center place-items-center justify-items-center lg:items-start mt-5 lg:mt-0 w-full rounded-lg w-full h-auto justify-evenly hover:place-content-center place-items-center ease-out duration-300">
+        <div className="flex grid sm:grid-cols-2 md:grid-cols-2 xl:grid-cols-3 gap-4 items-center place-items-center lg:items-start mt-5 lg:mt-0 w-full rounded-lg h-auto hover:place-content-center place-items-center ease-out duration-300">
                 {/* Merta */}
                 <a href="https://discord.com/users/294048373969911819" target="_blank" rel="noreferrer" className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg place-items-center hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-evenly hover:place-content-center border-4 border-sky-500">
                 <h2 className="place-items-start text-xl text-2xl text-center text-amber-400 p-5 py-4">Owner</h2>
