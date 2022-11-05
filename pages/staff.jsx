@@ -16,12 +16,12 @@ export default function Staff() {
                 </h1>
 </div>
             
-<div className="py-4 mb-30 max-w-3xl mx-auto">
+<div className="py-4">
 
 {/* Owner */}
 
         <h1 className="py-7 animateHeader text-4xl font-extrabold text-center text-white">
-        <i className="fa-solid fa-user-tie text-amber-400 mr-2"/>
+        <i className="text-amber-400 mr-2"/>
         Owner
         </h1>
         <div className="flex flex-col items-center bg-white rounded-lg border shadow-md md:flex-row md:max-w-xl hover:bg-gray-100 dark:border-gray-700 dark:bg-gray-800 dark:hover:bg-gray-700">
@@ -32,10 +32,11 @@ export default function Staff() {
                         <a className="text-md font-normal text-indigo-500 h-10">IT Support</a>
                         <p class="mb-3 font-normal text-gray-700 dark:text-gray-400">Hi people.
                         I am mer. Founder of <a className="text-blue" href="https://discord.gg/CV5WQuWf9G">Premier Crafty</a> and engineer of any discord servers. I am using discord since 2016 and start to be a server engineer since 2018. Currently starting a shop for custom discord bot, server engineer, etc. You can join our official server to check more details of us ❤</p>
-                        <a target="_blank" rel="norefferer" href="https://discord.com/users/294048373969911819" class="inline-flex items-center py-2 px-3 text-sm font-medium text-center text-white bg-blue-700 rounded-lg hover:bg-blue-800 focus:ring-4 focus:outline-none focus:ring-blue-300 dark:bg-blue-600 dark:hover:bg-blue-700 dark:focus:ring-blue-800">
-                        <i aria-hidden="true" class="fa-brands fa-discord fa-2x text-white/100 ml-2 -mr-1 w-4 h-4" fill="currentColor" viewBox="0 0 20 20"/>
-                        Discord
-                    </a>
+                        <a target="_blank" rel="norefferer" href="https://discord.com/users/294048373969911819">
+                            <div className="mt-3 flex items-center text-white bg-blue-600 hover:bg-blue-700 focus:ring-4 focus:outline-none focus:ring-blue-200 dark:focus:ring-blue-900 font-medium rounded-lg text-sm px-5 py-2.5 inline-flex justify-center w-full text-center">
+                                <i className={`fa-brands fa-discord fa-2x text-white/100`} />
+                            </div>
+                        </a>
                         <a target="_blank" rel="norefferer" href="https://discord.gg/CV5WQuWf9G">
                             <div className="mt-2 flex items-center text-white bg-blue-600 hover:bg-blue-700 focus:ring-4 focus:outline-none focus:ring-blue-200 dark:focus:ring-blue-900 font-medium rounded-lg text-sm px-5 py-2.5 inline-flex justify-center w-full text-center">
                                 <i className={`fa-solid fa-briefcase fa-2x text-white/100`}/>
@@ -78,7 +79,7 @@ I am mer. Founder of <a className="text-blue" href="https://discord.gg/CV5WQuWf9
 {/* Akhir Owner */}
 <div className="py-4"/>
 {/* Administrator */}      
-<div className="py-4 justify-items-center items-center w-full h-auto place-content-center">
+<div className="py-4 justify-items-center w-full h-auto place-content-center">
         <div className="animateHeader text-4xl mb-8 flex items-center font-extrabold justify-between text-white text-center">
         <h2 className="text-amber-400 mr-2">Administrator</h2>
       </div>
