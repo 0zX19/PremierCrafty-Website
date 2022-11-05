@@ -24,9 +24,8 @@ export default function Staff() {
         <i className="text-amber-400 mr-2"/>
         Owner
         </h1>
-        <div className="flex flex-col items-center bg-white rounded-lg border shadow-md md:flex-row md:max-w-xl hover:bg-gray-100 dark:border-gray-700 dark:bg-gray-800 dark:hover:bg-gray-700">
-                <a href="https://discord.com/users/294048373969911819" class="flex flex-col items-center bg-white rounded-lg border shadow-md md:flex-row md:max-w-xl hover:bg-gray-100 dark:border-gray-700 dark:bg-gray-800 dark:hover:bg-gray-700">
-                    <img class="object-cover w-full h-96 rounded-t-lg md:h-auto md:w-48 md:rounded-none md:rounded-l-lg" src="/img/merta.png" alt="Merta"/>
+        <a href="https://discord.com/users/294048373969911819" class="flex flex-col items-center bg-white rounded-lg border shadow-md md:flex-row md:max-w-xl hover:bg-gray-100 dark:border-gray-700 dark:bg-gray-800 dark:hover:bg-gray-700">
+                    <img class="w-96 h-96 rounded-full" src="/img/merta.png" alt="Merta"/>
                     <div class="flex flex-col justify-between p-4 leading-normal">
                         <h5 class="mb-2 text-2xl font-bold tracking-tight text-gray-900 dark:text-white">! ☠ | mer.</h5>
                         <a className="text-md font-normal text-indigo-500 h-10">IT Support</a>
@@ -44,37 +43,6 @@ export default function Staff() {
                         </a>
                     </div>
                 </a>
-
-
-
-                {/* Merta */}
-                {/* <a href="https://discord.com/users/294048373969911819" target="_blank" rel="noreferrer" className="bg-neutral-800/10 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200 rounded-lg border-4 border-sky-500">
-                  <img alt="Merta" src="/img/merta.png" className="object-cover w-full h-96 rounded-t-lg md:h-auto md:w-48 md:rounded-none md:rounded-l-lg"/>
-                  <div class="flex flex-col justify-between p-4 leading-normal">
-                  <p className="mb-2 text-2xl font-bold tracking-tight dark:text-white">! ☠ | mer.</p>
-                  <a className="text-md font-normal text-indigo-500 h-24">IT Support</a>
-                  <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}> Hi people.
-I am mer. Founder of <a className="text-blue" href="https://discord.gg/CV5WQuWf9G">Premier Crafty</a> and engineer of any discord servers. I am using discord since 2016 and start to be a server engineer since 2018. Currently starting a shop for custom discord bot, server engineer, etc. You can join our official server to check more details of us ❤</p>
-                </div>
-
-                <div class="mt-6 pb-16 lg:pb-0 w-4/5 lg:w-full mx-auto flex flex-wrap items-center justify-between">
-                <a target="_blank" rel="norefferer" href="https://discord.com/users/294048373969911819">
-                    <div className="mt-2 flex items-center text-white bg-blue-600 hover:bg-blue-700 focus:ring-4 focus:outline-none focus:ring-blue-200 dark:focus:ring-blue-900 font-medium rounded-lg text-sm px-5 py-2.5 inline-flex justify-center w-full text-center">
-                        <i className={`fa-brands fa-discord fa-2x text-white/100`} />
-                    </div>
-                </a>
-                <a target="_blank" rel="norefferer" href="https://discord.gg/CV5WQuWf9G">
-                    <div className="mt-2 flex items-center text-white bg-blue-600 hover:bg-blue-700 focus:ring-4 focus:outline-none focus:ring-blue-200 dark:focus:ring-blue-900 font-medium rounded-lg text-sm px-5 py-2.5 inline-flex justify-center w-full text-center">
-                        <i className={`fa-solid fa-briefcase fa-2x text-white/100`}/>
-                    </div>
-                </a>
-                </div>
-                
-            
-
-                </a> */}
-                {/* akhir Merta */}
-            </div>
         </div>
 {/* Akhir Owner */}
 <div className="py-4"/>
