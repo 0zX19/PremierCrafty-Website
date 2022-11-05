@@ -79,8 +79,8 @@ export default function Index() {
       </div>
 
         <div>
-            <div class="max-w-md mx-auto bg-gradient-to-br from-neutral-900/90 to-neutral-900/50 rounded-xl shadow-md overflow-hidden md:max-w-2xl">
-            <img src="/img/help.png"  width="340" height="100" className="hidden bg-no-repeat bg-center rounded-xl mb-5 shadow-xl shadow-black max-w-md mx-auto lg:block rounded-xl shadow-xl shadow-black bg-contain" />
+            <div class="max-w-md mx-auto bg-gradient-to-br from-neutral-900/90 to-neutral-900/50 rounded-xl shadow-md overflow-hidden">
+            <img src="/img/help.png"  width="340" height="100" className="hidden bg-no-repeat bg-center rounded-xl mb-5 shadow-xl shadow-black mx-auto lg:block rounded-xl shadow-xl shadow-black bg-contain" />
                 <div class="md:flex">
                     <div class="md:shrink-0">
                     </div>
