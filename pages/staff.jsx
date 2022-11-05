@@ -5,7 +5,7 @@ export default function Staff() {
 
   return (
     <>
-<div className="py-4 mb-30 max-w-3xl mx-auto">
+        <div className="py-4 mb-30 max-w-3xl mx-auto">
         <div className="flex w-full justify-center">
       <img width="500" height="100" src="/img/bck3.png" />
       </div>
@@ -15,130 +15,233 @@ export default function Staff() {
                     Staff & Teams
                 </h1>
 </div>
+            
+<div className="py-20 place-content-center">
 
-<div className="py-4 grid place-items-center text-left h-screnn">
- <div className="py-4"/>
-        <div className="flex grid sm:grid-cols-2 md:grid-cols-2 xl:grid-cols-2 gap-4 items-center place-items-center lg:items-start mt-5 lg:mt-0 w-full rounded-lg h-auto hover:place-content-center place-items-center ease-out duration-300">
+{/* Owner */}
+
+<div className="animateHeader text-4xl mb-8 flex items-center font-extrabold justify-between text-center text-white">
+        <p className="text-amber-400 mr-2">Owner</p>
+      </div>
+        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 xl:grid-cols-3 w-full gap-4 items-center justify-items-center lg:items-start mt-5 lg:mt-0 w-full rounded-lg w-full h-auto justify-evenly place-content-center">
+
                 {/* Merta */}
-                <a href="https://discord.com/users/294048373969911819" target="_blank" rel="noreferrer" className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg place-items-center hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-evenly hover:place-content-center border-4 border-sky-500">
-                <h2 className="place-items-start text-2xl text-center font-extrabold text-amber-400 p-5 py-1">Owner</h2>
+                <a href="https://discord.com/users/294048373969911819" target="_blank" rel="noreferrer" className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-evenly place-content-center border-4 border-sky-500">
                   <img alt="Merta" src="/img/merta.png" width="1024" className="rounded-lg" height="512" />
                   <p className="text-xl font-semibold mt-5 text-white">! ☠ | mer.</p>
                   <a className="text-md font-normal text-indigo-500 h-24">IT Support</a>
                   <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}> Hi people.
-                  I am mer. Founder of <a className="text-blue" href="https://discord.gg/CV5WQuWf9G">Premier Crafty</a> and engineer of any discord servers. I am using discord since 2016 and start to be a server engineer since 2018. Currently starting a shop for custom discord bot, server engineer, etc. You can join our official server to check more details of us ❤</p>
-                  <div class="mt-6 pb-16 lg:pb-0 w-4/5 lg:w-full mx-auto flex flex-wrap items-center justify-between">
-                  <a href="https://discord.com/users/294048373969911819" className={`fa-brands fa-discord items-start  m-8 fa-2x h-7 ease-out fill-current text-gray-600 hover:text-sky-800 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300`}/>
-                  <a href="https://github.com/mertaperdana" className={`fa-brands fa-github items-start  m-8 fa-2x h-7 ease-out fill-current text-gray-600 hover:text-sky-800 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300`}/>
-                  <a href="https://discord.gg/CV5WQuWf9G" className={`fa-solid fa-briefcase items-start  m-8 fa-2x h-7 ease-out fill-current text-gray-600 hover:text-sky-800 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300`}/>
-                </div>
+I am mer. Founder of <a className="text-blue" href="https://discord.gg/CV5WQuWf9G">Premier Crafty</a> and engineer of any discord servers. I am using discord since 2016 and start to be a server engineer since 2018. Currently starting a shop for custom discord bot, server engineer, etc. You can join our official server to check more details of us ❤</p>
+                <a target="_blank" rel="norefferer" href="https://discord.com/users/294048373969911819">
+                    <div className="mt-2 flex justify-between bg-zinc-500/5 hover:bg-zinc-500/10 transition-all duration-200 px-4 py-2 rounded-lg items-center text-center">
+                        <i className={`fa-brands fa-discord fa-2x text-white/100`} />
+                        <p className="text-sm text-white/50 hover:text-white hover:underline transform duration-200 items-center text-justify">Discord</p>
+                    </div>
+                </a>
+                <a  target="_blank" rel="norefferer" href="https://discord.gg/CV5WQuWf9G">
+                    <div className="mt-2 flex justify-between bg-zinc-500/5 hover:bg-zinc-500/10 transition-all duration-200 px-4 py-2 rounded-lg items-center text-center">
+                        <i className={`fa-solid fa-briefcase fa-2x text-white/100`}/>
+                        <p className="text-sm text-white/50 hover:text-white hover:underline transform duration-200 items-center text-justify">Premier Crafty</p>
+                    </div>
+                </a>
                 </a>
                 {/* akhir Merta */}
-
-
-                {/* Hen Hen */}
-                <a href="https://discord.com/users/751662041034522685" target="_blank" rel="noreferrer" className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl place-items-center transition-all duration-200  rounded-lg w-full justify-evenly place-content-center border-4 border-sky-500">
-                <h2 className="place-items-start text-2xl text-center font-extrabold text-amber-400 p-5 py-1">Administrator</h2>
-                <img alt="henhen" src="/img/henhen.png" width="1024" className="rounded-lg" height="512" />
+            </div>
+        </div>
+{/* Akhir Owner */}
+<div className="py-4"/>
+{/* Administrator */}      
+<div className="py-4 justify-items-center items-center w-full h-auto place-content-center">
+        <div className="animateHeader text-4xl mb-8 flex items-center font-extrabold justify-between text-white text-center">
+        <h2 className="text-amber-400 mr-2">Administrator</h2>
+      </div>
+        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 xl:grid-cols-3 w-full gap-4 items-center justify-items-center lg:items-start mt-5 lg:mt-0 w-full rounded-lg w-full h-auto justify-evenly">
+                 {/* HEN HEN */}
+                 <a href="https://discord.com/users/751662041034522685" target="_blank" rel="noreferrer" className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-evenly place-content-center border-4 border-sky-500">
+                  <img alt="henhen" src="/img/henhen.png" width="1024" className="rounded-lg" height="512" />
                   <p className="text-white text-xl font-semibold mt-5">Hen Hen</p>
                   <a className="text-md font-normal text-indigo-500 h-24">Head Staff</a>
                   <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>Hello, I am Hen Public Administration at Premier Crafty.  I am also part of the Design Team .  Nice to work with you.</p>
-                  <div class="mt-6 pb-16 lg:pb-0 w-4/5 lg:w-full mx-auto flex flex-wrap items-center justify-between">
-                <a href="https://www.instagram.com/hennyvincensia/" className={`fa-brands fa-instagram items-start  m-8 fa-2x h-7 ease-out fill-current text-gray-600 hover:text-sky-800 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300`}/>
-                <a href="https://discord.com/users/751662041034522685" className={`fa-brands fa-discord items-start  m-8 fa-2x h-7 ease-out fill-current text-gray-600 hover:text-sky-800 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300`}/>
-                <a href="https://discord.gg/CV5WQuWf9G" className={`fa-duotone fa-mailbox items-start  m-8 fa-2x h-7 ease-out fill-current text-gray-600 hover:text-sky-800 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300`}/>
-                </div>
+                  <a  target="_blank" rel="norefferer" href="https://www.instagram.com/hennyvincensia/">
+                    <div className="mt-2 flex justify-between bg-zinc-500/5 hover:bg-zinc-500/10 transition-all duration-200 px-4 py-2 rounded-lg items-center">
+                        <i className={`fa-brands fa-instagram fa-2x text-white/50`} />
+                        <p className="text-sm text-white/50 hover:text-white hover:underline transform duration-200">Instagram</p>
+                    </div>
                 </a>
-                {/* akhir Hen Hen */}
+                <a  target="_blank" rel="norefferer" href="https://discord.com/users/751662041034522685">
+                    <div className="mt-2 flex justify-between bg-zinc-500/5 hover:bg-zinc-500/10 transition-all duration-200 px-4 py-2 rounded-lg items-center">
+                        <i className={`fa-brands fa-discord fa-2x text-white/100`} />
+                        <p className="text-sm text-white/50 hover:text-white hover:underline transform duration-200">Discord</p>
+                    </div>
+                </a>
+                    <div className="mt-2 flex justify-between bg-zinc-500/5 hover:bg-zinc-500/10 transition-all duration-200 px-4 py-2 rounded-lg items-center">
+                        <i className={`fa-duotone fa-mailbox fa-2x text-white/100`} />
+                        <p className="text-sm text-white/50 hover:text-white hover:underline transform duration-200">vincensiaaahenny@gmail.com</p>
+                    </div>
+                </a>
+                 {/* akhir HEN HEN */}
             </div>
-        </div>
-
+</div>
+{/* Akhir Administrator */}
+<div className="py-4"/>
 {/* Developer */}
-<div className="py-4 grid place-items-center text-left h-screnn">
-     <div className="py-4"/>
-     <h2 className="place-items-start text-2xl text-center font-extrabold text-amber-400 p-5 py-4">Developer</h2>
-        <div className="flex grid sm:grid-cols-2 md:grid-cols-2 xl:grid-cols-2 gap-4 items-center place-items-center lg:items-start mt-5 lg:mt-0 w-full rounded-lg h-auto hover:place-content-center place-items-center ease-out duration-300">
-                {/* 1intan99 */}
-                <a href="https://discord.com/users/242969117479403520" target="_blank" rel="noreferrer" className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg place-items-center hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-evenly hover:place-content-center border-4 border-sky-500">
-                <img alt="henhen" src="/img/toki.jpg" width="1024" className="rounded-lg" height="512" />
+<div className="py-4 justify-items-center items-center w-full h-auto place-content-center">
+        <div className="animateHeader text-4xl mb-8 flex items-center font-extrabold justify-between text-white text-center">
+        <h2 className="text-amber-400 mr-2">Developer</h2>
+      </div>
+        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 xl:grid-cols-3 w-full gap-4 items-center justify-items-center lg:items-start mt-5 lg:mt-0 w-full rounded-lg w-full h-auto justify-evenly">
+                {/* Toki */}
+                <a href="https://discord.com/users/242969117479403520" target="_blank" rel="noreferrer" height="312" className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-evenly border-4 border-sky-500">
+                  <img alt="Toki" src="/img/toki.jpg" width="1024" className="rounded-lg" height="512" />
                   <p className="text-white text-xl font-semibold mt-5">1intan99</p>
                   <a className="text-md font-normal text-indigo-500 h-24">Developer</a>
                   <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>Just a simple person.</p>
-                  <div class="mt-6 pb-16 lg:pb-0 w-4/5 lg:w-full mx-auto flex flex-wrap items-center justify-between">
-                <a href="https://discord.com/users/242969117479403520" className={`fa-brands fa-discord items-start  m-8 fa-2x h-7 ease-out fill-current text-gray-600 hover:text-sky-800 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300`}/>
-                <a href="https://github.com/ameliakiara" className={`fa-brands fa-github items-start  m-8 fa-2x h-7 ease-out fill-current text-gray-600 hover:text-sky-800 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300`}/>
-                <a href="https://discord.gg/CV5WQuWf9G" className={`fa-duotone fa-mailbox items-start  m-8 fa-2x h-7 ease-out fill-current text-gray-600 hover:text-sky-800 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300`}/>
-                </div>
+                <a target="_blank" rel="norefferer" href="https://discord.com/users/242969117479403520">
+                    <div className="mt-2 flex justify-between bg-zinc-500/5 hover:bg-zinc-500/10 transition-all duration-200 px-4 py-2 rounded-lg items-center">
+                        <i className={`fa-brands fa-discord fa-2x text-white/100`} />
+                        <p className="text-sm text-white/50 hover:text-white hover:underline transform duration-200">Discord</p>
+                    </div>
                 </a>
-                {/* akhir 1intan99 */}
+                <a target="_blank" rel="norefferer" href="https://github.com/ameliakiara">
+                    <div className="mt-2 flex justify-between bg-zinc-500/5 hover:bg-zinc-500/10 transition-all duration-200 px-4 py-2 rounded-lg items-center">
+                        <i className={`fa-brands fa-github fa-2x text-white/100`} />
+                        <p className="text-sm text-white/50 hover:text-white hover:underline transform duration-200">Github</p>
+                    </div>
+                </a>
+                <a target="_blank" rel="norefferer" href="https://discord.gg/CV5WQuWf9G">
+                    <div className="mt-2 flex justify-between bg-zinc-500/5 hover:bg-zinc-500/10 transition-all duration-200 px-4 py-2 rounded-lg items-center">
+                        <i className={`fa-solid fa-briefcase fa-2x text-white/100`}/>
+                        <p className="text-sm text-white/50 hover:text-white hover:underline transform duration-200">Dev Raiden</p>
+                    </div>
+                </a>
+                </a>
+                {/* Akhir Toki */}
 
-            {/* Andri Hermawan */}
-            <a href="https://discord.com/users/795708124442918913" target="_blank" rel="noreferrer" className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg place-items-center hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-evenly hover:place-content-center border-4 border-sky-500">
-                <img alt="Andri Hermawan" src="/img/andri.jpg" width="1024" className="rounded-lg" height="512" />
+                {/* Andri Hermawan */}
+                <a  href="https://discord.com/users/795708124442918913" target="_blank" rel="noreferrer" className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-evenly border-4 border-sky-500">
+                  <img alt="Andri" src="/img/andri.jpg" width="1024" className="rounded-lg" height="512" />
                   <p className="text-white text-xl font-semibold mt-5">Andri Hermawan</p>
                   <a className="text-md font-normal text-indigo-500 h-24">Web Developer/Front End Developer</a>
-                  <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>Hi there 👋</p>
-                  <div class="mt-6 pb-16 lg:pb-0 w-4/5 lg:w-full mx-auto flex flex-wrap items-center justify-between">
-                <a href="https://instagram.com/andrih_19/" className={`fa-brands fa-instagram items-start  m-8 fa-2x h-7 ease-out fill-current text-gray-600 hover:text-sky-800 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300`}/>
-                <a href="https://github.com/andrihermawan1997" className={`fa-brands fa-github items-start  m-8 fa-2x h-7 ease-out fill-current text-gray-600 hover:text-sky-800 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300`}/>
-                <a href="https://discord.com/users/795708124442918913" className={`fa-brands fa-discord items-start  m-8 fa-2x h-7 ease-out fill-current text-gray-600 hover:text-sky-800 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300`}/>
-                </div>
+                  <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}> Hi there 👋</p>
+                  <a  target="_blank" rel="norefferer" href=" https://instagram.com/andrih_19/">
+                    <div className="mt-2 flex justify-between bg-zinc-500/5 hover:bg-zinc-500/10 transition-all duration-200 px-4 py-2 rounded-lg items-center">
+                        <i className={`fa-brands fa-instagram fa-2x text-white/50`} />
+                        <p className="text-sm text-white/50 hover:text-white hover:underline transform duration-200">Instagram</p>
+                    </div>
                 </a>
-                {/* akhir Andri Hermawan */}
+                <a target="_blank" rel="norefferer" href="https://discord.com/users/795708124442918913">
+                    <div className="mt-2 flex justify-between bg-zinc-500/5 hover:bg-zinc-500/10 transition-all duration-200 px-4 py-2 rounded-lg items-center">
+                        <i className={`fa-brands fa-discord fa-2x text-white/100`} />
+                        <p className="text-sm text-white/50 hover:text-white hover:underline transform duration-200">Discord</p>
+                    </div>
+                </a>
+                <a target="_blank" rel="norefferer" href="https://github.com/andrihermawan1997">
+                    <div className="mt-2 flex justify-between bg-zinc-500/5 hover:bg-zinc-500/10 transition-all duration-200 px-4 py-2 rounded-lg items-center">
+                        <i className={`fa-brands fa-github fa-2x text-white/100`} />
+                        <p className="text-sm text-white/50 hover:text-white hover:underline transform duration-200">Github</p>
+                    </div>
+                </a>
+                </a>
+                 {/* akhir Andri Hermawan */}
             </div>
-          <div className="py-4"/>
-          {/*  Staff  */}
-          <h2 className="place-items-start text-2xl text-left font-extrabold text-amber-400 p-5 py-4">Staff</h2>
-            <div className="flex grid sm:grid-cols-2 md:grid-cols-2 xl:grid-cols-2 gap-4 items-center place-items-center lg:items-start mt-5 lg:mt-0 w-full rounded-lg h-auto hover:place-content-center place-items-center ease-out duration-300">
-            {/* Awan Amora*/}
-            <a href="https://discord.com/users/515872234317807617" target="_blank" rel="noreferrer" className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg place-items-center hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-evenly hover:place-content-center border-4 border-sky-500">
-                <img alt="awan" src="/img/awan.jpg" width="1024" className="rounded-lg" height="512" />
+</div>
+{/* Akhir Developer */}
+<div className="py-4"/>
+{/* Staff */}
+<div className="py-4 justify-items-center items-center w-full h-auto place-content-center">
+        <div className="animateHeader text-4xl mb-8 flex items-center font-extrabold justify-between text-white text-center">
+        <h2 className="text-amber-400 mr-2">Staff</h2>
+      </div>
+        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 xl:grid-cols-3 w-full gap-4 items-center justify-items-center lg:items-start mt-5 lg:mt-0 w-full rounded-lg w-full h-auto justify-evenly ">
+          
+                {/* Awan Amora*/}
+                <a href="https://discord.com/users/515872234317807617" target="_blank" rel="noreferrer" className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-evenly border-4 border-sky-500">
+                  <img alt="Awan" src="/img/awan2.jpg" width="1024" className="rounded-lg" height="512" />
                   <p className="text-white text-xl font-semibold mt-5">Awan Amora</p>
                   <a className="text-md font-normal text-indigo-500 h-24">Media Digital</a>
-                  <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>hi everyone im awan, such an honor to be your assistant.</p>
-                  <div class="mt-6 pb-16 lg:pb-0 w-4/5 lg:w-full mx-auto flex flex-wrap items-center justify-between">
-                <a href="https://discord.com/users/515872234317807617" className={`fa-brands fa-discorditems-start m-8 fa-2x h-7 ease-out fill-current text-gray-600 hover:text-sky-800 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300`}/>
-                <a href="https://www.instagram.com/lowkeyfely/" className={`fa-brands fa-instagramitems-start m-8 fa-2x h-7 ease-out fill-current text-gray-600 hover:text-sky-800 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300`}/>
-                <a href="https://felgun11@gmail.com" className={`fa-duotone fa-mailboxitems-start m-8 fa-2x h-7 ease-out fill-current text-gray-600 hover:text-sky-800 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300`}/>
-                </div>
+                  <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}> hi everyone im awan, such an honor to be your assistant.</p>
+                  <a target="_blank" rel="norefferer" href="https://www.instagram.com/lowkeyfely/">
+                    <div className="mt-2 flex justify-between bg-zinc-500/5 hover:bg-zinc-500/10 transition-all duration-200 px-4 py-2 rounded-lg items-center">
+                        <i className={`fa-brands fa-instagram fa-2x text-white/50`} />
+                        <p className="text-sm text-white/50 hover:text-white hover:underline transform duration-200">Instagram</p>
+                    </div>
+                </a>
+                <a target="_blank" rel="norefferer" href="https://discord.com/users/515872234317807617">
+                    <div className="mt-2 flex justify-between bg-zinc-500/5 hover:bg-zinc-500/10 transition-all duration-200 px-4 py-2 rounded-lg items-center">
+                        <i className={`fa-brands fa-discord fa-2x text-white/100`} />
+                        <p className="text-sm text-white/50 hover:text-white hover:underline transform duration-200">Discord</p>
+                    </div>
+                </a>
+                    <div className="mt-2 flex justify-between bg-zinc-500/5 hover:bg-zinc-500/10 transition-all duration-200 px-4 py-2 rounded-lg items-center">
+                        <i className={`fa-duotone fa-mailbox fa-2x text-white/100`} />
+                        <p className="text-sm text-white/50 hover:text-white hover:underline transform duration-200">felgun11@gmail.com</p>
+                    </div>
                 </a>
                  {/* akhir Awan Amora*/}
 
-             {/* Claraaa */}
-              <a href="https://discord.com/users/750393138249465937" target="_blank" rel="noreferrer" className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg place-items-center hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-evenly hover:place-content-center border-4 border-sky-500">
-                <img alt="Claraaa" src="/img/clara.jpg" width="1024" className="rounded-lg" height="512" />
+
+                {/* Claraaa */}
+                <a href="https://discord.com/users/750393138249465937" target="_blank" rel="noreferrer" className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-evenly border-4 border-sky-500">
+                  <img alt="claraa" src="/img/clara.jpg" width="1024" className="rounded-lg" height="512" />
                   <p className="text-white text-xl font-semibold mt-5">Claraaa</p>
                   <a className="text-md font-normal text-indigo-500 h-24">Marketing</a>
-                  <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>im Claraa, from Vietnam. Part of Premier Crafty as a marketing staff.</p>
-                  <div class="mt-6 pb-16 lg:pb-0 w-4/5 lg:w-full mx-auto flex flex-wrap items-center justify-between">
-                <a href="https://laracathrine09@gmail.com" className={`fa-duotone fa-mailbox m-8 fa-2x h-7 ease-out fill-current text-gray-600 hover:text-sky-800 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300`}/>
-                <a href="https://discord.com/users/750393138249465937" className={`fa-brands fa-discord m-8 fa-2x h-7 ease-out fill-current text-gray-600 hover:text-sky-800 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300`}/>
-                </div>
+                  <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}> im Claraa, from Vietnam. Part of Premier Crafty as a marketing staff.</p>
+                  <a target="_blank" rel="norefferer" href="https://www.instagram.com/lowkeyfely/">
+                    <div className="mt-2 flex justify-between bg-zinc-500/5 hover:bg-zinc-500/10 transition-all duration-200 px-4 py-2 rounded-lg items-center">
+                        <i className={`fa-brands fa-instagram fa-2x text-white/50`} />
+                        <p className="text-sm flex items-center px-4 justify-center text-white/50 hover:text-white hover:underline transform duration-200">Instagram</p>
+                    </div>
                 </a>
-                {/* akhir Claraaa */}
+                <a target="_blank" rel="norefferer" href="https://discord.com/users/750393138249465937">
+                    <div className="mt-2 flex justify-between bg-zinc-500/5 hover:bg-zinc-500/10 transition-all duration-200 px-4 py-2 rounded-lg items-center">
+                        <i className={`fa-brands fa-discord fa-2x text-white/100`} />
+                        <p className="text-sm flex items-center px-4 justify-center text-white/50 hover:text-white hover:underline transform duration-200">Discord</p>
+                    </div>
+                </a>
+                    <div className="mt-2 flex justify-between bg-zinc-500/5 hover:bg-zinc-500/10 transition-all duration-200 px-4 py-2 rounded-lg items-center">
+                        <i className={`fa-duotone fa-mailbox fa-2x text-white/100`} />
+                        <p className="text-sm flex items-center px-4 justify-center text-white/50 hover:text-white hover:underline transform duration-200">claracathrine09@gmail.com</p>
+                    </div>
+                </a>
+                 {/* akhir Claraaa*/}
             </div>
-        </div>
-        <div className="py-5 grid place-items-center h-screnn">
-        <div className="py-20"/>
-      <h2 className="place-items-start text-2xl text-left font-extrabold text-amber-400 p-5 py-4">Graphic Design</h2>
-        <div className="flex grid sm:grid-cols-2 md:grid-cols-2 xl:grid-cols-2 gap-4 items-center place-items-center lg:items-start mt-5 lg:mt-0 w-full rounded-lg h-auto hover:place-content-center place-items-center ease-out duration-300">
+</div>
+{/* Akhir Staff */}
+<div className="py-4"/>
+{/* Graphic Design */}
+<div className="py-4 justify-items-center items-center w-full h-auto place-content-center">
+        <div className="animateHeader text-4xl mb-8 flex items-center font-extrabold justify-between text-white text-center">
+        <h2 className="text-amber-400 mr-2">Graphic Design</h2>
+      </div>
+        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 xl:grid-cols-3 w-full gap-4 items-center justify-items-center lg:items-start mt-5 lg:mt-0 w-full rounded-lg w-full h-auto justify-evenly">
+          
                 {/* Artana Putra */}
-                <a href="https://discord.com/users/371163910805520386" target="_blank" rel="noreferrer" className="bbg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg place-items-center hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-evenly hover:place-content-center border-4 border-sky-500">
-                  <img alt="Artana Putra" src="/img/artana.jpg" width="1024" className="rounded-lg" height="512" />
-                  <p className="text-xl font-semibold mt-5 text-white">Artana Putra</p>
+                <a href="https://discord.com/users/371163910805520386" target="_blank" rel="noreferrer" className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-evenly border-4 border-sky-500">
+                  <img alt="Artana" src="/img/artana.jpg" width="1024" className="rounded-lg" height="512" />
+                  <p className="text-white text-xl font-semibold mt-5">Artana Putra</p>
                   <a className="text-md font-normal text-indigo-500 h-24">Designer</a>
-                  <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}> Emotions can be described by arts </p>
-            <div class="mt-6 pb-16 lg:pb-0 w-4/5 lg:w-full mx-auto flex flex-wrap items-center justify-between">
-            <a href="https://discord.com/users/371163910805520386" className={`fa-brands items-start fa-discord items-start  m-8 fa-2x h-7 ease-out fill-current text-gray-600 hover:text-sky-800 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300`}/>
-            <a href="https://www.instagram.com/artanaputra22/" className={`fa-brands fa-instagram items-start items-start  m-8 fa-2x h-7 ease-out fill-current text-gray-600 hover:text-sky-800 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300`}/>
-            <a href="https://testgigan@gmail.com" className={`fa-duotone fa-mailbox items-start items-start  m-8 fa-2x h-7 ease-out fill-current text-gray-600 hover:text-sky-800 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300`}/>
-			</div>
+                  <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>Emotions can be described by arts</p>
+                  <a target="_blank" rel="norefferer" href="https://www.instagram.com/artanaputra22/">
+                    <div className="mt-2 flex justify-between bg-zinc-500/5 hover:bg-zinc-500/10 transition-all duration-200 px-4 py-2 rounded-lg items-center">
+                        <i className={`fa-brands fa-instagram fa-2x text-white/50`} />
+                        <p className="text-sm text-white/50 hover:text-white hover:underline transform duration-200">Instagram</p>
+                    </div>
                 </a>
-                {/* akhir Artana Putra */}
+                <a target="_blank" rel="norefferer" href="https://discord.com/users/371163910805520386">
+                    <div className="mt-2 flex justify-between bg-zinc-500/5 hover:bg-zinc-500/10 transition-all duration-200 px-4 py-2 rounded-lg items-center">
+                        <i className={`fa-brands fa-discord fa-2x text-white/100`} />
+                        <p className="text-sm text-white/50 hover:text-white hover:underline transform duration-200">Discord</p>
+                    </div>
+                </a>
+                    <div className="mt-2 flex justify-between bg-zinc-500/5 hover:bg-zinc-500/10 transition-all duration-200 px-4 py-2 rounded-lg items-center">
+                        <i className={`fa-duotone fa-mailbox fa-2x text-white/100`} />
+                        <p className="text-sm text-white/50 hover:text-white hover:underline transform duration-200">testgigan@gmail.com</p>
+                    </div>
+                </a>
+                 {/* akhir Artana Putra */}
             </div>
-        </div>
-{/* akhir Developer */}
-
+</div>
+{/* akhir Graphic Design */}
     </>
   )
   }
