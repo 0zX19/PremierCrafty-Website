@@ -31,16 +31,16 @@ export default function Staff() {
                     <img class="object-cover w-full h-96 rounded-t-lg md:h-auto md:w-48 md:rounded-none md:rounded-l-lg" src="/img/merta.png" alt="Merta"/>
                     <div class="flex flex-col justify-between p-4 leading-normal">
                         <h5 class="mb-2 text-2xl font-bold tracking-tight text-gray-900 dark:text-white">! ☠ | mer.</h5>
-                        <a className="text-md font-normal text-indigo-500 h-24">IT Support</a>
+                        <a className="text-md font-normal text-indigo-500 h-10">IT Support</a>
                         <p class="mb-3 font-normal text-gray-700 dark:text-gray-400">Hi people.
 I am mer. Founder of <a className="text-blue" href="https://discord.gg/CV5WQuWf9G">Premier Crafty</a> and engineer of any discord servers. I am using discord since 2016 and start to be a server engineer since 2018. Currently starting a shop for custom discord bot, server engineer, etc. You can join our official server to check more details of us ❤</p>
                         <a target="_blank" rel="norefferer" href="https://discord.com/users/294048373969911819">
-                            <div className="mt-2 flex items-center text-white bg-blue-600 hover:bg-blue-700 focus:ring-4 focus:outline-none focus:ring-blue-200 dark:focus:ring-blue-900 font-medium rounded-lg text-sm px-5 py-2.5 inline-flex justify-center w-full text-center">
+                            <div className="mb-3 flex items-center text-white bg-blue-600 hover:bg-blue-700 focus:ring-4 focus:outline-none focus:ring-blue-200 dark:focus:ring-blue-900 font-medium rounded-lg text-sm inline-flex justify-center text-center">
                                 <i className={`fa-brands fa-discord fa-2x text-white/100`} />
                             </div>
                         </a>
                         <a target="_blank" rel="norefferer" href="https://discord.gg/CV5WQuWf9G">
-                            <div className="mt-2 flex items-center text-white bg-blue-600 hover:bg-blue-700 focus:ring-4 focus:outline-none focus:ring-blue-200 dark:focus:ring-blue-900 font-medium rounded-lg text-sm px-5 py-2.5 inline-flex justify-center w-full text-center">
+                            <div className="mb-3 flex items-center text-white bg-blue-600 hover:bg-blue-700 focus:ring-4 focus:outline-none focus:ring-blue-200 dark:focus:ring-blue-900 font-medium rounded-lg text-sm inline-flex justify-center text-center">
                                 <i className={`fa-solid fa-briefcase fa-2x text-white/100`}/>
                             </div>
                         </a>
