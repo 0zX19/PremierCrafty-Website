@@ -16,7 +16,7 @@ export default function Staff() {
                 </h1>
 </div>
             
-<div className="py-4">
+<div className="py-20 mb-30 max-w-3xl mx-auto">
 
 {/* Owner */}
 
