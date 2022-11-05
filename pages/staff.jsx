@@ -25,7 +25,7 @@ export default function Staff() {
         Owner
         </h1>
         <a href="https://discord.com/users/294048373969911819" class="flex flex-col items-center bg-white rounded-lg border shadow-md md:flex-row md:max-w-xl hover:bg-gray-100 dark:border-gray-700 dark:bg-gray-800 dark:hover:bg-gray-700">
-                    <img class="object-cover w-full h-96 rounded-t-lg md:h-auto md:w-48 md:rounded-none md:rounded-l-lg" src="/img/merta.png" alt="Merta"/>
+                    <img width="1024" className="rounded-lg" height="512" src="/img/merta.png" alt="Merta"/>
                     <div class="flex flex-col justify-between p-4 leading-normal">
                         <h5 class="mb-2 text-2xl font-bold tracking-tight text-gray-900 dark:text-white">! ☠ | mer.</h5>
                         <a className="text-md font-normal text-indigo-500 h-10">IT Support</a>
