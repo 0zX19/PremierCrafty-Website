@@ -21,7 +21,10 @@ module.exports = {
     ],
     darkMode: 'media',
     theme: {
-        extend: {
+        extend: {     
+         spacing: {
+            '11': '2.75rem',
+          },
             colors: {
                 amber: {
                     ...tones,
