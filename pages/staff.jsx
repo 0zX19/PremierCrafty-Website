@@ -35,13 +35,13 @@ I am mer. Founder of <a className="text-blue" href="https://discord.gg/CV5WQuWf9
                 <a target="_blank" rel="norefferer" href="https://discord.com/users/294048373969911819">
                     <div className="mt-2 flex text-white bg-blue-600 hover:bg-blue-700 focus:ring-4 focus:outline-none focus:ring-blue-200 dark:focus:ring-blue-900 font-medium rounded-lg text-sm px-5 py-2.5 inline-flex justify-center w-full text-center">
                         <i className={`fa-brands fa-discord fa-2x text-white/100`} />
-                        <p className="text-sm text-white/50 hover:text-white hover:underline transform duration-200 items-center text-justify">Discord</p>
+                        <p className="text-sm text-white/50 hover:text-white hover:underline transform duration-200 items-center text-justify"> Discord</p>
                     </div>
                 </a>
                 <a  target="_blank" rel="norefferer" href="https://discord.gg/CV5WQuWf9G">
                     <div className="mt-2 flex text-white bg-blue-600 hover:bg-blue-700 focus:ring-4 focus:outline-none focus:ring-blue-200 dark:focus:ring-blue-900 font-medium rounded-lg text-sm px-5 py-2.5 inline-flex justify-center w-full text-center">
                         <i className={`fa-solid fa-briefcase fa-2x text-white/100`}/>
-                        <p className="text-sm text-white/50 hover:text-white hover:underline transform duration-200 items-center text-justify">Premier Crafty</p>
+                        <p className="text-sm text-white/50 hover:text-white hover:underline transform duration-200 items-center text-justify"> Premier Crafty</p>
                     </div>
                 </a>
                 </a>
