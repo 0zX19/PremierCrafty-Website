@@ -20,7 +20,23 @@ export default function Staff() {
 {/* Owner */}
         <h5 className="py-4 animateHeader text-4xl font-extrabold text-justify text-indigo-500"> Owner</h5>
         <h2  className="py-4 animateHeader text-4xl font-extrabold text-justify text-indigo-500">! ☠ | mer.#2878</h2>
-<div className="max-w-4xl flex items-center h-auto lg:h-screen flex-wrap mx-auto my-32 lg:my-0">
+        <div class="max-w-sm bg-white rounded-lg border border-gray-200 shadow-md dark:bg-gray-800 dark:border-gray-700">
+    <a>
+        <img class="rounded-t-lg" src="/img/merta.png" alt="" />
+    </a>
+    <div class="p-5">
+        <a>
+            <h5 class="mb-2 text-2xl font-bold tracking-tight text-gray-900 dark:text-white text-indigo-500">IT Support</h5>
+        </a>
+        <p class="mb-3 font-normal text-gray-700 dark:text-gray-400 overflow-small" style={{ "overflow": 'auto' }}>Hi people.
+        I am mer. Founder of <a className="text-indigo-500" href="https://discord.gg/CV5WQuWf9G">Premier Crafty</a> and engineer of any discord servers. I am using discord since 2016 and start to be a server engineer since 2018. Currently starting a shop for custom discord bot, server engineer, etc. You can join our official server to check more details of us ❤</p>
+        <a href="https://discord.com/users/294048373969911819" class="inline-flex items-center py-2 px-3 text-sm font-medium text-center text-white bg-blue-700 rounded-lg hover:bg-blue-800 focus:ring-4 focus:outline-none focus:ring-blue-300 dark:bg-blue-600 dark:hover:bg-blue-700 dark:focus:ring-blue-800">
+            Discord
+            <i className={`fa-brands fa-discord fa-2x text-white/100 ml-2 -mr-1 w-4 h-4`} />
+        </a>
+    </div>
+</div>
+<div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 xl:grid-cols-3 w-full gap-4 items-center justify-items-center lg:items-start mt-5 lg:mt-0 w-full rounded-lg w-full h-auto justify-evenly place-content-center ease-out duration-300">
         <a href="https://discord.com/users/294048373969911819" class="flex flex-col items-center bg-white rounded-lg border shadow-md md:flex-row md:max-w-xl hover:bg-gray-100 dark:border-gray-700 dark:bg-gray-800 dark:hover:bg-gray-700">
                     <div class="flex flex-col justify-between p-4 leading-normal">
                     <img className="w-96 h-96 rounded-full" src="/img/merta.png" alt="Merta"/>
