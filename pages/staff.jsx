@@ -16,10 +16,8 @@ export default function Staff() {
                 </h1>
 </div>
             
-<div className="py-4">
-
+<div className="py-4"/>
 {/* Owner */}
-
         <h1 className="py-4 animateHeader text-4xl font-extrabold text-center text-indigo-500"> Owner</h1>
         <a href="https://discord.com/users/294048373969911819" class="flex flex-col items-center bg-white rounded-lg border shadow-md md:flex-row md:max-w-xl hover:bg-gray-100 dark:border-gray-700 dark:bg-gray-800 dark:hover:bg-gray-700">
                     <div class="flex flex-col justify-between p-4 leading-normal">
@@ -48,7 +46,6 @@ export default function Staff() {
                 </a> 
                     </div>
                 </a>
-        </div>
 {/* Akhir Owner */}
 <div className="py-4"/>
 {/* Administrator */}      
