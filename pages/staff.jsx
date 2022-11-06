@@ -27,7 +27,7 @@ export default function Staff() {
 
                 {/* Merta */}
                 <a href="https://discord.com/users/294048373969911819" target="_blank" rel="noreferrer" className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-evenly place-content-center border-4 border-sky-500">
-                  <img alt="Merta" src="/img/merta.png" width="1024" className="rounded-lg" height="512" />
+                  <img alt="Merta" src="/img/merta.png" width="1024" className="object-cover w-full h-96 rounded-t-lg md:h-auto md:w-48 md:rounded-none md:rounded-l-lg" height="512" />
                   <p className="text-xl font-semibold mt-5 text-white">! ☠ | mer.</p>
                   <a className="text-md font-normal text-indigo-500 h-24">IT Support</a>
                   <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}> Hi people.
