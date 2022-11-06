@@ -23,13 +23,11 @@ export default function Staff() {
         <h1 className="py-4 animateHeader text-4xl font-extrabold text-center text-indigo-500"> Owner</h1>
         <a href="https://discord.com/users/294048373969911819" class="flex flex-col items-center bg-white rounded-lg border shadow-md md:flex-row md:max-w-xl hover:bg-gray-100 dark:border-gray-700 dark:bg-gray-800 dark:hover:bg-gray-700">
                     <div class="flex flex-col justify-between p-4 leading-normal">
-                    <img className="object-cover w-full h-96 rounded-t-lg md:h-auto md:w-48 md:rounded-none md:rounded-l-lg" src="/img/merta.png" alt="Merta"/>
+                    <img className="max-w-lg h-auto rounded-lg transition-all duration-300 cursor-pointer filter grayscale hover:grayscale-0" src="/img/merta.png" alt="Merta"/>
                         <h5 class="mb-2 text-2xl font-bold tracking-tight text-gray-900 dark:text-white">! ☠ | mer.</h5>
                         <a className="text-md font-normal text-indigo-500 h-10">IT Support</a>
                         <p class="mb-3 font-normal text-gray-700 dark:text-gray-400">Hi people.
                         I am mer. Founder of <a className="text-blue" href="https://discord.gg/CV5WQuWf9G">Premier Crafty</a> and engineer of any discord servers. I am using discord since 2016 and start to be a server engineer since 2018. Currently starting a shop for custom discord bot, server engineer, etc. You can join our official server to check more details of us ❤</p>
-                    </div>
-                        <div class="mt-6 pb-16 lg:pb-0 w-4/5 lg:w-full mx-auto flex flex-wrap items-center justify-between">
                         <a target="_blank" rel="norefferer" href="https://discord.com/users/294048373969911819">
                             <div className="h-6 fill-current text-gray-600 hover:text-green-700">
                                 <i className={`fa-brands fa-discord fa-2x text-white/50`} />
@@ -41,8 +39,8 @@ export default function Staff() {
                                 <i className={`fa-solid fa-briefcase fa-2x text-white/50`} />
                                 <p className="text-sm text-white/50 hover:text-white hover:underline transform duration-200"> Premier Crafty</p>
                             </div>
-                        </a>
-                        </div>
+                        </a>  
+                    </div>
                 </a>
         </div>
 {/* Akhir Owner */}
