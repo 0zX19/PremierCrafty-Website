@@ -50,8 +50,8 @@ export default function Staff() {
 {/* akhir Owner */}
 
 {/* Administrator */}      
-<h5 className="py-4 animateHeader text-4xl font-extrabold text-justify text-indigo-500"> Administrator</h5>
-        <h2  className="py-4 animateHeader text-4xl font-extrabold text-justify text-indigo-500"> ! ☠ | hen.#2878</h2>
+<h5 className="animateHeader text-4xl font-extrabold text-justify text-indigo-500"> Administrator</h5>
+        <h2  className="animateHeader text-4xl font-extrabold text-justify text-indigo-500"> ! ☠ | hen.#2878</h2>
                 <a href="https://discord.com/users/751662041034522685" class="flex flex-col items-center bg-white rounded-lg border shadow-md md:flex-row md:max-w-xl hover:bg-gray-100 dark:border-gray-700 dark:bg-gray-800 dark:hover:bg-gray-700">
                     <div class="flex flex-col justify-between p-4 leading-normal">
                     <img className="w-96 h-96 rounded-full" src="/img/henhen.png" alt="hen"/>
