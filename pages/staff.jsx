@@ -16,13 +16,14 @@ export default function Staff() {
                 </h1>
 </div>
             
-<div className="py-4"/>
+<div className="py-20"/>
 {/* Owner */}
-        <h1 className="py-4 animateHeader text-4xl font-extrabold text-center text-indigo-500"> Owner</h1>
+        <h5 className="py-4 animateHeader text-4xl font-extrabold text-justify text-indigo-500"> Owner</h5>
+        <h2  className="py-4 animateHeader text-4xl font-extrabold text-justify text-indigo-500">! ☠ | mer.#2878</h2>
+<div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 xl:grid-cols-3 w-full gap-4 items-center justify-items-center lg:items-start mt-5 lg:mt-0 w-full rounded-lg w-full h-auto justify-evenly">
         <a href="https://discord.com/users/294048373969911819" class="flex flex-col items-center bg-white rounded-lg border shadow-md md:flex-row md:max-w-xl hover:bg-gray-100 dark:border-gray-700 dark:bg-gray-800 dark:hover:bg-gray-700">
                     <div class="flex flex-col justify-between p-4 leading-normal">
                     <img className="object-cover w-full h-96 rounded-t-lg md:h-auto md:w-48 md:rounded-none md:rounded-l-lg" src="/img/merta.png" alt="Merta"/>
-                        <h5 class="mb-2 text-2xl font-bold tracking-tight text-gray-900 dark:text-white">! ☠ | mer.</h5>
                         <a className="mb-2 text-md tracking-tight font-normal text-indigo-500 h-5">IT Support</a>
                         <p class="mb-2 font-normal text-gray-700 dark:text-gray-400">Hi people.
                         I am mer. Founder of <a className="text-indigo-500" href="https://discord.gg/CV5WQuWf9G">Premier Crafty</a> and engineer of any discord servers. I am using discord since 2016 and start to be a server engineer since 2018. Currently starting a shop for custom discord bot, server engineer, etc. You can join our official server to check more details of us ❤</p>
@@ -46,6 +47,7 @@ export default function Staff() {
                 </a> 
                     </div>
                 </a>
+</div>
 {/* Akhir Owner */}
 <div className="py-4"/>
 {/* Administrator */}      
