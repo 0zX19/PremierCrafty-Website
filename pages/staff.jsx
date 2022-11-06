@@ -16,7 +16,7 @@ export default function Staff() {
                 </h1>
 </div>
             
-<div className="py-4 mb-30 max-w-3xl mx-auto">
+<div className="py-4 mb-30 max-w-3xl mx-auto w-full max-w-sm" >
         <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 xl:grid-cols-3 w-full gap-4 items-center justify-items-center lg:items-start mt-10 lg:mt-0 rounded-lg h-auto w-auto justify-evenly">
         
 {/* Owner */}
