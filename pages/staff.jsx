@@ -30,19 +30,19 @@ export default function Staff() {
                         <a target="_blank" rel="norefferer" href="https://discord.com/users/294048373969911819">
                     <div className="mt-2 flex justify-between px-4 py-2 rounded-lg items-center text-center transition ease-in-out delay-150 bg-blue-500 hover:-translate-y-1 hover:scale-110 hover:bg-indigo-500 duration-300">
                         <i className={`fa-brands fa-discord fa-2x text-white/100`} />
-                        <p className="text-sm text-white/50 hover:text-white hover:underline transform duration-200 items-center text-justify">Discord</p>
+                        <p className="text-sm text-white/100 hover:text-white hover:underline transform duration-200 text-center">Discord</p>
                     </div>
                 </a>
                 <a  target="_blank" rel="norefferer" href="https://github.com/mertaperdana">
                     <div className="mt-2 flex justify-between px-4 py-2 rounded-lg items-center text-center transition ease-in-out delay-150 bg-blue-500 hover:-translate-y-1 hover:scale-110 hover:bg-indigo-500 duration-300">
                         <i className={`fa-brands fa-github fa-2x text-white/100`} />
-                        <p className="text-sm text-white/50 hover:text-white hover:underline transform duration-200 items-center text-justify">Github</p>
+                        <p className="text-sm text-white/100 hover:text-white hover:underline transform duration-200 text-center">Github</p>
                     </div>
                 </a>
                 <a  target="_blank" rel="norefferer" href="https://discord.gg/CV5WQuWf9G">
                     <div className="mt-2 flex justify-between px-4 py-2 rounded-lg items-center text-center transition ease-in-out delay-150 bg-blue-500 hover:-translate-y-1 hover:scale-110 hover:bg-indigo-500 duration-300">
                         <i className={`fa-solid fa-briefcase fa-2x text-white/100`}/>
-                        <p className="text-sm text-white/50 hover:text-white hover:underline transform duration-200 items-center text-justify">Premier Crafty</p>
+                        <p className="text-sm text-white/100 hover:text-white hover:underline transform duration-200 text-center">Premier Crafty</p>
                     </div>
                 </a> 
                     </div>
