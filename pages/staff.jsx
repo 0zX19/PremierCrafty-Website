@@ -16,7 +16,7 @@ export default function Staff() {
                 </h1>
 </div>
             
-<div className="py-20 place-content-center">
+<div className="py-4 place-content-center">
 
 
 <div className="animateHeader text-4xl mb-8 flex items-center font-extrabold text-center text-white">
@@ -27,6 +27,7 @@ export default function Staff() {
 {/* Owner */}
                 {/* Merta */}
                 <a href="https://discord.com/users/294048373969911819" target="_blank" rel="noreferrer" className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-evenly border-4 border-sky-500">
+                <h5 className="text-amber-400 mr-2 text-center">Owner</h5>
                   <img alt="Merta" src="/img/merta.png" width="1024" className="rounded-lg" height="512" />
                   <p className="text-xl font-semibold mt-5 text-white">! ☠ | mer.</p>
                   <a className="text-md font-normal text-indigo-500 h-24">IT Support</a>
@@ -79,7 +80,7 @@ I am mer. Founder of <a className="text-blue" href="https://discord.gg/CV5WQuWf9
                     <svg aria-hidden="true" class="ml-2 -mr-1 w-4 h-4" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" d="M10.293 3.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z" clip-rule="evenodd"></path></svg>
                     </div>
                 </a>
-                <a target="_blank" rel="norefferer" href="https://discord.com/users/751662041034522685">
+                <a target="_blank" rel="norefferer" href="mailto:vincensiaaahenny@gmail.com">
                     <div className="mt-2 flex justify-between text-white bg-gradient-to-r from-cyan-500 to-blue-500 hover:bg-gradient-to-bl focus:ring-4 focus:outline-none focus:ring-cyan-300 dark:focus:ring-cyan-800 font-medium rounded-lg text-sm text-center transition-all duration-200 px-4 py-2 items-center">
                     <i className={`fa-duotone fa-mailbox fa-2x text-white`} />
                     vincensiaaahenny@gmail.com
