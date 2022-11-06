@@ -20,7 +20,7 @@ export default function Staff() {
 {/* Owner */}
         <h5 className="py-4 animateHeader text-4xl font-extrabold text-justify text-indigo-500"> Owner</h5>
         <h2  className="py-4 animateHeader text-4xl font-extrabold text-justify text-indigo-500">! ☠ | mer.#2878</h2>
-<div className="grid grid-cols-2 sm:grid-cols-2 md:grid-cols-2 xl:grid-cols-3 w-full gap-4 items-center justify-items-center lg:items-start mt-5 lg:mt-0 w-full rounded-lg w-full h-auto justify-evenly">
+<div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 xl:grid-cols-3 w-full gap-4 items-center justify-items-center lg:items-start mt-5 lg:mt-0 w-full rounded-lg w-full h-auto justify-evenly place-content-center ease-out duration-300">
         <a href="https://discord.com/users/294048373969911819" class="flex flex-col items-center bg-white rounded-lg border shadow-md md:flex-row md:max-w-xl hover:bg-gray-100 dark:border-gray-700 dark:bg-gray-800 dark:hover:bg-gray-700">
                     <div class="flex flex-col justify-between p-4 leading-normal">
                     <img className="w-96 h-96 rounded-full" src="/img/merta.png" alt="Merta"/>
