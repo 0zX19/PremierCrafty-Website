@@ -93,7 +93,7 @@ I am mer. Founder of <a className="text-blue" href="https://discord.gg/CV5WQuWf9
          {/* Toki */}
             <a href="https://discord.com/users/242969117479403520" target="_blank" rel="noreferrer" className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200 rounded-lg w-full justify-center border-4 border-sky-500">
                 <h2 className="flex text-center justify-between text-indigo-500 font-extrabold">Developer</h2>
-                  <img alt="henhen" src="/img/henhen.png" width="1024" className="rounded-lg" height="512" />
+                  <img alt="toki" src="/img/toki.jpg" width="1024" className="rounded-lg" height="512" />
                   <p className="text-white text-xl font-semibold mt-5">1intan99</p>
                   <a className="text-md font-normal text-indigo-500 h-24">Developer</a>
                   <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>Just a simple person.</p>
@@ -118,12 +118,9 @@ I am mer. Founder of <a className="text-blue" href="https://discord.gg/CV5WQuWf9
                     <svg aria-hidden="true" class="ml-2 -mr-1 w-4 h-4" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" d="M10.293 3.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z" clip-rule="evenodd"></path></svg>
                     </div>
                 </a>
-                </a>
-            {/* akhir Toki */}
-
-        {/* Andri Hermawan */}
+                 {/* Andri Hermawan */}
         <a href="https://discord.com/users/795708124442918913" target="_blank" rel="noreferrer" className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200 rounded-lg w-full justify-center border-4 border-sky-500">
-                  <img alt="henhen" src="/img/henhen.png" width="1024" className="rounded-lg" height="512" />
+                  <img alt="andri" src="/img/andri.jpg" width="1024" className="rounded-lg" height="512" />
                   <p className="text-white text-xl font-semibold mt-5">Andri Hermawan</p>
                   <a className="text-md font-normal text-indigo-500 h-24">Web Developer/Front End Developer</a>
                   <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>Hi there 👋</p>
@@ -150,47 +147,14 @@ I am mer. Founder of <a className="text-blue" href="https://discord.gg/CV5WQuWf9
                 </a>
                 </a>
             {/* akhir Andri Hermawan */}
+                </a>
+            {/* akhir Toki */}
+{/* Akhir Developer */}
             </div>
         </div>
         
 <div className="py-4"/>
-{/* Developer */}
-<div className="py-4 place-content-center">
-        <div className="animateHeader text-4xl mb-8 flex items-center font-extrabold text-white text-center">
-        <h2 className="text-amber-400 mr-2 text-center">Developer</h2>
-      </div>
-        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 xl:grid-cols-3 w-full gap-4 items-center justify-items-center lg:items-start mt-5 lg:mt-0 w-full rounded-lg w-full h-auto justify-evenly">
 
-                {/* Andri Hermawan */}
-                <a  href="https://discord.com/users/795708124442918913" target="_blank" rel="noreferrer" className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-evenly border-4 border-sky-500">
-                  <img alt="Andri" src="/img/andri.jpg" width="1024" className="rounded-lg" height="512" />
-                  <p className="text-white text-xl font-semibold mt-5">Andri Hermawan</p>
-                  <a className="text-md font-normal text-indigo-500 h-24">Web Developer/Front End Developer</a>
-                  <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}> Hi there 👋</p>
-                  <a  target="_blank" rel="norefferer" href=" https://instagram.com/andrih_19/">
-                    <div className="mt-2 flex justify-between bg-zinc-500/5 hover:bg-zinc-500/10 transition-all duration-200 px-4 py-2 rounded-lg items-center">
-                        <i className={`fa-brands fa-instagram fa-2x text-white/50`} />
-                        <p className="text-sm text-white/50 hover:text-white hover:underline transform duration-200">Instagram</p>
-                    </div>
-                </a>
-                <a target="_blank" rel="norefferer" href="https://discord.com/users/795708124442918913">
-                    <div className="mt-2 flex justify-between bg-zinc-500/5 hover:bg-zinc-500/10 transition-all duration-200 px-4 py-2 rounded-lg items-center">
-                        <i className={`fa-brands fa-discord fa-2x text-white/100`} />
-                        <p className="text-sm text-white/50 hover:text-white hover:underline transform duration-200">Discord</p>
-                    </div>
-                </a>
-                <a target="_blank" rel="norefferer" href="https://github.com/andrihermawan1997">
-                    <div className="mt-2 flex justify-between bg-zinc-500/5 hover:bg-zinc-500/10 transition-all duration-200 px-4 py-2 rounded-lg items-center">
-                        <i className={`fa-brands fa-github fa-2x text-white/100`} />
-                        <p className="text-sm text-white/50 hover:text-white hover:underline transform duration-200">Github</p>
-                    </div>
-                </a>
-                </a>
-                 {/* akhir Andri Hermawan */}
-            </div>
-</div>
-{/* Akhir Developer */}
-<div className="py-4"/>
 {/* Staff */}
 <div className="py-4 place-content-center">
         <div className="animateHeader text-4xl mb-8 flex items-center font-extrabold text-white text-center">
