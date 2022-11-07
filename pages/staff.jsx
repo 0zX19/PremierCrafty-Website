@@ -118,8 +118,12 @@ I am mer. Founder of <a className="text-blue" href="https://discord.gg/CV5WQuWf9
                     <svg aria-hidden="true" class="ml-2 -mr-1 w-4 h-4" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" d="M10.293 3.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z" clip-rule="evenodd"></path></svg>
                     </div>
                 </a>
-                 {/* Andri Hermawan */}
+                </a>
+            {/* akhir Toki */}
+
+        {/* Andri Hermawan */}
         <a href="https://discord.com/users/795708124442918913" target="_blank" rel="noreferrer" className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200 rounded-lg w-full justify-center border-4 border-sky-500">
+                <h2 className="flex text-center justify-between text-indigo-500 font-extrabold">Developer</h2>
                   <img alt="andri" src="/img/andri.jpg" width="1024" className="rounded-lg" height="512" />
                   <p className="text-white text-xl font-semibold mt-5">Andri Hermawan</p>
                   <a className="text-md font-normal text-indigo-500 h-24">Web Developer/Front End Developer</a>
@@ -147,8 +151,6 @@ I am mer. Founder of <a className="text-blue" href="https://discord.gg/CV5WQuWf9
                 </a>
                 </a>
             {/* akhir Andri Hermawan */}
-                </a>
-            {/* akhir Toki */}
 {/* Akhir Developer */}
             </div>
         </div>
