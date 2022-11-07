@@ -8,7 +8,7 @@ export default function Footer() {
     return (
         <>
             
-<footer className="p-4 bg-white sm:p-6 dark:bg-gray-900">
+<footer className="py-10 bg-white sm:p-6 dark:bg-gray-900 pt-10 mx-auto">
     <div className="md:flex md:justify-between">
         <div className="mb-6 md:mb-0">
             <a href="https://discord.gg/crafty" className="flex items-center">
