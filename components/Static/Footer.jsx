@@ -9,14 +9,14 @@ export default function Footer() {
         <>
             
 <footer className="py-10 bg-white sm:p-6 dark:bg-gray-900">
-    <div className="pt-10 mx-auto md:flex md:justify-between">
+    <div className="md:flex md:justify-between">
         <div className="mb-6 md:mb-0">
             <a href="https://discord.gg/crafty" className="flex items-center">
                 <img src="https://cdn.discordapp.com/attachments/922681442885054565/992684405795594290/1647036279919.png" className="mr-3 h-8" alt="Crafty Logo"/>
                 <span className="self-center text-2xl font-semibold whitespace-nowrap dark:text-white">Premier Crafty</span>
             </a>
         </div>
-        <div className="grid grid-cols-2 gap-8 sm:gap-6 sm:grid-cols-3">
+        <div className="lg:grid lg:grid-cols-6 gap-20">
             <div>
                 <h2 className="mb-6 text-sm font-semibold text-gray-900 uppercase dark:text-white">Follow us</h2>
                 <ul className="text-gray-600 dark:text-gray-400">
