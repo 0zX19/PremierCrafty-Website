@@ -152,108 +152,100 @@ I am mer. Founder of <a className="text-blue" href="https://discord.gg/CV5WQuWf9
                 </a>
             {/* akhir Andri Hermawan */}
 {/* Akhir Developer */}
-            </div>
-        </div>
-        
-<div className="py-4"/>
 
 {/* Staff */}
-<div className="py-4 place-content-center">
-        <div className="animateHeader text-4xl mb-8 flex items-center font-extrabold text-white text-center">
-        <h2 className="text-amber-400 mr-2 text-center">Staff</h2>
-      </div>
-        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 xl:grid-cols-3 w-full gap-4 items-center justify-items-center lg:items-start mt-5 lg:mt-0 w-full rounded-lg w-full h-auto justify-evenly ">
-          
-                {/* Awan Amora*/}
-                <a href="https://discord.com/users/515872234317807617" target="_blank" rel="noreferrer" className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-evenly border-4 border-sky-500">
-                  <img alt="Awan" src="/img/awan2.jpg" width="1024" className="rounded-lg" height="512" />
+        {/* Awan Amora */}
+            <a href="https://discord.com/users/515872234317807617" target="_blank" rel="noreferrer" className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200 rounded-lg w-full justify-center border-4 border-sky-500">
+                <h2 className="flex text-center justify-between text-indigo-500 font-extrabold">Staff</h2>
+                  <img alt="awan" src="/img/awan2.jpg" width="1024" className="rounded-lg" height="512" />
                   <p className="text-white text-xl font-semibold mt-5">Awan Amora</p>
                   <a className="text-md font-normal text-indigo-500 h-24">Media Digital</a>
                   <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}> hi everyone im awan, such an honor to be your assistant.</p>
                   <a target="_blank" rel="norefferer" href="https://www.instagram.com/lowkeyfely/">
-                    <div className="mt-2 flex justify-between bg-zinc-500/5 hover:bg-zinc-500/10 transition-all duration-200 px-4 py-2 rounded-lg items-center">
-                        <i className={`fa-brands fa-instagram fa-2x text-white/50`} />
-                        <p className="text-sm text-white/50 hover:text-white hover:underline transform duration-200">Instagram</p>
+                    <div className="mt-2 flex justify-between text-white bg-gradient-to-r from-cyan-500 to-blue-500 hover:bg-gradient-to-bl focus:ring-4 focus:outline-none focus:ring-cyan-300 dark:focus:ring-cyan-800 font-medium rounded-lg text-sm text-center transition-all duration-200 px-4 py-2 items-center">
+                    <i className={`fa-brands fa-instagram fa-2x text-white`} />
+                    Instagram
+                    <svg aria-hidden="true" class="ml-2 -mr-1 w-4 h-4" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" d="M10.293 3.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z" clip-rule="evenodd"></path></svg>
                     </div>
                 </a>
                 <a target="_blank" rel="norefferer" href="https://discord.com/users/515872234317807617">
-                    <div className="mt-2 flex justify-between bg-zinc-500/5 hover:bg-zinc-500/10 transition-all duration-200 px-4 py-2 rounded-lg items-center">
-                        <i className={`fa-brands fa-discord fa-2x text-white/100`} />
-                        <p className="text-sm text-white/50 hover:text-white hover:underline transform duration-200">Discord</p>
+                    <div className="mt-2 flex justify-between text-white bg-gradient-to-r from-cyan-500 to-blue-500 hover:bg-gradient-to-bl focus:ring-4 focus:outline-none focus:ring-cyan-300 dark:focus:ring-cyan-800 font-medium rounded-lg text-sm text-center transition-all duration-200 px-4 py-2 items-center">
+                    <i className={`fa-brands fa-discord fa-2x text-white`} />
+                    Discord
+                    <svg aria-hidden="true" class="ml-2 -mr-1 w-4 h-4" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" d="M10.293 3.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z" clip-rule="evenodd"></path></svg>
                     </div>
                 </a>
-                <a target="_blank" rel="norefferer" href="felgun11@gmail.com">
-                    <div className="mt-2 flex justify-between bg-zinc-500/5 hover:bg-zinc-500/10 transition-all duration-200 px-4 py-2 rounded-lg items-center">
-                        <i className={`fa-duotone fa-mailbox fa-2x text-white/100`} />
-                        <p className="text-sm text-white/50 hover:text-white hover:underline transform duration-200">felgun11@gmail.com</p>
+                <a href="mailto:felgun11@gmail.com">
+                    <div className="mt-2 flex justify-between text-white bg-gradient-to-r from-cyan-500 to-blue-500 hover:bg-gradient-to-bl focus:ring-4 focus:outline-none focus:ring-cyan-300 dark:focus:ring-cyan-800 font-medium rounded-lg text-sm text-center transition-all duration-200 px-4 py-2 items-center">
+                    <i className={`fa-brands fa-github fa-2x text-white`} />
+                    Gmail
+                    <svg aria-hidden="true" class="ml-2 -mr-1 w-4 h-4" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" d="M10.293 3.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z" clip-rule="evenodd"></path></svg>
                     </div>
                 </a>
                 </a>
-                 {/* akhir Awan Amora*/}
+            {/* akhir Awan Amora */}
 
 
-                {/* Claraaa */}
-                <a href="https://discord.com/users/750393138249465937" target="_blank" rel="noreferrer" className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-evenly border-4 border-sky-500">
-                  <img alt="claraa" src="/img/clara.jpg" width="1024" className="rounded-lg" height="512" />
+        {/* Claraaa */}
+            <a href="https://discord.com/users/750393138249465937" target="_blank" rel="noreferrer" className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200 rounded-lg w-full justify-center border-4 border-sky-500">
+                <h2 className="flex text-center justify-between text-indigo-500 font-extrabold">Staff</h2>
+                  <img alt="clara" src="/img/clara.jpg" width="1024" className="rounded-lg" height="512" />
                   <p className="text-white text-xl font-semibold mt-5">Claraaa</p>
                   <a className="text-md font-normal text-indigo-500 h-24">Marketing</a>
-                  <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}> im Claraa, from Vietnam. Part of Premier Crafty as a marketing staff.</p>
-                  <a target="_blank" rel="norefferer" href="https://www.instagram.com/lowkeyfely/">
-                    <div className="mt-2 flex justify-between bg-zinc-500/5 hover:bg-zinc-500/10 transition-all duration-200 px-4 py-2 rounded-lg items-center">
-                        <i className={`fa-brands fa-instagram fa-2x text-white/50`} />
-                        <p className="text-sm flex items-center px-4 justify-center text-white/50 hover:text-white hover:underline transform duration-200">Instagram</p>
-                    </div>
-                </a>
+                  <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>im Claraa, from Vietnam. Part of Premier Crafty as a marketing staff.</p>
                 <a target="_blank" rel="norefferer" href="https://discord.com/users/750393138249465937">
-                    <div className="mt-2 flex justify-between bg-zinc-500/5 hover:bg-zinc-500/10 transition-all duration-200 px-4 py-2 rounded-lg items-center">
-                        <i className={`fa-brands fa-discord fa-2x text-white/100`} />
-                        <p className="text-sm flex items-center px-4 justify-center text-white/50 hover:text-white hover:underline transform duration-200">Discord</p>
+                    <div className="mt-2 flex justify-between text-white bg-gradient-to-r from-cyan-500 to-blue-500 hover:bg-gradient-to-bl focus:ring-4 focus:outline-none focus:ring-cyan-300 dark:focus:ring-cyan-800 font-medium rounded-lg text-sm text-center transition-all duration-200 px-4 py-2 items-center">
+                    <i className={`fa-brands fa-discord fa-2x text-white`} />
+                    Discord
+                    <svg aria-hidden="true" class="ml-2 -mr-1 w-4 h-4" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" d="M10.293 3.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z" clip-rule="evenodd"></path></svg>
                     </div>
                 </a>
-                    <div className="mt-2 flex justify-between bg-zinc-500/5 hover:bg-zinc-500/10 transition-all duration-200 px-4 py-2 rounded-lg items-center">
-                        <i className={`fa-duotone fa-mailbox fa-2x text-white/100`} />
-                        <p className="text-sm flex items-center px-4 justify-center text-white/50 hover:text-white hover:underline transform duration-200">claracathrine09@gmail.com</p>
+                <a href="mailto:claracathrine09@gmail.com">
+                    <div className="mt-2 flex justify-between text-white bg-gradient-to-r from-cyan-500 to-blue-500 hover:bg-gradient-to-bl focus:ring-4 focus:outline-none focus:ring-cyan-300 dark:focus:ring-cyan-800 font-medium rounded-lg text-sm text-center transition-all duration-200 px-4 py-2 items-center">
+                    <i className={`fa-brands fa-github fa-2x text-white`} />
+                    Email
+                    <svg aria-hidden="true" class="ml-2 -mr-1 w-4 h-4" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" d="M10.293 3.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z" clip-rule="evenodd"></path></svg>
                     </div>
                 </a>
-                 {/* akhir Claraaa*/}
-            </div>
-</div>
+                </a>
+        {/* Akhir Claraaa */}
 {/* Akhir Staff */}
-<div className="py-4"/>
+
+
 {/* Graphic Design */}
-<div className="py-4 place-content-center">
-        <div className="animateHeader text-4xl mb-8 flex items-center font-extrabold text-white text-center">
-        <h2 className="text-amber-400 mr-2 text-center">Graphic Design</h2>
-      </div>
-        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 xl:grid-cols-3 w-full gap-4 items-center justify-items-center lg:items-start mt-5 lg:mt-0 w-full rounded-lg w-full h-auto justify-evenly">
-          
-                {/* Artana Putra */}
-                <a href="https://discord.com/users/371163910805520386" target="_blank" rel="noreferrer" className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-evenly border-4 border-sky-500">
-                  <img alt="Artana" src="/img/artana.jpg" width="1024" className="rounded-lg" height="512" />
+            {/* Artana Putra */}
+            <a href="https://discord.com/users/371163910805520386" target="_blank" rel="noreferrer" className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200 rounded-lg w-full justify-center border-4 border-sky-500">
+                <h2 className="flex text-center justify-between text-indigo-500 font-extrabold">Graphic Design</h2>
+                  <img alt="artana" src="/img/artana.jpg" width="1024" className="rounded-lg" height="512" />
                   <p className="text-white text-xl font-semibold mt-5">Artana Putra</p>
                   <a className="text-md font-normal text-indigo-500 h-24">Designer</a>
                   <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>Emotions can be described by arts</p>
                   <a target="_blank" rel="norefferer" href="https://www.instagram.com/artanaputra22/">
-                    <div className="mt-2 flex justify-between bg-zinc-500/5 hover:bg-zinc-500/10 transition-all duration-200 px-4 py-2 rounded-lg items-center">
-                        <i className={`fa-brands fa-instagram fa-2x text-white/50`} />
-                        <p className="text-sm text-white/50 hover:text-white hover:underline transform duration-200">Instagram</p>
+                    <div className="mt-2 flex justify-between text-white bg-gradient-to-r from-cyan-500 to-blue-500 hover:bg-gradient-to-bl focus:ring-4 focus:outline-none focus:ring-cyan-300 dark:focus:ring-cyan-800 font-medium rounded-lg text-sm text-center transition-all duration-200 px-4 py-2 items-center">
+                    <i className={`fa-brands fa-instagram fa-2x text-white`} />
+                    Instagram
+                    <svg aria-hidden="true" class="ml-2 -mr-1 w-4 h-4" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" d="M10.293 3.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z" clip-rule="evenodd"></path></svg>
                     </div>
                 </a>
                 <a target="_blank" rel="norefferer" href="https://discord.com/users/371163910805520386">
-                    <div className="mt-2 flex justify-between bg-zinc-500/5 hover:bg-zinc-500/10 transition-all duration-200 px-4 py-2 rounded-lg items-center">
-                        <i className={`fa-brands fa-discord fa-2x text-white/100`} />
-                        <p className="text-sm text-white/50 hover:text-white hover:underline transform duration-200">Discord</p>
+                    <div className="mt-2 flex justify-between text-white bg-gradient-to-r from-cyan-500 to-blue-500 hover:bg-gradient-to-bl focus:ring-4 focus:outline-none focus:ring-cyan-300 dark:focus:ring-cyan-800 font-medium rounded-lg text-sm text-center transition-all duration-200 px-4 py-2 items-center">
+                    <i className={`fa-brands fa-discord fa-2x text-white`} />
+                    Discord
+                    <svg aria-hidden="true" class="ml-2 -mr-1 w-4 h-4" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" d="M10.293 3.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z" clip-rule="evenodd"></path></svg>
                     </div>
                 </a>
-                    <div className="mt-2 flex justify-between bg-zinc-500/5 hover:bg-zinc-500/10 transition-all duration-200 px-4 py-2 rounded-lg items-center">
-                        <i className={`fa-duotone fa-mailbox fa-2x text-white/100`} />
-                        <p className="text-sm text-white/50 hover:text-white hover:underline transform duration-200">testgigan@gmail.com</p>
+                <a href="mailto:testgigan@gmail.com">
+                    <div className="mt-2 flex justify-between text-white bg-gradient-to-r from-cyan-500 to-blue-500 hover:bg-gradient-to-bl focus:ring-4 focus:outline-none focus:ring-cyan-300 dark:focus:ring-cyan-800 font-medium rounded-lg text-sm text-center transition-all duration-200 px-4 py-2 items-center">
+                    <i className={`fa-duotone fa-mailbox fa-2x text-white`} />
+                    Email
+                    <svg aria-hidden="true" class="ml-2 -mr-1 w-4 h-4" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" d="M10.293 3.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z" clip-rule="evenodd"></path></svg>
                     </div>
                 </a>
-                 {/* akhir Artana Putra */}
+                </a>
+            {/* Akhir Artana Putra */}
+{/* Akhir Graphic Design */}
             </div>
-</div>
-{/* akhir Graphic Design */}
+        </div>
     </>
   )
   }
