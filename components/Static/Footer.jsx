@@ -9,7 +9,7 @@ export default function Footer() {
         <>
 <footer className="py-10">
                 <div className="pt-10 mx-auto">
-                    <div className="lg:grid lg:grid-cols-6 gap-20 sm:gap-6 sm:grid-cols-3">
+                    <div className="lg:grid lg:grid-cols-6 gap-20 sm:gap-20 sm:grid-cols-6">
                         <div className="col-span-3">
                             <div className="flex items-center space-x-5">
                                 <img src="https://cdn.discordapp.com/attachments/922681442885054565/992684405795594290/1647036279919.png" className="rounded-full w-12" />
@@ -20,21 +20,21 @@ export default function Footer() {
                         <h2 className="mb-6 text-sm font-semibold text-gray-900 uppercase dark:text-white">Follow Us</h2>
                             <div>
                                 <Link href="https://instagram.com/premiercrafty/">
-                                    <a className="text-white/40 hover:text-white hover:underline transform duration-200">
+                                    <a className="text-white/100 hover:text-white hover:underline transform duration-200">
                                     <i className={`fa-brands fa-instagram`}/> Instagram
                                     </a>
                                 </Link>
                             </div>
                             <div>
                                 <Link href="https://discord.gg/crafty">
-                                    <a className="text-white/40 hover:text-white hover:underline transform duration-200">
+                                    <a className="text-white/100 hover:text-white hover:underline transform duration-200">
                                     <i className={`fa-brands fa-discord`}/> Discord
                                     </a>
                                 </Link>
                             </div>
                             <div>
                                 <Link href="https://github.com/andrihermawan1997">
-                                    <a className="text-white/40 hover:text-white hover:underline transform duration-200">
+                                    <a className="text-white/100 hover:text-white hover:underline transform duration-200">
                                     <i className={`fa-brands fa-github`}/> Github
                                     </a>
                                 </Link>
