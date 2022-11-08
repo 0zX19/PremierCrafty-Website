@@ -40,7 +40,7 @@ export default function Footer() {
                             </div>
                             <div>
                                 <Link href="/partners">
-                                    <a className="mr-4 hover:underline md:mr-6">
+                                    <a className="hover:underline">
                                     <i className={`fa fa-handshakel`}/> Partners
                                     </a>
                                 </Link>
