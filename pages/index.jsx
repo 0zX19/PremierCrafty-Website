@@ -10,16 +10,12 @@ export default function Index() {
         <div className="flex w-full justify-center">
       <img width="500" height="100" src="/img/cathy.png" />
       </div>
-        {/* <p className="animateHeader text-4xl font-extrabold text-center text-white">
+        <p className="animateHeader text-4xl font-extrabold text-center text-white">
         Hi, Welcome to Premier Crafty
         </p>
-        <p className="animateHeader text-white text-opacity-50 text-center mt-5">
+        <p className="animateHeader text-white font-semibold font-mono text-sky-300/100 text-opacity-50 text-center mt-5 uppercase">
         Multipurpose discord bot using Indonesian language, helpfull for your server events and daily activity
-	  </p> */}
-    <div className="mockup-code">
-    <pre data-prefix="$"><code>Hi, Welcome to Premier Crafty</code></pre> 
-    <pre data-prefix=">" className="text-warning"><code>Multipurpose discord bot using Indonesian language, helpfull for your server events and daily activity</code></pre>
-  </div>
+	  </p>
         <div className="animateHeader mt-10 flex flex-wrap items-center justify-center gap-x-4">
   
             <Link href={"https://discord.com/api/oauth2/authorize?client_id=909383364555988993&permissions=1618568661073&scope=bot"}>
