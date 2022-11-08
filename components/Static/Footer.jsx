@@ -24,6 +24,7 @@ export default function Footer() {
                                     </a>
                                 </Link>
                             </div>
+                            <span> • </span>
                             <div>
                                 <Link href="/privacy">
                                     <a className="mr-4 hover:underline md:mr-6">
@@ -31,6 +32,7 @@ export default function Footer() {
                                     </a>
                                 </Link>
                             </div>
+                            <span> • </span>
                             <div>
                                 <Link href="/about">
                                     <a className="mr-4 hover:underline md:mr-6">
@@ -38,6 +40,7 @@ export default function Footer() {
                                     </a>
                                 </Link>
                             </div>
+                            <span> • </span>
                             <div>
                                 <Link href="/partners">
                                     <a className="mr-4 hover:underline md:mr-6">
@@ -45,6 +48,7 @@ export default function Footer() {
                                     </a>
                                 </Link>
                             </div>
+                            <span> • </span>
                             <div>
                                 <Link href="https://discord.com/api/oauth2/authorize?client_id=909383364555988993&permissions=1618568661073&scope=bot">
                                     <a className="mr-4 hover:underline md:mr-6">
@@ -52,6 +56,7 @@ export default function Footer() {
                                     </a>
                                 </Link>
                             </div>
+                            <span> • </span>
                             <div>
                                 <Link href="/staff">
                                     <a className="hover:underline">
