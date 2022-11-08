@@ -82,16 +82,20 @@ export default function Index() {
           </div>
       </div>
 
+      <div className="max-w-md mx-auto bg-gradient-to-br from-neutral-900/90 to-neutral-900/50 rounded-xl shadow-md overflow-hidden">
+      <iframe src="https://discord.com/widget?id=921023335356313600&theme=dark" width="350" height="500" allowtransparency="true" frameborder="0" sandbox="allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts"></iframe>
+      </div>
+
         <div>
-            <div class="max-w-md mx-auto bg-gradient-to-br from-neutral-900/90 to-neutral-900/50 rounded-xl shadow-md overflow-hidden">
+            <div className="max-w-md mx-auto bg-gradient-to-br from-neutral-900/90 to-neutral-900/50 rounded-xl shadow-md overflow-hidden">
                 <img src="/img/help.png"  width="340" height="100" className="hidden bg-no-repeat bg-center rounded-xl mb-5 shadow-xl shadow-black mx-auto lg:block rounded-xl shadow-xl shadow-black bg-contain" />
-                <div class="md:flex">
-                    <div class="md:shrink-0">
+                <div className="md:flex">
+                    <div className="md:shrink-0">
                     </div>
                     <img src="/img/help.png" width="340" height="100" className="lg:hidden rounded-xl mb-5 shadow-xl shadow-black max-w-md mx-auto" />
-                    <div class="p-8">
-                    <h2 class="mt-1 leading-tight text-2xl font-semibold text-indigo-500 hover:underline text-center">Cathy</h2>
-                    <p class="mt-2 text-left text-white-500/150 list-inside text-slate-500">Multipurpose discord bot using Indonesian language, helpfull for your server events and daily activity</p>
+                    <div className="p-8">
+                    <h2 className="mt-1 leading-tight text-2xl font-semibold text-indigo-500 hover:underline text-center">Cathy</h2>
+                    <p className="mt-2 text-left text-white-500/150 list-inside text-slate-500">Multipurpose discord bot using Indonesian language, helpfull for your server events and daily activity</p>
                     </div>
                 </div>
                 </div>
