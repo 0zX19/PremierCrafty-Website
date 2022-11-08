@@ -21,8 +21,8 @@ export default function Footer() {
                                 <Link href="/tos">
                                     <a className="mr-4 hover:underline md:mr-6">
                                     <i className={`fa fa-shield`}/> Terms Of Service
-                                    </a>
                                     <span> • </span>
+                                    </a>
                                 </Link>
                             </div>
                             
@@ -30,8 +30,8 @@ export default function Footer() {
                                 <Link href="/privacy">
                                     <a className="mr-4 hover:underline md:mr-6">
                                     <i className={`fas fa-shield-alt`}/> Privacy Policy
-                                    </a>
                                     <span> • </span>
+                                    </a>
                                 </Link>
                             </div>
                             
@@ -39,8 +39,8 @@ export default function Footer() {
                                 <Link href="/about">
                                     <a className="mr-4 hover:underline md:mr-6">
                                     <i className={`fa-solid fa-scroll`}/> About
-                                    </a>
                                     <span> • </span>
+                                    </a>
                                 </Link>
                             </div>
                             
@@ -48,8 +48,8 @@ export default function Footer() {
                                 <Link href="/partners">
                                     <a className="mr-4 hover:underline md:mr-6">
                                     <i className={`fa fa-handshake`}/> Partners
-                                    </a>
                                     <span> • </span>
+                                    </a>
                                 </Link>
                             </div>
                            
@@ -57,8 +57,8 @@ export default function Footer() {
                                 <Link href="https://discord.com/api/oauth2/authorize?client_id=909383364555988993&permissions=1618568661073&scope=bot">
                                     <a className="mr-4 hover:underline md:mr-6">
                                     <i className={`fas fa-robot`}/> Invite Cathy
-                                    </a>
                                     <span> • </span>
+                                    </a>
                                 </Link>
                             </div>
                             
