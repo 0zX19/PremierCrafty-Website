@@ -8,14 +8,12 @@ export default function Footer() {
     return (
         <>
 <footer className="py-10">
-                <div className="pt-10 mx-auto">
-                    <div className="lg:grid lg:grid-cols-6 gap-20 sm:gap-6">
-                        <div className="col-span-3">
-                            <div className="flex items-center space-x-5">
-                                <img src="https://cdn.discordapp.com/attachments/922681442885054565/992684405795594290/1647036279919.png" className="flex items-center mb-4 sm:mb-0" />
-                                <span class="self-center text-2xl font-semibold whitespace-nowrap dark:text-white">Premier Crafty</span>
-                            </div>
-                        </div>
+                <div className="p-4 bg-white rounded-lg shadow md:px-6 md:py-8 dark:bg-gray-900">
+                    <div className="sm:flex sm:items-center sm:justify-between">
+                        <a href="https://flowbite.com/" class="flex items-center mb-4 sm:mb-0">
+                            <img src="https://cdn.discordapp.com/attachments/922681442885054565/992684405795594290/1647036279919.png" class="mr-3 h-8" alt="Crafty Logo" />
+                            <span class="self-center text-2xl font-semibold whitespace-nowrap dark:text-white">Flowbite</span>
+                        </a>
                         <div>
                         <div className="py-4"/>
                         <ul class="flex flex-wrap items-center mb-6 text-sm text-gray-500 sm:mb-0 dark:text-gray-400">
