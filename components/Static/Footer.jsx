@@ -7,7 +7,7 @@ export default function Footer() {
 
     return (
         <>
-            <footer className="py-10">
+            <footer className="py-10 sm:p-6">
                 <div className="md:flex md:justify-betwee">
                     <div className="lg:grid lg:grid-cols-6 gap-20">
                     <div className="mb-6 md:mb-0">
