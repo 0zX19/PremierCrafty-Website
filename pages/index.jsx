@@ -84,11 +84,11 @@ export default function Index() {
 
         <div>
             <div className="max-w-md mx-auto bg-gradient-to-br from-neutral-900/90 to-neutral-900/50 rounded-xl shadow-md overflow-hidden">
-                <img src="/img/help.png"  width="340" className="hidden lg:block bg-no-repeat bg-center rounded-xl mb-5 shadow-xl shadow-black mx-auto rounded-xl shadow-xl shadow-black" />
+                <img src="/img/help.png"  width="340" className="hidden bg-no-repeat bg-center rounded-xl mb-5 shadow-xl shadow-black mx-auto lg:block rounded-xl shadow-xl shadow-black bg-contain" />
                 <div className="md:flex">
                     <div className="md:shrink-0">
                     </div>
-                    <img src="/img/help.png" width="256" className="lg:hidden rounded-xl mb-5 shadow-xl shadow-black" />
+                    <img src="/img/help.png" width="256" className="lg:hidden rounded-xl mb-5 shadow-xl shadow-black max-w-md mx-auto bg-center bg-contain" />
                     <div className="p-8">
                     <h2 className="mt-1 leading-tight text-2xl font-semibold text-indigo-500 hover:underline text-center">Cathy</h2>
                     <p className="mt-2 text-left text-white-500/150 list-inside text-slate-500">Multipurpose discord bot using Indonesian language, helpfull for your server events and daily activity</p>
