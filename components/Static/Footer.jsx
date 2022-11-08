@@ -36,7 +36,7 @@ export default function Footer() {
                         </ul>
                     </div>
                     </div>
-                    <div class="py-6 px-4 bg-gray-100 dark:bg-gray-700 md:flex md:items-center md:justify-between">
+                    <div class="py-6 px-4 md:flex md:items-center md:justify-between">
                     <span class="text-sm text-gray-500 dark:text-gray-300 sm:text-center">&copy; {new Date().getFullYear()} Premier Crafty.
                     </span>
                     <div class="flex mt-4 space-x-6 sm:justify-center md:mt-0">
