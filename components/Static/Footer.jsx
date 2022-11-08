@@ -8,7 +8,7 @@ export default function Footer() {
     return (
         <>
 <footer className="py-10">
-                <div className="p-4 bg-white rounded-lg shadow md:px-6 md:py-8 dark:bg-gray-900">
+                <div className="p-4 rounded-lg shadow md:px-6 md:py-8 bg-gradient-to-br from-neutral-900/90 to-neutral-900/50 ">
                     <div className="sm:flex sm:items-center sm:justify-between">
                         <a href="https://discord.gg/crafty" class="flex items-center mb-4 sm:mb-0">
                             <img src="https://cdn.discordapp.com/attachments/922681442885054565/992684405795594290/1647036279919.png" class="mr-3 h-8" alt="Crafty Logo" />
