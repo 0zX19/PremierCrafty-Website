@@ -16,7 +16,7 @@ export default function Footer() {
                                 <p className="font-semibold text-xl text-white">Premier Crafty</p>
                             </div>
                         </div>
-                        <div className="col-span-1 justify-start">\
+                        <div className="col-span-1 justify-start">
                         <div className="py-4"/>
                         <h2 className="mb-6 text-sm font-semibold text-gray-900 uppercase dark:text-white">Follow Us</h2>
                             <div>
