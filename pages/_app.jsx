@@ -41,7 +41,7 @@ export default function AwardApp({ Component, pageProps }) {
     },
     {
       link: true,
-      name: "Staff",
+      name: "Staff & Teams",
       icon: "fa-solid fa-user-tie",
       activeIcon: "fa-solid fa-user-tie",
       href: "/staff",

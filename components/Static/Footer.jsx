@@ -55,7 +55,7 @@ export default function Footer() {
                             <div>
                                 <Link href="/staff">
                                     <a className="hover:underline">
-                                    <i className={`fa-solid fa-user-tie`}/> Our Team
+                                    <i className={`fa-solid fa-user-tie`}/> Staff & Teams
                                     </a>
                                 </Link>
                             </div>
