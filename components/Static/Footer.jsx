@@ -9,7 +9,7 @@ export default function Footer() {
         <>
 <footer className="py-10">
                 <div className="pt-10 mx-auto">
-                    <div className="lg:grid lg:grid-cols-6 gap-20 sm:gap-20 sm:grid-cols-6">
+                    <div className="lg:grid lg:grid-cols-6 gap-20 sm:gap-6">
                         <div className="col-span-3">
                             <div className="flex items-center space-x-5">
                                 <img src="https://cdn.discordapp.com/attachments/922681442885054565/992684405795594290/1647036279919.png" className="rounded-full w-12" />
