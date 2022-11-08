@@ -22,8 +22,8 @@ export default function Footer() {
                                     <a className="mr-4 hover:underline md:mr-6">
                                     <i className={`fa fa-shield`}/> Terms Of Service
                                     </a>
+                                    <span> • </span>
                                 </Link>
-                                <span> • </span>
                             </div>
                             
                             <div>
@@ -31,8 +31,8 @@ export default function Footer() {
                                     <a className="mr-4 hover:underline md:mr-6">
                                     <i className={`fas fa-shield-alt`}/> Privacy Policy
                                     </a>
+                                    <span> • </span>
                                 </Link>
-                                <span> • </span>
                             </div>
                             
                             <div>
@@ -40,8 +40,8 @@ export default function Footer() {
                                     <a className="mr-4 hover:underline md:mr-6">
                                     <i className={`fa-solid fa-scroll`}/> About
                                     </a>
+                                    <span> • </span>
                                 </Link>
-                                <span> • </span>
                             </div>
                             
                             <div>
@@ -49,8 +49,8 @@ export default function Footer() {
                                     <a className="mr-4 hover:underline md:mr-6">
                                     <i className={`fa fa-handshake`}/> Partners
                                     </a>
+                                    <span> • </span>
                                 </Link>
-                                <span> • </span>
                             </div>
                            
                             <div>
@@ -58,8 +58,8 @@ export default function Footer() {
                                     <a className="mr-4 hover:underline md:mr-6">
                                     <i className={`fas fa-robot`}/> Invite Cathy
                                     </a>
+                                    <span> • </span>
                                 </Link>
-                                <span> • </span>
                             </div>
                             
                             <div>
