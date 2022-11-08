@@ -7,37 +7,42 @@ export default function Footer() {
 
     return (
         <>
-            <footer className="py-10 sm:p-6">
-                <div className="md:flex md:justify-between">
-                    <div className="grid grid-cols-2 gap-8 sm:gap-6 sm:grid-cols-3">
-                    <div className="mb-6 md:mb-0">
-                        <a href="https://discord.gg/crafty" className="flex items-center">
-                            <img src="https://cdn.discordapp.com/attachments/922681442885054565/992684405795594290/1647036279919.png" className="mr-3 h-8" alt="Crafty Logo"/>
-                            <span className="self-center text-2xl font-semibold whitespace-nowrap dark:text-white">Premier Crafty</span>
-                        </a>
-                    </div>
-                    <div>
-                        <h2 className="mb-6 text-sm font-semibold text-gray-900 uppercase dark:text-white">Follow us</h2>
-                        <ul className="text-gray-600 dark:text-gray-400">
-                            <li className="mb-4">
-                                <a href="https://github.com/andrihermawan1997" className="hover:underline ">Github</a>
-                            </li>
-                            <li>
-                                <a href="https://discord.gg/crafty" className="hover:underline">Discord</a>
-                            </li>
-                        </ul>
-                    </div>
-                        <div>
-                        <h2 className="mb-6 text-sm font-semibold text-gray-900 uppercase dark:text-white">Legal</h2>
-                        <ul className="text-gray-600 dark:text-gray-400">
-                            <li className="mb-4">
-                                <a href="/privacy" className="hover:underline">Privacy Policy</a>
-                            </li>
-                            <li>
-                                <a href="/tos" className="hover:underline"> Terms Of Service</a>
-                            </li>
-                        </ul>
-                    </div>
+<footer className="py-10">
+                <div className="pt-10 mx-auto">
+                    <div className="lg:grid lg:grid-cols-6 gap-20">
+                        <div className="col-span-3">
+                            <div className="flex items-center space-x-5">
+                                <img src="https://cdn.discordapp.com/attachments/922681442885054565/992684405795594290/1647036279919.png" className="rounded-full w-12" />
+                                <p className="font-semibold text-xl text-white">Powered By Premier Crafty</p>
+                            </div>
+                        </div>
+                        <div className="col-span-1 justify-start">
+                            <p className="text-white font-medium mt-3 sm:mt-0 sm:mb-3">Media</p>
+                            <div>
+                                <Link href="https://instagram.com/premiercrafty/">
+                                    <a className="text-white/40 hover:text-white hover:underline transform duration-200">
+                                    <i className={`fa-brands fa-instagram`}/> Instagram
+                                    </a>
+                                </Link>
+                            </div>
+                        </div>
+                        <div className="col-span-1 justify-start">
+                            <p className="text-white font-medium mt-3 sm:mt-0 sm:mb-3">LEGAL</p>
+                            <div>
+                                <Link href="/tos">
+                                    <a className="text-white/50 hover:text-white hover:underline transform duration-200">
+                                    <i className={`fa fa-shield`}/> Terms Of Service
+                                    </a>
+                                </Link>
+                            </div>
+                            <div>
+                                <Link href="/privacy">
+                                    <a className="text-white/50 hover:text-white hover:underline transform duration-200">
+                                    <i className={`fas fa-shield-alt`}/> Privacy Policy
+                                    </a>
+                                </Link>
+                            </div>
+                        </div>
                     </div>
                     <div className="mt-10 grid content-center grid-cols-1 sm:grid-cols-2 md:grid-cols-3">
                         <p className="text-white text-center sm:text-left text-opacity-50">
