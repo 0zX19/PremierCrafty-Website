@@ -13,7 +13,7 @@ export default function Index() {
         <p className="animateHeader text-4xl font-extrabold text-center text-white">
         Hi, Welcome to Premier Crafty
         </p>
-        <p className="animateHeader text-white font-semibold font-mono text-sky-300/100 text-opacity-50 text-center mt-5 uppercase">
+        <p className="animateHeader text-white font-semibold text-sky-300/100 text-opacity-50 text-center mt-5 uppercase">
         Multipurpose discord bot using Indonesian language, helpfull for your server events and daily activity
 	  </p>
         <div className="animateHeader mt-10 flex flex-wrap items-center justify-center gap-x-4">
@@ -53,25 +53,37 @@ export default function Index() {
           <div className="col-span-8 grid grid-cols-1 lg:grid-cols-2 gap-6">
               <div>
                 <div className="text-white-300/50">
-                  <h2 className="mt-1 leading-tight text-2xl text-indigo-500 hover:underline text-center"><i className={`fa-solid fa-calendar-days text-2xl text-amber-500`} /> Absences</h2>
+                  <h2 className="mt-1 leading-tight font-semibold text-2xl text-indigo-500 hover:underline text-center">
+                  <i className={`fa-solid fa-calendar-days text-2xl text-amber-500`} /> 
+                  Absences
+                  </h2>
                   <p className="text-gray-500 line-clamp-4 text-white">This features will help you to counting your server staff activity, complettly advance.</p>
                 </div>
               </div>
               <div>
                 <div className="text-white-300/50">
-                  <h2 className="mt-1 leading-tight text-2xl text-indigo-500 hover:underline text-center"><i className={`fa-solid fa-stopwatch text-2xl text-amber-500`} /> Message counter</h2>
+                  <h2 className="mt-1 leading-tight font-semibold text-2xl text-indigo-500 hover:underline text-center">
+                  <i className={`fa-solid fa-stopwatch text-2xl text-amber-500`}/> 
+                  Message counter
+                  </h2>
                   <p className="text-gray-500 line-clamp-4 text-white">This feature will help you to track chat activity in specified channel. Mostly used for server events.</p>
                 </div>
               </div>
               <div>
                 <div className="text-white-300/50">
-                  <h2 className="mt-1 leading-tight text-2xl text-indigo-500 hover:underline text-center"><i className={`text-2xl text-amber-500 fa-solid fa-radio`} /> Radio</h2>
+                  <h2 className="mt-1 leading-tight font-semibold text-2xl text-indigo-500 hover:underline text-center">
+                  <i className={`text-2xl text-amber-500 fa-solid fa-radio`} /> 
+                  Radio
+                  </h2>
                   <p className="text-gray-500 line-clamp-4 text-white">Who loves to listening Indonesian Radio? We have 11 different Indonesian Radio Stations with clearly sound.</p>
                 </div>
               </div>
               <div>
                 <div className="text-white-300/50">
-                  <h2 className="mt-1 leading-tight text-2xl text-indigo-500 hover:underline text-center"><i className={`fa-solid fa-gamepad text-2xl text-amber-500`} /> Mini Games</h2>
+                  <h2 className="mt-1 leading-tight font-semibold text-2xl text-indigo-500 hover:underline text-center">
+                  <i className={`fa-solid fa-gamepad text-2xl text-amber-500`} /> 
+                  Mini Games
+                  </h2>
                   <p className="text-gray-500 line-clamp-4 text-white">Just a little Indonesian mini games like roll, truth or dare and SOS</p>
                 </div>
               </div>
@@ -86,7 +98,7 @@ export default function Index() {
                     </div>
                     <img src="/img/help.png" width="340" height="100" className="lg:hidden rounded-xl mb-5 shadow-xl shadow-black max-w-md mx-auto" />
                     <div class="p-8">
-                    <h2 class="mt-1 leading-tight text-2xl text-indigo-500 hover:underline text-center">Cathy</h2>
+                    <h2 class="mt-1 leading-tight text-2xl font-semibold text-indigo-500 hover:underline text-center">Cathy</h2>
                     <p class="mt-2 text-left text-white-500/150 list-inside text-slate-500">Multipurpose discord bot using Indonesian language, helpfull for your server events and daily activity</p>
                     </div>
                 </div>
