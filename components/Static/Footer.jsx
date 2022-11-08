@@ -13,10 +13,11 @@ export default function Footer() {
                         <div className="col-span-3">
                             <div className="flex items-center space-x-5">
                                 <img src="https://cdn.discordapp.com/attachments/922681442885054565/992684405795594290/1647036279919.png" className="rounded-full w-12" />
-                                <p className="font-semibold text-xl text-white">Powered By Premier Crafty</p>
+                                <p className="font-semibold text-xl text-white">Premier Crafty</p>
                             </div>
                         </div>
-                        <div className="col-span-1 justify-start">
+                        <div className="col-span-1 justify-start">\
+                        <div className="py-4"/>
                         <h2 className="mb-6 text-sm font-semibold text-gray-900 uppercase dark:text-white">Follow Us</h2>
                             <div>
                                 <Link href="https://instagram.com/premiercrafty/">
@@ -41,6 +42,7 @@ export default function Footer() {
                             </div>
                         </div>
                         <div className="col-span-1 justify-start">
+                        <div className="py-4"/>
                         <h2 className="mb-6 text-sm font-semibold text-gray-900 uppercase dark:text-white">Legal</h2>
                             <div>
                                 <Link href="/tos">
