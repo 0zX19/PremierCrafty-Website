@@ -40,8 +40,22 @@ export default function Footer() {
                             </div>
                             <div>
                                 <Link href="/partners">
-                                    <a className="hover:underline">
+                                    <a className="mr-4 hover:underline md:mr-6">
                                     <i className={`fa fa-handshake`}/> Partners
+                                    </a>
+                                </Link>
+                            </div>
+                            <div>
+                                <Link href="https://discord.com/api/oauth2/authorize?client_id=909383364555988993&permissions=1618568661073&scope=bot">
+                                    <a className="mr-4 hover:underline md:mr-6">
+                                    <i className={`fas fa-robot`}/> Invite Cathy
+                                    </a>
+                                </Link>
+                            </div>
+                            <div>
+                                <Link href="/staff">
+                                    <a className="hover:underline">
+                                    <i className={`fa-solid fa-user-tie`}/> Our Team
                                     </a>
                                 </Link>
                             </div>
