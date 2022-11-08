@@ -21,10 +21,10 @@ export default function Staff() {
         
 {/* Owner */}
                 {/* Merta */}
-                <a href="https://discord.com/users/294048373969911819" target="_blank" rel="noreferrer" className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-center border-4 border-sky-500">
-                <h2 className="mt-1 leading-tight text-2xl text-indigo-500 hover:underline text-center">Owner</h2>
+                <a href="https://discord.com/users/294048373969911819" target="_blank" rel="noreferrer" className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-center">
+                <h5 className="mt-1 leading-tight text-2xl text-indigo-500 hover:underline text-center">Owner</h5>
+                <h2 className="mt-1 leading-tight text-2xl text-white-500 hover:underline text-center">! ☠ | mer.#2878</h2>
                   <img alt="Merta" src="/img/merta.png" width="1024" className="rounded-lg" height="512" />
-                  <p className="text-xl font-semibold mt-5 text-white">! ☠ | mer.</p>
                   <a className="text-md font-normal text-indigo-500 h-24">IT Support</a>
                   <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}> Hi people.
 I am mer. Founder of <a className="text-blue" href="https://discord.gg/CV5WQuWf9G">Premier Crafty</a> and engineer of any discord servers. I am using discord since 2016 and start to be a server engineer since 2018. Currently starting a shop for custom discord bot, server engineer, etc. You can join our official server to check more details of us ❤</p>
@@ -58,10 +58,10 @@ I am mer. Founder of <a className="text-blue" href="https://discord.gg/CV5WQuWf9
 
 {/* Administrator */}
                 {/* HEN HEN */}
-                <a href="https://discord.com/users/751662041034522685" target="_blank" rel="noreferrer" className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200 rounded-lg w-full justify-center border-4 border-sky-500">
-                <h2 className="mt-1 leading-tight text-2xl text-indigo-500 hover:underline text-center">Administrator</h2>
+                <a href="https://discord.com/users/751662041034522685" target="_blank" rel="noreferrer" className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200 rounded-lg w-full justify-center">
+                <h5 className="mt-1 leading-tight text-2xl text-indigo-500 hover:underline text-center">Administrator</h5>
+                <h2 className="mt-1 leading-tight text-2xl text-white-500 hover:underline text-center">! ☠ | hen.#2878</h2>
                   <img alt="henhen" src="/img/henhen.png" width="1024" className="rounded-lg" height="512" />
-                  <p className="text-white text-xl font-semibold mt-5">Hen Hen</p>
                   <a className="text-md font-normal text-indigo-500 h-24">Head Staff</a>
                   <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>Hello, I am Hen Public Administration at Premier Crafty.  I am also part of the Design Team .  Nice to work with you.</p>
                   <a target="_blank" rel="norefferer" href="https://www.instagram.com/hennyvincensia/">
@@ -91,10 +91,10 @@ I am mer. Founder of <a className="text-blue" href="https://discord.gg/CV5WQuWf9
 
 {/* Developer */}
          {/* Toki */}
-            <a href="https://discord.com/users/242969117479403520" target="_blank" rel="noreferrer" className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200 rounded-lg w-full justify-center border-4 border-sky-500">
-                <h2 className="mt-1 leading-tight text-2xl text-indigo-500 hover:underline text-center">Developer</h2>
+            <a href="https://discord.com/users/242969117479403520" target="_blank" rel="noreferrer" className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200 rounded-lg w-full justify-center">
+                <h5 className="mt-1 leading-tight text-2xl text-indigo-500 hover:underline text-center">Developer</h5>
+                <h2 className="mt-1 leading-tight text-2xl text-white-500 hover:underline text-center">1intan99#0157</h2>
                   <img alt="toki" src="/img/toki.jpg" width="1024" className="rounded-lg" height="512" />
-                  <p className="text-white text-xl font-semibold mt-5">1intan99</p>
                   <a className="text-md font-normal text-indigo-500 h-24">Developer</a>
                   <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>Just a simple person.</p>
                   <a target="_blank" rel="norefferer" href="https://github.com/ameliakiara">
@@ -122,10 +122,10 @@ I am mer. Founder of <a className="text-blue" href="https://discord.gg/CV5WQuWf9
             {/* akhir Toki */}
 
         {/* Andri Hermawan */}
-        <a href="https://discord.com/users/795708124442918913" target="_blank" rel="noreferrer" className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200 rounded-lg w-full justify-center border-4 border-sky-500">
-                <h2 className="mt-1 leading-tight text-2xl text-indigo-500 hover:underline text-center">Developer</h2>
+        <a href="https://discord.com/users/795708124442918913" target="_blank" rel="noreferrer" className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200 rounded-lg w-full justify-center">
+                <h5 className="mt-1 leading-tight text-2xl text-indigo-500 hover:underline text-center">Developer</h5>
+                <h2 className="mt-1 leading-tight text-2xl text-white-500 hover:underline text-center">Λndri Hermawan#8493</h2>
                   <img alt="andri" src="/img/andri.jpg" width="1024" className="rounded-lg" height="512" />
-                  <p className="text-white text-xl font-semibold mt-5">Andri Hermawan</p>
                   <a className="text-md font-normal text-indigo-500 h-24">Web Developer/Front End Developer</a>
                   <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>Hi there 👋</p>
                   <a target="_blank" rel="norefferer" href="https://instagram.com/andrih_19/">
@@ -155,10 +155,10 @@ I am mer. Founder of <a className="text-blue" href="https://discord.gg/CV5WQuWf9
 
 {/* Staff */}
         {/* Awan Amora */}
-            <a href="https://discord.com/users/515872234317807617" target="_blank" rel="noreferrer" className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200 rounded-lg w-full justify-center border-4 border-sky-500">
-                <h2 className="mt-1 leading-tight text-2xl text-indigo-500 hover:underline text-center">Staff</h2>
+            <a href="https://discord.com/users/515872234317807617" target="_blank" rel="noreferrer" className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200 rounded-lg w-full justify-center">
+                <h5 className="mt-1 leading-tight text-2xl text-indigo-500 hover:underline text-center">Staff</h5>
+                <h2 className="mt-1 leading-tight text-2xl text-white-500 hover:underline text-center">Awan Amora#4448</h2>
                   <img alt="awan" src="/img/awan2.jpg" width="1024" className="rounded-lg" height="512" />
-                  <p className="text-white text-xl font-semibold mt-5">Awan Amora</p>
                   <a className="text-md font-normal text-indigo-500 h-24">Media Digital</a>
                   <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}> hi everyone im awan, such an honor to be your assistant.</p>
                   <a target="_blank" rel="norefferer" href="https://www.instagram.com/lowkeyfely/">
@@ -187,10 +187,10 @@ I am mer. Founder of <a className="text-blue" href="https://discord.gg/CV5WQuWf9
 
 
         {/* Claraaa */}
-            <a href="https://discord.com/users/750393138249465937" target="_blank" rel="noreferrer" className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200 rounded-lg w-full justify-center border-4 border-sky-500">
-                <h2 className="mt-1 leading-tight text-2xl text-indigo-500 hover:underline text-center">Staff</h2>
+            <a href="https://discord.com/users/750393138249465937" target="_blank" rel="noreferrer" className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200 rounded-lg w-full justify-center">
+                <h5 className="mt-1 leading-tight text-2xl text-indigo-500 hover:underline text-center">Staff</h5>
+                <h2 className="mt-1 leading-tight text-2xl text-white-500 hover:underline text-center">Claraaa#5276</h2>
                   <img alt="clara" src="/img/clara.jpg" width="1024" className="rounded-lg" height="512" />
-                  <p className="text-white text-xl font-semibold mt-5">Claraaa</p>
                   <a className="text-md font-normal text-indigo-500 h-24">Marketing</a>
                   <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>im Claraa, from Vietnam. Part of Premier Crafty as a marketing staff.</p>
                 <a target="_blank" rel="norefferer" href="https://discord.com/users/750393138249465937">
@@ -214,10 +214,10 @@ I am mer. Founder of <a className="text-blue" href="https://discord.gg/CV5WQuWf9
 
 {/* Graphic Design */}
             {/* Artana Putra */}
-            <a href="https://discord.com/users/371163910805520386" target="_blank" rel="noreferrer" className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200 rounded-lg w-full justify-center border-4 border-sky-500">
-                <h2 className="mt-1 leading-tight text-2xl text-indigo-500 hover:underline text-center">Graphic Design</h2>
+            <a href="https://discord.com/users/371163910805520386" target="_blank" rel="noreferrer" className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200 rounded-lg w-full justify-center">
+                <h5 className="mt-1 leading-tight text-2xl text-indigo-500 hover:underline text-center">Graphic Design</h5>
+                <h2 className="mt-1 leading-tight text-2xl text-white-500 hover:underline text-center">ArtanaPutra002#9713</h2>
                   <img alt="artana" src="/img/artana.jpg" width="1024" className="rounded-lg" height="512" />
-                  <p className="text-white text-xl font-semibold mt-5">Artana Putra</p>
                   <a className="text-md font-normal text-indigo-500 h-24">Designer</a>
                   <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>Emotions can be described by arts</p>
                   <a target="_blank" rel="norefferer" href="https://www.instagram.com/artanaputra22/">
