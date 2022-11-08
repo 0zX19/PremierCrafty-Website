@@ -45,6 +45,20 @@ export default function AwardApp({ Component, pageProps }) {
       icon: "fa-solid fa-user-tie",
       activeIcon: "fa-solid fa-user-tie",
       href: "/staff",
+    },
+    {
+      link: true,
+      name: "Terms Of Services",
+      icon: "fa fa-shield",
+      activeIcon: "fa fa-shield",
+      href: "/tos",
+    },
+    {
+      link: true,
+      name: "Privacy Policy",
+      icon: "fas fa-shield-alt",
+      activeIcon: "fas fa-shield-alt",
+      href: "/privacy",
     }
   ]
 
