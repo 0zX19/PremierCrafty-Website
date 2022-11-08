@@ -23,40 +23,45 @@ export default function Footer() {
                                     <i className={`fa fa-shield`}/> Terms Of Service
                                     </a>
                                 </Link>
+                                <span> • </span>
                             </div>
-                            <span> • </span>
+                            
                             <div>
                                 <Link href="/privacy">
                                     <a className="mr-4 hover:underline md:mr-6">
                                     <i className={`fas fa-shield-alt`}/> Privacy Policy
                                     </a>
                                 </Link>
+                                <span> • </span>
                             </div>
-                            <span> • </span>
+                            
                             <div>
                                 <Link href="/about">
                                     <a className="mr-4 hover:underline md:mr-6">
                                     <i className={`fa-solid fa-scroll`}/> About
                                     </a>
                                 </Link>
+                                <span> • </span>
                             </div>
-                            <span> • </span>
+                            
                             <div>
                                 <Link href="/partners">
                                     <a className="mr-4 hover:underline md:mr-6">
                                     <i className={`fa fa-handshake`}/> Partners
                                     </a>
                                 </Link>
+                                <span> • </span>
                             </div>
-                            <span> • </span>
+                           
                             <div>
                                 <Link href="https://discord.com/api/oauth2/authorize?client_id=909383364555988993&permissions=1618568661073&scope=bot">
                                     <a className="mr-4 hover:underline md:mr-6">
                                     <i className={`fas fa-robot`}/> Invite Cathy
                                     </a>
                                 </Link>
+                                <span> • </span>
                             </div>
-                            <span> • </span>
+                            
                             <div>
                                 <Link href="/staff">
                                     <a className="hover:underline">
