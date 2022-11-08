@@ -22,6 +22,13 @@ export default function Partners() {
                   <img alt="Yukkuri Studio" src="https://cdn.discordapp.com/attachments/892640940286681088/1009248321321316382/Yukkuri_Studio.jpg" width="1024" className="rounded-lg" height="512" />
                   <div className="uppercase tracking-wide text-sm text-indigo-500 font-semibold">Yukkuri Studio</div>
                   <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>An Community that focusing to make Open Source Project with a High Quality and Free to use</p>
+                  <a target="_blank" rel="norefferer" href="https://github.com/Yukkuri-Studio/yukkuri-lava">
+                    <div className="mt-2 flex justify-between text-white bg-gradient-to-r from-cyan-500 to-blue-500 hover:bg-gradient-to-bl focus:ring-4 focus:outline-none focus:ring-cyan-300 dark:focus:ring-cyan-800 font-medium rounded-lg text-sm text-center transition-all duration-200 px-4 py-2 items-center">
+                    <i className={`fa-brands fa-github fa-2x text-white`} />
+                    Github
+                    <svg aria-hidden="true" class="ml-2 -mr-1 w-4 h-4" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" d="M10.293 3.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z" clip-rule="evenodd"></path></svg>
+                    </div>
+                </a>
                 </a>
                 {/* akhir Yukkuri Studio */}
 
@@ -30,6 +37,13 @@ export default function Partners() {
                   <img alt="Eclipse Production" src="/img/eclipselogo.png" width="1024" className="rounded-lg" height="512" />
                   <div className="uppercase tracking-wide text-sm text-indigo-500 font-semibold">Eclipse Production</div>
                   <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>Established since March 29, 2021. We have fun and exciting administrators and members. Stay tuned for interesting info from our server, we will continue to make members feel comfortable on our server.</p>
+                  <a target="_blank" rel="norefferer" href="https://discord.gg/HcZQYurjE7">
+                    <div className="mt-2 flex justify-between text-white bg-gradient-to-r from-cyan-500 to-blue-500 hover:bg-gradient-to-bl focus:ring-4 focus:outline-none focus:ring-cyan-300 dark:focus:ring-cyan-800 font-medium rounded-lg text-sm text-center transition-all duration-200 px-4 py-2 items-center">
+                    <i className={`fa-brands fa-discord fa-2x text-white`} />
+                    Join Our Server
+                    <svg aria-hidden="true" class="ml-2 -mr-1 w-4 h-4" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" d="M10.293 3.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z" clip-rule="evenodd"></path></svg>
+                    </div>
+                </a>
                 </a>
                 {/* akhir Eclipse Production */}
 
@@ -38,14 +52,28 @@ export default function Partners() {
                   <img alt="The Next Generation" src="https://media.discordapp.net/attachments/745619299451797567/1026778941429649489/NEW_LOGO_TNG_transparent-01.png?width=480&height=480" width="1024" className="rounded-lg" height="512" />
                   <div className="uppercase tracking-wide text-sm text-indigo-500 font-semibold">The Next Generation</div>
                   <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>Hi guys! Are you confused about to socialize but afraid of a foreigner? The Next Generation server wants to invite you to join us.</p>
+                  <a target="_blank" rel="norefferer" href="https://discord.gg/v7C7EhPa3P">
+                    <div className="mt-2 flex justify-between text-white bg-gradient-to-r from-cyan-500 to-blue-500 hover:bg-gradient-to-bl focus:ring-4 focus:outline-none focus:ring-cyan-300 dark:focus:ring-cyan-800 font-medium rounded-lg text-sm text-center transition-all duration-200 px-4 py-2 items-center">
+                    <i className={`fa-brands fa-discord fa-2x text-white`} />
+                    Join Our Server
+                    <svg aria-hidden="true" class="ml-2 -mr-1 w-4 h-4" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" d="M10.293 3.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z" clip-rule="evenodd"></path></svg>
+                    </div>
+                </a>
                 </a>
                  {/*  akhir The Next Generation  */}
           
                 {/*  Narberal Gamma  */}
-                <a href="https://discord.gg/v7C7EhPa3P" target="_blank" rel="noreferrer" className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-evenly place-content-center border-4 border-sky-500">
+                <a href="https://discord.com/oauth2/authorize?client_id=480644131782131732&permissions=8&scope=bot%20applications.commands" target="_blank" rel="noreferrer" className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-evenly place-content-center border-4 border-sky-500">
                   <img alt="Eclipse Production" src="https://media.discordapp.net/attachments/892640940286681088/1034100682137018488/fc2af3b08ceecc18e70d272a2a733be0.png?width=432&height=432" width="1024" className="rounded-lg" height="512" />
                   <div className="uppercase tracking-wide text-sm text-indigo-500 font-semibold">Narberal Gamma</div>
                   <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>Yo! はじみまして Im Narberal Gamma from Nazarick bring you a high quality music player for your daily production.</p>
+                  <a target="_blank" rel="norefferer" href="https://discord.com/oauth2/authorize?client_id=480644131782131732&permissions=8&scope=bot%20applications.commands">
+                    <div className="mt-2 flex justify-between text-white bg-gradient-to-r from-cyan-500 to-blue-500 hover:bg-gradient-to-bl focus:ring-4 focus:outline-none focus:ring-cyan-300 dark:focus:ring-cyan-800 font-medium rounded-lg text-sm text-center transition-all duration-200 px-4 py-2 items-center">
+                    <i className={`fa-brands fa-discord fa-2x text-white`} />
+                    Invite Our Bot
+                    <svg aria-hidden="true" class="ml-2 -mr-1 w-4 h-4" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" d="M10.293 3.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z" clip-rule="evenodd"></path></svg>
+                    </div>
+                </a>
                 </a>
                  {/*  akhir Narberal Gamma  */}
             </div>
