@@ -12,25 +12,38 @@ export default function Footer() {
                     <div className="lg:grid lg:grid-cols-6 gap-20 sm:gap-6">
                         <div className="col-span-3">
                             <div className="flex items-center space-x-5">
-                                <img src="https://cdn.discordapp.com/attachments/922681442885054565/992684405795594290/1647036279919.png" className="rounded-full w-12" />
-                                <p className="font-semibold text-xl text-white">Premier Crafty</p>
+                                <img src="https://cdn.discordapp.com/attachments/922681442885054565/992684405795594290/1647036279919.png" className="flex items-center mb-4 sm:mb-0" />
+                                <span class="self-center text-2xl font-semibold whitespace-nowrap dark:text-white">Premier Crafty</span>
                             </div>
                         </div>
                         <div>
                         <div className="py-4"/>
-                        <h2 class="mb-6 text-sm font-semibold text-gray-900 uppercase dark:text-white">Legal</h2>
-                        <ul class="text-gray-500 dark:text-gray-400">
+                        <ul class="flex flex-wrap items-center mb-6 text-sm text-gray-500 sm:mb-0 dark:text-gray-400">
                              <div>
                                 <Link href="/tos">
-                                    <a className="hover:underline">
+                                    <a className="mr-4 hover:underline md:mr-6">
                                     <i className={`fa fa-shield`}/> Terms Of Service
                                     </a>
                                 </Link>
                             </div>
                             <div>
                                 <Link href="/privacy">
-                                    <a className="hover:underline">
+                                    <a className="mr-4 hover:underline md:mr-6">
                                     <i className={`fas fa-shield-alt`}/> Privacy Policy
+                                    </a>
+                                </Link>
+                            </div>
+                            <div>
+                                <Link href="/about">
+                                    <a className="mr-4 hover:underline md:mr-6">
+                                    <i className={`fa-solid fa-scroll`}/> About
+                                    </a>
+                                </Link>
+                            </div>
+                            <div>
+                                <Link href="/partners">
+                                    <a className="mr-4 hover:underline md:mr-6">
+                                    <i className={`fa fa-handshakel`}/> Partners
                                     </a>
                                 </Link>
                             </div>
@@ -39,7 +52,7 @@ export default function Footer() {
                     </div>
                     <hr className="my-6 border-gray-200 sm:mx-auto dark:border-gray-700 lg:my-8"/>
                     <div className="py-6 px-4 md:flex md:items-center md:justify-between">
-                    <span className="text-sm text-gray-500 dark:text-gray-300 sm:text-center">&copy; {new Date().getFullYear()} Premier Crafty.
+                    <span className="block text-sm text-gray-500 sm:text-center dark:text-gray-400">&copy; {new Date().getFullYear()} Premier Crafty.
                     </span>
                     <div className="flex mt-4 space-x-6 sm:justify-center md:mt-0">
                         <a href="https://instagram.com/premiercrafty/" className="text-gray-400 hover:text-gray-900 dark:hover:text-white">
