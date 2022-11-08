@@ -40,7 +40,7 @@ export default function About() {
                 
                 {/* Source code */}
                 <a className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-evenly border-4 border-sky-500">
-                <img alt="sourcecode" src="https://w7.pngwing.com/pngs/684/419/png-transparent-source-code-computer-icons-challenge-accepted-angle-text-logo.png" width="1024" className="rounded-lg" height="512" />
+                <img alt="sourcecode" src="/img/sourcecode.png" width="1024" className="rounded-lg" height="512" />
                   <p className="text-white text-xl font-semibold mt-5">Source code</p>
                   <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>We also serve discord bot source code with features choosen by customers. Completely made by us with our licence.</p>
                 </a>
