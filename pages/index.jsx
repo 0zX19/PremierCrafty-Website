@@ -83,8 +83,8 @@ export default function Index() {
       </div>
 
           <div className="col-span-2 grid grid-cols-1 lg:grid-cols-2 gap-x-8 gap-y-4">
+          <h5 className="mt-1 leading-tight text-2xl text-indigo-500 hover:underline text-center">Invite Cathy</h5>
             <div className="max-w-md mx-auto bg-gradient-to-br from-neutral-900/90 to-neutral-900/50 rounded-xl shadow-md overflow-hidden">
-            <h5 className="mt-1 leading-tight text-2xl text-indigo-500 hover:underline text-center">Invite Cathy</h5>
                 <img src="/img/help.png"  width="340" className="hidden bg-no-repeat bg-center mb-5 shadow-xl mx-auto lg:block rounded-xl shadow-black bg-contain" />
                 <div className="md:flex">
                     <div className="md:shrink-0">
@@ -98,11 +98,11 @@ export default function Index() {
                 </div>
 
                 <div className="max-w-md mx-auto bg-gradient-to-br from-neutral-900/90 to-neutral-900/50 rounded-xl shadow-md overflow-hidden">
+                <h5 className="mt-1 leading-tight text-2xl text-indigo-500 hover:underline text-center">Join Our Server</h5>
                 <div className="md:flex">
                     <div className="md:shrink-0">
                     </div>
                    <div className="p-8">
-                   <h5 className="mt-1 leading-tight text-2xl text-indigo-500 hover:underline text-center">Join Our Server</h5>
                    <iframe src="https://discord.com/widget?id=921023335356313600&theme=dark" width="340" height="400" allowtransparency="true" frameborder="1" sandbox="allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts"></iframe>     
                     </div>
                 </div>
