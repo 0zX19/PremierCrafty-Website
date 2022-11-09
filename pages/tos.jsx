@@ -11,6 +11,7 @@ export default function Tos() {
                 <i className={"text-amber-400 fa fa-shield fa-2x"}/> Terms of Services
                 </h2>
             </div>
+            <div className="py-4"/>
             <div>
             <div class="max-w-md mx-auto bg-white rounded-xl shadow-md overflow-hidden md:max-w-2xl">
                 <div class="md:flex">

@@ -12,6 +12,7 @@ export default function Privacy() {
                 <i className={"text-amber-400 fa-solid fa-stars fa-2x"}/> Privacy Policy
                 </h2>
             </div>
+            <div className="py-4"/>
             <div>
             <div class="max-w-md mx-auto bg-white rounded-xl shadow-md overflow-hidden md:max-w-2xl">
                 <div class="md:flex">
