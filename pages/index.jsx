@@ -40,8 +40,8 @@ export default function Index() {
         </div>
       </div>
       <div className="py-4 mb-30 max-w-3xl mx-auto">
-      <p className="animateHeader text-4xl font-extrabold text-center text-white">
-        Feature
+      <p className="animateHeader text-4xl font-extrabold text-center text-indigo-500">
+        <i className={"fa-solid fa-stars fa-2x"}/> Feature
         </p>
       </div>
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-y-12 lg:gap-y-0 lg:gap-x-12 py-24">
