@@ -55,28 +55,28 @@ export default function Index() {
                 <div className="text-white-300/50">
                   <h2 className="mt-1 leading-tight font-semibold text-2xl text-indigo-500 hover:underline text-center">
                   <i className={`fa-solid fa-calendar-days text-2xl text-amber-500`} /> Absences</h2>
-                  <p className="font-medium line-clamp-4 text-gray-500/75">This features will help you to counting your server staff activity, complettly advance.</p>
+                  <p className="text-center font-medium line-clamp-4 text-gray-500/75">This features will help you to counting your server staff activity, complettly advance.</p>
                 </div>
               </div>
               <div>
                 <div className="text-white-300/50">
                   <h2 className="mt-1 leading-tight font-semibold text-2xl text-indigo-500 hover:underline text-center">
                   <i className={`fa-solid fa-stopwatch text-2xl text-amber-500`}/> Message counter</h2>
-                  <p className="font-medium line-clamp-4 text-gray-500/75">This feature will help you to track chat activity in specified channel. Mostly used for server events.</p>
+                  <p className="text-center font-medium line-clamp-4 text-gray-500/75">This feature will help you to track chat activity in specified channel. Mostly used for server events.</p>
                 </div>
               </div>
               <div>
                 <div className="text-white-300/50">
                   <h2 className="mt-1 leading-tight font-semibold text-2xl text-indigo-500 hover:underline text-center">
                   <i className={`text-2xl text-amber-500 fa-solid fa-radio`} /> Radio</h2>
-                  <p className="font-medium line-clamp-4 text-gray-500/75">Who loves to listening Indonesian Radio? We have 11 different Indonesian Radio Stations with clearly sound.</p>
+                  <p className="text-center font-medium line-clamp-4 text-gray-500/75">Who loves to listening Indonesian Radio? We have 11 different Indonesian Radio Stations with clearly sound.</p>
                 </div>
               </div>
               <div>
                 <div className="text-white-300/50">
                   <h2 className="mt-1 leading-tight font-semibold text-2xl text-indigo-500 hover:underline text-center">
                   <i className={`fa-solid fa-gamepad text-2xl text-amber-500`} /> Mini Games</h2>
-                  <p className="font-medium line-clamp-4 text-gray-500/75">Just a little Indonesian mini games like roll, truth or dare and SOS</p>
+                  <p className="text-center font-medium line-clamp-4 text-gray-500/75">Just a little Indonesian mini games like roll, truth or dare and SOS</p>
                 </div>
               </div>
           </div>
