@@ -38,6 +38,9 @@ export default function Index() {
             </Link>
   <div className="py-10"></div>
         </div>
+        <div style={{ zIndex: '-1' }} className="hidden xl:block undrag pointer-events-none opacity-10 -left-[10vw] absolute top-[8vw] h-[35vw] flex-shrink-0 grayscale rotate-[1deg]">
+        <Image width="1024" height="600" href="https://imgur.com/a/3U15MZR"  />
+        </div>
       </div>
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-y-12 lg:gap-y-0 lg:gap-x-12 py-24">
           <div className="col-span-4">
