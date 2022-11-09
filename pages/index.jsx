@@ -82,9 +82,15 @@ export default function Index() {
           </div>
       </div>
 
+      <div>
+          <div className="flex max-auto max-w-md overflow-auto rounded-xl shadow-md">
+          <iframe src="https://discord.com/widget?id=921023335356313600&theme=dark" width="350" height="500" allowtransparency="true" frameborder="0" sandbox="allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts"></iframe>     
+          </div>
+
+      </div>
         <div>
             <div className="max-w-md mx-auto bg-gradient-to-br from-neutral-900/90 to-neutral-900/50 rounded-xl shadow-md overflow-hidden">
-                <img src="/img/help.png"  width="340" className="hidden bg-no-repeat bg-center rounded-xl mb-5 shadow-xl shadow-black mx-auto lg:block rounded-xl shadow-xl shadow-black bg-contain" />
+                <img src="/img/help.png"  width="340" className="hidden bg-no-repeat bg-center rounded-xl mb-5 shadow-xl shadow-black mx-auto lg:block rounded-xl shadow-black bg-contain" />
                 <div className="md:flex">
                     <div className="md:shrink-0">
                     </div>
