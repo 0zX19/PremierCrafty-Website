@@ -27,7 +27,7 @@ export default function About() {
       </div>
       <div>
            <div className="py-4 mt-8 max-w-3xl mx-auto">
-            <h2 className="animateHeader font-extrabold text-center text-white">
+            <h2 className="animateHeader text-xl font-extrabold text-center text-white">
               <i className={"text-amber-400 mr-2 fa-solid fa-scroll"}/> About
               </h2>
             </div>
