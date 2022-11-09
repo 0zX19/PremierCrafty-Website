@@ -129,14 +129,14 @@ I am mer. Founder of <a className="text-blue" href="https://discord.gg/CV5WQuWf9
                   <img alt="andri" src="/img/andri.jpg" width="1024" className="rounded-lg" height="512" />
                   <a className="text-md font-normal text-indigo-500 h-24">Web Developer/Front End Developer</a>
                   <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>Hi there 👋</p>
-                <div class="mt-6 pb-16 lg:pb-0 w-4/5 lg:w-full mx-auto flex flex-wrap items-center justify-between">
-                <a target="_blank" rel="norefferer" href="https://discord.com/users/795708124442918913">
+                <div class="flex mt-4 space-x-6 items-center sm:justify-center md:mt-0">
+                <a target="_blank" rel="norefferer" href="https://discord.com/users/795708124442918913" className="text-gray-400 hover:text-gray-900 dark:hover:text-white">
                     <i className={`fa-brands fa-discord fa-2x text-white`} />
                 </a>
-                <a href="https://github.com/andrihermawan1997">
+                <a target="_blank" rel="norefferer" href="https://github.com/andrihermawan1997" className="text-gray-400 hover:text-gray-900 dark:hover:text-white">
                     <i className={`fa-brands fa-github fa-2x text-white`} />
                 </a>
-                <a target="_blank" rel="norefferer" href="https://instagram.com/andrih_19/">
+                <a target="_blank" rel="norefferer" href="https://instagram.com/andrih_19/" className="text-gray-400 hover:text-gray-900 dark:hover:text-white">
                     <i className={`fa-brands fa-instagram fa-2x text-white`} />
                 </a>
 			</div>
