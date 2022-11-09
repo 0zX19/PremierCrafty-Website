@@ -38,12 +38,6 @@ export default function Index() {
             </Link>
   <div className="py-10"></div>
         </div>
-        <div style={{ zIndex: '-1' }} className="hidden xl:block undrag pointer-events-none opacity-10 -left-[10vw] absolute top-[8vw] h-[35vw] flex-shrink-0 grayscale rotate-[1deg]">
-        <Image width="1024" height="1024" src="https://images-ext-2.discordapp.net/external/FeA4Vy9TsYWXROiI880qHHM73yz6ztsCDtQ1BSpUuZQ/https/i.imgur.com/JSAWjGP.mp4"  />
-        </div>
-        <div style={{ zIndex: '-1' }} className="hidden xl:block undrag opacity-10 pointer-events-none -right-[15vw] absolute top-[13vw] h-[90vw] grayscale -rotate-9">
-        <Image  width="1024" height="1024" src="https://images-ext-2.discordapp.net/external/FeA4Vy9TsYWXROiI880qHHM73yz6ztsCDtQ1BSpUuZQ/https/i.imgur.com/JSAWjGP.mp4"  />
-        </div>
       </div>
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-y-12 lg:gap-y-0 lg:gap-x-12 py-24">
           <div className="col-span-4">
@@ -61,28 +55,28 @@ export default function Index() {
                 <div className="text-white-300/50">
                   <h2 className="mt-1 leading-tight font-semibold text-2xl text-indigo-500 hover:underline text-center">
                   <i className={`fa-solid fa-calendar-days text-2xl text-amber-500`} /> Absences</h2>
-                  <p className="text-gray-500 line-clamp-4 text-white">This features will help you to counting your server staff activity, complettly advance.</p>
+                  <p className="line-clamp-4 text-white">This features will help you to counting your server staff activity, complettly advance.</p>
                 </div>
               </div>
               <div>
                 <div className="text-white-300/50">
                   <h2 className="mt-1 leading-tight font-semibold text-2xl text-indigo-500 hover:underline text-center">
                   <i className={`fa-solid fa-stopwatch text-2xl text-amber-500`}/> Message counter</h2>
-                  <p className="text-gray-500 line-clamp-4 text-white">This feature will help you to track chat activity in specified channel. Mostly used for server events.</p>
+                  <p className="line-clamp-4 text-white">This feature will help you to track chat activity in specified channel. Mostly used for server events.</p>
                 </div>
               </div>
               <div>
                 <div className="text-white-300/50">
                   <h2 className="mt-1 leading-tight font-semibold text-2xl text-indigo-500 hover:underline text-center">
                   <i className={`text-2xl text-amber-500 fa-solid fa-radio`} /> Radio</h2>
-                  <p className="text-gray-500 line-clamp-4 text-white">Who loves to listening Indonesian Radio? We have 11 different Indonesian Radio Stations with clearly sound.</p>
+                  <p className="line-clamp-4 text-white">Who loves to listening Indonesian Radio? We have 11 different Indonesian Radio Stations with clearly sound.</p>
                 </div>
               </div>
               <div>
                 <div className="text-white-300/50">
                   <h2 className="mt-1 leading-tight font-semibold text-2xl text-indigo-500 hover:underline text-center">
                   <i className={`fa-solid fa-gamepad text-2xl text-amber-500`} /> Mini Games</h2>
-                  <p className="text-gray-500 line-clamp-4 text-white">Just a little Indonesian mini games like roll, truth or dare and SOS</p>
+                  <p className="line-clamp-4 text-white">Just a little Indonesian mini games like roll, truth or dare and SOS</p>
                 </div>
               </div>
           </div>
