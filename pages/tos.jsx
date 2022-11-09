@@ -6,13 +6,17 @@ export default function Tos() {
       <img width="500" src="/img/bck4.png" />
       </div>
             </div>
+            <div className="py-4 mt-8 max-w-3xl mx-auto">
+            <h2 className="animateHeader text-2xl text-center text-white">
+                <i className={"text-amber-400 fa fa-shield fa-2x"}/> Terms of Services
+                </h2>
+            </div>
             <div>
             <div class="max-w-md mx-auto bg-white rounded-xl shadow-md overflow-hidden md:max-w-2xl">
                 <div class="md:flex">
                     <div class="md:shrink-0">
                     </div>
                     <div class="p-8">
-                    <div className="uppercase tracking-wide text-sm text-indigo-500 font-semibold fa fa-shield ">Terms of Services</div>
                     <p class="mt-2 text-left list-inside text-slate-500">
                       • By ordering in our shop, you agree that you have read, understood, and accepted these terms. 
                       <div class="p-4"/>
