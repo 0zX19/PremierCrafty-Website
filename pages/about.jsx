@@ -27,9 +27,9 @@ export default function About() {
       </div>
       <div>
            <div className="py-4 mt-8 max-w-3xl mx-auto">
-            <h2 className="animateHeader text-xl font-extrabold text-center text-white">
+            <h1 className="animateHeader text-4xl font-extrabold text-center text-white">
               <i className={"text-amber-400 mr-2 fa-solid fa-scroll"}/> About
-              </h2>
+              </h1>
             </div>
             <div class="max-w-md mx-auto bg-gradient-to-br from-neutral-900/90 to-neutral-900/50 rounded-xl shadow-md overflow-hidden md:max-w-2xl">
                 <div class="md:flex">
