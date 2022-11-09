@@ -36,7 +36,7 @@ export default function Footer() {
                             <div>
                                 <Link href="/about">
                                     <a className="mr-4 hover:underline md:mr-6">
-                                    <i className={`fa-solid fa-scroll`}/> About
+                                    <i className={`fa-solid fa-scroll`}/> About Us
                                     </a>
                                 </Link>
                             </div>

@@ -27,7 +27,7 @@ export default function AwardApp({ Component, pageProps }) {
     },
     {
       link: true,
-      name: "About",
+      name: "About Us",
       icon: "fa-solid fa-clipboard",
       activeIcon: "fa-solid fa-clipboard",
       href: "/about",
