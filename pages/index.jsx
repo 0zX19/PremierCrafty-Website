@@ -86,7 +86,7 @@ export default function Index() {
               </div>
           </div>
       </div>
-
+      <hr className="my-6 border-gray-200 sm:mx-auto dark:border-gray-700 lg:my-8"/>
           <div className="col-span-2 grid grid-cols-1 lg:grid-cols-2 gap-x-8 gap-y-4">
             <div className="max-w-md mx-auto w-full bg-gradient-to-br from-neutral-900/90 to-neutral-900/50 rounded-xl shadow-md overflow-hidden transform transition-all hover:scale-100 delay-300 duration-500">
                 <img src="/img/help.png"  width="1024" className="hidden bg-no-repeat bg-center mb-5 shadow-xl mx-auto lg:block rounded-xl shadow-black bg-contain" />
