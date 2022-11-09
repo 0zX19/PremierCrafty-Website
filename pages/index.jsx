@@ -82,7 +82,7 @@ export default function Index() {
           </div>
       </div>
 
-        <div>
+          <div className="col-span-8 grid grid-cols-1 lg:grid-cols-2 gap-6">
             <div className="max-w-md mx-auto bg-gradient-to-br from-neutral-900/90 to-neutral-900/50 rounded-xl shadow-md overflow-hidden">
                 <img src="/img/help.png"  width="340" className="hidden bg-no-repeat bg-center mb-5 shadow-xl mx-auto lg:block rounded-xl shadow-black bg-contain" />
                 <div className="md:flex">
