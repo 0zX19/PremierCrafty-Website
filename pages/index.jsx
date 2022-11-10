@@ -120,7 +120,6 @@ export default function Index() {
                           </span>
                         </Tippy> 
                       </div>
-                    <div className="py-4"/>
                    <iframe src="https://discord.com/widget?id=921023335356313600&theme=dark" className="lg:hidden rounded-xl mb-5 shadow-xl shadow-black mx-auto bg-center bg-contain" width="330" height="500" allowtransparency="true" frameborder="1" sandbox="allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts"></iframe>     
                     </div>
                     </div>
