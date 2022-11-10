@@ -109,16 +109,20 @@ export default function Index() {
                     <div className="md:shrink-0">
                     </div>
                    <div className="p-8">
-                   <p className="flex text-center text-4xl text-white font-semibold">
-                      Members
-                  </p>
-                   <Tippy content={`Online`} animation="shift-away" arrow={false}>
-                          <span className={`ml-2 text-online px-2 py-1 font-normal text-center rounded-md text-sm`}>
-                        <i className={`fa fa-circle text-online mr-2`}/> Online
-                      </span>
-                    </Tippy>
+                   <div className="flex flex-col lg:justify-start justify-center items-center lg:items-start mt-5 lg:mt-0 w-full">
+                      <div className="flex items-center">
+                          <p className="flex items-center text-white text-4xl font-semibold">
+                            Members
+                          </p>
+                        <Tippy content={`Online`} animation="shift-away" arrow={false}>
+                          <span className={`ml-2 text-online px-2 py-1 font-normal rounded-md text-sm`}>
+                            <i className={`fa fa-circle text-online mr-2`} />Online
+                          </span>
+                        </Tippy> 
+                      </div>
                     <div className="py-4"/>
                    <iframe src="https://discord.com/widget?id=921023335356313600&theme=dark" className="lg:hidden rounded-xl mb-5 shadow-xl shadow-black mx-auto bg-center bg-contain" width="330" height="500" allowtransparency="true" frameborder="1" sandbox="allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts"></iframe>     
+                    </div>
                     </div>
                 </div>
                 </div>
