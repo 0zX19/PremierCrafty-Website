@@ -107,7 +107,7 @@ export default function Index() {
                 <iframe src="https://discord.com/widget?id=921023335356313600&theme=dark" className="hidden bg-no-repeat bg-center mb-5 shadow-xl mx-auto lg:block rounded-xl shadow-black bg-contain" width="330" height="500" allowtransparency="true" frameborder="1" sandbox="allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts"></iframe>     
                     <div className="md:shrink-0">
                     </div>
-                   <div className="p-8">
+                   <div className="py-8">
                    <div className="flex flex-col lg:justify-start justify-center items-center lg:items-start mt-5 lg:mt-0 w-full">
                       <div className="flex items-center">
                           <p className="flex items-center text-white text-4xl font-semibold">
