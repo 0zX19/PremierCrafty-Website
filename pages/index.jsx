@@ -109,7 +109,7 @@ export default function Index() {
                     <div className="md:shrink-0">
                     </div>
                    <div className="p-8">
-                   <p className="flex items-center text-white text-4xl font-semibold">
+                   <p className="flex text-center text-white text-sm font-semibold">
                       Members
                   </p>
                    <Tippy content={`Online`} animation="shift-away" arrow={false}>
@@ -117,6 +117,7 @@ export default function Index() {
                         <i className={`fa fa-circle text-online mr-2`} /> Online
                       </span>
                     </Tippy>
+                    <div className="py-4"/>
                    <iframe src="https://discord.com/widget?id=921023335356313600&theme=dark" className="lg:hidden rounded-xl mb-5 shadow-xl shadow-black mx-auto bg-center bg-contain" width="330" height="500" allowtransparency="true" frameborder="1" sandbox="allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts"></iframe>     
                     </div>
                 </div>
