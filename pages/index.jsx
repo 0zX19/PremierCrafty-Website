@@ -107,7 +107,7 @@ export default function Index() {
                     <div className="md:shrink-0">
                     </div>
                    <div className="p-8">
-                   <iframe src="https://discord.com/widget?id=921023335356313600&theme=dark" className="lg:hidden rounded-xl mb-5 shadow-xl shadow-black max-w-md mx-auto bg-center bg-contain" width="260" height="600" allowtransparency="true" frameborder="1" sandbox="allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts"></iframe>     
+                   <iframe src="https://discord.com/widget?id=921023335356313600&theme=dark" className="lg:hidden rounded-xl mb-5 shadow-xl shadow-black mx-auto bg-center bg-contain" width="300" height="600" allowtransparency="true" frameborder="1" sandbox="allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts"></iframe>     
                     </div>
                 </div>
                 </div>
