@@ -2,8 +2,8 @@ import Head from 'next/head'
 import Image from 'next/image'
 import swr from '../lib/swr';
 import Tippy from '@tippyjs/react';
-export default function Staff() {
 
+export default function Staff() {
   return (
     <>
         <div className="py-4 mb-30 max-w-3xl mx-auto">
@@ -132,13 +132,13 @@ I am mer. Founder of <a className="text-blue" href="https://discord.gg/CV5WQuWf9
                   <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>Hi there 👋</p>
                 <div class="mt-6 pr-4 lg:pb-0 w-4/5 lg:w-full mx-auto flex flex-wrap items-center justify-evenly">
                 <a target="_blank" rel="norefferer" href="https://discord.com/users/795708124442918913" className="text-gray-400 hover:text-gray-900 dark:hover:text-white">
-                    <i className={`fa-brands fa-discord fa-2x text-white`} data-tippy-content="Λndri Hermawan#8493" />
+                    <i className={`fa-brands fa-discord fa-2x bg-cyan-500 hover:bg-cyan-600`}/>
                 </a>
                 <a target="_blank" rel="norefferer" href="https://github.com/andrihermawan1997" className="text-gray-400 hover:text-gray-900 dark:hover:text-white">
-                    <i className={`fa-brands fa-github fa-2x text-white`} data-tippy-content="andrihermawan1997" />
+                    <i className={`fa-brands fa-github fa-2x bg-cyan-500 hover:bg-cyan-600`}/>
                 </a>
-                <a target="_blank" rel="norefferer" href="https://instagram.com/andrih_19/" data-tippy-content="andrih_19" className="text-gray-400 hover:text-gray-900 dark:hover:text-white">
-                    <i className={`fa-brands fa-instagram fa-2x text-white`} data-tippy-content="andrih_19" />
+                <a target="_blank" rel="norefferer" href="https://instagram.com/andrih_19/" className="text-gray-400 hover:text-gray-900 dark:hover:text-white">
+                    <i className={`fa-brands fa-instagram fa-2x bg-cyan-500 hover:bg-cyan-600`}/>
                 </a>
 			</div>
                 </a>
