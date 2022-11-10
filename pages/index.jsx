@@ -109,12 +109,12 @@ export default function Index() {
                     <div className="md:shrink-0">
                     </div>
                    <div className="p-8">
-                   <p className="flex text-center text-white text-sm font-semibold">
+                   <p className="flex text-center text-4xl text-white font-semibold">
                       Members
                   </p>
                    <Tippy content={`Online`} animation="shift-away" arrow={false}>
                           <span className={`ml-2 text-online px-2 py-1 font-normal text-center rounded-md text-sm`}>
-                        <i className={`fa fa-circle text-online mr-2`} /> Online
+                        <i className={`fa fa-circle text-online mr-2`}/> Online
                       </span>
                     </Tippy>
                     <div className="py-4"/>
