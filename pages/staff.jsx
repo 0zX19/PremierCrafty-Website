@@ -131,13 +131,13 @@ I am mer. Founder of <a className="text-blue" href="https://discord.gg/CV5WQuWf9
                   <a className="text-md font-normal text-indigo-500 h-24">Web Developer/Front End Developer</a>
                   <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>Hi there 👋</p>
                 <div class="mt-6 pr-4 lg:pb-0 w-4/5 lg:w-full mx-auto flex flex-wrap items-center justify-evenly">
-                <a target="_blank" rel="norefferer" href="https://discord.com/users/795708124442918913" className="text-gray-400 bg-gradient-to-r from-cyan-500 to-blue-500 hover:bg-gradient-to-bl focus:ring-4 focus:outline-none focus:ring-cyan-300 dark:focus:ring-cyan-800">
+                <a target="_blank" rel="norefferer" href="https://discord.com/users/795708124442918913" className="text-gray-400 hover:text-gray-900 dark:hover:text-white shadow-lg transition-all duration-200">
                     <i className={`fa-brands fa-discord fa-2x text-white`}/>
                 </a>
-                <a target="_blank" rel="norefferer" href="https://github.com/andrihermawan1997" className="text-gray-400 bg-gradient-to-r from-cyan-500 to-blue-500 hover:bg-gradient-to-bl focus:ring-4 focus:outline-none focus:ring-cyan-300 dark:focus:ring-cyan-800">
+                <a target="_blank" rel="norefferer" href="https://github.com/andrihermawan1997" className="text-gray-400 hover:text-gray-900 dark:hover:text-white shadow-lg transition-all duration-200">
                     <i className={`fa-brands fa-github fa-2x text-white`}/>
                 </a>
-                <a target="_blank" rel="norefferer" href="https://instagram.com/andrih_19/" className="text-gray-400 bg-gradient-to-r from-cyan-500 to-blue-500 hover:bg-gradient-to-bl focus:ring-4 focus:outline-none focus:ring-cyan-300 dark:focus:ring-cyan-800">
+                <a target="_blank" rel="norefferer" href="https://instagram.com/andrih_19/" className="text-gray-400 hover:text-gray-900 dark:hover:text-white shadow-lg transition-all duration-200">
                     <i className={`fa-brands fa-instagram fa-2x text-white`}/>
                 </a>
 			</div>
