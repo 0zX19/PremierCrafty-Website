@@ -56,7 +56,7 @@ export default function About() {
                 {/* Discord bot */}
                 <a className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-evenly">
                 <img alt="discordbot" src="/img/discordbot.png" width="1024" className="rounded-lg" height="512" />
-                  <p className="text-white text-xl font-semibold mt-5">Discord bot</p>
+                  <p className="text-indigo-500 text-xl font-semibold mt-5">Discord bot</p>
                   <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>We serve custom discord bot with features choosen by customers.</p>
                 </a>
                  {/* akhir Discord bot */}
@@ -64,7 +64,7 @@ export default function About() {
                 {/* Source code */}
                 <a className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-evenly">
                 <img alt="sourcecode" src="/img/sourcecode.png" width="1024" className="rounded-lg" height="512" />
-                  <p className="text-white text-xl font-semibold mt-5">Source code</p>
+                  <p className="text-indigo-500 text-xl font-semibold mt-5">Source code</p>
                   <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>We also serve discord bot source code with features choosen by customers. Completely made by us with our licence.</p>
                 </a>
                 {/* akhir Source code */}
@@ -72,7 +72,7 @@ export default function About() {
                 {/* Template code */}
                 <a className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-evenly">
                 <img alt="templatecode" src="/img/templatecode.png" width="1024" className="rounded-lg" height="512" />
-                  <p className="text-white text-xl font-semibold mt-5">Template code</p>
+                  <p className="text-indigo-500 text-xl font-semibold mt-5">Template code</p>
                   <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>Template code mean ready to use to your discord bot, you can check from our official and particular bots.</p>
                 </a>
                 {/* Akhir Template code */}
@@ -83,7 +83,7 @@ export default function About() {
                 {/* Server Builder */}
                 <a className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-evenly">
                 <img alt="serverbuilder" src="/img/serverbuilder.png" width="1024" className="rounded-lg" height="512" />
-                  <p className="text-white text-xl font-semibold mt-5">Server Builder</p>
+                  <p className="text-indigo-500 text-xl font-semibold mt-5">Server Builder</p>
                   <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>You want to build a discord server but dont know how to setup? We can help you with experienced staff.</p>
                 </a>
                  {/* akhir Server Builder */}
@@ -91,7 +91,7 @@ export default function About() {
                 {/* Premium app */}
                 <a className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-evenly">
                 <img alt="premiumapp" src="/img/premiumapp.png" width="1024" className="rounded-lg" height="512" />
-                  <p className="text-white text-xl font-semibold mt-5">Premium App</p>
+                  <p className="text-indigo-500 text-xl font-semibold mt-5">Premium App</p>
                   <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>You're watching a video or listening to a song through the media application but bothered by the number of ads? we can provide a variety of premium applications to free you from the many ads.</p>
                 </a>
                  {/* akhir Premium app */}
@@ -99,7 +99,7 @@ export default function About() {
                 {/* Graphic Design*/}
                 <a className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-evenly">
                 <img alt="graphicdesign" src="/img/graphicdesgin.png" width="1024" className="rounded-lg" height="512" />
-                  <p className="text-white text-xl font-semibold mt-5">Graphic Design</p>
+                  <p className="text-indigo-500 text-xl font-semibold mt-5">Graphic Design</p>
                   <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>If you need some graphic design for your discord server or any productions, we serve any design you need.</p>
                 </a>
                  {/* akhir Graphic Design*/}
