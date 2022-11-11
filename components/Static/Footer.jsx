@@ -22,22 +22,22 @@ export default function Footer() {
                                 <ul class="text-gray-600 dark:text-gray-400">
                                     <li>
                                     <Link href="/about">
-                                        <a className="hover:underline text-2xl font-semibold">About Us</a>
+                                        <a className="hover:underline text-lg font-medium">About Us</a>
                                     </Link>
                                     </li>
                                     <li>
                                     <Link href="/partners">
-                                        <a className="hover:underline text-2xl font-semibold">Partners</a>
+                                        <a className="hover:underline text-lg font-medium">Partners</a>
                                     </Link>
                                     </li>
                                     <li>
                                     <Link href="/">
-                                        <a className="hover:underline text-2xl font-semibold">Bot Cathy</a>
+                                        <a className="hover:underline text-lg font-medium">Bot Cathy</a>
                                     </Link>
                                     </li>
                                     <li>
                                     <Link href="/staff">
-                                        <a className="hover:underline text-2xl font-semibold">Staff & Teams</a>
+                                        <a className="hover:underline text-lg font-medium">Staff & Teams</a>
                                     </Link>
                                     </li>
                                 </ul>
@@ -47,12 +47,12 @@ export default function Footer() {
                                 <ul class="text-gray-600 dark:text-gray-400">
                                     <li>
                                     <Link href="/privacy">
-                                        <a className="hover:underline text-2xl font-semibold">Privacy Policy</a>
+                                        <a className="hover:underline text-lg font-medium">Privacy Policy</a>
                                     </Link>
                                     </li>
                                     <li>
                                     <Link href="/tos">
-                                        <a className="hover:underline text-2xl font-semibold">Terms Of Service</a>
+                                        <a className="hover:underline text-lg font-medium">Terms Of Service</a>
                                     </Link>
                                     </li>
                                 </ul>
@@ -62,7 +62,7 @@ export default function Footer() {
                 <ul class="text-gray-600 dark:text-gray-400">
                     <li class="mb-4">
                     <Link href="https://discord.com/api/oauth2/authorize?client_id=909383364555988993&permissions=1618568661073&scope=bot">
-                        <a className="hover:underline text-2xl font-semibold">Invite Cathy</a>
+                        <a className="hover:underline text-lg font-medium">Invite Cathy</a>
                     </Link>
                     </li>
                 </ul>
