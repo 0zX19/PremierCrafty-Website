@@ -84,7 +84,7 @@ export default function Footer() {
         </div>
     </div>
     <hr class="my-6 border-gray-200 sm:mx-auto dark:border-gray-700 lg:my-8"/>
-    <div class="sm:flex sm:items-center sm:justify-between">
+    <div class="py-6 px-4 md:flex md:items-center md:justify-between">
         <span className="block text-lg text-gray-500 sm:text-center dark:text-gray-400">&copy; {new Date().getFullYear()} Premier Crafty.
         </span>
         <div className="flex mt-4 space-x-6 sm:justify-center md:mt-0">
