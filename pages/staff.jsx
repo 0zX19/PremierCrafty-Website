@@ -31,13 +31,13 @@ export default function Staff() {
                   <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}> Hi people.
 I am mer. Founder of <a className="text-blue" href="https://discord.gg/CV5WQuWf9G">Premier Crafty</a> and engineer of any discord servers. I am using discord since 2016 and start to be a server engineer since 2018. Currently starting a shop for custom discord bot, server engineer, etc. You can join our official server to check more details of us ❤</p>
                 <div class="flex mt-2">
-                <a target="_blank" rel="norefferer" href="https://discord.gg/CV5WQuWf9G" className="text-gray-400 hover:text-gray-900 dark:hover:text-white shadow-lg transition-all ease-out duration-300">
+                <a target="_blank" rel="norefferer" href="https://discord.gg/CV5WQuWf9G" className="w-6 border-2 p-1 rounded-full mr-3">
                     <i className={`cursor-pointer fa-solid fa-briefcase fa-2x text-white`}/>
                 </a>
-                <a target="_blank" rel="norefferer" href="https://discord.com/users/294048373969911819" className="text-gray-400 hover:text-gray-900 dark:hover:text-white shadow-lg transition-all ease-out duration-300">
+                <a target="_blank" rel="norefferer" href="https://discord.com/users/294048373969911819" className="w-6 border-2 p-1 rounded-full mr-3">
                     <i className={`cursor-pointer fa-brands fa-discord fa-2x text-white`}/>
                 </a>
-                <a target="_blank" rel="norefferer" href="https://github.com/mertaperdana" className="text-gray-400 hover:text-gray-900 dark:hover:text-white shadow-lg transition-all ease-out duration-300">
+                <a target="_blank" rel="norefferer" href="https://github.com/mertaperdana" className="w-6 border-2 p-1 rounded-full mr-3">
                     <i className={`cursor-pointer fa-brands fa-github fa-2x text-white`}/>
                 </a>
 			</div>
@@ -55,13 +55,13 @@ I am mer. Founder of <a className="text-blue" href="https://discord.gg/CV5WQuWf9
                   <a className="text-md font-semibold uppercase text-indigo-500 h-24">Head Staff</a>
                   <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>Hello, I am Hen Public Administration at Premier Crafty.  I am also part of the Design Team .  Nice to work with you.</p>
                 <div class="flex mt-2">
-                <a target="_blank" rel="norefferer" href="mailto:vincensiaaahenny@gmail.com" className="text-gray-400 hover:text-gray-900 dark:hover:text-white shadow-lg transition-all ease-out duration-300">
+                <a target="_blank" rel="norefferer" href="mailto:vincensiaaahenny@gmail.com" className="w-6 border-2 p-1 rounded-full mr-3">
                     <i className={`cursor-pointer fa-duotone fa-mailbox fa-2x text-white`}/>
                 </a>
-                <a target="_blank" rel="norefferer" href="https://discord.com/users/751662041034522685" className="text-gray-400 hover:text-gray-900 dark:hover:text-white shadow-lg transition-all ease-out duration-300">
+                <a target="_blank" rel="norefferer" href="https://discord.com/users/751662041034522685" className="w-6 border-2 p-1 rounded-full mr-3">
                     <i className={`cursor-pointer fa-brands fa-discord fa-2x text-white`}/>
                 </a>
-                <a target="_blank" rel="norefferer" href="https://www.instagram.com/hennyvincensia/" className="text-gray-400 hover:text-gray-900 dark:hover:text-white shadow-lg transition-all ease-out duration-300">
+                <a target="_blank" rel="norefferer" href="https://www.instagram.com/hennyvincensia/" className="w-6 border-2 p-1 rounded-full mr-3">
                     <i className={`cursor-pointer fa-brands fa-instagram fa-2x text-white`}/>
                 </a>
 			</div>
@@ -78,13 +78,13 @@ I am mer. Founder of <a className="text-blue" href="https://discord.gg/CV5WQuWf9
                   <a className="text-md font-semibold uppercase text-indigo-500 h-24">Developer</a>
                   <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>Just a simple person.</p>
                 <div class="flex mt-2">
-                <a target="_blank" rel="norefferer" href="https://discord.gg/CV5WQuWf9G" className="text-gray-400 hover:text-gray-900 dark:hover:text-white shadow-lg transition-all ease-out duration-300">
+                <a target="_blank" rel="norefferer" href="https://discord.gg/CV5WQuWf9G" className="w-6 border-2 p-1 rounded-full mr-3">
                     <i className={`cursor-pointer fa-solid fa-briefcase fa-2x text-white`}/>
                 </a>
-                <a target="_blank" rel="norefferer" href="https://discord.com/users/242969117479403520" className="text-gray-400 hover:text-gray-900 dark:hover:text-white shadow-lg transition-all ease-out duration-300">
+                <a target="_blank" rel="norefferer" href="https://discord.com/users/242969117479403520" className="w-6 border-2 p-1 rounded-full mr-3">
                     <i className={`cursor-pointer fa-brands fa-discord fa-2x text-white`}/>
                 </a>
-                <a target="_blank" rel="norefferer" href="https://github.com/ameliakiara" className="text-gray-400 hover:text-gray-900 dark:hover:text-white shadow-lg transition-all ease-out duration-300">
+                <a target="_blank" rel="norefferer" href="https://github.com/ameliakiara" className="w-6 border-2 p-1 rounded-full mr-3">
                     <i className={`cursor-pointer fa-brands fa-github fa-2x text-white`}/>
                 </a>
 			</div>
@@ -99,13 +99,13 @@ I am mer. Founder of <a className="text-blue" href="https://discord.gg/CV5WQuWf9
                   <a className="text-md font-semibold uppercase text-indigo-500 h-24">Web Developer/Front End Developer</a>
                   <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>Hi there 👋</p>
                 <div class="flex mt-2">
-                <a target="_blank" rel="norefferer" href="https://discord.com/users/795708124442918913" className="text-gray-400 hover:text-gray-900 dark:hover:text-white shadow-lg transition-all ease-out duration-300">
+                <a target="_blank" rel="norefferer" href="https://discord.com/users/795708124442918913" className="w-6 border-2 p-1 rounded-full mr-3">
                     <i className={`cursor-pointer fa-brands fa-discord fa-2x text-white`}/>
                 </a>
-                <a target="_blank" rel="norefferer" href="https://github.com/andrihermawan1997" className="text-gray-400 hover:text-gray-900 dark:hover:text-white shadow-lg transition-all ease-out duration-300">
+                <a target="_blank" rel="norefferer" href="https://github.com/andrihermawan1997" className="w-6 border-2 p-1 rounded-full mr-3">
                     <i className={`cursor-pointer fa-brands fa-github fa-2x text-white`}/>
                 </a>
-                <a target="_blank" rel="norefferer" href="https://instagram.com/andrih_19/" className="text-gray-400 hover:text-gray-900 dark:hover:text-white shadow-lg transition-all ease-out duration-300">
+                <a target="_blank" rel="norefferer" href="https://instagram.com/andrih_19/" className="w-6 border-2 p-1 rounded-full mr-3">
                     <i className={`cursor-pointer fa-brands fa-instagram fa-2x text-white`}/>
                 </a>
 			</div>
@@ -122,13 +122,13 @@ I am mer. Founder of <a className="text-blue" href="https://discord.gg/CV5WQuWf9
                   <a className="text-md font-semibold uppercase text-indigo-500 h-24">Media Digital</a>
                   <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}> hi everyone im awan, such an honor to be your assistant.</p>
                 <div class="flex mt-2">
-                <a target="_blank" rel="norefferer" href="mailto:felgun11@gmail.com" className="text-gray-400 hover:text-gray-900 dark:hover:text-white shadow-lg transition-all ease-out duration-300">
+                <a target="_blank" rel="norefferer" href="mailto:felgun11@gmail.com" className="w-6 border-2 p-1 rounded-full mr-3">
                     <i className={`cursor-pointer fa-duotone fa-mailbox fa-2x text-white`}/>
                 </a>
-                <a target="_blank" rel="norefferer" href="https://discord.com/users/515872234317807617" className="text-gray-400 hover:text-gray-900 dark:hover:text-white shadow-lg transition-all ease-out duration-300">
+                <a target="_blank" rel="norefferer" href="https://discord.com/users/515872234317807617" className="w-6 border-2 p-1 rounded-full mr-3">
                     <i className={`cursor-pointer fa-brands fa-discord fa-2x text-white`}/>
                 </a>
-                <a target="_blank" rel="norefferer" href="https://www.instagram.com/lowkeyfely/" className="text-gray-400 hover:text-gray-900 dark:hover:text-white shadow-lg transition-all ease-out duration-300">
+                <a target="_blank" rel="norefferer" href="https://www.instagram.com/lowkeyfely/" className="w-6 border-2 p-1 rounded-full mr-3">
                     <i className={`cursor-pointer fa-brands fa-instagram fa-2x text-white`}/>
                 </a>
 			</div>
@@ -144,10 +144,10 @@ I am mer. Founder of <a className="text-blue" href="https://discord.gg/CV5WQuWf9
                   <a className="text-md font-semibold uppercase text-indigo-500 h-24">Marketing</a>
                   <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>im Claraa, from Vietnam. Part of Premier Crafty as a marketing staff.</p>
                 <div class="flex mt-2">
-                <a target="_blank" rel="norefferer" href="mailto:claracathrine09@gmail.com" className="text-gray-400 hover:text-gray-900 dark:hover:text-white shadow-lg transition-all ease-out duration-300">
+                <a target="_blank" rel="norefferer" href="mailto:claracathrine09@gmail.com" className="w-6 border-2 p-1 rounded-full mr-3">
                     <i className={`cursor-pointer fa-duotone fa-mailbox fa-2x text-white`}/>
                 </a>
-                <a target="_blank" rel="norefferer" href="https://discord.com/users/750393138249465937" className="text-gray-400 hover:text-gray-900 dark:hover:text-white shadow-lg transition-all ease-out duration-300">
+                <a target="_blank" rel="norefferer" href="https://discord.com/users/750393138249465937" className="w-6 border-2 p-1 rounded-full mr-3">
                     <i className={`cursor-pointer fa-brands fa-discord fa-2x text-white`}/>
                 </a>
 			</div>
@@ -165,13 +165,13 @@ I am mer. Founder of <a className="text-blue" href="https://discord.gg/CV5WQuWf9
                   <a className="text-md font-semibold uppercase text-indigo-500 h-24">Designer</a>
                   <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>Emotions can be described by arts</p>
                 <div class="flex mt-2">
-                <a target="_blank" rel="norefferer" href="mailto:testgigan@gmail.com" className="text-gray-400 hover:text-gray-900 dark:hover:text-white shadow-lg transition-all ease-out duration-300">
+                <a target="_blank" rel="norefferer" href="mailto:testgigan@gmail.com" className="w-6 border-2 p-1 rounded-full mr-3">
                     <i className={`cursor-pointer fa-duotone fa-mailbox fa-2x text-white`}/>
                 </a>
-                <a target="_blank" rel="norefferer" href="https://discord.com/users/371163910805520386" className="text-gray-400 hover:text-gray-900 dark:hover:text-white shadow-lg transition-all ease-out duration-300">
+                <a target="_blank" rel="norefferer" href="https://discord.com/users/371163910805520386" className="w-6 border-2 p-1 rounded-full mr-3">
                     <i className={`cursor-pointer fa-brands fa-discord fa-2x text-white`}/>
                 </a>
-                <a target="_blank" rel="norefferer" href="https://www.instagram.com/artanaputra22/" className="text-gray-400 hover:text-gray-900 dark:hover:text-white shadow-lg transition-all ease-out duration-300">
+                <a target="_blank" rel="norefferer" href="https://www.instagram.com/artanaputra22/" className="w-6 border-2 p-1 rounded-full mr-3">
                     <i className={`cursor-pointer fa-brands fa-instagram fa-2x text-white`}/>
                 </a>
 			</div>
