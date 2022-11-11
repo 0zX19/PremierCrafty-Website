@@ -89,6 +89,7 @@ export default function Index() {
       <hr className="my-6 border-gray-200 sm:mx-auto dark:border-gray-700 lg:my-8"/>
           <div className="col-span-1 grid grid-cols-1 lg:grid-cols-2 gap-x-8 gap-y-4">
             <div className="max-w-md mx-auto w-full bg-gradient-to-br from-neutral-900/90 to-neutral-900/50 rounded-xl shadow-md overflow-hidden transform transition-all hover:scale-100 delay-300 duration-500">
+            <img src="/img/help.png"  width="1024" className="hidden bg-no-repeat bg-center mb-5 shadow-xl mx-auto lg:block rounded-xl shadow-black bg-contain" />
                 <div className="md:flex">
                     <div className="md:shrink-0">
                     </div>
@@ -97,7 +98,6 @@ export default function Index() {
                     <p className="mt-2 text-center text-white-500/150 list-inside text-slate-500">Multipurpose discord bot using Indonesian language, helpfull for your server events and daily activity</p>
                     </div>
                     <img src="/img/help.png" width="256" className="lg:hidden rounded-xl mb-5 shadow-xl shadow-black max-w-md mx-auto bg-center bg-contain" />
-                    <img src="/img/help.png"  width="1024" className="hidden bg-no-repeat bg-center mb-5 shadow-xl mx-auto lg:block rounded-xl shadow-black bg-contain" />
                 </div>
                 </div>
                 <div className="max-w-md mx-auto bg-gradient-to-br from-neutral-900/90 to-neutral-900/50 rounded-xl shadow-md overflow-hidden transform transition-all hover:scale-100 delay-300 duration-500">
