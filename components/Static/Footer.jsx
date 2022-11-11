@@ -16,36 +16,28 @@ export default function Footer() {
                             <span class="self-center text-2xl font-semibold whitespace-nowrap dark:text-white">Premier Crafty</span>
                         </a>
         </div>
-        <div class="grid grid-cols-2 gap-8 sm:gap-6 sm:grid-cols-3">
-        <div>
+                <div class="grid grid-cols-2 gap-8 sm:gap-6 sm:grid-cols-3">
+                <div>
                             <h2 class="mb-6 text-sm font-semibold text-gray-900 uppercase dark:text-white">Pages</h2>
                                 <ul class="text-gray-600 dark:text-gray-400">
                                     <li>
                                     <Link href="/about">
-                                        <a className="hover:underline">
-                                        <i className={`fa-solid fa-scroll`}/> About Us
-                                        </a>
+                                        <a className="hover:underline text-2xl font-semibold">About Us</a>
                                     </Link>
                                     </li>
                                     <li>
                                     <Link href="/partners">
-                                        <a className="hover:underline">
-                                        <i className={`fa fa-handshake`}/> Partners
-                                        </a>
+                                        <a className="hover:underline text-2xl font-semibold">Partners</a>
                                     </Link>
                                     </li>
                                     <li>
                                     <Link href="/">
-                                        <a className="hover:underline">
-                                        <i className={`fas fa-robot`}/> Bot Cathy
-                                        </a>
+                                        <a className="hover:underline text-2xl font-semibold">Bot Cathy</a>
                                     </Link>
                                     </li>
                                     <li>
                                     <Link href="/staff">
-                                        <a className="hover:underline">
-                                        <i className={`fa-solid fa-user-tie`}/> Staff & Teams
-                                        </a>
+                                        <a className="hover:underline text-2xl font-semibold">Staff & Teams</a>
                                     </Link>
                                     </li>
                                 </ul>
@@ -55,16 +47,12 @@ export default function Footer() {
                                 <ul class="text-gray-600 dark:text-gray-400">
                                     <li>
                                     <Link href="/privacy">
-                                        <a className="hover:underline">
-                                        <i className={`fas fa-shield-alt`}/> Privacy Policy
-                                        </a>
+                                        <a className="hover:underline text-2xl font-semibold">Privacy Policy</a>
                                     </Link>
                                     </li>
                                     <li>
                                     <Link href="/tos">
-                                        <a className="hover:underline">
-                                        <i className={`fa fa-shield`}/> Terms Of Service
-                                        </a>
+                                        <a className="hover:underline text-2xl font-semibold">Terms Of Service</a>
                                     </Link>
                                     </li>
                                 </ul>
@@ -74,9 +62,7 @@ export default function Footer() {
                 <ul class="text-gray-600 dark:text-gray-400">
                     <li class="mb-4">
                     <Link href="https://discord.com/api/oauth2/authorize?client_id=909383364555988993&permissions=1618568661073&scope=bot">
-                        <a className="hover:underline">
-                         <i className={`fas fa-robot`}/> Invite Cathy
-                        </a>
+                        <a className="hover:underline text-2xl font-semibold">Invite Cathy</a>
                     </Link>
                     </li>
                 </ul>
