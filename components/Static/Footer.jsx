@@ -8,7 +8,7 @@ export default function Footer() {
     return (
         <>
 
-<footer class="py-25">
+<footer class="py-25 my-8">
     <div class="py-4 md:flex md:justify-between">
         <div class="mb-6 md:mb-0">
         <a href="https://discord.gg/crafty" class="flex items-center mb-4 sm:mb-0">
