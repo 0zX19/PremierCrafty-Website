@@ -87,7 +87,7 @@ export default function Index() {
           </div>
       </div>
       <hr className="my-6 border-gray-200 sm:mx-auto dark:border-gray-700 lg:my-8"/>
-          <div className="col-span-1 grid grid-cols-1 lg:grid-cols-1 gap-x-8 gap-y-4">
+          <div className="col-span-1 grid grid-cols-1 lg:grid-cols-2 gap-x-8 gap-y-4">
             <div className="max-w-md mx-auto w-full bg-gradient-to-br from-neutral-900/90 to-neutral-900/50 rounded-xl shadow-md overflow-hidden transform transition-all hover:scale-100 delay-300 duration-500">
                 <img src="/img/help.png"  width="1024" className="hidden bg-no-repeat bg-center mb-5 shadow-xl mx-auto lg:block rounded-xl shadow-black bg-contain" />
                 <div className="md:flex">
@@ -100,26 +100,12 @@ export default function Index() {
                     </div>
                 </div>
                 </div>
-            </div>
-            <hr className="my-6 border-gray-200 sm:mx-auto dark:border-gray-700 lg:my-8"/>
-            <div className="col-span-1 grid grid-cols-1 lg:grid-cols-1 gap-x-8 gap-y-4">
-            <div className="max-w-md mx-auto bg-gradient-to-br from-neutral-900/90 to-neutral-900/50 rounded-xl shadow-md overflow-hidden transform transition-all hover:scale-100 delay-300 duration-500">
+                <div className="max-w-md mx-auto bg-gradient-to-br from-neutral-900/90 to-neutral-900/50 rounded-xl shadow-md overflow-hidden transform transition-all hover:scale-100 delay-300 duration-500">
                 <iframe src="https://discord.com/widget?id=921023335356313600&theme=dark" className="hidden bg-no-repeat bg-center mb-5 mr-4 shadow-xl mx-auto lg:block rounded-xl shadow-black bg-contain" width="330" height="500" allowtransparency="true" frameborder="1" sandbox="allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts"></iframe>     
                     <div className="md:shrink-0">
                     </div>
                    <div className="p-8 lg:justify-start justify-center items-center lg:items-start">
                    <div className="flex flex-col lg:justify-start justify-center items-center lg:items-start mt-5 lg:mt-0 w-full">
-                      <div className="flex items-center">
-                          <p className="flex items-center text-white text-4xl font-semibold">
-                            Members
-                          </p>
-                        <Tippy content={`Online`} animation="shift-away" arrow={false}>
-                          <span className={`ml-2 text-online px-2 py-1 font-normal rounded-md text-sm`}>
-                            <i className={`fa fa-circle text-online mr-2`} />Online
-                          </span>
-                        </Tippy> 
-                      </div>
-                      <div className="py-3"/>
                    <iframe src="https://discord.com/widget?id=921023335356313600&theme=dark" className="lg:hidden rounded-xl mb-5 mr-4 shadow-xl shadow-black bg-center mx-auto bg-contain" width="330" height="500" allowtransparency="true" frameborder="1" sandbox="allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts"></iframe>     
                     </div>
                     </div>
