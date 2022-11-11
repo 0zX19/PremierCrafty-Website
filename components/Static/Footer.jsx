@@ -22,28 +22,28 @@ export default function Footer() {
                                 <ul class="text-gray-600 dark:text-gray-400">
                                     <li class="mb-4">
                                     <Link href="/about">
-                                        <a className="mr-4 hover:underline md:mr-6">
+                                        <a className="hover:underline">
                                         <i className={`fa-solid fa-scroll`}/> About Us
                                         </a>
                                     </Link>
                                     </li>
                                     <li>
                                     <Link href="/partners">
-                                        <a className="mr-4 hover:underline md:mr-6">
+                                        <a className="hover:underline">
                                         <i className={`fa fa-handshake`}/> Partners
                                         </a>
                                     </Link>
                                     </li>
                                     <li>
                                     <Link href="/">
-                                        <a className="mr-4 hover:underline md:mr-6">
+                                        <a className="hover:underline">
                                         <i className={`fas fa-robot`}/> Bot Cathy
                                         </a>
                                     </Link>
                                     </li>
                                     <li>
                                     <Link href="/staff">
-                                        <a className="mr-4 hover:underline md:mr-6">
+                                        <a className="hover:underline">
                                         <i className={`fa-solid fa-user-tie`}/> Staff & Teams
                                         </a>
                                     </Link>
@@ -55,14 +55,14 @@ export default function Footer() {
                                 <ul class="text-gray-600 dark:text-gray-400">
                                     <li class="mb-4">
                                     <Link href="/privacy">
-                                        <a className="mr-4 hover:underline md:mr-6">
+                                        <a className="hover:underline">
                                         <i className={`fas fa-shield-alt`}/> Privacy Policy
                                         </a>
                                     </Link>
                                     </li>
                                     <li>
                                     <Link href="/tos">
-                                        <a className="mr-4 hover:underline md:mr-6">
+                                        <a className="hover:underline">
                                         <i className={`fa fa-shield`}/> Terms Of Service
                                         </a>
                                     </Link>
@@ -74,7 +74,7 @@ export default function Footer() {
                 <ul class="text-gray-600 dark:text-gray-400">
                     <li class="mb-4">
                     <Link href="https://discord.com/api/oauth2/authorize?client_id=909383364555988993&permissions=1618568661073&scope=bot">
-                        <a className="mr-4 hover:underline md:mr-6">
+                        <a className="hover:underline">
                          <i className={`fas fa-robot`}/> Invite Cathy
                         </a>
                     </Link>
