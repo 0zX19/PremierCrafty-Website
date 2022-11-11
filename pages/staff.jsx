@@ -164,7 +164,7 @@ I am mer. Founder of <a className="text-blue" href="https://discord.gg/CV5WQuWf9
                   <img alt="artana" src="/img/artana.jpg" width="1024" className="rounded-lg" height="512" />
                   <a className="text-md font-semibold uppercase text-indigo-500 h-24">Designer</a>
                   <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>Emotions can be described by arts</p>
-                <div class="flex mt-2">
+                <div class="mt-6 pr-4 lg:pb-0 w-4/5 lg:w-full mx-auto flex flex-wrap items-center justify-evenly">
                 <a target="_blank" rel="norefferer" href="mailto:testgigan@gmail.com" className="text-gray-400 hover:text-gray-900 dark:hover:text-white shadow-lg transition-all ease-out duration-300">
                     <i className={`cursor-pointer fa-duotone fa-mailbox fa-2x text-white`}/>
                 </a>
