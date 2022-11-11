@@ -7,16 +7,15 @@ export default function Footer() {
 
     return (
         <>
-<footer className="py-10">
-                <div className="p-4 rounded-lg shadow md:px-6 md:py-8 bg-gradient-to-br from-neutral-900/90 to-neutral-900/50 ">
-                    <div className="sm:flex sm:items-center sm:justify-between">
+<footer className="p-4 bg-black sm:p-6 dark:bg-gray-900">
+                <div className="md:flex md:justify-between ">
+                    <div className="mb-6 md:mb-0">
                         <a href="https://discord.gg/crafty" class="flex items-center mb-4 sm:mb-0">
                             <img src="https://cdn.discordapp.com/attachments/922681442885054565/992684405795594290/1647036279919.png" class="mr-3 h-8" alt="Crafty Logo" />
                             <span class="self-center text-2xl font-semibold whitespace-nowrap dark:text-white">Premier Crafty</span>
                         </a>
                         <div>
-                        <div className="py-4"/>
-                        <ul class="flex flex-wrap items-center mb-6 text-sm text-gray-500 sm:mb-0 dark:text-gray-400">
+                        <div className="grid grid-cols-2 gap-8 sm:gap-6 sm:grid-cols-3"/>
                         {/* PAGES */}
                             <div>
                             <h2 class="mb-6 text-sm font-semibold text-gray-900 uppercase dark:text-white">Pages</h2>
@@ -90,7 +89,6 @@ export default function Footer() {
                                 </ul>
                             </div>
                         {/* AKHIR LINKS */}
-                        </ul>
                     </div>
                     </div>
                     <hr className="my-6 border-gray-200 sm:mx-auto dark:border-gray-700 lg:my-8"/>
