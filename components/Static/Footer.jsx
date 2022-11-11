@@ -8,8 +8,8 @@ export default function Footer() {
     return (
         <>
 
-<footer class="py-4">
-    <div class="md:flex md:justify-between">
+<footer class="py-25">
+    <div class="py-4 md:flex md:justify-between">
         <div class="mb-6 md:mb-0">
         <a href="https://discord.gg/crafty" class="flex items-center mb-4 sm:mb-0">
                             <img src="https://cdn.discordapp.com/attachments/922681442885054565/992684405795594290/1647036279919.png" class="mr-3 h-8" alt="Crafty Logo" />
@@ -20,7 +20,7 @@ export default function Footer() {
         <div>
                             <h2 class="mb-6 text-sm font-semibold text-gray-900 uppercase dark:text-white">Pages</h2>
                                 <ul class="text-gray-600 dark:text-gray-400">
-                                    <li class="mb-4">
+                                    <li>
                                     <Link href="/about">
                                         <a className="hover:underline">
                                         <i className={`fa-solid fa-scroll`}/> About Us
@@ -53,7 +53,7 @@ export default function Footer() {
             <div>
                                 <h2 class="mb-6 text-sm font-semibold text-gray-900 uppercase dark:text-white">Legal</h2>
                                 <ul class="text-gray-600 dark:text-gray-400">
-                                    <li class="mb-4">
+                                    <li>
                                     <Link href="/privacy">
                                         <a className="hover:underline">
                                         <i className={`fas fa-shield-alt`}/> Privacy Policy
