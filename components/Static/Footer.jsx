@@ -17,53 +17,79 @@ export default function Footer() {
                         <div>
                         <div className="py-4"/>
                         <ul class="flex flex-wrap items-center mb-6 text-sm text-gray-500 sm:mb-0 dark:text-gray-400">
-                             <div>
-                                <Link href="/tos">
-                                    <a className="mr-4 hover:underline md:mr-6">
-                                    <i className={`fa fa-shield`}/> Terms Of Service
-                                    </a>
-                                </Link>
-                            </div>
-                            
+                        {/* PAGES */}
                             <div>
-                                <Link href="/privacy">
-                                    <a className="mr-4 hover:underline md:mr-6">
-                                    <i className={`fas fa-shield-alt`}/> Privacy Policy
-                                    </a>
-                                </Link>
+                            <h2 class="mb-6 text-sm font-semibold text-gray-900 uppercase dark:text-white">Pages</h2>
+                                <ul class="text-gray-600 dark:text-gray-400">
+                                    <li class="mb-4">
+                                    <Link href="/about">
+                                        <a className="mr-4 hover:underline md:mr-6">
+                                        <i className={`fa-solid fa-scroll`}/> About Us
+                                        </a>
+                                    </Link>
+                                    </li>
+                                    <li>
+                                    <Link href="/partners">
+                                        <a className="mr-4 hover:underline md:mr-6">
+                                        <i className={`fa fa-handshake`}/> Partners
+                                        </a>
+                                    </Link>
+                                    </li>
+                                    <li>
+                                    <Link href="/">
+                                        <a className="mr-4 hover:underline md:mr-6">
+                                        <i className={`fas fa-robot`}/> Bot Cathy
+                                        </a>
+                                    </Link>
+                                    </li>
+                                    <li>
+                                    <Link href="/staff">
+                                        <a className="mr-4 hover:underline md:mr-6">
+                                        <i className={`fa-solid fa-user-tie`}/> Staff & Teams
+                                        </a>
+                                    </Link>
+                                    </li>
+                                </ul>
                             </div>
-                            
+                        {/* AKHIR PAGES */}
+
+
+                        {/* LEGAL */}
                             <div>
-                                <Link href="/about">
-                                    <a className="mr-4 hover:underline md:mr-6">
-                                    <i className={`fa-solid fa-scroll`}/> About Us
-                                    </a>
-                                </Link>
+                                <h2 class="mb-6 text-sm font-semibold text-gray-900 uppercase dark:text-white">Legal</h2>
+                                <ul class="text-gray-600 dark:text-gray-400">
+                                    <li class="mb-4">
+                                    <Link href="/privacy">
+                                        <a className="mr-4 hover:underline md:mr-6">
+                                        <i className={`fas fa-shield-alt`}/> Privacy Policy
+                                        </a>
+                                    </Link>
+                                    </li>
+                                    <li>
+                                    <Link href="/tos">
+                                        <a className="mr-4 hover:underline md:mr-6">
+                                        <i className={`fa fa-shield`}/> Terms Of Service
+                                        </a>
+                                    </Link>
+                                    </li>
+                                </ul>
                             </div>
-                            
+                        {/* AKHIR LEGAL */}
+
+                         {/* LINKS */}
                             <div>
-                                <Link href="/partners">
-                                    <a className="mr-4 hover:underline md:mr-6">
-                                    <i className={`fa fa-handshake`}/> Partners
-                                    </a>
-                                </Link>
+                                <h2 class="mb-6 text-sm font-semibold text-gray-900 uppercase dark:text-white">Links</h2>
+                                <ul class="text-gray-600 dark:text-gray-400">
+                                    <li class="mb-4">
+                                    <Link href="https://discord.com/api/oauth2/authorize?client_id=909383364555988993&permissions=1618568661073&scope=bot">
+                                        <a className="mr-4 hover:underline md:mr-6">
+                                        <i className={`fas fa-robot`}/> Invite Cathy
+                                        </a>
+                                    </Link>
+                                    </li>
+                                </ul>
                             </div>
-                           
-                            <div>
-                                <Link href="https://discord.com/api/oauth2/authorize?client_id=909383364555988993&permissions=1618568661073&scope=bot">
-                                    <a className="mr-4 hover:underline md:mr-6">
-                                    <i className={`fas fa-robot`}/> Invite Cathy
-                                    </a>
-                                </Link>
-                            </div>
-                            
-                            <div>
-                                <Link href="/staff">
-                                    <a className="hover:underline">
-                                    <i className={`fa-solid fa-user-tie`}/> Staff & Teams
-                                    </a>
-                                </Link>
-                            </div>
+                        {/* AKHIR LINKS */}
                         </ul>
                     </div>
                     </div>
