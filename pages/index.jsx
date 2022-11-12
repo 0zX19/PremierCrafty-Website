@@ -101,7 +101,7 @@ export default function Index() {
                 </div>
                 </div>
                 <div className="max-w-md mx-auto w-full bg-gradient-to-br from-neutral-900/90 to-neutral-900/50 rounded-xl shadow-md overflow-hidden transform transition-all hover:scale-100 delay-300 duration-500">
-                <iframe src="https://discord.com/widget?id=921023335356313600&theme=dark" className="hidden bg-no-repeat bg-center mb-5 mr-4 shadow-xl mx-auto lg:block rounded-xl shadow-black bg-contain" width="330" height="500" allowtransparency="true" frameborder="1" sandbox="allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts"></iframe>     
+                <iframe src="https://discord.com/widget?id=921023335356313600&theme=dark" className="lg:hidden rounded-xl mb-5 mr-4 shadow-xl shadow-black bg-center mx-auto bg-contain" width="330" height="500" allowtransparency="true" frameborder="1" sandbox="allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts"></iframe>     
                 <div className="md:flex">
                     <div className="md:shrink-0">
                     </div>
@@ -109,8 +109,8 @@ export default function Index() {
                     <h2 className="mt-1 leading-tight text-2xl font-semibold text-indigo-500 hover:underline text-center">Cathy</h2>
                     <p className="mt-2 text-center text-white-500/150 list-inside text-slate-500">Multipurpose discord bot using Indonesian language, helpfull for your server events and daily activity</p>
                     </div> */}
-                    <iframe src="https://discord.com/widget?id=921023335356313600&theme=dark" className="lg:hidden rounded-xl mb-5 mr-4 shadow-xl shadow-black bg-center mx-auto bg-contain" width="330" height="500" allowtransparency="true" frameborder="1" sandbox="allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts"></iframe>     
                 </div>
+                <iframe src="https://discord.com/widget?id=921023335356313600&theme=dark" className="hidden bg-no-repeat bg-center mb-5 mr-4 shadow-xl mx-auto lg:block rounded-xl shadow-black bg-contain" width="330" height="500" allowtransparency="true" frameborder="1" sandbox="allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts"></iframe>     
                 </div>
             </div>
       </>
