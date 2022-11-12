@@ -15,7 +15,10 @@ export default function Footer() {
                             <img src="https://cdn.discordapp.com/attachments/922681442885054565/992684405795594290/1647036279919.png" class="mr-3 h-8" alt="Crafty Logo" />
                             <span class="self-center text-2xl font-semibold whitespace-nowrap dark:text-white">Premier Crafty</span>
                         </a>
-                        <div>
+               
+        </div>
+                <div class="grid grid-cols-2 gap-8 sm:gap-6 sm:grid-cols-4">
+                <div>
                 <h2 class="mb-6 text-sm font-semibold text-gray-900 uppercase dark:text-white">Help And Support</h2>
                 <ul class="text-gray-600 dark:text-gray-400">
                     <li class="mb-4">
@@ -25,8 +28,6 @@ export default function Footer() {
                     </li>
                 </ul>
             </div>
-        </div>
-                <div class="grid grid-cols-2 gap-8 sm:gap-6 sm:grid-cols-3">
                 <div>
                             <h2 class="mb-6 text-sm font-semibold text-gray-900 uppercase dark:text-white">Company</h2>
                                 <ul class="text-gray-600 dark:text-gray-400">
