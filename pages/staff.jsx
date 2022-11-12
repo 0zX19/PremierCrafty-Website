@@ -159,10 +159,10 @@ I am mer. Founder of <a className="text-blue" href="https://discord.gg/CV5WQuWf9
 {/* Graphic Design */}
             {/* Artana Putra */}
             <a href="https://discord.com/users/371163910805520386" target="_blank" rel="noreferrer" className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-evenly place-content-center">
-                <h5 className="mt-1 leading-tight text-2xl text-indigo-500 hover:underline text-center">Graphic Design</h5>
+                <h5 className="mt-1 leading-tight text-2xl text-indigo-500 hover:underline text-center">Designer</h5>
                 <h2 className="mt-1 text-2xl font-semibold text-white hover:underline text-center">ArtanaPutra002#9713</h2>
                   <img alt="artana" src="/img/artana.jpg" width="1024" className="rounded-lg" height="512" />
-                  <a className="text-md font-semibold uppercase text-indigo-500 h-24">Designer</a>
+                  <a className="text-md font-semibold uppercase text-indigo-500 h-24">Graphic Design</a>
                   <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>Emotions can be described by arts</p>
                 <div class="mt-6 pr-4 lg:pb-0 w-4/5 lg:w-full mx-auto flex flex-wrap items-center justify-evenly">
                 <a target="_blank" rel="norefferer" href="mailto:testgigan@gmail.com" className="text-gray-400 hover:text-gray-900 dark:hover:text-white shadow-lg transition-all ease-out duration-300">
