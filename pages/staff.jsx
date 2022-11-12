@@ -8,14 +8,14 @@ export default function Staff() {
     <>
         <div className="py-4 mb-30 max-w-3xl mx-auto">
         <div className="flex w-full justify-center">
-      <img width="500" height="100" src="/img/bck3.png" />
-      </div>
+            <img width="500" height="100" src="/img/bck3.png" />
+        </div>
       
-      <h1 className="py-7 animateHeader text-4xl font-extrabold text-center text-white">
-                    <i className="fa-solid fa-user-tie text-amber-400 mr-2"/> 
-                    Staff & Teams
-                </h1>
-</div>
+            <h1 className="py-7 animateHeader text-4xl font-extrabold text-center text-white">
+                <i className="fa-solid fa-user-tie text-amber-400 mr-2"/> 
+                Staff & Teams
+            </h1>
+        </div>
             
 <div className="py-4 place-content-center">
 <div className="py-4"/>
@@ -27,7 +27,7 @@ export default function Staff() {
                 <h5 className="mt-1 leading-tight text-2xl text-indigo-500 hover:underline text-center">Owner</h5>
                 <h2 className="mt-1 text-2xl font-semibold text-white hover:underline text-center">! ☠ | mer.#2878</h2>
                   <img alt="Merta" src="/img/merta.png" width="1024" className="rounded-lg" height="512" />
-                  <a className="text-md font-semibold uppercase text-indigo-500 h-24">IT Support</a>
+                  <a className="text-md font-semibold uppercase text-indigo-500 hover:underline text-center">IT Support</a>
                   <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}> Hi people.
 I am mer. Founder of <a className="text-blue" href="https://discord.gg/CV5WQuWf9G">Premier Crafty</a> and engineer of any discord servers. I am using discord since 2016 and start to be a server engineer since 2018. Currently starting a shop for custom discord bot, server engineer, etc. You can join our official server to check more details of us ❤</p>
                 <div class="mt-6 pr-4 lg:pb-0 w-4/5 lg:w-full mx-auto flex flex-wrap items-center justify-evenly">
