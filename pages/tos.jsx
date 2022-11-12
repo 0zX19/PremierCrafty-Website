@@ -19,19 +19,19 @@ export default function Tos() {
                     </div>
                     <div class="p-8">
                     <p class="mt-2 text-left list-inside text-slate-500">
-                      • By ordering in our shop, you agree that you have read, understood, and accepted these terms. 
+                      1. By ordering in our shop, you agree that you have read, understood, and accepted these terms. 
                       <div class="p-4"/>
-                      • You are strictly prohibited to use our bot or any features against the ToS of discord or for illegal purposes
+                      2. You are strictly prohibited to use our bot or any features against the ToS of discord or for illegal purposes
                       <div class="p-4"/>
-                      • Especially for discord bots, we refuse to work on projects that harm other parties, such as spamming, scamming, and others
+                      3 Especially for discord bots, we refuse to work on projects that harm other parties, such as spamming, scamming, and others
                       <div class="p-4"/>
-                      • All source code that we sell is entirely made by the Premier Crafty's team and licensed.
+                      4. All source code that we sell is entirely made by the Premier Crafty's team and licensed.
                       <div class="p-4"/>
-                      • We are not responsible for errors or bugs if the customer modifies the previously agreed code.
+                      5. We are not responsible for errors or bugs if the customer modifies the previously agreed code.
                       <div class="p-4"/>
-                      • All source code that we sell is not for resale.
+                      6. All source code that we sell is not for resale.
                       <div class="p-4"/>
-                      • We will take strict action against users who violate this term of services.
+                      7. We will take strict action against users who violate this term of services.
                     </p>
                     </div>
                 </div>
