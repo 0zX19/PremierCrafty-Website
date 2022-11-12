@@ -45,6 +45,13 @@ export default function AwardApp({ Component, pageProps }) {
       icon: "fa-solid fa-user-tie",
       activeIcon: "fa-solid fa-user-tie",
       href: "/staff",
+    },
+        {
+      link: true,
+      name: "Contact Us",
+      icon: "fal fa-phone",
+      activeIcon: "fal fa-phone",
+      href: "/contact",
     }
   ]
 

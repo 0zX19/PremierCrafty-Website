@@ -7,7 +7,7 @@ export default function Tos() {
       </div>
             </div>
             <div className="py-4 mt-8 max-w-3xl mx-auto">
-            <h2 className="animateHeader text-2xl text-center text-white">
+            <h2 className="animateHeader text-2xl font-extrabold text-center text-white">
                 <i className={"text-amber-400 fa fa-shield fa-2x"}/> Terms of Services
                 </h2>
             </div>
@@ -18,7 +18,7 @@ export default function Tos() {
                     <div class="md:shrink-0">
                     </div>
                     <div class="p-8">
-                    <p class="mt-2 text-left list-inside text-slate-500">
+                    <p class="mt-2 text-left list-inside text-white">
                       1. By ordering in our shop, you agree that you have read, understood, and accepted these terms. 
                       <div class="p-4"/>
                       2. You are strictly prohibited to use our bot or any features against the ToS of discord or for illegal purposes
