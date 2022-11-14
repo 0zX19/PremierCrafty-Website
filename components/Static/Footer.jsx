@@ -13,21 +13,25 @@ export default function Footer() {
                         <div className="col-span-3">
                             <div className="flex items-center space-x-5">
                                 <img src="https://cdn.discordapp.com/attachments/922681442885054565/992684405795594290/1647036279919.png" className="rounded-full w-12" />
-                                <p className="font-semibold text-xl text-white">Powered By Premier Crafty</p>
+                                <p className="font-semibold text-xl text-white">Premier Crafty</p>
                             </div>
                         </div>
                 <div class="grid grid-cols-2 gap-8 sm:gap-6 sm:grid-cols-4">
-                <div>
-                <h2 class="mb-6 text-sm font-semibold text-gray-900 uppercase dark:text-white">Help And Support</h2>
-                <ul class="text-gray-600 dark:text-gray-400">
-                    <li class="mb-4">
-                    <Link href="/contact">
-                        <a className="hover:underline text-lg font-medium">Contact Us</a>
-                    </Link>
-                    </li>
-                </ul>
-            </div>
-                <div>
+                <div className="col-span-1">
+                            <div>
+                                <h2 class="mb-6 text-sm font-semibold text-gray-900 uppercase dark:text-white">Help And Support</h2>
+                                <ul class="text-gray-600 dark:text-gray-400">
+                                    <li class="mb-4">
+                                    <Link href="/contact">
+                                        <a className="hover:underline text-lg font-medium">Contact Us</a>
+                                    </Link>
+                                    </li>
+                                </ul>
+                            </div>
+                </div>
+
+                <div className="col-span-1">
+                            <div>
                             <h2 class="mb-6 text-sm font-semibold text-gray-900 uppercase dark:text-white">Company</h2>
                                 <ul class="text-gray-600 dark:text-gray-400">
                                     <li>
@@ -52,6 +56,7 @@ export default function Footer() {
                                     </li>
                                 </ul>
                             </div>
+                         </div>
             <div>
                                 <h2 class="mb-6 text-sm font-semibold text-gray-900 uppercase dark:text-white">Legal</h2>
                                 <ul class="text-gray-600 dark:text-gray-400">
