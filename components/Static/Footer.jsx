@@ -90,7 +90,7 @@ export default function Footer() {
     </div>
     <hr class="my-6 border-gray-200 sm:mx-auto dark:border-gray-700 lg:my-8"/>
     <div class="py-6 px-4 md:flex md:items-center md:justify-between">
-        <span className="block text-lg text-white sm:text-center dark:text-gray-400">&copy; {new Date().getFullYear()} Premier Crafty.
+        <span className="block text-lg text-white sm:text-center dark:text-gray-400">Copyright &copy; {new Date().getFullYear()} Premier Crafty. All rights reserved.
         </span>
         <div className="flex mt-4 space-x-6 sm:justify-center md:mt-0">
                         <a href="https://instagram.com/premiercrafty/" className="text-gray-400 hover:text-gray-900 dark:hover:text-white">
