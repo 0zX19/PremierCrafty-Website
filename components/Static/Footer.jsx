@@ -9,7 +9,7 @@ export default function Footer() {
         <>
 
 <footer class="py-25 my-8">
-    <div class="py-4 md:flex md:justify-between">
+    <div class="py-10 md:flex md:justify-between">
         <div class="mb-6 md:mb-0">
         <a href="https://discord.gg/crafty" class="flex items-center mb-4 sm:mb-0">
                             <img src="https://cdn.discordapp.com/attachments/922681442885054565/992684405795594290/1647036279919.png" class="mr-3 h-8" alt="Crafty Logo" />
@@ -17,7 +17,6 @@ export default function Footer() {
                         </a>
                
         </div>
-        <div className="py-4">
                 <div class="grid grid-cols-2 gap-8 sm:gap-6 sm:grid-cols-4">
                 <div>
                 <h2 class="mb-6 text-sm font-semibold text-gray-900 uppercase dark:text-white">Help And Support</h2>
@@ -100,7 +99,6 @@ export default function Footer() {
                         </a>
                     </div>
     </div>
-</div>
 </footer>
 
         </>
