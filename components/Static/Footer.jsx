@@ -19,7 +19,7 @@ export default function Footer() {
                 <div class="grid grid-cols-2 gap-8 sm:gap-6 sm:grid-cols-4">
                 <div className="col-span-1">
                             <div>
-                                <h2 class="mb-6 text-sm font-semibold text-gray-900 uppercase dark:text-white">Help And Support</h2>
+                                <h2 class="text-white font-medium mt-3 sm:mt-0 sm:mb-3">Help And Support</h2>
                                 <ul class="text-gray-600 dark:text-gray-400">
                                     <li class="mb-4">
                                     <Link href="/contact">
@@ -32,7 +32,7 @@ export default function Footer() {
 
                 <div className="col-span-1">
                             <div>
-                            <h2 class="mb-6 text-sm font-semibold text-gray-900 uppercase dark:text-white">Company</h2>
+                            <h2 class="text-white font-medium mt-3 sm:mt-0 sm:mb-3">Company</h2>
                                 <ul class="text-gray-600 dark:text-gray-400">
                                     <li>
                                     <Link href="/about">
@@ -57,8 +57,9 @@ export default function Footer() {
                                 </ul>
                             </div>
                          </div>
-            <div>
-                                <h2 class="mb-6 text-sm font-semibold text-gray-900 uppercase dark:text-white">Legal</h2>
+                         <div className="col-span-1">
+                            <div>
+                                <h2 class="text-white font-medium mt-3 sm:mt-0 sm:mb-3">Legal</h2>
                                 <ul class="text-gray-600 dark:text-gray-400">
                                     <li>
                                     <Link href="/privacy">
@@ -72,8 +73,10 @@ export default function Footer() {
                                     </li>
                                 </ul>
                             </div>
-            <div>
-                <h2 class="mb-6 text-sm font-semibold text-gray-900 uppercase dark:text-white">Links</h2>
+                            </div>
+            <div className="col-span-1">
+                <div>
+                <h2 class="text-white font-medium mt-3 sm:mt-0 sm:mb-3">Links</h2>
                 <ul class="text-gray-600 dark:text-gray-400">
                     <li class="mb-4">
                     <Link href="https://discord.com/api/oauth2/authorize?client_id=909383364555988993&permissions=1618568661073&scope=bot">
@@ -82,11 +85,12 @@ export default function Footer() {
                     </li>
                 </ul>
             </div>
+            </div>
         </div>
     </div>
     <hr class="my-6 border-gray-200 sm:mx-auto dark:border-gray-700 lg:my-8"/>
     <div class="py-6 px-4 md:flex md:items-center md:justify-between">
-        <span className="block text-lg text-gray-500 sm:text-center dark:text-gray-400">&copy; {new Date().getFullYear()} Premier Crafty.
+        <span className="block text-lg text-white sm:text-center dark:text-gray-400">&copy; {new Date().getFullYear()} Premier Crafty.
         </span>
         <div className="flex mt-4 space-x-6 sm:justify-center md:mt-0">
                         <a href="https://instagram.com/premiercrafty/" className="text-gray-400 hover:text-gray-900 dark:hover:text-white">
