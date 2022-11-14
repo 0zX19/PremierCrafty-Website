@@ -15,7 +15,7 @@ export default function Contact() {
                 </h1>
             </div>
             <div className=" flex justify-center flex-col items-center">
-            <div className="max-w-lg w-full drop-shadow-2xl">
+            <div className="max-w-lg w-full drop-shadow-2xl shadow-cyan-500">
                 <a target="_blank" rel="norefferer" href="https://instagram.com/premiercrafty/">
                     <div className="mt-2 flex justify-between text-white bg-gradient-to-r from-cyan-500 to-blue-500 hover:bg-gradient-to-bl focus:ring-4 focus:outline-none focus:ring-cyan-300 dark:focus:ring-cyan-800 font-medium rounded-lg text-sm text-center px-4 py-2 items-center transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 hover:bg-indigo-500 duration-300">
                     <i className={`fa-brands fa-instagram fa-2x text-white`} />
