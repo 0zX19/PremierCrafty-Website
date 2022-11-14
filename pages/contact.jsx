@@ -18,7 +18,7 @@ export default function Contact() {
                 <div className="md:flex">
                     <div className="md:shrink-0">
                     </div>
-                    <div className="p-8">
+                    <div className="p-8 pb-8 pr-4 px-8">
                     <div className=" flex justify-center flex-col items-center">
             <div className="max-w-lg w-full">
                 <a target="_blank" rel="norefferer" href="https://instagram.com/premiercrafty/">
