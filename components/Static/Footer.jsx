@@ -12,7 +12,7 @@ export default function Footer() {
     <div class="py-10 md:flex md:justify-between">
         <div class="mb-6 md:mb-0">
         <a href="https://discord.gg/crafty" class="flex items-center mb-4 sm:mb-0">
-                            <img src="https://cdn.discordapp.com/attachments/922681442885054565/992684405795594290/1647036279919.png" class="rounded-full w-12 mr-3 h-8" alt="Crafty Logo" />
+                            <img src="https://cdn.discordapp.com/attachments/922681442885054565/992684405795594290/1647036279919.png" class="rounded-full w-12 space-x-5" alt="Crafty Logo" />
                             <span class="self-center text-2xl font-semibold whitespace-nowrap dark:text-white">Premier Crafty</span>
                         </a>
                
