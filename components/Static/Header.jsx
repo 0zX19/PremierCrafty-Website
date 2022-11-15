@@ -169,7 +169,6 @@ const Header = ({ $, NavItems }) => {
                         <Link href="https://discord.com/api/oauth2/authorize?client_id=909383364555988993&permissions=1618568661073&scope=bot">
                             <a className="w-11 h-11 flex items-center justify-center shadow-lg gap-x-2 shadow-amber-600/20 rounded-xl py-2.5 font-medium px-7 bg-gradient-to-tl from-amber-500 to-amber-700 text-white hover:opacity-80 transition-all duration-200 relative">
                             <i className="fas fa-robot text-zin-900"/>
-                            Invite
                             </a>
                     </Link>
                     </div>
