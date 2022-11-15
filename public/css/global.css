@@ -445,9 +445,9 @@ code.embed-code {
 	animation: pulse-dnd 2s infinite;
   }
   .pulse-avatar-online {
-	background-color: #46f154;
+	background-color: green;
 	border-radius: 50%;
-	animation: pulse-online 3s infinite;
+	animation: pulse-online 2s infinite;
   }
   .pulse-avatar-idle {
 	background-color: yellow;
@@ -496,7 +496,7 @@ code.embed-code {
   @keyframes pulse-online {
 	0% {
 	  transform: scale(0.9);
-	  box-shadow: #46f154;
+	  box-shadow: 0 0 0 0 rgba(67, 181, 129, 0.7);
 	}
 	
 	70% {
