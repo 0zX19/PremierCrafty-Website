@@ -12,7 +12,7 @@ export default function About() {
         <p className="animateHeader text-white font-extrabold text-sky-300/100 text-opacity-50 text-center mt-5 uppercase" height="20">
         Indonesian Market and Developers Team. Serving everything you need for your discord server. Starting Discord Bot Commissions, Server Builder, etc.
 	  </p>
-        <div className="animateHeader mt-10 flex flex-wrap items-center justify-center gap-x-4">
+        <div className="animateHeader mt-6 flex flex-wrap items-center justify-center gap-x-4">
             <Link href={"https://discord.gg/v7C7EhPa3P"}>
               <a
                 className={
@@ -34,7 +34,7 @@ export default function About() {
             <div class="max-w-md mx-auto bg-gradient-to-br from-neutral-900/90 to-neutral-900/50 rounded-xl shadow-md overflow-hidden md:max-w-2xl">
                 <div class="md:flex">
                     <div class="p-8">
-                    <h1 class="animateHeader text-white text-xl font-semibold mt-5 text-center text-sky-300/100 text-opacity-50">Premier Crafty is a Market Server for your discord server and user needs, we also provide other services such as Top Up Diamond Mobile Legend and Premium App, please check the Product Category to see some of the services we provide. Some of the provisions that we apply include:</h1>
+                    <h1 class="animateHeader text-white text-xl font-semibold mt-5 list-inside text-sky-300/100 text-opacity-50">Premier Crafty is a Market Server for your discord server and user needs, we also provide other services such as Top Up Diamond Mobile Legend and Premium App, please check the Product Category to see some of the services we provide. Some of the provisions that we apply include:</h1>
                     <p class="mt-2 text-left list-inside text-slate-500">
                     1. Shop Open Order from <a className="text-white">09.00 - 22.00 WIB</a>
                     <div className="py-2"></div>
@@ -79,7 +79,7 @@ export default function About() {
             </div>
         </div>
         <div className="py-4 justify-items-center items-center w-full h-auto">
-        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 xl:grid-cols-3 w-full gap-4 items-center justify-items-center lg:items-start mt-5 lg:mt-0 w-full rounded-lg w-full h-auto justify-evenly">
+        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 xl:grid-cols-3 w-full gap-4 items-center justify-items-center lg:items-start mt-5 lg:mt-0 rounded-lg h-auto justify-evenly">
                 {/* Server Builder */}
                 <a className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-evenly">
                 <img alt="serverbuilder" src="/img/serverbuilder.png" width="1024" className="rounded-lg" height="512" />
