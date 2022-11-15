@@ -16,28 +16,37 @@ export default function Index() {
         <p className="animateHeader text-white font-semibold text-sky-300/100 text-opacity-50 text-center mt-5 uppercase">
         Multipurpose discord bot using Indonesian language, helpfull for your server events and daily activity
 	  </p>
-        <div className="animateHeader mt-10 flex flex-wrap items-center justify-center gap-x-4">
-  
-            <Link href={"https://discord.com/api/oauth2/authorize?client_id=909383364555988993&permissions=1618568661073&scope=bot"}>
-              <a
-                className={
-                  "flex items-center px-6 justify-center gap-x-2 shadow-lg shadow-amber-600/20 rounded-xl py-4 font-medium bg-gradient-to-bl from-amber-700 to-amber-500 hover:opacity-80 transition duration-200 text-white" 
-                }
-              >
-        <i className={`fas fa-robot`}/> Invite bot
-              </a>
-            </Link>
-            <Link href={"https://discord.gg/crafty"}>
-              <a
-                className={
-                  "flex items-center px-6 justify-center gap-x-2 shadow-lg shadow-amber-600/20 rounded-xl py-4 font-medium bg-gradient-to-bl from-amber-700 to-amber-500 hover:opacity-80 transition duration-200 text-white" 
-                }
-              >
-        <i className="fa fa-share-alt" /> Support Server
-              </a>
-            </Link>
-  <div className="py-10"></div>
-        </div>
+    <div className="bg-neutral-800/10 shadow-xl rounded-lg w-full h-auto mt-6" height="300">
+                                <div className="relative">
+                                    <div className="flex flex-col lg:flex-row justify-between w-full p-6 px-8 items-center h-full">
+                                    <div className="flex flex-col lg:justify-start justify-center items-center lg:items-start mt-5 lg:mt-0 w-full">
+                                        <div className="flex items-center">
+                                        <p className="flex items-center text-white text-4xl font-semibold">
+                                        Cathy
+                                        </p>
+                                        <Tippy content={`Online`} animation="shift-away" arrow={false}>
+                                            <span className={`ml-2 text-online px-2 py-1 font-normal rounded-md text-sm`}>
+                                                <i className={`fa fa-circle text-online mr-2`} />Online
+                                            </span>
+                                        </Tippy>
+                                    
+                                        </div>
+                                        <p className="text-white/50 text-md mt-3">
+                                        <a className="text-white">Hi~ I am Cathy ! Nice to meet you. I have many fun commands which can bring a new twist to your server , I am new on Discord but i am sure you will enjoy my presence ❤ . Hope you have a great day</a>
+                                        </p>
+                                    </div>
+                                    <div className={`order-first lg:order-last flex-shrink-0 relative w-[160px] h-[160px] rounded-full pulse-avatar-online `}>
+                                        <img alt="cathy" src={`/img/cathy.png`} width="160" height="160" className={`bg-neutral-700 w-[160px] h-[160px] rounded-full`} />
+                                        <div className={`bg-[#040404] rounded-full px-[4px] py-[1px] flex items-center absolute bottom-0 right-4`}>
+                                        <Tippy content="Online" animation="shift-away" arrow={false}>
+                                            <i className={`fad fa-circle text-2xl text-online`} />
+                                        </Tippy>
+                                        </div>
+                                    </div>
+                                    
+                                    </div>
+                                </div>
+                            </div>
       </div>
       <div className="py-10 max-w-3xl mx-auto">
       <h2 className="animateHeader text-2xl font-extrabold text-center text-white">
