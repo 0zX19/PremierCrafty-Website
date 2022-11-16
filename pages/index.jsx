@@ -118,7 +118,7 @@ export default function Index() {
                 </div>
               </div> */}
               <div className="max-w-md mx-auto w-full bg-gradient-to-br from-neutral-900/90 to-neutral-900/50 rounded-xl shadow-md overflow-hidden transform transition-all hover:scale-100 delay-300 duration-500">
-            <img src="/img/radio.png"  width="450" className="hidden bg-no-repeat bg-center mb-5 shadow-xl mx-auto lg:block rounded-xl shadow-black bg-contain" />
+            <img src="/img/radio.png"  width="295" className="hidden bg-no-repeat bg-center mb-5 shadow-xl mx-auto lg:block rounded-xl shadow-black bg-contain" />
                 <div className="md:flex">
                     <div className="md:shrink-0">
                     </div>
