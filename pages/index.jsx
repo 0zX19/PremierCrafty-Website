@@ -83,7 +83,7 @@ export default function Index() {
                     <div className="md:shrink-0">
                     </div>
                     <div className="p-8">
-                    <h2 className="mt-1 leading-tight text-2xl font-semibold text-indigo-500 hover:underline text-center">
+                    <h2 className="mt-1 leading-tight text-2xl font-semibold text-white hover:underline text-center">
                     <i className={`fa-solid fa-calendar-days text-2xl text-amber-500`} /> Absences</h2>
                     <p className="mt-2 text-center text-white-500/150 list-inside text-slate-500">This features will help you to counting your server staff activity, complettly advance.</p>
                     </div>
@@ -103,27 +103,53 @@ export default function Index() {
                     <div className="md:shrink-0">
                     </div>
                     <div className="p-8">
-                    <h2 className="mt-1 leading-tight text-2xl font-semibold text-indigo-500 hover:underline text-center">
+                    <h2 className="mt-1 leading-tight text-2xl font-semibold text-white hover:underline text-center">
                     <i className={`fa-solid fa-stopwatch text-2xl text-amber-500`}/> Message counter</h2>
                     <p className="mt-2 text-center text-white-500/150 list-inside text-slate-500">This features will help you to counting your server staff activity, complettly advance.</p>
                     </div>
                     <img src="/img/messagecounter.png" width="256" className="lg:hidden rounded-xl mb-5 shadow-xl shadow-black max-w-md mx-auto bg-center bg-contain" />
                 </div>
                 </div>
-              <div>
+              {/* <div>
                 <div className="text-white-300/50">
                   <h2 className="mt-1 leading-tight font-semibold text-2xl text-white hover:underline text-center">
                   <i className={`text-2xl text-amber-500 fa-solid fa-radio`} /> Radio</h2>
                   <p className="text-center font-medium line-clamp-4 text-gray-500/75">Who loves to listening Indonesian Radio? We have 11 different Indonesian Radio Stations with clearly sound.</p>
                 </div>
-              </div>
-              <div>
+              </div> */}
+              <div className="max-w-md mx-auto w-full bg-gradient-to-br from-neutral-900/90 to-neutral-900/50 rounded-xl shadow-md overflow-hidden transform transition-all hover:scale-100 delay-300 duration-500">
+            <img src="/img/radio.png"  width="1024" className="hidden bg-no-repeat bg-center mb-5 shadow-xl mx-auto lg:block rounded-xl shadow-black bg-contain" />
+                <div className="md:flex">
+                    <div className="md:shrink-0">
+                    </div>
+                    <div className="p-8">
+                    <h2 className="mt-1 leading-tight text-2xl font-semibold text-white hover:underline text-center">
+                    <i className={`text-2xl text-amber-500 fa-solid fa-radio`} /> Radio</h2>
+                    <p className="mt-2 text-center text-white-500/150 list-inside text-slate-500">Who loves to listening Indonesian Radio? We have 11 different Indonesian Radio Stations with clearly sound.</p>
+                    </div>
+                    <img src="/img/radio.png" width="256" className="lg:hidden rounded-xl mb-5 shadow-xl shadow-black max-w-md mx-auto bg-center bg-contain" />
+                </div>
+                </div>
+              {/* <div>
                 <div className="text-white-300/50">
                   <h2 className="mt-1 leading-tight font-semibold text-2xl text-white hover:underline text-center">
                   <i className={`fa-solid fa-gamepad text-2xl text-amber-500`} /> Mini Games</h2>
                   <p className="text-center font-medium line-clamp-4 text-gray-500/75">Just a little Indonesian mini games like roll, truth or dare and SOS</p>
                 </div>
-              </div>
+              </div> */}
+            <div className="max-w-md mx-auto w-full bg-gradient-to-br from-neutral-900/90 to-neutral-900/50 rounded-xl shadow-md overflow-hidden transform transition-all hover:scale-100 delay-300 duration-500">
+            <img src="/img/minigames.png"  width="1024" className="hidden bg-no-repeat bg-center mb-5 shadow-xl mx-auto lg:block rounded-xl shadow-black bg-contain" />
+                <div className="md:flex">
+                    <div className="md:shrink-0">
+                    </div>
+                    <div className="p-8">
+                    <h2 className="mt-1 leading-tight text-2xl font-semibold text-white hover:underline text-center">
+                    <i className={`fa-solid fa-gamepad text-2xl text-amber-500`} /> Mini Games</h2>
+                    <p className="mt-2 text-center text-white-500/150 list-inside text-slate-500">Just a little Indonesian mini games like roll, truth or dare and SOS</p>
+                    </div>
+                    <img src="/img/minigames.png" width="256" className="lg:hidden rounded-xl mb-5 shadow-xl shadow-black max-w-md mx-auto bg-center bg-contain" />
+                </div>
+                </div>
           </div>
       </div>
       <hr className="my-6 border-gray-200 sm:mx-auto dark:border-gray-700 lg:my-8"/>
