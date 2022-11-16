@@ -16,7 +16,7 @@ export default function Footer() {
                                 <p className="font-semibold text-xl text-white">Premier Crafty</p>
                             </div>
                         </div>
-                <div class="grid grid-cols-2 gap-8 sm:gap-6 sm:grid-cols-4">
+                <div class="grid grid-cols-2 gap-8 md:grid-cols-3 lg:grid-cols-5">
                 <div className="col-span-1">
                             <div>
                                 <h2 class="text-white font-medium mt-3 sm:mt-0 sm:mb-3">Help And Support</h2>
