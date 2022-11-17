@@ -21,7 +21,7 @@ module.exports = {
     ],
     darkMode: 'media',
     theme: {
-        extend: {     
+        extend: {
          spacing: {
             '11': '2.75rem',
           },
@@ -40,6 +40,15 @@ module.exports = {
                     50: 'var(--50)',
                 }
             },
+            animation: {
+                'goyang': 'goyang 1s ease-in-out infinite',
+                },
+                Keyframes: {
+                    goyang: {
+                      '0%, 100%': { transform: 'rotate(-3deg)'},
+                      '50%': { transform: 'rotate(3deg)' },
+                    }
+                },
         }
     },
     variants: {
@@ -48,13 +57,4 @@ module.exports = {
     plugins: [
         require('@tailwindcss/line-clamp')
     ],
-    animation: {
-    'goyang': 'goyang 1s ease-in-out infinite',
-    },
-    Keyframes: {
-        goyang: {
-          '0%, 100%': { transform: 'rotate(-3deg)'},
-          '50%': { transform: 'rotate(3deg)' },
-        }
-    }
 };
