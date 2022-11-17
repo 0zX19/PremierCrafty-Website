@@ -54,15 +54,15 @@ I am mer. Founder of <a className="text-blue" href="https://discord.gg/CV5WQuWf9
                   <img alt="henhen" src="/img/henhen.png" width="1024" className="rounded-lg transition duration-700 ease-in-out" height="512" />
                   <a className="text-md font-semibold uppercase text-indigo-500 h-24">Head Staff</a>
                   <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>Hello, I am Hen Public Administration at Premier Crafty.  I am also part of the Design Team .  Nice to work with you.</p>
-                <div class="mt-6 pr-4 lg:pb-0 w-4/5 lg:w-full mx-auto flex flex-wrap items-center justify-evenly animate-goyang">
+                <div class="mt-6 pr-4 lg:pb-0 w-4/5 lg:w-full mx-auto flex flex-wrap items-center justify-evenly">
                 <a target="_blank" rel="norefferer" href="mailto:vincensiaaahenny@gmail.com" className="text-gray-400 hover:text-gray-900 dark:hover:text-white shadow-lg transition-all ease-out duration-300">
-                    <i className={`cursor-pointer fa-duotone fa-mailbox fa-2x text-white`}/>
+                    <i className={`cursor-pointer fa-duotone fa-mailbox fa-2x text-white animate-goyang`}/>
                 </a>
                 <a target="_blank" rel="norefferer" href="https://discord.com/users/751662041034522685" className="text-gray-400 hover:text-gray-900 dark:hover:text-white shadow-lg transition-all ease-out duration-300">
-                    <i className={`cursor-pointer fa-brands fa-discord fa-2x text-white`}/>
+                    <i className={`cursor-pointer fa-brands fa-discord fa-2x text-white animate-goyang`}/>
                 </a>
                 <a target="_blank" rel="norefferer" href="https://www.instagram.com/hennyvincensia/" className="text-gray-400 hover:text-gray-900 dark:hover:text-white shadow-lg transition-all ease-out duration-300">
-                    <i className={`cursor-pointer fa-brands fa-instagram fa-2x text-white`}/>
+                    <i className={`cursor-pointer fa-brands fa-instagram fa-2x text-white animate-goyang`}/>
                 </a>
 			</div>
                 </a>
@@ -77,15 +77,15 @@ I am mer. Founder of <a className="text-blue" href="https://discord.gg/CV5WQuWf9
                   <img alt="toki" src="/img/toki.jpg" width="1024" className="rounded-lg transition duration-700 ease-in-out" height="512" />
                   <a className="text-md font-semibold uppercase text-indigo-500 h-24">Developer</a>
                   <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>Just a simple person.</p>
-                <div class="mt-6 pr-4 lg:pb-0 w-4/5 lg:w-full mx-auto flex flex-wrap items-center justify-evenly animate-goyang">
+                <div class="mt-6 pr-4 lg:pb-0 w-4/5 lg:w-full mx-auto flex flex-wrap items-center justify-evenly">
                 <a target="_blank" rel="norefferer" href="https://discord.gg/CV5WQuWf9G" className="text-gray-400 hover:text-gray-900 dark:hover:text-white shadow-lg transition-all ease-out duration-300">
-                    <i className={`cursor-pointer fa-solid fa-briefcase fa-2x text-white`}/>
+                    <i className={`cursor-pointer fa-solid fa-briefcase fa-2x text-white animate-goyang`}/>
                 </a>
                 <a target="_blank" rel="norefferer" href="https://discord.com/users/242969117479403520" className="text-gray-400 hover:text-gray-900 dark:hover:text-white shadow-lg transition-all ease-out duration-300">
-                    <i className={`cursor-pointer fa-brands fa-discord fa-2x text-white`}/>
+                    <i className={`cursor-pointer fa-brands fa-discord fa-2x text-white animate-goyang`}/>
                 </a>
                 <a target="_blank" rel="norefferer" href="https://github.com/ameliakiara" className="text-gray-400 hover:text-gray-900 dark:hover:text-white shadow-lg transition-all ease-out duration-300">
-                    <i className={`cursor-pointer fa-brands fa-github fa-2x text-white`}/>
+                    <i className={`cursor-pointer fa-brands fa-github fa-2x text-white animate-goyang`}/>
                 </a>
 			</div>
                 </a>
@@ -98,15 +98,15 @@ I am mer. Founder of <a className="text-blue" href="https://discord.gg/CV5WQuWf9
                   <img alt="andri" src="/img/andri.jpg" width="1024" className="rounded-lg transition duration-700 ease-in-out" height="512" />
                   <a className="text-md font-semibold uppercase text-indigo-500 h-24">Web Developer/Front End Developer</a>
                   <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>Hi there 👋</p>
-                <div class="mt-6 pr-4 lg:pb-0 w-4/5 lg:w-full mx-auto flex flex-wrap items-center justify-evenly animate-goyang">
+                <div class="mt-6 pr-4 lg:pb-0 w-4/5 lg:w-full mx-auto flex flex-wrap items-center justify-evenly">
                 <a target="_blank" rel="norefferer" href="https://discord.com/users/795708124442918913" className="text-gray-400 hover:text-gray-900 dark:hover:text-white shadow-lg transition-all ease-out duration-300">
-                    <i className={`cursor-pointer fa-brands fa-discord fa-2x text-white`}/>
+                    <i className={`cursor-pointer fa-brands fa-discord fa-2x text-white animate-goyang`}/>
                 </a>
                 <a target="_blank" rel="norefferer" href="https://github.com/andrihermawan1997" className="text-gray-400 hover:text-gray-900 dark:hover:text-white shadow-lg transition-all ease-out duration-300">
-                    <i className={`cursor-pointer fa-brands fa-github fa-2x text-white`}/>
+                    <i className={`cursor-pointer fa-brands fa-github fa-2x text-white animate-goyang`}/>
                 </a>
                 <a target="_blank" rel="norefferer" href="https://instagram.com/andrih_19/" className="text-gray-400 hover:text-gray-900 dark:hover:text-white shadow-lg transition-all ease-out duration-300">
-                    <i className={`cursor-pointer fa-brands fa-instagram fa-2x text-white`}/>
+                    <i className={`cursor-pointer fa-brands fa-instagram fa-2x text-white animate-goyang`}/>
                 </a>
 			</div>
                 </a>
@@ -121,15 +121,15 @@ I am mer. Founder of <a className="text-blue" href="https://discord.gg/CV5WQuWf9
                   <img alt="awan" src="/img/awan2.jpg" width="1024" className="rounded-lg transition duration-700 ease-in-out" height="512" />
                   <a className="text-md font-semibold uppercase text-indigo-500 h-24">Media Digital</a>
                   <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}> hi everyone im awan, such an honor to be your assistant.</p>
-                <div class="mt-6 pr-4 lg:pb-0 w-4/5 lg:w-full mx-auto flex flex-wrap items-center justify-evenly animate-goyang">
+                <div class="mt-6 pr-4 lg:pb-0 w-4/5 lg:w-full mx-auto flex flex-wrap items-center justify-evenly">
                 <a target="_blank" rel="norefferer" href="mailto:felgun11@gmail.com" className="text-gray-400 hover:text-gray-900 dark:hover:text-white shadow-lg transition-all ease-out duration-300">
-                    <i className={`cursor-pointer fa-duotone fa-mailbox fa-2x text-white`}/>
+                    <i className={`cursor-pointer fa-duotone fa-mailbox fa-2x text-white animate-goyang`}/>
                 </a>
                 <a target="_blank" rel="norefferer" href="https://discord.com/users/515872234317807617" className="text-gray-400 hover:text-gray-900 dark:hover:text-white shadow-lg transition-all ease-out duration-300">
-                    <i className={`cursor-pointer fa-brands fa-discord fa-2x text-white`}/>
+                    <i className={`cursor-pointer fa-brands fa-discord fa-2x text-white animate-goyang`}/>
                 </a>
                 <a target="_blank" rel="norefferer" href="https://www.instagram.com/lowkeyfely/" className="text-gray-400 hover:text-gray-900 dark:hover:text-white shadow-lg transition-all ease-out duration-300">
-                    <i className={`cursor-pointer fa-brands fa-instagram fa-2x text-white`}/>
+                    <i className={`cursor-pointer fa-brands fa-instagram fa-2x text-white animate-goyang`}/>
                 </a>
 			</div>
                 </a>
@@ -143,12 +143,12 @@ I am mer. Founder of <a className="text-blue" href="https://discord.gg/CV5WQuWf9
                   <img alt="clara" src="/img/clara.jpg" width="1024" className="rounded-lg transition duration-700 ease-in-out" height="512" />
                   <a className="text-md font-semibold uppercase text-indigo-500 h-24">Marketing</a>
                   <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>im Claraa, from Vietnam. Part of Premier Crafty as a marketing staff.</p>
-                <div class="mt-6 pr-4 lg:pb-0 w-4/5 lg:w-full mx-auto flex flex-wrap items-center justify-evenly animate-goyang">
+                <div class="mt-6 pr-4 lg:pb-0 w-4/5 lg:w-full mx-auto flex flex-wrap items-center justify-evenly">
                 <a target="_blank" rel="norefferer" href="mailto:claracathrine09@gmail.com" className="text-gray-400 hover:text-gray-900 dark:hover:text-white shadow-lg transition-all ease-out duration-300">
-                    <i className={`cursor-pointer fa-duotone fa-mailbox fa-2x text-white`}/>
+                    <i className={`cursor-pointer fa-duotone fa-mailbox fa-2x text-white animate-goyang`}/>
                 </a>
                 <a target="_blank" rel="norefferer" href="https://discord.com/users/750393138249465937" className="text-gray-400 hover:text-gray-900 dark:hover:text-white shadow-lg transition-all ease-out duration-300">
-                    <i className={`cursor-pointer fa-brands fa-discord fa-2x text-white`}/>
+                    <i className={`cursor-pointer fa-brands fa-discord fa-2x text-white animate-goyang`}/>
                 </a>
 			</div>
                 </a>
@@ -164,15 +164,15 @@ I am mer. Founder of <a className="text-blue" href="https://discord.gg/CV5WQuWf9
                   <img alt="artana" src="/img/artana.jpg" width="1024" className="rounded-lg transition duration-700 ease-in-out" height="512" />
                   <a className="text-md font-semibold uppercase text-indigo-500 h-24">Graphic Design</a>
                   <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>Emotions can be described by arts</p>
-                <div class="mt-6 pr-4 lg:pb-0 w-4/5 lg:w-full mx-auto flex flex-wrap items-center justify-evenly animate-goyang">
+                <div class="mt-6 pr-4 lg:pb-0 w-4/5 lg:w-full mx-auto flex flex-wrap items-center justify-evenly">
                 <a target="_blank" rel="norefferer" href="mailto:testgigan@gmail.com" className="text-gray-400 hover:text-gray-900 dark:hover:text-white shadow-lg transition-all ease-out duration-300">
-                    <i className={`cursor-pointer fa-duotone fa-mailbox fa-2x text-white`}/>
+                    <i className={`cursor-pointer fa-duotone fa-mailbox fa-2x text-white animate-goyang`}/>
                 </a>
                 <a target="_blank" rel="norefferer" href="https://discord.com/users/371163910805520386" className="text-gray-400 hover:text-gray-900 dark:hover:text-white shadow-lg transition-all ease-out duration-300">
-                    <i className={`cursor-pointer fa-brands fa-discord fa-2x text-white`}/>
+                    <i className={`cursor-pointer fa-brands fa-discord fa-2x text-white animate-goyang`}/>
                 </a>
                 <a target="_blank" rel="norefferer" href="https://www.instagram.com/artanaputra22/" className="text-gray-400 hover:text-gray-900 dark:hover:text-white shadow-lg transition-all ease-out duration-300">
-                    <i className={`cursor-pointer fa-brands fa-instagram fa-2x text-white`}/>
+                    <i className={`cursor-pointer fa-brands fa-instagram fa-2x text-white animate-goyang`}/>
                 </a>
 			</div>
                 </a>
