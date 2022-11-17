@@ -8,8 +8,8 @@ export default function Footer() {
     return (
         <>
 
-<footer class="py-25 my-8">
-    <div class="py-10 md:flex md:justify-between">
+<footer class="py-30 my-10">
+    <div class="py-15 md:flex md:justify-between">
                         <div className="col-span-3">
                             <div className="flex items-center space-x-5">
                                 <img src="https://cdn.discordapp.com/attachments/922681442885054565/992684405795594290/1647036279919.png" className="rounded-full w-12" />
