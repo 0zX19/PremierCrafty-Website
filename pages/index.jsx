@@ -11,7 +11,7 @@ export default function Index() {
       <img width="500" height="100" src="/img/cathy.png" />
       </div>
         <p className="animateHeader text-4xl font-extrabold text-center text-white">
-        <span className="text-4xl animate-goyang">👋</span>Hi, Welcome to Premier Crafty
+        <a className="text-4xl animate-goyang">👋</a> Hi, Welcome to Premier Crafty
         </p>
     <div className="bg-neutral-800/10 shadow-xl rounded-lg w-full h-auto mt-6" height="300">
                                 <div className="relative">
