@@ -8,19 +8,19 @@ export default function Footer() {
     return (
         <>
 
-<footer class="py-30 my-10">
-    <div class="py-15 md:flex md:justify-between">
+<footer className="py-30 my-10">
+    <div class="max-w-screen-xl p-4 py-6 mx-auto lg:py-16 md:p-8 lg:p-10">
                         <div className="col-span-3">
                             <div className="flex items-center space-x-5">
                                 <img src="https://cdn.discordapp.com/attachments/922681442885054565/992684405795594290/1647036279919.png" className="rounded-full w-12" />
                                 <p className="font-semibold text-xl text-white">Premier Crafty</p>
                             </div>
                         </div>
-                <div class="grid grid-cols-2 gap-8 md:grid-cols-3 lg:grid-cols-5">
+                <div className="grid grid-cols-2 gap-8 md:grid-cols-3 lg:grid-cols-5">
                 <div className="col-span-1">
                             <div>
-                            <h2 class="text-white font-medium mt-3 sm:mt-0 sm:mb-3">Company</h2>
-                                <ul class="text-gray-600 dark:text-gray-400">
+                            <h2 className="text-white font-medium mt-3 sm:mt-0 sm:mb-3">Company</h2>
+                                <ul className="text-gray-600 dark:text-gray-400">
                                     <li>
                                     <Link href="/about">
                                         <a className="hover:underline text-lg font-medium">About Us</a>
@@ -44,18 +44,6 @@ export default function Footer() {
                                 </ul>
                             </div>
                          </div>
-                <div className="col-span-1">
-                            <div>
-                                <h2 class="text-white font-medium mt-3 sm:mt-0 sm:mb-3">Help And Support</h2>
-                                <ul class="text-gray-600 dark:text-gray-400">
-                                    <li class="mb-4">
-                                    <Link href="/contact">
-                                        <a className="hover:underline text-lg font-medium">Contact Us</a>
-                                    </Link>
-                                    </li>
-                                </ul>
-                            </div>
-                </div>
                          <div className="col-span-1">
                             <div>
                                 <h2 class="text-white font-medium mt-3 sm:mt-0 sm:mb-3">Legal</h2>
@@ -85,6 +73,18 @@ export default function Footer() {
                 </ul>
             </div>
             </div>
+            <div className="col-span-1">
+                            <div>
+                                <h2 class="text-white font-medium mt-3 sm:mt-0 sm:mb-3">Help And Support</h2>
+                                <ul class="text-gray-600 dark:text-gray-400">
+                                    <li class="mb-4">
+                                    <Link href="/contact">
+                                        <a className="hover:underline text-lg font-medium">Contact Us</a>
+                                    </Link>
+                                    </li>
+                                </ul>
+                            </div>
+                </div>
         </div>
     </div>
     <hr class="my-6 border-gray-200 sm:mx-auto dark:border-gray-700 lg:my-8"/>
