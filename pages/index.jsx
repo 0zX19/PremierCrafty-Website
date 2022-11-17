@@ -59,6 +59,7 @@ export default function Index() {
         </h2>
       </div>
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-y-12 lg:gap-y-0 lg:gap-x-12 py-4">
+          <div className="col-span-8 grid grid-cols-1 lg:grid-cols-2 gap-6">
           <div className="col-span-4">
             <p className="text-white text-4xl font-bold text-center" dangerouslySetInnerHTML={{ __html:"Cathy" }} />
             <p className="text-white text-md font-medium text-gray-500/75" dangerouslySetInnerHTML={{ __html: "How about creating the best environment to relax yourself with your own emotions?" }}/>
@@ -69,7 +70,6 @@ export default function Index() {
               <i className="fa fa-share-alt" /> Join Our Server
             </a>
           </div>
-          <div className="col-span-8 grid grid-cols-1 lg:grid-cols-2 gap-6">
               {/* <div>
                 <div className="text-white-300/50">
                   <h2 className="mt-1 leading-tight font-semibold text-2xl text-white hover:underline text-center">
