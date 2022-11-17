@@ -35,12 +35,12 @@ export default function About() {
                 <div class="md:flex">
                     <div class="p-8">
                     <h1 class="animateHeader text-white text-xl font-semibold mt-5 list-inside text-sky-300/100 text-opacity-50">Premier Crafty is a Market Server for your discord server and user needs, we also provide other services such as Top Up Diamond Mobile Legend and Premium App, please check the Product Category to see some of the services we provide. Some of the provisions that we apply include:</h1>
-                    <p class="mt-2 text-left list-inside text-slate-500">
-                    1. Shop Open Order from <a className="text-white">09.00 - 22.00 WIB</a>
+                    <p class="mt-5 text-left list-inside text-white font-semibold">
+                    1. Shop Open Order from 09.00 - 22.00 WIB
                     <div className="py-2"></div>
                     2. If the customer opens the ticket above our open order hours, it will be responded or worked on the next day
                     <div className="py-2"></div>
-                    3. Especially for discord・bot we do not accept projects that harm other parties such as <a className="text-white">spamming</a>, <a className="text-white">scamming</a>, <a className="text-white">raids</a> etc.
+                    3. Especially for discord・bot we do not accept projects that harm other parties such as spamming, scamming, raids etc.
                     <div className="py-2"></div>
                     4. Please Open Ticket if you want to ask for more details or are ready to make an order transaction
                     </p>
