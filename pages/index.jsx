@@ -118,7 +118,7 @@ export default function Index() {
                 </div>
               </div> */}
               <div className="max-w-md mx-auto w-full bg-gradient-to-br from-neutral-900/90 to-neutral-900/50 rounded-xl shadow-md overflow-hidden transform transition-all hover:scale-100 delay-300 duration-500">
-            <img src="/img/radio.png"  width="295" className="hidden bg-no-repeat bg-center mb-5 shadow-xl mx-auto lg:block rounded-xl shadow-black bg-contain" />
+            <img src="/img/radio2.png"  width="295" className="hidden bg-no-repeat bg-center mb-5 shadow-xl mx-auto lg:block rounded-xl shadow-black bg-contain" />
                 <div className="md:flex">
                     <div className="md:shrink-0">
                     </div>
@@ -127,7 +127,7 @@ export default function Index() {
                     <i className={`text-2xl text-amber-500 fa-solid fa-radio`} /> Radio</h2>
                     <p className="mt-2 text-center text-white-500/150 list-inside text-slate-500">Who loves to listening Indonesian Radio? We have 11 different Indonesian Radio Stations with clearly sound.</p>
                     </div>
-                    <img src="/img/radio.png" width="256" className="lg:hidden rounded-xl mb-5 shadow-xl shadow-black max-w-md mx-auto bg-center bg-contain" />
+                    <img src="/img/radio2.png" width="256" className="lg:hidden rounded-xl mb-5 shadow-xl shadow-black max-w-md mx-auto bg-center bg-contain" />
                 </div>
                 </div>
               {/* <div>
@@ -137,7 +137,7 @@ export default function Index() {
                   <p className="text-center font-medium line-clamp-4 text-gray-500/75">Just a little Indonesian mini games like roll, truth or dare and SOS</p>
                 </div>
               </div> */}
-            <div className="max-w-md mx-auto w-full bg-gradient-to-br from-neutral-900/90 to-neutral-900/50 rounded-xl shadow-md overflow-hidden transform transition-all hover:scale-100 delay-300 duration-500">
+            <div className="max-w-md w-full bg-gradient-to-br from-neutral-900/90 to-neutral-900/50 rounded-xl shadow-md overflow-hidden transform transition-all hover:scale-100 delay-300 duration-500">
             <img src="/img/minigames.png"  width="1024" className="hidden bg-no-repeat bg-center mb-5 shadow-xl mx-auto lg:block rounded-xl shadow-black bg-contain" />
                 <div className="md:flex">
                     <div className="md:shrink-0">
