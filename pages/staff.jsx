@@ -30,15 +30,15 @@ export default function Staff() {
                   <a className="text-md font-semibold uppercase text-indigo-500 hover:underline text-center pt-6">IT Support</a>
                   <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}> Hi people.
 I am mer. Founder of <a className="text-blue" href="https://discord.gg/CV5WQuWf9G">Premier Crafty</a> and engineer of any discord servers. I am using discord since 2016 and start to be a server engineer since 2018. Currently starting a shop for custom discord bot, server engineer, etc. You can join our official server to check more details of us ❤</p>
-                <div class="mt-6 pr-4 lg:pb-0 w-4/5 lg:w-full mx-auto flex flex-wrap items-center justify-evenly animate-goyang">
+                <div class="mt-6 pr-4 lg:pb-0 w-4/5 lg:w-full mx-auto flex flex-wrap items-center justify-evenly">
                 <a target="_blank" rel="norefferer" href="https://discord.gg/CV5WQuWf9G" className="text-gray-400 hover:text-gray-900 dark:hover:text-white shadow-lg transition-all ease-out duration-300">
-                    <i className={`cursor-pointer fa-solid fa-briefcase fa-2x text-white`}/>
+                    <i className={`cursor-pointer fa-solid fa-briefcase fa-2x text-white animate-goyang`}/>
                 </a>
                 <a target="_blank" rel="norefferer" href="https://discord.com/users/294048373969911819" className="text-gray-400 hover:text-gray-900 dark:hover:text-white shadow-lg transition-all ease-out duration-300">
-                    <i className={`cursor-pointer fa-brands fa-discord fa-2x text-white`}/>
+                    <i className={`cursor-pointer fa-brands fa-discord fa-2x text-white animate-goyang`}/>
                 </a>
                 <a target="_blank" rel="norefferer" href="https://github.com/mertaperdana" className="text-gray-400 hover:text-gray-900 dark:hover:text-white shadow-lg transition-all ease-out duration-300">
-                    <i className={`cursor-pointer fa-brands fa-github fa-2x text-white`}/>
+                    <i className={`cursor-pointer fa-brands fa-github fa-2x text-white animate-goyang`}/>
                 </a>
 			</div>
                 </a>
