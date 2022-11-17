@@ -89,7 +89,7 @@ export default function Footer() {
     </div>
     <hr class="my-6 border-gray-200 sm:mx-auto dark:border-gray-700 lg:my-8"/>
     <div class="text-center">
-        <a href="/">
+        <a href="/" className="flex items-center justify-center mb-5 text-2xl font-semibold text-white">
         <img src="https://cdn.discordapp.com/attachments/922681442885054565/992684405795594290/1647036279919.png" className="h-6 mr-3 sm:h-9 rounded-full" />
         Premier Crafty
         </a>
