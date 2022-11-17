@@ -19,19 +19,6 @@ export default function Footer() {
                 <div class="grid grid-cols-2 gap-8 md:grid-cols-3 lg:grid-cols-5">
                 <div className="col-span-1">
                             <div>
-                                <h2 class="text-white font-medium mt-3 sm:mt-0 sm:mb-3">Help And Support</h2>
-                                <ul class="text-gray-600 dark:text-gray-400">
-                                    <li class="mb-4">
-                                    <Link href="/contact">
-                                        <a className="hover:underline text-lg font-medium">Contact Us</a>
-                                    </Link>
-                                    </li>
-                                </ul>
-                            </div>
-                </div>
-
-                <div className="col-span-1">
-                            <div>
                             <h2 class="text-white font-medium mt-3 sm:mt-0 sm:mb-3">Company</h2>
                                 <ul class="text-gray-600 dark:text-gray-400">
                                     <li>
@@ -57,6 +44,18 @@ export default function Footer() {
                                 </ul>
                             </div>
                          </div>
+                <div className="col-span-1">
+                            <div>
+                                <h2 class="text-white font-medium mt-3 sm:mt-0 sm:mb-3">Help And Support</h2>
+                                <ul class="text-gray-600 dark:text-gray-400">
+                                    <li class="mb-4">
+                                    <Link href="/contact">
+                                        <a className="hover:underline text-lg font-medium">Contact Us</a>
+                                    </Link>
+                                    </li>
+                                </ul>
+                            </div>
+                </div>
                          <div className="col-span-1">
                             <div>
                                 <h2 class="text-white font-medium mt-3 sm:mt-0 sm:mb-3">Legal</h2>
@@ -93,7 +92,7 @@ export default function Footer() {
         <span className="block text-lg text-white sm:text-center dark:text-gray-400">Copyright &copy; {new Date().getFullYear()} Premier Crafty. All rights reserved.
         </span>
         <div className="block">
-        <h2 class="text-white font-medium mt-3 sm:mt-0 sm:mb-3 text-right">Follow Us</h2>
+        <h2 class="flex mt-4 space-x-6 sm:justify-center md:mt-0 text-white text-right">Follow Us</h2>
         </div>
         <div className="flex mt-4 space-x-6 sm:justify-center md:mt-0">
                         <a href="https://instagram.com/premiercrafty/" className="text-gray-400 hover:text-gray-900 dark:hover:text-white">
