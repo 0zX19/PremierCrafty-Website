@@ -94,7 +94,7 @@ export default function Footer() {
         Premier Crafty
         </a>
         <span className="block text-sm text-center text-gray-500 dark:text-gray-400">
-        Copyright &copy; {new Date().getFullYear()} Premier Crafty. All rights reserved.
+        Copyright &copy; {new Date().getFullYear()} <a href="https://discord.com/crafty" className="text-purple-600 hover:underline dark:text-purple-500">Premier Crafty</a>. All rights reserved.
         </span>
         <ul className="flex justify-center mt-4 space-x-4">
             <li>
