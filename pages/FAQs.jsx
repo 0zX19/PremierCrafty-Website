@@ -16,14 +16,14 @@ export default function FAQs() {
                 <div class="md:flex">
                     <div class="p-8">
                     <h1 class="animateHeader text-white text-xl font-semibold mt-3 list-inside text-sky-300/100 text-opacity-50">FAQs Source Code</h1>
-                    <p class="mt-5 text-left list-inside text-white font-semibold">
-                    <p class="underline underline-offset-8">Q: What is Source Code?</p>
+                    <p class="mt-5 text-left list-inside text-gray-600 dark:text-gray-400 font-semibold">
+                    <p class="underline underline-offset-8 text-white">Q: What is Source Code?</p>
                     A: Surce Code is a pure code that has been made in such a way and its logic by the <a className="text-purple-600 hover:underline dark:text-purple-500">Premier Crafty</a> and <a className="text-purple-600 hover:underline dark:text-purple-500">Dev Raiden</a> team.
                     <div className="py-2"></div>
-                    <p class="underline underline-offset-8">Q: Can I get a source code?</p>
+                    <p class="underline underline-offset-8 text-white">Q: Can I get a source code?</p>
                     A: Of course you can, you can request to get a source code if you buy a discord bot product that we sell. And also you must obey the applicable regulations if you want to get a source code. 
                     <div className="py-2"></div>
-                    <p class="underline underline-offset-8">Q: Are there additional costs if you take the source code?</p>
+                    <p class="underline underline-offset-8 text-white">Q: Are there additional costs if you take the source code?</p>
                     A: There, you can ask further questions on the ticket that you will make later.
                     </p>
                     </div>
