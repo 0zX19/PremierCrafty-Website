@@ -82,6 +82,11 @@ export default function Footer() {
                                         <a className="hover:underline text-lg font-medium">Contact Us</a>
                                     </Link>
                                     </li>
+                                    <li class="mb-4">
+                                    <Link href="/faq">
+                                        <a className="hover:underline text-lg font-medium">FAQs</a>
+                                    </Link>
+                                    </li>
                                 </ul>
                             </div>
                 </div>
