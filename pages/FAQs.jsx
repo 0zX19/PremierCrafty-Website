@@ -2,7 +2,7 @@ import Link from "next/link";
 import Image from "next/image";
 import Tippy from '@tippyjs/react';
 
-export default function faq() {
+export default function FAQs() {
 	
   return (
     <>
