@@ -114,7 +114,7 @@ export default function Footer() {
             </li>
             <li>
                 <a href="mailto:premiercrafty@gmail.com" className="text-gray-500 hover:text-gray-900 dark:hover:text-white dark:text-gray-400">
-                <i className={`fa-brands fa-envelope w-5 h-5 text-gray-500 hover:text-gray-900 dark:hover:text-white dark:text-gray-400`} viewBox="0 0 24 24" />
+                <svg className="w-5 h-5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M7.5 6.75V0h9v6.75h-9zm9 3.75H24V24H0V10.5h7.5v6.75h9V10.5z" clip-rule="evenodd"/></svg>
                 </a>
             </li>
         </ul>
