@@ -114,7 +114,7 @@ export default function Footer() {
             </li>
             <li>
                 <a href="mailto:premiercrafty@gmail.com" className="text-gray-500 hover:text-gray-900 dark:hover:text-white dark:text-gray-400">
-                <i className={`fa-brands fa-envelope w-10 h-10 text-gray-500 hover:text-gray-900 dark:hover:text-white dark:text-gray-400`} />
+                <i className={`fa-brands fa-envelope w-11 h-5 text-gray-500 hover:text-gray-900 dark:hover:text-white dark:text-gray-400`} />
                 </a>
             </li>
         </ul>
