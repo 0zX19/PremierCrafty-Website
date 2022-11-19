@@ -65,7 +65,7 @@ export default function Footer() {
                 <div>
                 <h2 class="text-white font-medium mt-3 sm:mt-0 sm:mb-3">Links</h2>
                 <ul class="text-gray-600 dark:text-gray-400">
-                    <li class="mb-4">
+                    <li>
                     <Link href="https://discord.com/api/oauth2/authorize?client_id=909383364555988993&permissions=1618568661073&scope=bot">
                         <a className="hover:underline text-lg font-medium">Invite Cathy</a>
                     </Link>
@@ -77,12 +77,12 @@ export default function Footer() {
                             <div>
                                 <h2 class="text-white font-medium mt-3 sm:mt-0 sm:mb-3">Help And Support</h2>
                                 <ul class="text-gray-600 dark:text-gray-400">
-                                    <li class="mb-4">
+                                    <li>
                                     <Link href="/contact">
                                         <a className="hover:underline text-lg font-medium">Contact Us</a>
                                     </Link>
                                     </li>
-                                    <li class="mb-4">
+                                    <li>
                                     <Link href="/FAQs">
                                         <a className="hover:underline text-lg font-medium">FAQs</a>
                                     </Link>
@@ -114,7 +114,7 @@ export default function Footer() {
             </li>
             <li>
                 <a href="mailto:premiercrafty@gmail.com" className="text-gray-500 hover:text-gray-900 dark:hover:text-white dark:text-gray-400">
-                <svg className="w-5 h-5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M7.5 6.75V0h9v6.75h-9zm9 3.75H24V24H0V10.5h7.5v6.75h9V10.5z" clip-rule="evenodd"/></svg>
+                <svg aria-hidden="true" className="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M10.293 3.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z" clip-rule="evenodd"></path></svg>
                 </a>
             </li>
         </ul>
