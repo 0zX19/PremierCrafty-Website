@@ -1,10 +1,11 @@
 import { Menu, Transition } from "@headlessui/react";
 import Link from "next/link";
 
-export default function Feedback() {
+export default function feedback() {
   return (
     <>
 <section>
+<div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 xl:grid-cols-3 gap-4 items-center justify-items-center lg:items-start mt-5 lg:mt-0 rounded-lg h-auto justify-evenly place-content-center ease-out duration-300">
     <div className="max-w-md mx-auto w-full bg-gradient-to-br from-neutral-900/90 to-neutral-900/50 rounded-xl shadow-md overflow-hidden transform transition-all hover:scale-100 delay-300 duration-500">
             <img src="/img/darabobo.png"  width="1024" className="hidden bg-no-repeat bg-center mb-5 shadow-xl mx-auto lg:block rounded-xl shadow-black bg-contain" />
                 <div className="md:flex">
@@ -88,7 +89,7 @@ export default function Feedback() {
                     <img src="/img/blev.png" width="256" className="lg:hidden rounded-xl mb-5 shadow-xl shadow-black max-w-md mx-auto bg-center bg-contain" />
                 </div>
                 </div>
-                
+    </div>
     </section>
     </>
   )
