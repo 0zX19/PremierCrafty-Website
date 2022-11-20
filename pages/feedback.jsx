@@ -5,6 +5,11 @@ export default function feedback() {
   return (
     <>
 <section>
+<div className="py-10 mt-8 max-w-3xl mx-auto">
+            <h1 className="animateHeader text-4xl font-extrabold text-center text-white">
+            💘 Customers love it
+              </h1>
+            </div>
 <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 xl:grid-cols-3 gap-4 items-center justify-items-center lg:items-start mt-5 lg:mt-0 rounded-lg h-auto justify-evenly place-content-center ease-out duration-300">
     <div className="max-w-md mx-auto w-full bg-gradient-to-br from-neutral-900/90 to-neutral-900/50 rounded-xl shadow-md overflow-hidden transform transition-all hover:scale-100 delay-300 duration-500">
             <img src="/img/darabobo.png"  width="1024" className="hidden bg-no-repeat bg-center mb-5 shadow-xl mx-auto lg:block rounded-xl shadow-black bg-contain" />
