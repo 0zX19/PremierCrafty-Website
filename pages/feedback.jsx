@@ -21,7 +21,7 @@ export default function feedback() {
                     <i className={`fa-solid fa-stopwatch text-2xl text-amber-500`}/> Message counter</h2>
                     <p className="mt-2 text-center text-white-500/150 list-inside text-slate-500">This features will help you to counting your server staff activity, complettly advance.</p>
                     </div> */}
-                    <img src="/img/darabobo.png" width="256" className="lg:hidden rounded-xl mb-5 shadow-xl shadow-black max-w-md mx-auto bg-center bg-contain" />
+                    <img src="/img/darabobo.png" width="300" className="lg:hidden rounded-xl mb-5 shadow-xl shadow-black max-w-md mx-auto bg-center bg-contain" />
                 </div>
                 </div>
 
@@ -35,7 +35,7 @@ export default function feedback() {
                     <i className={`fa-solid fa-stopwatch text-2xl text-amber-500`}/> Message counter</h2>
                     <p className="mt-2 text-center text-white-500/150 list-inside text-slate-500">This features will help you to counting your server staff activity, complettly advance.</p>
                     </div> */}
-                    <img src="/img/vanilatex.png" width="256" className="lg:hidden rounded-xl mb-5 shadow-xl shadow-black max-w-md mx-auto bg-center bg-contain" />
+                    <img src="/img/vanilatex.png" width="300" className="lg:hidden rounded-xl mb-5 shadow-xl shadow-black max-w-md mx-auto bg-center bg-contain" />
                 </div>
                 </div>
 
@@ -49,7 +49,7 @@ export default function feedback() {
                     <i className={`fa-solid fa-stopwatch text-2xl text-amber-500`}/> Message counter</h2>
                     <p className="mt-2 text-center text-white-500/150 list-inside text-slate-500">This features will help you to counting your server staff activity, complettly advance.</p>
                     </div> */}
-                    <img src="/img/per_seus.png" width="256" className="lg:hidden rounded-xl mb-5 shadow-xl shadow-black max-w-md mx-auto bg-center bg-contain" />
+                    <img src="/img/per_seus.png" width="300" className="lg:hidden rounded-xl mb-5 shadow-xl shadow-black max-w-md mx-auto bg-center bg-contain" />
                 </div>
                 </div>
 
@@ -63,7 +63,7 @@ export default function feedback() {
                     <i className={`fa-solid fa-stopwatch text-2xl text-amber-500`}/> Message counter</h2>
                     <p className="mt-2 text-center text-white-500/150 list-inside text-slate-500">This features will help you to counting your server staff activity, complettly advance.</p>
                     </div> */}
-                    <img src="/img/jee.png" width="256" className="lg:hidden rounded-xl mb-5 shadow-xl shadow-black max-w-md mx-auto bg-center bg-contain" />
+                    <img src="/img/jee.png" width="300" className="lg:hidden rounded-xl mb-5 shadow-xl shadow-black max-w-md mx-auto bg-center bg-contain" />
                 </div>
                 </div>
 
@@ -77,7 +77,7 @@ export default function feedback() {
                     <i className={`fa-solid fa-stopwatch text-2xl text-amber-500`}/> Message counter</h2>
                     <p className="mt-2 text-center text-white-500/150 list-inside text-slate-500">This features will help you to counting your server staff activity, complettly advance.</p>
                     </div> */}
-                    <img src="/img/daps.png" width="256" className="lg:hidden rounded-xl mb-5 shadow-xl shadow-black max-w-md mx-auto bg-center bg-contain" />
+                    <img src="/img/daps.png" width="300" className="lg:hidden rounded-xl mb-5 shadow-xl shadow-black max-w-md mx-auto bg-center bg-contain" />
                 </div>
                 </div>
 
@@ -91,7 +91,7 @@ export default function feedback() {
                     <i className={`fa-solid fa-stopwatch text-2xl text-amber-500`}/> Message counter</h2>
                     <p className="mt-2 text-center text-white-500/150 list-inside text-slate-500">This features will help you to counting your server staff activity, complettly advance.</p>
                     </div> */}
-                    <img src="/img/blev.png" width="256" className="lg:hidden rounded-xl mb-5 shadow-xl shadow-black max-w-md mx-auto bg-center bg-contain" />
+                    <img src="/img/blev.png" width="300" className="lg:hidden rounded-xl mb-5 shadow-xl shadow-black max-w-md mx-auto bg-center bg-contain" />
                 </div>
                 </div>
     </div>
