@@ -16,7 +16,7 @@ export default function feedback() {
                   <img alt="darabobo" src="/img/darabobo.png" width="1024" className="rounded-lg transition duration-700 ease-in-out" height="512" />
                   <div className="p-8">
                   <h2 className="mt-1 text-2xl font-semibold text-white hover:underline text-center">Baby•Chu♡#8520</h2>
-                  <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>Respon cepat, Hasil yang memuaskan, Tidak ada kesalahan dalam pengerjaan, Harga murah. Recomended!!</p>
+                  <p className="text-md font-normal text-white/90 h-24 overflow-small text-center" style={{ "overflow": 'auto' }}>Respon cepat, Hasil yang memuaskan, Tidak ada kesalahan dalam pengerjaan, Harga murah. Recomended!!</p>
                   </div>
                 </a>
                 {/* -- End Dara bobo -- */}
@@ -26,7 +26,7 @@ export default function feedback() {
                   <img alt="vanilatext" src="/img/vanilatex.png" width="1024" className="rounded-lg transition duration-700 ease-in-out" height="512" />
                   <div className="p-8">
                   <h2 className="mt-1 text-2xl font-semibold text-white hover:underline text-center">Vanilatex#5554</h2>
-                  <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>fast respon, proses nya cepat, pokok nya the besttttttttttttttttttttttt</p>
+                  <p className="text-md font-normal text-white/90 h-24 overflow-small text-center" style={{ "overflow": 'auto' }}>fast respon, proses nya cepat, pokok nya the besttttttttttttttttttttttt</p>
                   </div>
                 </a>
                 {/* -- End Vanilatext -- */}
@@ -36,7 +36,7 @@ export default function feedback() {
                   <img alt="per_seus" src="/img/per_seus.png" width="1024" className="rounded-lg transition duration-700 ease-in-out" height="512" />
                   <div className="p-8">
                   <h2 className="mt-1 text-2xl font-semibold text-white hover:underline text-center">Per_seus#1999</h2>
-                  <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>Fast responn dan cepettt ku sukaa</p>
+                  <p className="text-md font-normal text-white/90 h-24 overflow-small text-center" style={{ "overflow": 'auto' }}>Fast responn dan cepettt ku sukaa</p>
                   </div>
                 </a>
                 {/* -- End per_seus -- */}
@@ -46,7 +46,7 @@ export default function feedback() {
                   <img alt="jee" src="/img/jee.png" width="1024" className="rounded-lg transition duration-700 ease-in-out" height="512" />
                   <div className="p-8">
                   <h2 className="mt-1 text-2xl font-semibold text-white hover:underline text-center">Jeeeeeee#0069</h2>
-                  <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>
+                  <p className="text-md font-normal text-white/90 h-24 overflow-small text-center" style={{ "overflow": 'auto' }}>
                     dan kerja nya cepat banget
                     dan harga nya murah banget juga
                     rekomen pokok nya
@@ -61,7 +61,7 @@ export default function feedback() {
                   <img alt="daps" src="/img/daps.png" width="1024" className="rounded-lg transition duration-700 ease-in-out" height="512" />
                   <div className="p-8">
                   <h2 className="mt-1 text-2xl font-semibold text-white hover:underline text-center">Daps#8888</h2>
-                  <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>fast respon skaliii, dan proses pembeliannya cefat mantab</p>
+                  <p className="text-md font-normal text-white/90 h-24 overflow-small text-center" style={{ "overflow": 'auto' }}>fast respon skaliii, dan proses pembeliannya cefat mantab</p>
                   </div>
                 </a>
                 {/* -- End daps -- */}
@@ -71,7 +71,7 @@ export default function feedback() {
                   <img alt="blev" src="/img/blev.png" width="1024" className="rounded-lg transition duration-700 ease-in-out" height="512" />
                   <div className="p-8">
                   <h2 className="mt-1 text-2xl font-semibold text-white hover:underline text-center">blev#7753</h2>
-                  <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>Fast respon, rill no skem</p>
+                  <p className="text-md font-normal text-white/90 h-24 overflow-small text-center" style={{ "overflow": 'auto' }}>Fast respon, rill no skem</p>
                   </div>
                 </a>
                 {/* -- End blev -- */}
@@ -81,7 +81,7 @@ export default function feedback() {
                   <img alt="bubb" src="/img/bubb.png" width="1024" className="rounded-lg transition duration-700 ease-in-out" height="512" />
                   <div className="p-8">
                   <h2 className="mt-1 text-2xl font-semibold text-white hover:underline text-center">bubb#7777</h2>
-                  <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>Fast respon, gercep n harga bersahabat 🥳🙏 TYSM</p>
+                  <p className="text-md font-normal text-white/90 h-24 overflow-small text-center" style={{ "overflow": 'auto' }}>Fast respon, gercep n harga bersahabat 🥳🙏 TYSM</p>
                   </div>
                 </a>
                 {/* -- End bubb -- */}
@@ -91,7 +91,7 @@ export default function feedback() {
                   <img alt="jayzz" src="/img/jayzz.png" width="1024" className="rounded-lg transition duration-700 ease-in-out" height="512" />
                   <div className="p-8">
                   <h2 className="mt-1 text-2xl font-semibold text-white hover:underline text-center">Jayzzzz#7494</h2>
-                  <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>rill gan tru no skem</p>
+                  <p className="text-md font-normal text-white/90 h-24 overflow-small text-center" style={{ "overflow": 'auto' }}>rill gan tru no skem</p>
                   </div>
                 </a>
                 {/* -- End jayzz -- */}
@@ -101,7 +101,7 @@ export default function feedback() {
                   <img alt="jvrazor" src="/img/jvrazor.png" width="1024" className="rounded-lg transition duration-700 ease-in-out" height="512" />
                   <div className="p-8">
                   <h2 className="mt-1 text-2xl font-semibold text-white hover:underline text-center">JV_Razor#2252</h2>
-                  <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>Very gud and friendly service, and quite understand what I need...awsome.</p>
+                  <p className="text-md font-normal text-white/90 h-24 overflow-small text-center" style={{ "overflow": 'auto' }}>Very gud and friendly service, and quite understand what I need...awsome.</p>
                   </div>
                 </a>
                 {/* -- End jvrazor -- */}
@@ -112,7 +112,7 @@ export default function feedback() {
                   <img alt="sunshine" src="/img/sunshine.png" width="1024" className="rounded-lg transition duration-700 ease-in-out" height="512" />
                   <div className="p-8">
                   <h2 className="mt-1 text-2xl font-semibold text-white hover:underline text-center">Sunshine#1459</h2>
-                  <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>Admin was fast response, well informed, and excellent services.</p>
+                  <p className="text-md font-normal text-white/90 h-24 overflow-small text-center" style={{ "overflow": 'auto' }}>Admin was fast response, well informed, and excellent services.</p>
                   </div>
                 </a>
                 {/* -- End sunshine -- */}
