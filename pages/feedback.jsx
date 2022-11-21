@@ -137,6 +137,31 @@ export default function feedback() {
                   </div>
                 </a>
                 {/* -- End rere -- */}
+
+                {/* -- Start ᴇɪ8ʜᴛ -- */}
+                <a target="_blank" rel="noreferrer" className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-evenly place-content-center">
+                  <img alt="ᴇɪ8ʜᴛ" src="/img/ᴇɪ8ʜᴛ.png" width="1024" className="rounded-lg transition duration-700 ease-in-out" height="512" />
+                  <div className="p-8">
+                  <h2 className="mt-1 text-2xl font-semibold text-indigo-500 hover:underline text-center">ᴇɪ8ʜᴛ#1656</h2>
+                  <p className="text-md font-normal text-white/90 h-24 overflow-small text-center" style={{ "overflow": 'auto' }}>
+                    orgnya ramah
+                    harganya bersahabat
+                    payment gampang dan banyak pilihan
+                    top deh!
+                </p>
+                  </div>
+                </a>
+                {/* -- End ᴇɪ8ʜᴛ -- */}
+
+                {/* -- Start burgir -- */}
+                <a target="_blank" rel="noreferrer" className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-evenly place-content-center">
+                  <img alt="burgir" src="/img/burgir.png" width="1024" className="rounded-lg transition duration-700 ease-in-out" height="512" />
+                  <div className="p-8">
+                  <h2 className="mt-1 text-2xl font-semibold text-indigo-500 hover:underline text-center">Burgir#5902</h2>
+                  <p className="text-md font-normal text-white/90 h-24 overflow-small text-center" style={{ "overflow": 'auto' }}>Fast respon dan sangat ramah, harganya juga bersahabat ✅</p>
+                  </div>
+                </a>
+                {/* -- End burgir -- */}
     </div>
     </section>
     </>
