@@ -55,8 +55,8 @@ export default function Index() {
       <hr className="my-6 border-gray-200 sm:mx-auto dark:border-gray-700 lg:my-8"/>
       <div className="py-10 max-w-3xl mx-auto">
       <h2 className="animateHeader text-4xl font-extrabold text-center text-white">
-        <i className={"text-amber-400 fa-solid fa-stars fa-2x"}/> Features
-        </h2>
+       Features
+      </h2>
       </div>
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-y-12 lg:gap-y-0 lg:gap-x-12 py-4">
           <div className="col-span-4">
