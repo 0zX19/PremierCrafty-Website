@@ -10,7 +10,7 @@ export default function Contact() {
       <img width="500" src="/img/bck4.png" />
       </div>
                 <h1 className="py-7 animateHeader text-4xl font-extrabold text-center text-white">
-                    <i className="fal fa-phone text-amber-400 mr-2"/> Contact Us
+                    Contact Us
                     <p className="text-xl text-white/50 font-normal text-center mb-5">Let us know what you need and we will get back to you in no time.</p>
                 </h1>
             </div>

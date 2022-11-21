@@ -12,7 +12,6 @@ export default function Staff() {
         </div>
       
             <h1 className="py-7 animateHeader text-4xl font-extrabold text-center text-white">
-                <i className="fa-solid fa-user-tie text-amber-400 mr-2"/> 
                 Staff & Teams
             </h1>
         </div>

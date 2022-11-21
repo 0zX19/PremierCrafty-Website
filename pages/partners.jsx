@@ -9,9 +9,8 @@ export default function Partners() {
       </div>
       
       <h1 className="py-7 animateHeader text-4xl font-extrabold text-center text-white">
-                    <i className="fa fa-handshake text-amber-400 mr-2"/> 
-                    Partners
-                </h1>
+      Partners
+      </h1>
 </div>
 <div className="py-4 place-content-center">
  <div className="py-4"/>
