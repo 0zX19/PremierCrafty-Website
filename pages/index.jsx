@@ -8,7 +8,7 @@ export default function Index() {
     <>
       <div className="py-20 mb-30 max-w-3xl mx-auto">
         <div className="flex w-full justify-center">
-      <img width="500" height="100" src="/img/cathy.png" />
+      <img width="500" height="100" src="/img/crafty.png" />
       </div>
         <p className="animateHeader text-4xl font-extrabold text-center text-white">
         Hi, Welcome to Premier Crafty

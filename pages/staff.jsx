@@ -110,6 +110,34 @@ I am mer. Founder of <a className="text-blue" href="https://discord.gg/CV5WQuWf9
 			</div>
                 </a>
             {/* akhir Andri Hermawan */}
+
+
+            {/* Spookyy */}
+            <a href="https://discord.com/users/795708124442918913" target="_blank" rel="noreferrer" className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-evenly place-content-center">
+                <h5 className="mt-1 leading-tight text-2xl text-indigo-500 hover:underline text-center">Developer</h5>
+                <h2 className="mt-1 text-2xl font-semibold text-white hover:underline text-center">Spookyy#9304</h2>
+                  <img alt="andri" src="/img/key.png" width="1024" className="rounded-lg transition duration-700 ease-in-out" height="512" />
+                  <div className="uppercase tracking-wide text-sm text-indigo-500 font-semibold mt-5">Bot Discord Developer</div>
+                  <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>Heyy im keyy, from indonesia, If you spend your whole life waiting for the storm, you’ll never enjoy the sunshine.</p>
+                <div class="mt-6 pr-4 lg:pb-0 w-4/5 lg:w-full mx-auto flex flex-wrap items-center justify-evenly">
+                <a target="_blank" rel="norefferer" href="https://discord.com/users/332879996383264768" className="text-gray-400 hover:text-gray-900 dark:hover:text-white shadow-lg transition-all ease-out duration-300">
+                    <i className={`cursor-pointer fa-brands fa-discord fa-2x text-white animate-goyang`}/>
+                </a>
+                <a target="_blank" rel="norefferer" href="https://github.com/Keyyskuy" className="text-gray-400 hover:text-gray-900 dark:hover:text-white shadow-lg transition-all ease-out duration-300">
+                    <i className={`cursor-pointer fa-brands fa-github fa-2x text-white animate-goyang`}/>
+                </a>
+                <a target="_blank" rel="norefferer" href="https://www.instagram.com/spookyyend/" className="text-gray-400 hover:text-gray-900 dark:hover:text-white shadow-lg transition-all ease-out duration-300">
+                    <i className={`cursor-pointer fa-brands fa-instagram fa-2x text-white animate-goyang`}/>
+                </a>
+                <a target="_blank" rel="norefferer" href="mailto:2021.shoob@gmail.com" className="text-gray-400 hover:text-gray-900 dark:hover:text-white shadow-lg transition-all ease-out duration-300">
+                    <i className={`cursor-pointer fa-duotone fa-mailbox fa-2x text-white animate-goyang`}/>
+                </a>
+                <a target="_blank" rel="norefferer" href="https://www.youtube.com/@SpookyyEnd" className="text-gray-400 hover:text-gray-900 dark:hover:text-white shadow-lg transition-all ease-out duration-300">
+                    <i className={`cursor-pointer fa-brands fa-youtube fa-2x text-white animate-goyang`}/>
+                </a>
+			</div>
+                </a>
+            {/* akhir Spookyy */}
 {/* Akhir Developer */}
 
 {/* Staff */}
