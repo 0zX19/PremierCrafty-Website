@@ -78,7 +78,7 @@ export default function Partners() {
 
 
               {/*  Arshtat Project */}
-                <a href="https://discord.gg/arshtanian" target="_blank" rel="noreferrer" className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-evenly place-content-center">
+                {/* <a href="https://discord.gg/arshtanian" target="_blank" rel="noreferrer" className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-evenly place-content-center">
                   <img alt="arshtat" src="/img/arshtatproject.png" width="1024" className="rounded-lg" height="512" />
                   <div className="uppercase tracking-wide text-sm text-indigo-500 font-semibold mt-5">Arshtat Project 👑</div>
                   <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>Yo! はじみまして Im Narberal Gamma from Nazarick bring you a high quality music player for your daily production.</p>
@@ -89,7 +89,7 @@ export default function Partners() {
                     <svg aria-hidden="true" class="ml-2 -mr-1 w-4 h-4" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" d="M10.293 3.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z" clip-rule="evenodd"></path></svg>
                     </div>
                 </a>
-                </a>
+                </a> */}
                  {/*  Arshtat Project  */}
             </div>
         </div>
