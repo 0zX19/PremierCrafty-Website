@@ -3,7 +3,7 @@ export default function Partners() {
 
     return (
         <>
-<div className="py-4 mb-30 max-w-3xl mx-auto">
+<div className="py-20 mb-30 max-w-3xl mx-auto">
         <div className="flex w-full justify-center">
       <img width="500" height="100" src="/img/bck2.png" />
       </div>
@@ -79,7 +79,7 @@ export default function Partners() {
 
               {/*  Arshtat Project */}
                 <a href="https://discord.gg/arshtanian" target="_blank" rel="noreferrer" className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-evenly place-content-center">
-                  <img alt="arshtat" src="/img/arshtatproject.png" width="1024" className="rounded-lg" height="512" />
+                  <Image alt="arshtat" src="https://imgur.com/azhBY3Z" width="1024" className="rounded-lg" height="512" />
                   <div className="uppercase tracking-wide text-sm text-indigo-500 font-semibold mt-5">Arshtat Project 👑</div>
                   <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>Arshtat Project. A Discord Server based on Creator, streamer and Vtuber. Help to grow your youtube channel and content activity. Also active on public community.</p>
                   <a target="_blank" rel="norefferer" href="https://discord.gg/arshtanian">
