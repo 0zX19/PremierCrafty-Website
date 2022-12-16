@@ -24,6 +24,9 @@ const withPWA = require("next-pwa")({
 const nextConfig = withPWA({
   reactStrictMode: true,
   swcMinify: true,
+  images: {
+        domains: [ "cdn.discordapp.com", "media.discordapp.net", "imgur.com" ]
+    },
   i18n: {
     locales: ["fr"],
     defaultLocale: "fr",
