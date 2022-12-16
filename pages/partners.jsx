@@ -79,7 +79,7 @@ export default function Partners() {
 
               {/*  Arshtat Project */}
                 <a href="https://discord.gg/arshtanian" target="_blank" rel="noreferrer" className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-evenly place-content-center">
-                  <img alt="arshtat" src="https://imgur.com/cGZCGt5" width="1024" className="rounded-lg" height="512" />
+                  <img alt="arshtat" src="/img/arshtatproject.png" width="1024" className="rounded-lg" height="512" />
                   <div className="uppercase tracking-wide text-sm text-indigo-500 font-semibold mt-5">Arshtat Project 👑</div>
                   <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>Yo! はじみまして Im Narberal Gamma from Nazarick bring you a high quality music player for your daily production.</p>
                   <a target="_blank" rel="norefferer" href="https://discord.gg/arshtanian">
