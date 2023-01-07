@@ -445,7 +445,7 @@ code.embed-code {
 	animation: pulse-dnd 2s infinite;
   }
   .pulse-avatar-online {
-	background-color: green;
+	background-color: #46f154;
 	border-radius: 50%;
 	animation: pulse-online 2s infinite;
   }

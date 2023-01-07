@@ -3,15 +3,14 @@ export default function Partners() {
 
     return (
         <>
-<div className="py-20 mb-30 max-w-3xl mx-auto">
+<div className="py-4 mb-30 max-w-3xl mx-auto">
         <div className="flex w-full justify-center">
-      <img width="500" height="100" src="/img/bck2.png" />
-      </div>
-      
-      <h1 className="py-7 animateHeader text-4xl font-extrabold text-center text-white">
-      Partners
-      </h1>
-</div>
+            <img width="500" height="100" src="/img/bck2.png" />
+        </div>
+            <h1 className="py-7 animateHeader text-4xl font-extrabold text-center text-white">
+                Partners
+            </h1>
+        </div>
 <div className="py-4 place-content-center">
  <div className="py-4"/>
         <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 xl:grid-cols-3 gap-4 items-center justify-items-center lg:items-start mt-5 lg:mt-0 rounded-lg h-auto justify-evenly place-content-center ease-out duration-300">

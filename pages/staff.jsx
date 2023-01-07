@@ -10,12 +10,10 @@ export default function Staff() {
         <div className="flex w-full justify-center">
             <img width="500" height="100" src="/img/bck3.png" />
         </div>
-      
             <h1 className="py-7 animateHeader text-4xl font-extrabold text-center text-white">
                 Staff & Teams
             </h1>
         </div>
-            
 <div className="py-4 place-content-center">
 <div className="py-4"/>
         <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 xl:grid-cols-3 w-full gap-4 items-center justify-items-center lg:items-start mt-5 lg:mt-0 rounded-lg h-auto justify-evenly place-content-center ease-out duration-300">
@@ -95,7 +93,7 @@ I am mer. Founder of <a className="text-blue" href="https://discord.gg/CV5WQuWf9
                 <h5 className="mt-1 leading-tight text-2xl text-indigo-500 hover:underline text-center">Developer</h5>
                 <h2 className="mt-1 text-2xl font-semibold text-white hover:underline text-center">Λndri Hermawan#8493</h2>
                   <img alt="andri" src="/img/andri.jpg" width="1024" className="rounded-lg transition duration-700 ease-in-out" height="512" />
-                  <div className="uppercase tracking-wide text-sm text-indigo-500 font-semibold mt-5">Web Developer/Front End Developer</div>
+                  <div className="uppercase tracking-wide text-sm text-indigo-500 font-semibold mt-5">Web Developer/Discord Bot Developer</div>
                   <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>Hi there 👋</p>
                 <div class="mt-6 pr-4 lg:pb-0 w-4/5 lg:w-full mx-auto flex flex-wrap items-center justify-evenly">
                 <a target="_blank" rel="norefferer" href="https://discord.com/users/795708124442918913" className="text-gray-400 hover:text-gray-900 dark:hover:text-white shadow-lg transition-all ease-out duration-300">

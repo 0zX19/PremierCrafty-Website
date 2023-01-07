@@ -21,43 +21,31 @@ export default function AwardApp({ Component, pageProps }) {
     {
       link: true,
       name: "Bot Cathy",
-      // icon: "fas fa-robot",
-      // activeIcon: "fas fa-robot",
       href: "/",
     },
     {
       link: true,
       name: "About Us",
-      // icon: "fa-solid fa-clipboard",
-      // activeIcon: "fa-solid fa-clipboard",
       href: "/about",
     },
     {
       link: true,
       name: "Partners",
-      // icon: "fal fa-handshake",
-      // activeIcon: "fa fa-handshake",
       href: "/partners",
     },
     {
       link: true,
       name: "Staff & Teams",
-      // icon: "fa-solid fa-user-tie",
-      // activeIcon: "fa-solid fa-user-tie",
       href: "/staff",
     },
     {
       link: true,
       name: "Contact Us",
-      // icon: "fal fa-phone",
-      // activeIcon: "fal fa-phone",
       href: "/contact",
     },
     {
       link: true,
       name: "Feedback",
-      // icon: "💘",
-      // activeIcon: "💘",
       href: "/feedback",
     }
   ]
