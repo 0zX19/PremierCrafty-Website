@@ -8,9 +8,9 @@ export default function Privacy() {
       </div>
             </div>
             <div className="py-4 mt-8 max-w-3xl mx-auto">
-            <h2 className="animateHeader text-2xl font-extrabold text-center text-white">
+            <h1 className="py-7 animateHeader text-4xl font-extrabold text-center text-white">
             Privacy Policy
-            </h2>
+            </h1>
             </div>
             <div className="py-4"/>
             <div>
