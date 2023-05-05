@@ -197,6 +197,16 @@ export default function feedback() {
                   </div>
                 </a>
                 {/* -- End vigolouder -- */}
+
+                {/* -- Start kaurama -- */}
+                  <a target="_blank" rel="noreferrer" className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-evenly place-content-center">
+                  <img alt="kaurama" src="/img/kaurama#4713.png" width="1024" className="rounded-lg transition duration-700 ease-in-out" height="512" />
+                  <div className="p-8">
+                  <h2 className="mt-1 text-2xl font-semibold text-indigo-500 hover:underline text-center">kaurama#4713</h2>
+                  <p className="text-md font-normal text-white/90 h-24 overflow-small text-center" style={{ "overflow": 'auto' }}>Rate 8/10,lumayan good service walaupun adminnya sedang main game :v</p>
+                  </div>
+                </a>
+                {/* -- End kaurama -- */}
     </div>
     </section>
     </>
