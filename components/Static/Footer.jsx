@@ -119,7 +119,7 @@ export default function Footer() {
                 </div>
         </div>
     </div>
-    <hr class="my-6 border-gray-200 sm:mx-auto dark:border-gray-700 lg:my-8"/>
+    <hr className="my-6 border-4 border-blue-500/100 hover:border-slate-400 animate-pulse sm:mx-auto lg:my-8"/>
     <div class="text-center">
         <a href="/" className="flex items-center justify-center mb-5 text-2xl font-semibold text-white">
         <img src="https://cdn.discordapp.com/attachments/922681442885054565/992684405795594290/1647036279919.png" className="h-6 mr-3 sm:h-9 rounded-full" />
