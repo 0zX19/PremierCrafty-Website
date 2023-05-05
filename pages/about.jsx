@@ -88,13 +88,13 @@ export default function About() {
                 </a>
                  {/* akhir Server Builder */}
 
-                {/* Premium app */}
+                {/* Apps Premium */}
                 <a className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-evenly">
                 <img alt="premiumapp" src="/img/premiumapp.png" width="1024" className="rounded-lg" height="512" />
-                  <p className="text-indigo-500 text-xl font-semibold mt-5">Premium App</p>
+                  <p className="text-indigo-500 text-xl font-semibold mt-5">Apps Premium</p>
                   <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>You're watching a video or listening to a song through the media application but bothered by the number of ads? we can provide a variety of premium applications to free you from the many ads.</p>
                 </a>
-                 {/* akhir Premium app */}
+                 {/* akhir Apps Premium */}
 
                 {/* Graphic Design*/}
                 <a className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-evenly">

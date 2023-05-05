@@ -1,7 +1,7 @@
 import { Menu, Transition } from "@headlessui/react";
 import Link from "next/link";
 
-export default function feedback() {
+export default function review() {
   return (
     <>
 <section className="py-4 place-content-center overflow-small" style={{ "overflow": 'auto' }}>
