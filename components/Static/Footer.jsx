@@ -110,7 +110,7 @@ export default function Footer() {
                     </Link>
                     </li>
                     <li>
-                    <Link href="https://discord.gg/crafty">
+                    <Link href="https://discord.gg/CV5WQuWf9G">
                         <a className="hover:underline text-lg font-medium">Discord</a>
                     </Link>
                     </li>
@@ -126,7 +126,7 @@ export default function Footer() {
         Premier Crafty
         </a>
         <span className="block text-sm text-center text-gray-500 dark:text-gray-400">
-        Copyright &copy; {new Date().getFullYear()} <a href="https://discord.com/crafty" className="text-purple-600 hover:underline dark:text-purple-500">Premier Crafty</a>. All rights reserved.
+        Copyright &copy; {new Date().getFullYear()} <a href="https://discord.gg/CV5WQuWf9G" className="text-purple-600 hover:underline dark:text-purple-500">Premier Crafty</a>. All rights reserved.
         </span>
     </div>
 </footer>

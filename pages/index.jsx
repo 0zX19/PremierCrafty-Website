@@ -10,9 +10,9 @@ export default function Index() {
         <div className="flex w-full justify-center">
       <img width="380" height="440" src="/img/crafty.png" />
       </div>
-        <p className="animateHeader text-4xl font-extrabold text-center text-white">
+        {/* <p className="animateHeader text-4xl font-extrabold text-center text-white">
         Welcome to Premier Crafty
-        </p>
+        </p> */}
     <div className="bg-neutral-800/10 shadow-xl rounded-lg w-full h-auto mt-6" height="300">
                                 <div className="relative">
                                     <div className="flex flex-col lg:flex-row justify-between w-full p-6 px-8 items-center h-full">
@@ -21,7 +21,7 @@ export default function Index() {
                                         <p className="flex items-center text-white text-4xl font-semibold">
                                         Cathy
                                         </p>
-                                        <Tippy content={`Online`} animation="shift-away" arrow={false}>
+                                        <Tippy content={`Dnd`} animation="shift-away" arrow={false}>
                                             <span className={`ml-2 text-online px-2 py-1 font-normal rounded-md text-sm`}>
                                                 <i className={`fa fa-circle text-online mr-2`} />Online
                                             </span>
@@ -65,7 +65,7 @@ export default function Index() {
             <a href="https://discord.com/api/oauth2/authorize?client_id=909383364555988993&permissions=1618568661073&scope=bot" className={"mt-10 flex items-center px-4 justify-center gap-x-2 shadow-lg shadow-amber-600/20 cursor-pointer rounded-xl py-4 font-medium bg-gradient-to-r from-amber-700 to-amber-500 hover:opacity-80 transition duration-200 text-white"}>
               <i className="fas fa-robot mr-2" /> Invite Cathy
             </a>
-            <a href="https://discord.gg/v7C7EhPa3P" className={"mt-10 flex items-center px-4 justify-center gap-x-2 shadow-lg shadow-amber-600/20 cursor-pointer rounded-xl py-4 font-medium bg-gradient-to-r from-amber-700 to-amber-500 hover:opacity-80 transition duration-200 text-white"}>
+            <a href="https://discord.gg/CV5WQuWf9G" className={"mt-10 flex items-center px-4 justify-center gap-x-2 shadow-lg shadow-amber-600/20 cursor-pointer rounded-xl py-4 font-medium bg-gradient-to-r from-amber-700 to-amber-500 hover:opacity-80 transition duration-200 text-white"}>
               <i className="fa fa-share-alt" /> Join Our Server
             </a>
           </div>
