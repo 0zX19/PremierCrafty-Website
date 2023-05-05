@@ -90,6 +90,21 @@ export default function Partners() {
                 </a>
                 </a> 
                  {/*  Arshtat Project  */}
+
+                {/*  Haruka Music */}
+                <a href="https://discord.com/api/oauth2/authorize?client_id=944291538542940203&permissions=2196884800&scope=bot%20applications.commands" target="_blank" rel="noreferrer" className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-evenly place-content-center">
+                  <img alt="Haruka Music" src="https://cdn.discordapp.com/attachments/892640940286681088/892641374447468604/0d9c648b23dc8ba34d076d6ac43d8045.png" width="1024" className="rounded-lg" height="512" />
+                  <div className="uppercase tracking-wide text-sm text-indigo-500 font-semibold mt-5">Haruka Music</div>
+                  <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>Haruka Music A Best Quality Music Bot with Best Music Features for Greater Experience</p>
+                  <a target="_blank" rel="norefferer" href="https://discord.com/api/oauth2/authorize?client_id=944291538542940203&permissions=2196884800&scope=bot%20applications.commands">
+                    <div className="mt-2 flex justify-between text-white bg-gradient-to-r from-cyan-500 to-blue-500 hover:bg-gradient-to-bl focus:ring-4 focus:outline-none focus:ring-cyan-300 dark:focus:ring-cyan-800 font-medium rounded-lg text-sm text-center transition-all duration-200 px-4 py-2 items-center">
+                    <i className={`fa-brands fa-discord fa-2x text-white`} />
+                    Invite Our Bot
+                    <svg aria-hidden="true" class="ml-2 -mr-1 w-4 h-4" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" d="M10.293 3.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z" clip-rule="evenodd"></path></svg>
+                    </div>
+                </a>
+                </a>
+                 {/*  akhir Haruka Music  */}
             </div>
         </div>
         
