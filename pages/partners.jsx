@@ -110,9 +110,10 @@ export default function Partners() {
                 <a href="https://discord.com/api/oauth2/authorize?client_id=1048836503054327848&permissions=3524608&scope=bot" target="_blank" rel="noreferrer" className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-evenly place-content-center">
                   <img alt="Music Station" src="/img/musicstation.png" width="1024" className="rounded-lg" height="512" />
                   <div className="uppercase tracking-wide text-sm text-indigo-500 font-semibold mt-5">Music Station 🎧</div>
-                  <p className="text-md font-normal list-inside text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>🔧 Prefix : ! 
+                  <p className="text-md font-normal overflow-small text-center text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>🔧 Prefix : ! 
                   📮 Support : <a href="https://discord.gg/CV5WQuWf9G" className="text-purple-600 hover:underline dark:text-purple-500">Support Server</a> 
-                  Find another music station bot at <a href="https://msbot.carrd.co/" className="text-purple-600 hover:underline dark:text-purple-500">Website</a></p>
+                  Find another music station bot at <a href="https://msbot.carrd.co/" className="text-purple-600 hover:underline dark:text-purple-500">Website</a>
+                  </p>
                   <a target="_blank" rel="norefferer" href="https://discord.com/api/oauth2/authorize?client_id=1048836503054327848&permissions=3524608&scope=bot">
                     <div className="mt-2 flex justify-between text-white bg-gradient-to-r from-cyan-500 to-blue-500 hover:bg-gradient-to-bl focus:ring-4 focus:outline-none focus:ring-cyan-300 dark:focus:ring-cyan-800 font-medium rounded-lg text-sm text-center transition-all duration-200 px-4 py-2 items-center">
                     <i className={`fa-brands fa-discord fa-2x text-white`} />
