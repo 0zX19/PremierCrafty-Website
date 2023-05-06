@@ -19,7 +19,7 @@ class MyDocument extends Document {
           <meta property="og:url" content="https://premiercrafty.site/" />
           <meta property="og:type" content="website" />
           <meta property="og:title" content="Premier Crafty" />
-          <meta property="og:image" href="/img/crafty.png"/>
+          <meta property="og:image" content="https://media.discordapp.net/attachments/922681442885054565/959797363826913320/IMG-20220402-WA0006.jpg"/>
           <link
             rel="icon"
             href="/img/crafty.png"
