@@ -6,6 +6,9 @@ class MyDocument extends Document {
     return (
       <Html>
         <Head>
+        <meta itemprop="name" content="Premier Crafty"/>
+        <meta itemprop="description" content="Indonesian Market and Developers Team. Serving everything you need for your discord server. Starting Discord Bot Commissions, Server Builder, etc."/>
+        <meta itemprop="image" content="/img/crafty.png"/>
           <link rel="apple-touch-icon" src="/img/crafty.png" />
           <meta name="robots" content="index,follow" />
           <meta name="googlebot" content="index,follow" />
