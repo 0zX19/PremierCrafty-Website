@@ -19,7 +19,6 @@ class MyDocument extends Document {
           <meta property="og:url" content="https://premiercrafty.site/" />
           <meta property="og:type" content="website" />
           <meta property="og:title" content="Premier Crafty" />
-          <meta property="og:image" content="https://media.discordapp.net/attachments/922681442885054565/959797363826913320/IMG-20220402-WA0006.jpg"/>
           <link
             rel="icon"
             href="/img/crafty.png"
@@ -29,7 +28,7 @@ class MyDocument extends Document {
             property="og:description"
             content="Indonesian Market and Developers Team. Serving everything you need for your discord server. Starting Discord Bot Commissions, Server Builder, etc."
           />
-          <meta property="og:image" content="/img/crafty.png" />
+          <meta property="og:image" content="https://media.discordapp.net/attachments/922681442885054565/959797363826913320/IMG-20220402-WA0006.jpg" />
           <meta property="og:thumbnail" content="/img/crafty.png"/>
           <meta property="og:image:alt" content="Premier Crafty" />
           <meta property="og:locale" content="en_GB" />
