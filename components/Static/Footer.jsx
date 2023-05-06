@@ -76,6 +76,13 @@ export default function Footer() {
                     </Link>
                     </li>
                 </ul>
+                <ul class="text-gray-600 dark:text-gray-400">
+                    <li>
+                    <Link href="https://discord.com/api/oauth2/authorize?client_id=944291538542940203&permissions=2196884800&scope=bot%20applications.commands">
+                        <a className="hover:underline text-lg font-medium">Invite Haruka Music</a>
+                    </Link>
+                    </li>
+                </ul>
             </div>
             </div>
             <div className="col-span-1">
