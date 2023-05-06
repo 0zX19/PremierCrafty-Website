@@ -12,7 +12,7 @@ export default function FAQs() {
               Frequently Asked Questions
               </h1>
             </div>
-            <div class="max-w-md mx-auto bg-gradient-to-br from-neutral-900/90 to-neutral-900/50 rounded-xl shadow-md overflow-hidden md:max-w-2xl">
+            <div class="max-w-md mx-auto bg-gradient-to-br bg-cyan-400 rounded-xl shadow-md overflow-hidden md:max-w-2xl">
                 <div class="md:flex">
                     <div class="p-8">
                     <h1 class="animateHeader text-white text-xl font-semibold mt-3 list-inside text-sky-300/100 text-opacity-50">FAQs Source Code</h1>
