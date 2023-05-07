@@ -34,7 +34,7 @@ export default function About() {
             <div class="max-w-md mx-auto bg-gradient-to-br from-neutral-900/90 to-neutral-900/50 rounded-xl shadow-md overflow-hidden md:max-w-2xl">
                 <div class="md:flex">
                     <div class="p-8">
-                    <h1 class="animateHeader text-white/90 text-xl font-semibold mt-3 list-inside">Premier Crafty is a Market Server for your discord server and user needs, we also provide other services such as Top Up Diamond Mobile Legend and Premium App, please check the Product Category to see some of the services we provide. Some of the provisions that we apply include:</h1>
+                    <h1 class="animateHeader text-gray-600 dark:text-gray-400text-xl font-semibold mt-3 list-inside">Premier Crafty is a Market Server for your discord server and user needs, we also provide other services such as Top Up Diamond Mobile Legend and Premium App, please check the Product Category to see some of the services we provide. Some of the provisions that we apply include:</h1>
                     <hr className="my-6 border-4 border-blue-500/100 hover:border-slate-400 animate-pulse sm:mx-auto lg:my-8"/>
                     <p class="mt-5 text-left list-inside text-white font-semibold">
                     1. Shop Open Order from 9.00 AM - 22.00 PM
@@ -51,7 +51,7 @@ export default function About() {
             </div>
       <div className="py-20">
         <h1 className="py-4 animateHeader text-4xl font-extrabold text-center text-white">
-            <i className="text-amber-400 mr-2 fa-solid fa-cart-shopping"/> Product
+            <i className="text-amber-400 mr-2 fa-solid fa-cart-shopping"/> Our Product
         </h1>
         <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 xl:grid-cols-3 gap-4 items-center justify-items-center lg:items-start mt-5 lg:mt-0 rounded-lg w-full h-auto justify-evenly">
                 {/* Discord bot */}
