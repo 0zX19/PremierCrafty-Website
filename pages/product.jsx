@@ -67,6 +67,29 @@ export default function About() {
                  {/* akhir Graphic Design*/}
             </div>
     </div>
+    <hr className="my-6 border-4 border-blue-500/100 hover:border-slate-400 animate-pulse sm:mx-auto lg:my-8"/>
+    <div>
+           <div className="py-4 mt-8 max-w-3xl mx-auto">
+            <h1 className="animateHeader text-4xl font-extrabold text-center text-white">
+              <i className={"text-amber-400 mr-2"}/> Hosting
+              </h1>
+            </div>
+            <div class="max-w-md mx-auto bg-gradient-to-br from-neutral-900/90 to-neutral-900/50 rounded-xl shadow-md overflow-hidden md:max-w-2xl">
+                <div class="md:flex">
+                    <div class="p-8">
+                    <p class="mt-5 text-left list-inside text-white font-semibold">
+                    <p className="font-extrabold">Public Bot:</p>
+                    ⏰ Hosting 30D | Rp50.000
+                    ⏰ Hosting 60D | Rp100.000
+                    <div className="py-2"></div>
+                    <p className="font-extrabold">Private Bot:</p>
+                    ⏰ Hosting 30D | Rp35.000
+                    ⏰ Hosting 60D | Rp60.000                   
+                    </p>
+                    </div>
+                </div>
+                </div>
+            </div>
     </>
   )
   }
