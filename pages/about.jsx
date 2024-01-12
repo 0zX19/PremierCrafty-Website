@@ -12,19 +12,8 @@ export default function About() {
         <p className="animateHeader text-white/90 font-extrabold text-center mt-5 uppercase" height="20">
         Indonesian Market and Developers Team. Serving everything you need for your discord server. Starting Discord Bot Commissions, Server Builder, etc.
 	  </p>
-        <div className="animateHeader flex flex-wrap items-center justify-center gap-x-4 py-4 mt-8 max-w-3xl mx-auto">
-            <Link href={"https://discord.gg/v7C7EhPa3P"}>
-              <a
-                className={
-                  "flex items-center px-6 justify-center gap-x-2 shadow-lg shadow-amber-600/20 rounded-xl py-4 font-medium bg-gradient-to-bl from-amber-700 to-amber-500 hover:opacity-80 transition duration-200 text-white" 
-                }
-              >
-        <i className="fa fa-share-alt mr-2 fa-solid" /> Join our Server
-              </a>
-            </Link>
-  <div className="py-10"></div>
-        </div>
       </div>
+      <div className="py-10"></div>
       <div>
            <div className="py-4 mt-8 max-w-3xl mx-auto">
             <h1 className="animateHeader text-4xl font-extrabold text-center text-white">

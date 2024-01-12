@@ -8,49 +8,43 @@ export default function Index() {
     <>
       <div className="py-20 mb-30 max-w-3xl mx-auto">
         <div className="flex w-full justify-center">
-      <img width="380" height="440" src="/img/crafty.png" />
+      <img width="500" src="/img/crafty.png" />
       </div>
-        {/* <p className="animateHeader text-4xl font-extrabold text-center text-white">
-        Welcome to Premier Crafty
-        </p> */}
-    <div className="bg-neutral-800/10 shadow-xl rounded-lg w-full h-auto mt-6" height="300">
+        <div className="animateHeader mt-10 flex flex-wrap items-center justify-center gap-x-5 gap-y-5" width="16">
+  <div style={{ zIndex: '-1' }} className="hidden xl:block undrag pointer-events-none opacity-10 -left-[10vw] absolute top-[8vw] h-[35vw] flex-shrink-0 grayscale rotate-[1deg]">
+      <Image width="600" height="600" src="/img/crafty.png" className="rounded-full" />
+        </div>
+        <div style={{ zIndex: '-1' }} className="hidden xl:block undrag opacity-10 pointer-events-none -right-[15vw] absolute top-[22vw] h-[90vw] grayscale -rotate-9">
+        <Image width="600" height="600" src="/img/crafty.png" className="rounded-full" />
+        </div>
+        <div className="flex items-center max-w-3xl mx-auto">
+      <div className="bg-gradient-to-br from-neutral-900/90 to-neutral-900/50 shadow-lg shadow-blue-500 rounded-lg w-full h-auto mt-6" height="300">
                                 <div className="relative">
                                     <div className="flex flex-col lg:flex-row justify-between w-full p-6 px-8 items-center h-full">
                                     <div className="flex flex-col lg:justify-start justify-center items-center lg:items-start mt-5 lg:mt-0 w-full">
                                         <div className="flex items-center">
                                         <p className="flex items-center text-white text-4xl font-semibold">
-                                        Cathy
+                                        Premier Crafty
                                         </p>
-                                        <Tippy content={`online`} animation="shift-away" arrow={false}>
-                                            <span className={`ml-2 text-online px-2 py-1 font-normal rounded-md text-sm`}>
-                                                <i className={`fa fa-circle text-online mr-2`} />Online
-                                            </span>
-                                        </Tippy>
                                     
                                         </div>
                                         <p className="text-white/50 text-md mt-3">
-                                        <a className="text-white">Multipurpose discord bot using Indonesian language, helpfull for your server events and daily activity</a>
+                                        <a className="text-white font-sans subpixel-antialiased text-center font-semibold">Multipurpose discord bot using Indonesian language, helpfull for your server events and daily activity</a>
                                         </p>
                                     </div>
                                     <div className={`order-first lg:order-last flex-shrink-0 relative w-[160px] h-[160px] rounded-full pulse-avatar-online `}>
-                                        <img alt="cathy" src={`/img/cathy.png`} width="160" height="160" className={`bg-neutral-700 w-[160px] h-[160px] rounded-full`} />
-                                        <div className={`bg-[#040404] rounded-full px-[4px] py-[1px] flex items-center absolute bottom-0 right-4`}>
+                                    <img alt="Haruka" src={`/img/cathy.png`} width="160" height="160" className={`bg-neutral-700 w-[160px] h-[160px] rounded-full`} />
+                                        <div className={`bg-[#46f154] rounded-full px-[4px] py-[1px] flex items-center absolute bottom-0 right-4`}>
                                         <Tippy content="Online" animation="shift-away" arrow={false}>
                                             <i className={`fad fa-circle text-2xl text-online`} />
                                         </Tippy>
                                         </div>
                                     </div>
                                     </div>
-                                    <br></br>
-                                    <a target="_blank" rel="norefferer" href="https://discord.com/api/oauth2/authorize?client_id=909383364555988993&permissions=1618568661073&scope=bot">
-                                      <div className="mt-2 flex justify-between text-white bg-gradient-to-r from-cyan-500 to-blue-500 hover:bg-gradient-to-bl focus:ring-4 focus:outline-none focus:ring-cyan-300 dark:focus:ring-cyan-800 font-medium rounded-lg text-sm text-center transition-all delay-150 ease-in-out duration-300 px-4 py-2 items-center">
-                                      <i className={`fas fa-robot fa-2x text-white`} />
-                                      Invite Cathy
-                                      <svg aria-hidden="true" class="ml-2 -mr-1 w-4 h-4 animate-bounce" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" d="M10.293 3.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z" clip-rule="evenodd"></path></svg>
-                                      </div>
-                                  </a>
                                 </div>
                             </div>
+      </div>
+        </div>
       </div>
       <hr className="my-6 border-4 border-blue-500/100 hover:border-slate-400 animate-pulse sm:mx-auto lg:my-8"/>
       <div className="py-10 max-w-3xl mx-auto">
