@@ -7,7 +7,7 @@ export default function About() {
     <>
       <div className="py-20 mb-30 max-w-3xl mx-auto">
         <div className="flex w-full justify-center">
-      <img className="shadow-xl shadow-black rounded-lg" width="500" height="100" src="/img/keranjang.png" />
+      <img className="rounded-lg" width="500" height="100" src="/img/keranjang.png" />
       </div>
         <p className="animateHeader text-white/90 font-extrabold text-center mt-5 uppercase" height="20">
         Our Product
