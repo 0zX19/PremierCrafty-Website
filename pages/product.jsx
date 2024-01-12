@@ -7,7 +7,7 @@ export default function About() {
     <>
       <div className="py-20 mb-30 max-w-3xl mx-auto">
       <div className="flex w-full justify-center">
-      <img width="500" src="/img/keranjang.png" />
+      <img width="500" src="/img/keranjang2.png" />
       </div>
         <p className="animateHeader text-4xl font-extrabold text-center text-white">
         Our Product
@@ -80,10 +80,12 @@ export default function About() {
                     <p class="mt-5 text-left list-inside text-white font-semibold">
                     <p className="font-extrabold">Public Bot:</p>
                     ⏰ Hosting 30D | Rp50.000
+                    <hr/>
                     ⏰ Hosting 60D | Rp100.000
                     <div className="py-2"></div>
                     <p className="font-extrabold">Private Bot:</p>
                     ⏰ Hosting 30D | Rp35.000
+                    <hr/>
                     ⏰ Hosting 60D | Rp60.000                   
                     </p>
                     </div>
