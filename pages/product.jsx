@@ -6,10 +6,10 @@ export default function About() {
   return (
     <>
       <div className="py-20 mb-30 max-w-3xl mx-auto">
-        <div className="flex w-full justify-center">
-      <img className="rounded-lg" width="500" height="100" src="/img/keranjang.png" />
+      <div className="flex w-full justify-center">
+      <img width="500" src="/img/keranjang.png" />
       </div>
-        <p className="animateHeader text-white/90 font-extrabold text-center mt-5 uppercase" height="20">
+        <p className="animateHeader text-4xl font-extrabold text-center text-white">
         Our Product
 	  </p>
       </div>
