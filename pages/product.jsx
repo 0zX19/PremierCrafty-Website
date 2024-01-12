@@ -75,7 +75,7 @@ export default function About() {
               </h1>
             </div>
             <div class="max-w-md mx-auto bg-gradient-to-br from-neutral-900/90 to-neutral-900/50 rounded-xl shadow-md overflow-hidden md:max-w-2xl">
-                <div class="md:flex">
+                <div class=" flex w-full justify-center md:flex">
                     <div class="p-8">
                     <p class="mt-5 text-left list-inside text-white font-semibold">
                     <p className="font-extrabold">Public Bot:</p>
