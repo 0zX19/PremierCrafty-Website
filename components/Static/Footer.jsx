@@ -3,20 +3,14 @@ import { Menu } from '@headlessui/react';
 import { ChevronDownIcon } from '@heroicons/react/solid';
 import Tippy from '@tippyjs/react';
 
+
 export default function Footer() {
 
     return (
         <>
-
-<footer>
-    <div class="max-w-screen-xl p-4 py-6 mx-auto lg:py-16 md:p-8 lg:p-10">
-                        {/* <div className="col-span-3">
-                            <div className="flex items-center space-x-5">
-                                <img src="https://cdn.discordapp.com/attachments/922681442885054565/992684405795594290/1647036279919.png" className="rounded-full w-12" />
-                                <p className="font-semibold text-xl text-white">Premier Crafty</p>
-                            </div>
-                        </div> */}
-                <div className="grid grid-cols-2 gap-8 md:grid-cols-3 lg:grid-cols-5">
+<footer className="pt-10 lg:pt-10 sm:pt-10 md:pt-10 pb-15 lg:pb-15 sm:pb-15 md:pb-10">
+<div className="max-w-screen-xl p-4 py-20 mx-auto lg:py-16 md:p-8 lg:p-10">
+                <div className="grid grid-cols-2 gap-x-10 gap-y-10 md:grid-cols-3 lg:grid-cols-5">
                 <div className="col-span-1">
                             <div>
                             <h2 className="text-white font-medium mt-3 sm:mt-0 sm:mb-3">Company</h2>
@@ -49,7 +43,7 @@ export default function Footer() {
                                 </ul>
                             </div>
                          </div>
-                         <div className="col-span-1">
+                            <div className="col-span-1">
                             <div>
                                 <h2 class="text-white font-medium mt-3 sm:mt-0 sm:mb-3">Legal</h2>
                                 <ul class="text-gray-600 dark:text-gray-400">
@@ -108,8 +102,8 @@ export default function Footer() {
             </div>
             <div className="col-span-1">
                 <div>
-                    <h2 class="text-white font-medium mt-3 sm:mt-0 sm:mb-3">Help And Support</h2>
-                    <ul class="text-gray-600 dark:text-gray-400">
+                <h2 class="text-white/90 font-medium mt-4 sm:mt-0 sm:mb-4">Help And Support</h2>
+                <ul class="text-gray-600 dark:text-gray-400">
                     <li>
                     <Link href="/contact">
                         <a className="hover:underline text-lg font-medium">Contact Us</a>
@@ -121,25 +115,21 @@ export default function Footer() {
                     </Link>
                     </li>
                     </ul>
-                </div>
-                </div>
-                <div className="col-span-1">
+            </div>
+            </div>
+                <div className="col-span-2">
                 <div>
-                    <h2 class="text-white font-medium mt-3 sm:mt-0 sm:mb-3">Follow Us</h2>
+                    <h2 class="text-white/90 font-medium mt-4 sm:mt-0 sm:mb-4">Follow Us</h2>
                     <ul class="text-gray-600 dark:text-gray-400">
                     <li>
                     <Link href="https://instagram.com/premiercrafty/">
-                        <a className="hover:underline text-lg font-medium">Instagram</a>
+                        <a className="hover:underline text-lg font-medium"><i className={`transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 fa-brands fa-instagram fa-lg text-white`} /></a>
                     </Link>
-                    </li>
-                    <li>
-                    <Link href="mailto:premiercrafty@gmail.com">
-                        <a className="hover:underline text-lg font-medium">Email</a>
+                     <Link href="https://discord.gg/CV5WQuWf9G">
+                        <a className="ps-8 hover:underline text-lg font-medium"><i className={`transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 fa-brands fa-discord fa-lg text-white`} /></a>
                     </Link>
-                    </li>
-                    <li>
-                    <Link href="https://discord.gg/CV5WQuWf9G">
-                        <a className="hover:underline text-lg font-medium">Discord</a>
+                    <Link href="mailto:chevlax.ab@gmail.com">
+                        <a className="ps-8 hover:underline text-lg font-medium"><i className={`transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 fa-brands fa-google fa-lg text-white`} /></a>
                     </Link>
                     </li>
                     </ul>
@@ -147,16 +137,16 @@ export default function Footer() {
                 </div>
         </div>
     </div>
-    <hr className="my-6 border-4 border-blue-500/100 hover:border-slate-400 animate-pulse sm:mx-auto lg:my-8"/>
     <div class="text-center">
         <a href="/" className="flex items-center justify-center mb-5 text-2xl font-semibold text-white">
         <img src="https://cdn.discordapp.com/attachments/922681442885054565/992684405795594290/1647036279919.png" className="h-6 mr-3 sm:h-9 rounded-full" />
-        Premier Crafty
+        Haruka
         </a>
         <span className="block text-sm text-center text-gray-500 dark:text-gray-400">
         Copyright &copy; {new Date().getFullYear()} <a href="https://discord.gg/CV5WQuWf9G" className="text-purple-600 hover:underline dark:text-purple-500">Premier Crafty</a>. All rights reserved.
         </span>
     </div>
+
 </footer>
         </>
     );
