@@ -70,25 +70,25 @@ export default function Index() {
             </a>
           </div>
           <div className="col-span-8 grid grid-cols-1 lg:grid-cols-2 gap-6">
-            <div className="max-w-md mx-auto w-full bg-gradient-to-br from-neutral-900/90 to-neutral-900/50 rounded-xl shadow-md overflow-hidden transform transition-all hover:scale-100 delay-300 duration-500">
+          <div className="max-w-md w-full bg-gradient-to-br from-neutral-900/90 to-neutral-900/50 rounded-xl shadow-md overflow-hidden transform transition-all hover:scale-100 delay-300 duration-500">
                 <div className="md:flex">
                     <div className="md:shrink-0">
                     </div>
                     <div className="p-8">
                     <h2 className="mt-1 leading-tight text-2xl font-semibold text-white hover:underline text-center">
-                    <i className={`fa-solid fa-calendar-days text-2xl text-amber-500`} /> Absences</h2>
-                    <p className="mt-2 text-center text-white-500/150 list-inside text-slate-500">This features will help you to counting your server staff activity, complettly advance.</p>
+                    <i className={`fa fa-cogs text-2xl text-amber-500`} /> Moderation</h2>
+                    <p className="mt-2 text-center text-white-500/150 list-inside text-slate-500 font-sans subpixel-antialiased font-semibold">Moderate your server with a wide range of commands. From simple ones like kick and ban to more advanced ones like purge and mute.</p>
                     </div>
                 </div>
                 </div>
-              <div className="max-w-md mx-auto w-full bg-gradient-to-br from-neutral-900/90 to-neutral-900/50 rounded-xl shadow-md overflow-hidden transform transition-all hover:scale-100 delay-300 duration-500">
+                <div className="max-w-md mx-auto w-full bg-gradient-to-br from-neutral-900/90 to-neutral-900/50 rounded-xl shadow-md overflow-hidden transform transition-all hover:scale-100 delay-300 duration-500">
                 <div className="md:flex">
                     <div className="md:shrink-0">
                     </div>
                     <div className="p-8">
                     <h2 className="mt-1 leading-tight text-2xl font-semibold text-white hover:underline text-center">
-                    <i className={`fa-solid fa-stopwatch text-2xl text-amber-500`}/> Message counter</h2>
-                    <p className="mt-2 text-center text-white-500/150 list-inside text-slate-500">This features will help you to counting your server staff activity, complettly advance.</p>
+                    <i className={`text-2xl text-amber-500 fa fa-shield`} /> Security</h2>
+                    <p className="mt-2 text-center text-white-500/150 list-inside text-slate-500 font-sans subpixel-antialiased font-semibold">An open source safe bot that you can browse and help us develop.</p>
                     </div>
                 </div>
                 </div>
@@ -103,14 +103,14 @@ export default function Index() {
                     </div>
                 </div>
                 </div>
-            <div className="max-w-md w-full bg-gradient-to-br from-neutral-900/90 to-neutral-900/50 rounded-xl shadow-md overflow-hidden transform transition-all hover:scale-100 delay-300 duration-500">
+                <div className="max-w-md mx-auto w-full bg-gradient-to-br from-neutral-900/90 to-neutral-900/50 rounded-xl shadow-md overflow-hidden transform transition-all hover:scale-100 delay-300 duration-500">
                 <div className="md:flex">
                     <div className="md:shrink-0">
                     </div>
                     <div className="p-8">
                     <h2 className="mt-1 leading-tight text-2xl font-semibold text-white hover:underline text-center">
-                    <i className={`fa-solid fa-gamepad text-2xl text-amber-500`} /> Mini Games</h2>
-                    <p className="mt-2 text-center text-white-500/150 list-inside text-slate-500">Just a little Indonesian mini games like roll, truth or dare and SOS</p>
+                    <i className={`fa fa-cogs text-2xl text-amber-500`} /> Optimization</h2>
+                    <p className="mt-2 text-center text-white-500/150 list-inside text-slate-500 font-sans subpixel-antialiased font-semibold">With fast and customizable settings specific to your server, Cathy gives you a musical pleasure to the fullest.</p>
                     </div>
                 </div>
                 </div>
