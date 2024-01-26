@@ -30,8 +30,8 @@ export default function AwardApp({ Component, pageProps }) {
     },
     {
       link: true,
-      name: "Partners",
-      href: "/partners",
+      name: "Our bot",
+      href: "/ourbot",
     },
     {
       link: true,
