@@ -153,7 +153,7 @@ I am mer. Founder of <a className="text-blue" href="https://discord.gg/CV5WQuWf9
         {/* Akhir Claraaa */}
 
 
-        {/* Claraaa */}
+        {/* ElZestia */}
                 <a href="https://discord.com/users/497336267252432897" target="_blank" rel="noreferrer" className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-evenly place-content-center">
                 <h5 className="mt-1 leading-tight text-2xl text-indigo-500 hover:underline text-center">Developer</h5>
                 <h2 className="mt-1 text-2xl font-semibold text-white hover:underline text-center">ElZestia</h2>
@@ -166,7 +166,22 @@ I am mer. Founder of <a className="text-blue" href="https://discord.gg/CV5WQuWf9
                 </a>
 			</div>
                 </a>
-        {/* Akhir Claraaa */}
+        {/* Akhir ElZestia */}
+
+                {/* Almera */}
+                <a href="https://discord.com/users/955101736245264425" target="_blank" rel="noreferrer" className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-evenly place-content-center">
+                <h5 className="mt-1 leading-tight text-2xl text-indigo-500 hover:underline text-center">Staff</h5>
+                <h2 className="mt-1 text-2xl font-semibold text-white hover:underline text-center">Almera</h2>
+                  <img alt="clara" src="/img/almera.png" width="1024" className="rounded-lg transition duration-700 ease-in-out" height="512" />
+                  <div className="uppercase tracking-wide text-sm text-indigo-500 font-semibold mt-5">Designer</div>
+                  <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>Part of Premier Craftys Designer</p>
+                <div class="mt-6 pr-4 lg:pb-0 w-4/5 lg:w-full mx-auto flex flex-wrap items-center justify-evenly">
+                <a target="_blank" rel="norefferer" href="https://github.com/ElZestia" className="text-gray-400 hover:text-gray-900 dark:hover:text-white shadow-lg transition-all ease-out duration-300">
+                    <i className={`cursor-pointer fa-brands fa-github fa-2x text-white animate-goyang`}/>
+                </a>
+			</div>
+                </a>
+        {/* Akhir Almera */}
 {/* Akhir Staff */}
             </div>
         </div>
