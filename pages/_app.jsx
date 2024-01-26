@@ -45,11 +45,6 @@ export default function AwardApp({ Component, pageProps }) {
     },
     {
       link: true,
-      name: "Review",
-      href: "/review",
-    },
-    {
-      link: true,
       name: "Product",
       href: "/product",
     }
