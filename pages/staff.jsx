@@ -16,7 +16,7 @@ export default function Staff() {
         </div>
 <div className="py-4 place-content-center">
 <div className="py-4"/>
-        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 xl:grid-cols-2 w-full gap-4 items-center justify-items-center lg:items-start mt-5 lg:mt-0 rounded-lg h-auto justify-evenly place-content-center ease-out duration-300">
+        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 xl:grid-cols-3 w-full gap-10 items-center justify-items-center lg:items-start mt-5 lg:mt-0 rounded-lg h-auto justify-evenly place-content-center ease-out duration-300">
         
 {/* Owner */}
                 {/* Merta */}
@@ -175,11 +175,11 @@ I am mer. Founder of <a className="text-blue" href="https://discord.gg/CV5WQuWf9
                   <img alt="clara" src="/img/almera.png" width="1024" className="rounded-lg transition duration-700 ease-in-out" height="512" />
                   <div className="uppercase tracking-wide text-sm text-indigo-500 font-semibold mt-5">Designer</div>
                   <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>Part of Premier Craftys Designer</p>
-                <div class="mt-6 pr-4 lg:pb-0 w-4/5 lg:w-full mx-auto flex flex-wrap items-center justify-evenly">
+                {/* <div class="mt-6 pr-4 lg:pb-0 w-4/5 lg:w-full mx-auto flex flex-wrap items-center justify-evenly">
                 <a target="_blank" rel="norefferer" href="https://github.com/ElZestia" className="text-gray-400 hover:text-gray-900 dark:hover:text-white shadow-lg transition-all ease-out duration-300">
                     <i className={`cursor-pointer fa-brands fa-github fa-2x text-white animate-goyang`}/>
                 </a>
-			</div>
+			</div> */}
                 </a>
         {/* Akhir Almera */}
 {/* Akhir Staff */}
