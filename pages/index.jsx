@@ -98,8 +98,8 @@ export default function Index() {
                     </div>
                     <div className="p-8">
                     <h2 className="mt-1 leading-tight text-2xl font-semibold text-white text-center">
-                    <i className={`text-2xl text-amber-500 fa-solid fa-radio`} /> Radio</h2>
-                    <p className="mt-2 text-center text-white-500/150 list-inside text-slate-500">Who loves to listening Indonesian Radio? We have 11 different Indonesian Radio Stations with clearly sound.</p>
+                    <i className={`text-2xl text-amber-500 fa fa-ticket`} /> Ticket</h2>
+                    <p className="mt-2 text-center text-white-500/150 list-inside text-slate-500">This is a system ticket, the special command is very perfect and detailed</p>
                     </div>
                 </div>
                 </div>
