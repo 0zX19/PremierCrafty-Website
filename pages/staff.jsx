@@ -163,14 +163,11 @@ I am mer. Founder of <a className="text-blue" href="https://discord.gg/CV5WQuWf9
                   <img alt="clara" src="/img/el.png" width="1024" className="rounded-lg transition duration-700 ease-in-out" height="512" />
                   <div className="uppercase tracking-wide text-sm text-indigo-500 font-semibold mt-5">Web Developer/Bot Discord Developer</div>
                   <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>Yes</p>
-                {/* <div class="mt-6 pr-4 lg:pb-0 w-4/5 lg:w-full mx-auto flex flex-wrap items-center justify-evenly">
-                <a target="_blank" rel="norefferer" href="mailto:claracathrine09@gmail.com" className="text-gray-400 hover:text-gray-900 dark:hover:text-white shadow-lg transition-all ease-out duration-300">
-                    <i className={`cursor-pointer fa-duotone fa-mailbox fa-2x text-white animate-goyang`}/>
+                <div class="mt-6 pr-4 lg:pb-0 w-4/5 lg:w-full mx-auto flex flex-wrap items-center justify-evenly">
+                <a target="_blank" rel="norefferer" href="https://github.com/ElZestia" className="text-gray-400 hover:text-gray-900 dark:hover:text-white shadow-lg transition-all ease-out duration-300">
+                    <i className={`cursor-pointer fa-brands fa-github fa-2x text-white animate-goyang`}/>
                 </a>
-                <a target="_blank" rel="norefferer" href="https://discord.com/users/497336267252432897" className="text-gray-400 hover:text-gray-900 dark:hover:text-white shadow-lg transition-all ease-out duration-300">
-                    <i className={`cursor-pointer fa-brands fa-discord fa-2x text-white animate-goyang`}/>
-                </a>
-			</div> */}
+			</div>
                 </a>
         {/* Akhir Claraaa */}
 {/* Akhir Staff */}
