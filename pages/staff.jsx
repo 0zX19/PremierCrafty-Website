@@ -42,30 +42,6 @@ I am mer. Founder of <a className="text-blue" href="https://discord.gg/CV5WQuWf9
                 {/* akhir Merta */}
 {/* Akhir Owner */}
 
-
-{/* Administrator */}
-                {/* HEN HEN */}
-                <a href="https://discord.com/users/751662041034522685" target="_blank" rel="noreferrer" className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-evenly place-content-center">
-                <h5 className="mt-1 leading-tight text-2xl text-indigo-500 hover:underline text-center">Administrator</h5>
-                <h2 className="mt-1 text-2xl font-semibold text-white hover:underline text-center">! ☠ | hen.#2878</h2>
-                  <img alt="henhen" src="/img/henhen.png" width="1024" className="rounded-lg transition duration-700 ease-in-out" height="512" />
-                  <div className="uppercase tracking-wide text-sm text-indigo-500 font-semibold mt-5">Head Staff</div>
-                  <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>Hello, I am Hen Public Administration at Premier Crafty.  I am also part of the Design Team .  Nice to work with you.</p>
-                <div class="mt-6 pr-4 lg:pb-0 w-4/5 lg:w-full mx-auto flex flex-wrap items-center justify-evenly">
-                <a target="_blank" rel="norefferer" href="mailto:vincensiaaahenny@gmail.com" className="text-gray-400 hover:text-gray-900 dark:hover:text-white shadow-lg transition-all ease-out duration-300">
-                    <i className={`cursor-pointer fa-duotone fa-mailbox fa-2x text-white animate-goyang`}/>
-                </a>
-                <a target="_blank" rel="norefferer" href="https://discord.com/users/751662041034522685" className="text-gray-400 hover:text-gray-900 dark:hover:text-white shadow-lg transition-all ease-out duration-300">
-                    <i className={`cursor-pointer fa-brands fa-discord fa-2x text-white animate-goyang`}/>
-                </a>
-                <a target="_blank" rel="norefferer" href="https://www.instagram.com/hennyvincensia/" className="text-gray-400 hover:text-gray-900 dark:hover:text-white shadow-lg transition-all ease-out duration-300">
-                    <i className={`cursor-pointer fa-brands fa-instagram fa-2x text-white animate-goyang`}/>
-                </a>
-			</div>
-                </a>
-                 {/* akhir HEN HEN */}
-{/* Akhir Administrator */}
-
 {/* Developer */}
          {/* Toki */}
             <a href="https://discord.com/users/242969117479403520" target="_blank" rel="noreferrer" className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-evenly place-content-center">
@@ -92,14 +68,14 @@ I am mer. Founder of <a className="text-blue" href="https://discord.gg/CV5WQuWf9
         <a href="https://discord.com/users/795708124442918913" target="_blank" rel="noreferrer" className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-evenly place-content-center">
                 <h5 className="mt-1 leading-tight text-2xl text-indigo-500 hover:underline text-center">Developer</h5>
                 <h2 className="mt-1 text-2xl font-semibold text-white hover:underline text-center">Λndri Hermawan#8493</h2>
-                  <img alt="andri" src="/img/andri.jpg" width="1024" className="rounded-lg transition duration-700 ease-in-out" height="512" />
+                  <img alt="andri" src="/img/andri.png" width="1024" className="rounded-lg transition duration-700 ease-in-out" height="512" />
                   <div className="uppercase tracking-wide text-sm text-indigo-500 font-semibold mt-5">Web Developer/Discord Bot Developer</div>
                   <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>Hi there 👋</p>
                 <div class="mt-6 pr-4 lg:pb-0 w-4/5 lg:w-full mx-auto flex flex-wrap items-center justify-evenly">
                 <a target="_blank" rel="norefferer" href="https://discord.com/users/795708124442918913" className="text-gray-400 hover:text-gray-900 dark:hover:text-white shadow-lg transition-all ease-out duration-300">
                     <i className={`cursor-pointer fa-brands fa-discord fa-2x text-white animate-goyang`}/>
                 </a>
-                <a target="_blank" rel="norefferer" href="https://github.com/andrihermawan1997" className="text-gray-400 hover:text-gray-900 dark:hover:text-white shadow-lg transition-all ease-out duration-300">
+                <a target="_blank" rel="norefferer" href="https://github.com/0zX19" className="text-gray-400 hover:text-gray-900 dark:hover:text-white shadow-lg transition-all ease-out duration-300">
                     <i className={`cursor-pointer fa-brands fa-github fa-2x text-white animate-goyang`}/>
                 </a>
                 <a target="_blank" rel="norefferer" href="https://instagram.com/andrih_19/" className="text-gray-400 hover:text-gray-900 dark:hover:text-white shadow-lg transition-all ease-out duration-300">
@@ -110,10 +86,10 @@ I am mer. Founder of <a className="text-blue" href="https://discord.gg/CV5WQuWf9
             {/* akhir Andri Hermawan */}
 
 
-            {/* Spookyy */}
+            {/* ninjaswf */}
             <a href="https://discord.com/users/795708124442918913" target="_blank" rel="noreferrer" className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-evenly place-content-center">
                 <h5 className="mt-1 leading-tight text-2xl text-indigo-500 hover:underline text-center">Developer</h5>
-                <h2 className="mt-1 text-2xl font-semibold text-white hover:underline text-center">Spookyy#9304</h2>
+                <h2 className="mt-1 text-2xl font-semibold text-white hover:underline text-center">ninjaswf</h2>
                   <img alt="andri" src="/img/key.png" width="1024" className="rounded-lg transition duration-700 ease-in-out" height="512" />
                   <div className="uppercase tracking-wide text-sm text-indigo-500 font-semibold mt-5">Bot Discord Developer</div>
                   <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>Heyy im keyy, from indonesia, If you spend your whole life waiting for the storm, you’ll never enjoy the sunshine.</p>
@@ -135,7 +111,7 @@ I am mer. Founder of <a className="text-blue" href="https://discord.gg/CV5WQuWf9
                 </a>
 			</div>
                 </a>
-            {/* akhir Spookyy */}
+            {/* akhir ninjaswf */}
 {/* Akhir Developer */}
 
 {/* Staff */}
@@ -179,30 +155,6 @@ I am mer. Founder of <a className="text-blue" href="https://discord.gg/CV5WQuWf9
                 </a>
         {/* Akhir Claraaa */}
 {/* Akhir Staff */}
-
-
-{/* Graphic Design */}
-            {/* Artana Putra */}
-            <a href="https://discord.com/users/371163910805520386" target="_blank" rel="noreferrer" className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-evenly place-content-center">
-                <h5 className="mt-1 leading-tight text-2xl text-indigo-500 hover:underline text-center">Designer</h5>
-                <h2 className="mt-1 text-2xl font-semibold text-white hover:underline text-center">ArtanaPutra002#9713</h2>
-                  <img alt="artana" src="/img/artana.jpg" width="1024" className="rounded-lg transition duration-700 ease-in-out" height="512" />
-                  <div className="uppercase tracking-wide text-sm text-indigo-500 font-semibold mt-5">Graphic Design</div>
-                  <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>Emotions can be described by arts</p>
-                <div class="mt-6 pr-4 lg:pb-0 w-4/5 lg:w-full mx-auto flex flex-wrap items-center justify-evenly">
-                <a target="_blank" rel="norefferer" href="mailto:testgigan@gmail.com" className="text-gray-400 hover:text-gray-900 dark:hover:text-white shadow-lg transition-all ease-out duration-300">
-                    <i className={`cursor-pointer fa-duotone fa-mailbox fa-2x text-white animate-goyang`}/>
-                </a>
-                <a target="_blank" rel="norefferer" href="https://discord.com/users/371163910805520386" className="text-gray-400 hover:text-gray-900 dark:hover:text-white shadow-lg transition-all ease-out duration-300">
-                    <i className={`cursor-pointer fa-brands fa-discord fa-2x text-white animate-goyang`}/>
-                </a>
-                <a target="_blank" rel="norefferer" href="https://www.instagram.com/artanaputra22/" className="text-gray-400 hover:text-gray-900 dark:hover:text-white shadow-lg transition-all ease-out duration-300">
-                    <i className={`cursor-pointer fa-brands fa-instagram fa-2x text-white animate-goyang`}/>
-                </a>
-			</div>
-                </a>
-            {/* Akhir Artana Putra */}
-{/* Akhir Graphic Design */}
             </div>
         </div>
     </>
