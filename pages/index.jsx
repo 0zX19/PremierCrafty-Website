@@ -11,7 +11,7 @@ export default function Index() {
       <img width="500" src="/img/cathy.png" />
       </div>
       <p className="mt-6 animateHeader text-4xl font-extrabold text-center text-white">
-        Time to add Haruka to your server.
+        Time to add Cathy to your server.
         </p>
         <p className="animateHeader text-white text-opacity-50 text-center mt-5 text-xl">
         Multipurpose discord bot using Inggris language, helpfull for your server events and daily activity
