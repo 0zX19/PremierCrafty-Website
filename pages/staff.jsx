@@ -22,7 +22,7 @@ export default function Staff() {
                 {/* Merta */}
                 <a href="https://discord.com/users/294048373969911819" target="_blank" rel="noreferrer" className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-evenly place-content-center">
                 <h5 className="mt-1 leading-tight text-2xl text-indigo-500 hover:underline text-center">Owner</h5>
-                <h2 className="mt-1 text-2xl font-semibold text-white hover:underline text-center">! ☠ | mer.#2878</h2>
+                <h2 className="mt-1 text-2xl font-semibold text-white hover:underline text-center">! ☠ | mer.</h2>
                   <img alt="Merta" src="/img/merta.png" width="1024" className="rounded-lg transition duration-700 ease-in-out" height="512" />
                   <div className="uppercase tracking-wide text-sm text-indigo-500 font-semibold mt-5">IT Support</div>
                   <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}> Hi people.
@@ -67,7 +67,7 @@ I am mer. Founder of <a className="text-blue" href="https://discord.gg/CV5WQuWf9
         {/* Andri Hermawan */}
         <a href="https://discord.com/users/795708124442918913" target="_blank" rel="noreferrer" className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-evenly place-content-center">
                 <h5 className="mt-1 leading-tight text-2xl text-indigo-500 hover:underline text-center">Developer</h5>
-                <h2 className="mt-1 text-2xl font-semibold text-white hover:underline text-center">Λndri Hermawan#8493</h2>
+                <h2 className="mt-1 text-2xl font-semibold text-white hover:underline text-center">Λndri Hermawan</h2>
                   <img alt="andri" src="/img/andri.png" width="1024" className="rounded-lg transition duration-700 ease-in-out" height="512" />
                   <div className="uppercase tracking-wide text-sm text-indigo-500 font-semibold mt-5">Web Developer/Discord Bot Developer</div>
                   <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>Hi there 👋</p>
@@ -118,7 +118,7 @@ I am mer. Founder of <a className="text-blue" href="https://discord.gg/CV5WQuWf9
         {/* Awan Amora */}
             <a href="https://discord.com/users/515872234317807617" target="_blank" rel="noreferrer" className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-evenly place-content-center">
                 <h5 className="mt-1 leading-tight text-2xl text-indigo-500 hover:underline text-center">Staff</h5>
-                <h2 className="mt-1 text-2xl font-semibold text-white hover:underline text-center">Awan Amora#4448</h2>
+                <h2 className="mt-1 text-2xl font-semibold text-white hover:underline text-center">Awan Amora</h2>
                   <img alt="awan" src="/img/awan2.jpg" width="1024" className="rounded-lg transition duration-700 ease-in-out" height="512" />
                   <div className="uppercase tracking-wide text-sm text-indigo-500 font-semibold mt-5">Media Digital</div>
                   <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}> hi everyone im awan, such an honor to be your assistant.</p>
@@ -140,7 +140,7 @@ I am mer. Founder of <a className="text-blue" href="https://discord.gg/CV5WQuWf9
         {/* Claraaa */}
             <a href="https://discord.com/users/750393138249465937" target="_blank" rel="noreferrer" className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-evenly place-content-center">
                 <h5 className="mt-1 leading-tight text-2xl text-indigo-500 hover:underline text-center">Staff</h5>
-                <h2 className="mt-1 text-2xl font-semibold text-white hover:underline text-center">Claraaa#5276</h2>
+                <h2 className="mt-1 text-2xl font-semibold text-white hover:underline text-center">Claraaa</h2>
                   <img alt="clara" src="/img/clara.jpg" width="1024" className="rounded-lg transition duration-700 ease-in-out" height="512" />
                   <div className="uppercase tracking-wide text-sm text-indigo-500 font-semibold mt-5">Marketing</div>
                   <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>im Claraa, from Vietnam. Part of Premier Crafty as a marketing staff.</p>

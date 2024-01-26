@@ -8,7 +8,7 @@ export default function Index() {
     <>
       <div className="py-20 mb-30 max-w-3xl mx-auto">
         <div className="flex w-full justify-center">
-      <img width="500" src="/img/crafty.png" />
+      <img width="500" src="/img/cathy.png" />
       </div>
         <div className="animateHeader mt-10 flex flex-wrap items-center justify-center gap-x-5 gap-y-5" width="16">
   <div style={{ zIndex: '-1' }} className="hidden xl:block undrag pointer-events-none opacity-10 -left-[10vw] absolute top-[8vw] h-[35vw] flex-shrink-0 grayscale rotate-[1deg]">
@@ -24,12 +24,12 @@ export default function Index() {
                                     <div className="flex flex-col lg:justify-start justify-center items-center lg:items-start mt-5 lg:mt-0 w-full">
                                         <div className="flex items-center">
                                         <p className="flex items-center text-white text-4xl font-semibold">
-                                        Premier Crafty
+                                        Cathy
                                         </p>
                                     
                                         </div>
                                         <p className="text-white/50 text-md mt-3">
-                                        <a className="text-white font-sans subpixel-antialiased text-center font-semibold">Multipurpose discord bot using Indonesian language, helpfull for your server events and daily activity</a>
+                                        <a className="text-white font-sans subpixel-antialiased text-center font-semibold">A cool multipurpose discord bot which can server all your needs</a>
                                         </p>
                                     </div>
                                     <div className={`order-first lg:order-last flex-shrink-0 relative w-[160px] h-[160px] rounded-full pulse-avatar-online `}>
@@ -69,7 +69,7 @@ export default function Index() {
                     <div className="md:shrink-0">
                     </div>
                     <div className="p-8">
-                    <h2 className="mt-1 leading-tight text-2xl font-semibold text-white hover:underline text-center">
+                    <h2 className="mt-1 leading-tight text-2xl font-semibold text-white text-center">
                     <i className={`fa fa-cogs text-2xl text-amber-500`} /> Moderation</h2>
                     <p className="mt-2 text-center text-white-500/150 list-inside text-slate-500 font-sans subpixel-antialiased font-semibold">Moderate your server with a wide range of commands. From simple ones like kick and ban to more advanced ones like purge and mute.</p>
                     </div>
@@ -80,7 +80,7 @@ export default function Index() {
                     <div className="md:shrink-0">
                     </div>
                     <div className="p-8">
-                    <h2 className="mt-1 leading-tight text-2xl font-semibold text-white hover:underline text-center">
+                    <h2 className="mt-1 leading-tight text-2xl font-semibold text-white text-center">
                     <i className={`text-2xl text-amber-500 fa fa-shield`} /> Security</h2>
                     <p className="mt-2 text-center text-white-500/150 list-inside text-slate-500 font-sans subpixel-antialiased font-semibold">An open source safe bot that you can browse and help us develop.</p>
                     </div>
@@ -91,7 +91,7 @@ export default function Index() {
                     <div className="md:shrink-0">
                     </div>
                     <div className="p-8">
-                    <h2 className="mt-1 leading-tight text-2xl font-semibold text-white hover:underline text-center">
+                    <h2 className="mt-1 leading-tight text-2xl font-semibold text-white text-center">
                     <i className={`text-2xl text-amber-500 fa-solid fa-radio`} /> Radio</h2>
                     <p className="mt-2 text-center text-white-500/150 list-inside text-slate-500">Who loves to listening Indonesian Radio? We have 11 different Indonesian Radio Stations with clearly sound.</p>
                     </div>
@@ -102,7 +102,7 @@ export default function Index() {
                     <div className="md:shrink-0">
                     </div>
                     <div className="p-8">
-                    <h2 className="mt-1 leading-tight text-2xl font-semibold text-white hover:underline text-center">
+                    <h2 className="mt-1 leading-tight text-2xl font-semibold text-white text-center">
                     <i className={`fa fa-cogs text-2xl text-amber-500`} /> Optimization</h2>
                     <p className="mt-2 text-center text-white-500/150 list-inside text-slate-500 font-sans subpixel-antialiased font-semibold">With fast and customizable settings specific to your server, Cathy gives you a musical pleasure to the fullest.</p>
                     </div>
