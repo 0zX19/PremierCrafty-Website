@@ -21,8 +21,8 @@ export default function Footer() {
                                     </Link>
                                     </li>
                                     <li>
-                                    <Link href="/partners">
-                                        <a className="hover:underline text-lg font-medium">Partners</a>
+                                    <Link href="/ourbot">
+                                        <a className="hover:underline text-lg font-medium">Our Bots</a>
                                     </Link>
                                     </li>
                                     <li>
