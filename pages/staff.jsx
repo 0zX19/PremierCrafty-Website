@@ -51,9 +51,6 @@ I am mer. Founder of <a className="text-blue" href="https://discord.gg/CV5WQuWf9
                   <div className="uppercase tracking-wide text-sm text-indigo-500 font-semibold mt-5">Bot Discord Developer</div>
                   <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>Just a simple person.</p>
                 <div class="mt-6 pr-4 lg:pb-0 w-4/5 lg:w-full mx-auto flex flex-wrap items-center justify-evenly">
-                <a target="_blank" rel="norefferer" href="https://discord.gg/CV5WQuWf9G" className="text-gray-400 hover:text-gray-900 dark:hover:text-white shadow-lg transition-all ease-out duration-300">
-                    <i className={`cursor-pointer fa-solid fa-briefcase fa-2x text-white animate-goyang`}/>
-                </a>
                 <a target="_blank" rel="norefferer" href="https://discord.com/users/242969117479403520" className="text-gray-400 hover:text-gray-900 dark:hover:text-white shadow-lg transition-all ease-out duration-300">
                     <i className={`cursor-pointer fa-brands fa-discord fa-2x text-white animate-goyang`}/>
                 </a>
