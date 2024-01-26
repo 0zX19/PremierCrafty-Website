@@ -192,7 +192,7 @@ I am mer. Founder of <a className="text-blue" href="https://discord.gg/CV5WQuWf9
                 <h2 className="mt-1 text-2xl font-semibold text-white hover:underline text-center">bukanpausorca</h2>
                   <img alt="clara" src="/img/bukanpausorca.png" width="1024" className="rounded-lg transition duration-700 ease-in-out" height="512" />
                   <div className="uppercase tracking-wide text-sm text-indigo-500 font-semibold mt-5">Bot Discord Developer</div>
-                  <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>🇮🇩</p>
+                  <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>Just think of life as a game. You don't need to win, the important thing is to have fun.</p>
                 <div class="mt-6 pr-4 lg:pb-0 w-4/5 lg:w-full mx-auto flex flex-wrap items-center justify-evenly">
                 <a target="_blank" rel="norefferer" href=" https://twitter.com/ibalkocak_" className="text-gray-400 hover:text-gray-900 dark:hover:text-white shadow-lg transition-all ease-out duration-300">
                     <i className={`cursor-pointer fa-brands fa-twitter fa-2x text-white animate-goyang`}/>
