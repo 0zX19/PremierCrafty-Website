@@ -17,7 +17,7 @@ export default function ourbot() {
 
                {/*  Amberna */}
                <a href="https://discord.com/api/oauth2/authorize?client_id=833621782115778601&permissions=2184306689&scope=bot" target="_blank" rel="noreferrer" className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-evenly place-content-center">
-                  <img alt="Amberna" src="https://cdn.discordapp.com/attachments/892640940286681088/892641374447468604/0d9c648b23dc8ba34d076d6ac43d8045.png" width="1024" className="rounded-lg" height="512" />
+                  <img alt="Amberna" src="amberna.png" width="1024" className="rounded-lg" height="512" />
                   <div className="uppercase tracking-wide text-sm text-indigo-500 font-semibold mt-5">Amberna</div>
                   <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>Perfect Quality Music Bot.</p>
                   <a target="_blank" rel="norefferer" href="https://discord.com/api/oauth2/authorize?client_id=833621782115778601&permissions=2184306689&scope=bot">
