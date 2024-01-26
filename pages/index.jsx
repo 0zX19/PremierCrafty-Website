@@ -10,6 +10,9 @@ export default function Index() {
         <div className="flex w-full justify-center">
       <img width="500" src="/img/cathy.png" />
       </div>
+      <p className="mt-6 animateHeader text-4xl font-extrabold text-center text-white">
+        Time to add Haruka to your server.
+        </p>
         <div className="animateHeader mt-10 flex flex-wrap items-center justify-center gap-x-5 gap-y-5" width="16">
   <div style={{ zIndex: '-1' }} className="hidden xl:block undrag pointer-events-none opacity-10 -left-[10vw] absolute top-[8vw] h-[35vw] flex-shrink-0 grayscale rotate-[1deg]">
       <Image width="600" height="600" src="/img/crafty.png" className="rounded-full" />
