@@ -14,6 +14,12 @@ export default function Contact() {
                     <p className="text-xl text-white/50 font-normal text-center mb-5">Let us know what you need and we will get back to you in no time.</p>
                 </h1>
             </div>
+            <div style={{ zIndex: '-1' }} className="hidden xl:block undrag pointer-events-none opacity-10 -left-[10vw] absolute top-[8vw] h-[35vw] flex-shrink-0 grayscale rotate-[1deg]">
+      <Image width="600" height="600" src="/img/crafty.png" className="rounded-full" />
+        </div>
+        <div style={{ zIndex: '-1' }} className="hidden xl:block undrag opacity-10 pointer-events-none -right-[15vw] absolute top-[22vw] h-[90vw] grayscale -rotate-9">
+        <Image width="600" height="600" src="/img/crafty.png" className="rounded-full" />
+        </div>
             <div className=" flex justify-center flex-col items-center">
             <div className="max-w-lg w-full">
                 <a target="_blank" rel="norefferer" href="https://instagram.com/premiercrafty/">

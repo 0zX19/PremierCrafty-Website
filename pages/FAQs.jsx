@@ -12,6 +12,12 @@ export default function FAQs() {
               Frequently Asked Questions
               </h1>
             </div>
+            <div style={{ zIndex: '-1' }} className="hidden xl:block undrag pointer-events-none opacity-10 -left-[10vw] absolute top-[8vw] h-[35vw] flex-shrink-0 grayscale rotate-[1deg]">
+      <Image width="600" height="600" src="/img/crafty.png" className="rounded-full" />
+        </div>
+        <div style={{ zIndex: '-1' }} className="hidden xl:block undrag opacity-10 pointer-events-none -right-[15vw] absolute top-[22vw] h-[90vw] grayscale -rotate-9">
+        <Image width="600" height="600" src="/img/crafty.png" className="rounded-full" />
+        </div>
             <div class="max-w-md mx-auto bg-gradient-to-br from-neutral-900/90 to-neutral-900/50 rounded-xl shadow-md overflow-hidden md:max-w-2xl">
                 <div class="md:flex">
                     <div class="p-8">

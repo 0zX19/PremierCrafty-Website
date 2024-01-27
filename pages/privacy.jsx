@@ -7,6 +7,12 @@ export default function Privacy() {
       <img width="500" src="/img/bck4.png" />
       </div>
             </div>
+            <div style={{ zIndex: '-1' }} className="hidden xl:block undrag pointer-events-none opacity-10 -left-[10vw] absolute top-[8vw] h-[35vw] flex-shrink-0 grayscale rotate-[1deg]">
+      <Image width="600" height="600" src="/img/crafty.png" className="rounded-full" />
+        </div>
+        <div style={{ zIndex: '-1' }} className="hidden xl:block undrag opacity-10 pointer-events-none -right-[15vw] absolute top-[22vw] h-[90vw] grayscale -rotate-9">
+        <Image width="600" height="600" src="/img/crafty.png" className="rounded-full" />
+        </div>
             <div className="py-4 mt-8 max-w-3xl mx-auto">
             <h1 className="py-7 animateHeader text-4xl font-extrabold text-center text-white">
             Privacy Policy
