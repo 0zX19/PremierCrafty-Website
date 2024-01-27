@@ -9,10 +9,10 @@ export default function Footer() {
             <footer className="mx-auto py-10 pt-10 lg:pt-10 sm:pt-10 md:pt-10 pb-15 lg:pb-15 sm:pb-15 md:pb-10">
                 <div className="pt-10 mx-auto">
                     <div className="mx-auto grid grid-cols-2 gap-x-10 gap-y-10 md:grid-cols-3 lg:grid-cols-5">
-                        <div className="col-span-2">
+                        <div className="col-span-1">
                             <div className="flex items-center space-x-5">
                                 <img src="/img/crafty.png" className="rounded-full w-12" />
-                                <p className="font-semibold text-xl text-white">Premier Crafty</p>
+                                <p className="font-semibold text-lg text-white">Premier Crafty</p>
                             </div>
                         </div>
                         <div className="col-span-1">
