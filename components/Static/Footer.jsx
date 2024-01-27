@@ -45,6 +45,11 @@ export default function Footer() {
                                         <a className="hover:underline text-lg font-medium">Product</a>
                                         </Link>
                                     </li>
+                                    <li>
+                                        <Link href="/gallery">
+                                        <a className="hover:underline text-lg font-medium">Gallery</a>
+                                        </Link>
+                                    </li>
                                 </ul>
                             </div>
                          </div>
@@ -67,7 +72,7 @@ export default function Footer() {
                             </div>
             <div className="col-span-1">
                 <div>
-                <h2 class="text-white font-medium mt-3 sm:mt-0 sm:mb-3">Invite Our Bot</h2>
+                <h2 class="text-white font-medium mt-3 sm:mt-0 sm:mb-3">Our Bots</h2>
                 <ul class="text-gray-600 dark:text-gray-400">
                     <li>
                     <Link href="https://discord.com/api/oauth2/authorize?client_id=909383364555988993&permissions=1618568661073&scope=bot">
@@ -144,8 +149,8 @@ export default function Footer() {
     </div>
     <div class="text-center">
         <a href="/" className="flex items-center justify-center mb-5 text-2xl font-semibold text-white">
-        <img src="https://cdn.discordapp.com/attachments/922681442885054565/992684405795594290/1647036279919.png" className="h-6 mr-3 sm:h-9 rounded-full" />
-        Haruka
+        <img src="/img/crafty.png" className="h-6 mr-3 sm:h-9 rounded-full" />
+        Premier Crafty
         </a>
         <span className="block text-sm text-center text-gray-500 dark:text-gray-400">
         Copyright &copy; {new Date().getFullYear()} <a href="https://discord.gg/CV5WQuWf9G" className="text-purple-600 hover:underline dark:text-purple-500">Premier Crafty</a>. All rights reserved.
