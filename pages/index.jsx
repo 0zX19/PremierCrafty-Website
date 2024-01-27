@@ -88,6 +88,45 @@ export default function Index() {
             </a>
             </div>
           </div>
+          <div className="grid md:grid-cols-2 grid-cols-1 gap-8">
+            <div className="text-center py-24">
+              <h2 className="text-2xl text-white text-center leading-10 font-bold">
+              You want to build a discord server but dont know how to setup? We can help you with experienced staff.
+              </h2>
+              <a href="https://discord.gg/SZAhEjH3b3" className={"mt-10 flex items-center px-4 justify-center gap-x-2 shadow-lg shadow-amber-600/20 cursor-pointer rounded-xl py-4 font-medium bg-gradient-to-r from-amber-700 to-amber-500 hover:opacity-80 transition duration-200 text-white"}>
+              <i className="fa fa-share-alt" /> Get Started
+            </a>
+            </div>
+            <div className="mt-5">
+              <img src="/img/serverbuilder.png" className="  h-5/6 object-contain w-full rounded-lg" />
+            </div>
+          </div>
+          <div className="grid md:grid-cols-2 grid-cols-1 gap-8">
+          <div className="mt-5">
+              <img src="/img/premiumapp.png" className="  h-5/6 object-contain w-full rounded-lg" />
+            </div>
+            <div className="text-center py-24">
+              <h2 className="text-2xl text-white text-center leading-10 font-bold">
+              You're watching a video or listening to a song through the media application but bothered by the number of ads? we can provide a variety of premium applications to free you from the many ads.
+              </h2>
+              <a href="https://discord.gg/SZAhEjH3b3" className={"mt-10 flex items-center px-4 justify-center gap-x-2 shadow-lg shadow-amber-600/20 cursor-pointer rounded-xl py-4 font-medium bg-gradient-to-r from-amber-700 to-amber-500 hover:opacity-80 transition duration-200 text-white"}>
+              <i className="fa fa-share-alt" /> Get Started
+            </a>
+            </div>
+          </div>
+          <div className="grid md:grid-cols-2 grid-cols-1 gap-8">
+            <div className="text-center py-24">
+              <h2 className="text-2xl text-white text-center leading-10 font-bold">
+              If you need some graphic design for your discord server or any productions, we serve any design you need.
+              </h2>
+              <a href="https://discord.gg/SZAhEjH3b3" className={"mt-10 flex items-center px-4 justify-center gap-x-2 shadow-lg shadow-amber-600/20 cursor-pointer rounded-xl py-4 font-medium bg-gradient-to-r from-amber-700 to-amber-500 hover:opacity-80 transition duration-200 text-white"}>
+              <i className="fa fa-share-alt" /> Get Started
+            </a>
+            </div>
+          </div>
+          <div className="mt-5">
+              <img src="/img/graphicdesgin.png" className="  h-5/6 object-contain w-full rounded-lg" />
+            </div>
         </div>
       </div>
       <div className="py-10"></div>
