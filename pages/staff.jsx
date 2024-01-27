@@ -181,8 +181,8 @@ I am mer. Founder of <a className="text-blue" href="https://discord.gg/CV5WQuWf9
                 <a target="_blank" rel="norefferer" href="mailto:chaca.roissa@gmail.com" className="text-gray-400 hover:text-gray-900 dark:hover:text-white shadow-lg transition-all ease-out duration-300">
                     <i className={`cursor-pointer fa-duotone fa-mailbox fa-2x text-white animate-goyang`}/>
                 </a>
-                <a target="_blank" rel="norefferer" href="https://github.com/ElZestia" className="text-gray-400 hover:text-gray-900 dark:hover:text-white shadow-lg transition-all ease-out duration-300">
-                    <i className={`cursor-pointer fa-brands fa-github fa-2x text-white animate-goyang`}/>
+                <a target="_blank" rel="norefferer" href="https://discord.com/users/955101736245264425" className="text-gray-400 hover:text-gray-900 dark:hover:text-white shadow-lg transition-all ease-out duration-300">
+                    <i className={`cursor-pointer fa-brands fa-discord fa-2x text-white animate-goyang`}/>
                 </a>
                 <a target="_blank" rel="norefferer" href=" https://www.instagram.com/cha.reine" className="text-gray-400 hover:text-gray-900 dark:hover:text-white shadow-lg transition-all ease-out duration-300">
                     <i className={`cursor-pointer fa-brands fa-instagram fa-2x text-white animate-goyang`}/>
