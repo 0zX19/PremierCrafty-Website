@@ -14,7 +14,7 @@ export default function Index() {
         Time to add Cathy to your server.
         </p>
         <p className="animateHeader text-white text-opacity-50 text-center mt-5 text-xl">
-        Multipurpose discord bot using Inggris language, helpfull for your server events and daily activity
+        Multipurpose discord bot using english language, helpfull for your server events and daily activity
 	      </p>
         <div className="animateHeader mt-10 flex flex-wrap items-center justify-center gap-x-5 gap-y-5" width="16">
   <div style={{ zIndex: '-1' }} className="hidden xl:block undrag pointer-events-none opacity-10 -left-[10vw] absolute top-[8vw] h-[35vw] flex-shrink-0 grayscale rotate-[1deg]">
