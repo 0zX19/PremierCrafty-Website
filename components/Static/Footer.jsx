@@ -9,7 +9,7 @@ export default function Footer() {
             <footer className="mx-auto py-10 pt-10 lg:pt-10 sm:pt-10 md:pt-10 pb-15 lg:pb-15 sm:pb-15 md:pb-10">
                 <div className="pt-10 mx-auto">
                     <div className="mx-auto grid grid-cols-2 gap-x-10 gap-y-10 md:grid-cols-3 lg:grid-cols-5">
-                        <div className="col-span-1">
+                        <div className="col-span-2">
                             <div className="flex items-center space-x-5">
                                 <img src="/img/crafty.png" className="rounded-full w-12" />
                                 <p className="font-semibold text-xl text-white">Premier Crafty</p>
@@ -19,37 +19,37 @@ export default function Footer() {
                             <p className="bg-gradient-to-r from-teal-500 via-purple-500 to-orange-500 bg-clip-text text-transparent mb-4 font-bold text-lg mt-3 sm:mt-0 sm:mb-3">Company</p>
                             <div>
                             <Link href="/about">
-                                <a className="hover:underline text-lg font-medium">About Us</a>
+                                <a className="text-white hover:underline text-lg font-medium">About Us</a>
                             </Link>
                             </div>
                             <div>
                             <Link href="/ourbot">
-                                <a className="hover:underline text-lg font-medium">Our Bots</a>
+                                <a className="text-white hover:underline text-lg font-medium">Our Bots</a>
                             </Link>
                             </div>
                             <div>
                             <Link href="/">
-                                <a className="hover:underline text-lg font-medium">Bot Cathy</a>
+                                <a className="text-white hover:underline text-lg font-medium">Bot Cathy</a>
                             </Link>
                             </div>
                             <div>
                             <Link href="/staff">
-                                <a className="hover:underline text-lg font-medium">Staff & Teams</a>
+                                <a className="text-white hover:underline text-lg font-medium">Staff & Teams</a>
                             </Link>
                             </div>
                             <div>
                             <Link href="/review">
-                                <a className="hover:underline text-lg font-medium">Review</a>
+                                <a className="text-white hover:underline text-lg font-medium">Review</a>
                             </Link>
                             </div>
                             <div>
                             <Link href="/product">
-                               <a className="hover:underline text-lg font-medium">Product</a>
+                               <a className="text-white hover:underline text-lg font-medium">Product</a>
                             </Link>
                             </div>
                             <div>
                             <Link href="/gallery">
-                                <a className="hover:underline text-lg font-medium">Gallery</a>
+                                <a className="text-white hover:underline text-lg font-medium">Gallery</a>
                             </Link>
                             </div>
                         </div>
@@ -57,12 +57,12 @@ export default function Footer() {
                             <p className="bg-gradient-to-r from-teal-500 via-purple-500 to-orange-500 bg-clip-text text-transparent mb-4 font-bold text-lg mt-3 sm:mt-0 sm:mb-3">Legal</p>
                             <div>
                             <Link href="/privacy">
-                                <a className="hover:underline text-lg font-medium">Privacy Policy</a>
+                                <a className="text-white hover:underline text-lg font-medium">Privacy Policy</a>
                             </Link>
                             </div>
                             <div>
                             <Link href="/tos">
-                                <a className="hover:underline text-lg font-medium">Terms Of Service</a>
+                                <a className="text-white hover:underline text-lg font-medium">Terms Of Service</a>
                             </Link>
                             </div>
                         </div>
@@ -70,47 +70,47 @@ export default function Footer() {
                             <p className="bg-gradient-to-r from-teal-500 via-purple-500 to-orange-500 bg-clip-text text-transparent mb-4 font-bold text-lg mt-3 sm:mt-0 sm:mb-3">Our Bots</p>
                             <div>
                             <Link href="https://discord.com/api/oauth2/authorize?client_id=909383364555988993&permissions=1618568661073&scope=bot">
-                                <a className="hover:underline text-lg font-medium">Cathy</a>
+                                <a className="text-white hover:underline text-lg font-medium">Cathy</a>
                             </Link>
                             </div>
                             <div>
                             <Link href="https://discord.com/api/oauth2/authorize?client_id=797688230869991456&permissions=1101725223184&scope=bot%20applications.commands">
-                                <a className="hover:underline text-lg font-medium">Haruka</a>
+                                <a className="text-white hover:underline text-lg font-medium">Haruka</a>
                             </Link>
                             </div>
                             <div>
                             <Link href="https://discord.com/api/oauth2/authorize?client_id=944291538542940203&permissions=2196884800&scope=bot%20applications.commands">
-                                <a className="hover:underline text-lg font-medium">Haruka Music</a>
+                                <a className="text-white hover:underline text-lg font-medium">Haruka Music</a>
                             </Link>
                             </div>
                             <div>
                             <Link href="https://discord.com/api/oauth2/authorize?client_id=1048836503054327848&permissions=3524608&scope=bot">
-                                <a className="hover:underline text-lg font-medium">Music Station 🎧</a>
+                                <a className="text-white hover:underline text-lg font-medium">Music Station 🎧</a>
                             </Link>
                             </div>
                             <div>
                             <Link href="https://discord.com/api/oauth2/authorize?client_id=1043097465236238377&permissions=36964352&scope=bot">
-                                <a className="hover:underline text-lg font-medium">Music Station 1</a>
+                                <a className="text-white hover:underline text-lg font-medium">Music Station 1</a>
                             </Link>
                             </div>
                             <div>
                             <Link href="https://discord.com/api/oauth2/authorize?client_id=1043099317801603112&permissions=37079040&scope=bot">
-                                <a className="hover:underline text-lg font-medium">Music Station 2</a>
+                                <a className="text-white hover:underline text-lg font-medium">Music Station 2</a>
                             </Link>
                             </div>
                             <div>
                             <Link href="https://discord.com/api/oauth2/authorize?client_id=1019882909634666516&permissions=1515015630199&scope=applications.commands%20bot">
-                                <a className="hover:underline text-lg font-medium">Callista</a>
+                                <a className="text-white hover:underline text-lg font-medium">Callista</a>
                             </Link>
                             </div>
                             <div>
                             <Link href="https://discord.com/api/oauth2/authorize?client_id=833621782115778601&permissions=2184306689&scope=bot">
-                                <a className="hover:underline text-lg font-medium">Amber Na</a>
+                                <a className="text-white hover:underline text-lg font-medium">Amber Na</a>
                             </Link>
                             </div>
                             <div>
                             <Link href="https://discord.com/api/oauth2/authorize?client_id=1092311221476266004&permissions=2147483656&scope=bot">
-                                <a className="hover:underline text-lg font-medium">Erina</a>
+                                <a className="text-white hover:underline text-lg font-medium">Erina</a>
                             </Link>
                             </div>
                         </div>
@@ -118,12 +118,12 @@ export default function Footer() {
                             <p className="bg-gradient-to-r from-teal-500 via-purple-500 to-orange-500 bg-clip-text text-transparent mb-4 font-bold text-lg mt-3 sm:mt-0 sm:mb-3">Help And Support</p>
                             <div>
                             <Link href="/contact">
-                                <a className="hover:underline text-lg font-medium">Contact Us</a>
+                                <a className="text-white hover:underline text-lg font-medium">Contact Us</a>
                             </Link>
                             </div>
                             <div>
                             <Link href="/FAQs">
-                                <a className="hover:underline text-lg font-medium">FAQs</a>
+                                <a className="text-white hover:underline text-lg font-medium">FAQs</a>
                             </Link>
                             </div>
                         </div>
