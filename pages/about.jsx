@@ -9,7 +9,7 @@ export default function About() {
                   <div className="flex w-full justify-center">
                       <img width="500" src="/img/banner2.jpg" />
                   </div>
-                      <h1 className="py-7 animateHeader text-4xl font-extrabold text-center text-white">
+                      <h1 className="py-7 animateHeader text-xl font-extrabold text-center text-white">
                       Indonesian Market and Developers Team. Serving everything you need for your discord server. Starting Discord Bot Commissions, Server Builder, etc.
                       </h1>
                       <div className="pb-8"/>
