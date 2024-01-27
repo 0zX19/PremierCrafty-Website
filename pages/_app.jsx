@@ -25,8 +25,8 @@ export default function AwardApp({ Component, pageProps }) {
     },
     {
       link: true,
-      name: "About Us",
-      href: "/about",
+      name: "About Crafty",
+      href: "/aboutcrafty",
     },
     {
       link: true,

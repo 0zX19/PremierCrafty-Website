@@ -2,18 +2,27 @@ import React from "react";
 import Image from "next/image";
 import Link from "next/link";
 
-export default function About() {
+export default function AboutCrafty() {
   return (
     <>
-    <div className="py-20 mb-30 max-w-3xl mx-auto">
-                  <div className="flex w-full justify-center">
-                      <img width="500" src="/img/banner2.jpg" />
-                  </div>
-                      <h1 className="py-7 animateHeader text-xl font-extrabold text-center text-white">
-                      Indonesian Market and Developers Team. Serving everything you need for your discord server. Starting Discord Bot Commissions, Server Builder, etc.
-                      </h1>
-                      <div className="pb-8"/>
-                  </div>
+    <div className="grid grid-cols-1 lg:grid-cols-12 gap-y-12 lg:gap-y-0 lg:gap-x-12 py-24">
+      <div className="col-span-4">
+          <div className="flex w-full justify-center">
+              <img width="500" src="/img/banner2.jpg" />
+          </div>
+            <h1 className="py-7 animateHeader text-xl font-extrabold text-center text-white">
+              Indonesian Market and Developers Team. Serving everything you need for your discord server. Starting Discord Bot Commissions, Server Builder, etc.
+            </h1>
+          </div>
+          <div className="col-span-8 grid grid-cols-1 lg:grid-cols-1 gap-6 text-right">
+              <div>
+              <p className="flex place-items-center w-auto justify-center text-white text-center ms-25 mt-7 sm:text-left lg:text-left text-opacity-50 font-extrabold text-2xl">
+              <img src="/img/crafty.png" className="text-center sm:text-left lg:text-left h-9 lg:h-50 mr-2 sm:h-10 rounded-full"/>
+                {"Powered by Premier Crafty"}
+              </p>
+              </div>
+          </div>
+      </div>
       <div className="py-10"></div>
       <div>
            <div className="py-4 mt-8 max-w-3xl mx-auto">
