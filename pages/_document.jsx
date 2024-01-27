@@ -19,7 +19,7 @@ class MyDocument extends Document {
           <meta name="twitter:card" content="summary" />
           <meta name="twitter:site" content="@PremierCrafty" />
           <meta name="twitter:creator" content="@PremierCrafty" />
-          <meta property="og:url" content="https://premiercrafty.site/" />
+          <meta property="og:url" content="https://www.premier-crafty.my.id/" />
           <meta property="og:type" content="website" />
           <meta property="og:title" content="Premier Crafty" />
           <link
