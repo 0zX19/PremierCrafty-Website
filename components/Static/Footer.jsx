@@ -18,11 +18,6 @@ export default function Footer() {
                         <div className="col-span-1">
                             <p className="bg-gradient-to-r from-teal-500 via-purple-500 to-orange-500 bg-clip-text text-transparent mb-4 font-bold text-lg mt-3 sm:mt-0 sm:mb-3">Company</p>
                             <div>
-                            <Link href="/aboutcrafty">
-                                <a className="text-white hover:underline text-lg font-medium">About Crafty</a>
-                            </Link>
-                            </div>
-                            <div>
                             <Link href="/ourbot">
                                 <a className="text-white hover:underline text-lg font-medium">Our Bots</a>
                             </Link>
