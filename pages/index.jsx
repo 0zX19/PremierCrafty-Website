@@ -63,12 +63,25 @@ export default function Index() {
             </div>
           </div>
            <div className="grid md:grid-cols-2 grid-cols-1 gap-8">
+            <div className="text-center py-24">
+              <h2 className="text-2xl text-white text-center leading-10 font-bold">
+              We also serve discord bot source code with features choosen by customers. Completely made by us with our licence.
+              </h2>
+              <a href="https://discord.gg/SZAhEjH3b3" className={"mt-10 flex items-center px-4 justify-center gap-x-2 shadow-lg shadow-amber-600/20 cursor-pointer rounded-xl py-4 font-medium bg-gradient-to-r from-amber-700 to-amber-500 hover:opacity-80 transition duration-200 text-white"}>
+              <i className="fa fa-share-alt" /> Get Started
+            </a>
+            </div>
             <div className="mt-5">
-              <img src="/img/discordbot.png" className="  h-5/6 object-contain w-full rounded-lg" />
+              <img src="/img/sourcecode.png" className="  h-5/6 object-contain w-full rounded-lg" />
+            </div>
+          </div>
+          <div className="grid md:grid-cols-2 grid-cols-1 gap-8">
+          <div className="mt-5">
+              <img src="/img/templatecode.png" className="  h-5/6 object-contain w-full rounded-lg" />
             </div>
             <div className="text-center py-24">
               <h2 className="text-2xl text-white text-center leading-10 font-bold">
-              We server custom discord bot with features choosen by customers.
+              Template code mean ready to use to your discord bot, you can check from our official and particular bots.
               </h2>
               <a href="https://discord.gg/SZAhEjH3b3" className={"mt-10 flex items-center px-4 justify-center gap-x-2 shadow-lg shadow-amber-600/20 cursor-pointer rounded-xl py-4 font-medium bg-gradient-to-r from-amber-700 to-amber-500 hover:opacity-80 transition duration-200 text-white"}>
               <i className="fa fa-share-alt" /> Get Started
