@@ -50,7 +50,7 @@ export default function Index() {
       <div className="grid place-items-center w-full">
         <div className="max-w-6xl px-4 py-12 content-center justify-center">
           <div className="grid md:grid-cols-2 grid-cols-1 gap-8">
-            <div className="mt-6">
+            <div className="mt-5">
               <img src="/img/discordbot.png" className="  h-5/6 object-contain w-full rounded-lg" />
             </div>
             <div className="text-center py-24">
