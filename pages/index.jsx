@@ -123,10 +123,10 @@ export default function Index() {
               <i className="fa fa-share-alt" /> Get Started
             </a>
             </div>
-          </div>
           <div className="mt-5">
               <img src="/img/graphicdesgin.png" className="  h-5/6 object-contain w-full rounded-lg" />
             </div>
+          </div>
         </div>
       </div>
       <div className="py-10"></div>
