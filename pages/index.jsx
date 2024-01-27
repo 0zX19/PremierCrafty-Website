@@ -47,6 +47,23 @@ export default function Index() {
             </div>
           </div>
       </div>
+      <div className="grid place-items-center w-full">
+        <div className="max-w-6xl px-4 py-12 content-center justify-center">
+          <div className="grid md:grid-cols-2 grid-cols-1 gap-8">
+            <div className="mt-6">
+              <img src="/img/discordbot.png" className="  h-5/6 object-contain w-full rounded-lg" />
+            </div>
+            <div className="text-center py-24">
+              <h2 className="text-2xl  text-center leading-10 font-bold">
+              We serve custom discord bot with features choosen by customers.
+              </h2>
+              <a href="/">
+                <button className="btn btn-primary mt-8 px-8 normal-case">Get Started</button>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
       <div className="py-10"></div>
     </>
       </>
