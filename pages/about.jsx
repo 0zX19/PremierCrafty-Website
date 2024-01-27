@@ -5,14 +5,15 @@ import Link from "next/link";
 export default function About() {
   return (
     <>
-      <div className="py-20 mb-30 max-w-3xl mx-auto">
-        <div className="flex w-full justify-center">
-      <img className="shadow-xl shadow-black rounded-lg" width="500" height="100" src="/img/banner2.jpg" />
-      </div>
-        <p className="animateHeader text-white/90 font-extrabold text-center mt-5 uppercase" height="20">
-        Indonesian Market and Developers Team. Serving everything you need for your discord server. Starting Discord Bot Commissions, Server Builder, etc.
-	  </p>
-      </div>
+    <div className="py-20 mb-30 max-w-3xl mx-auto">
+                  <div className="flex w-full justify-center">
+                      <img width="500" src="/img/banner2.jpg" />
+                  </div>
+                      <h1 className="py-7 animateHeader text-4xl font-extrabold text-center text-white">
+                      Indonesian Market and Developers Team. Serving everything you need for your discord server. Starting Discord Bot Commissions, Server Builder, etc.
+                      </h1>
+                      <div className="pb-8"/>
+                  </div>
       <div className="py-10"></div>
       <div>
            <div className="py-4 mt-8 max-w-3xl mx-auto">

@@ -82,6 +82,13 @@ export default function Footer() {
                 </ul>
                 <ul class="text-gray-600 dark:text-gray-400">
                     <li>
+                    <Link href="https://discord.com/api/oauth2/authorize?client_id=797688230869991456&permissions=1101725223184&scope=bot%20applications.commands">
+                        <a className="hover:underline text-lg font-medium">Haruka</a>
+                    </Link>
+                    </li>
+                </ul>
+                <ul class="text-gray-600 dark:text-gray-400">
+                    <li>
                     <Link href="https://discord.com/api/oauth2/authorize?client_id=944291538542940203&permissions=2196884800&scope=bot%20applications.commands">
                         <a className="hover:underline text-lg font-medium">Haruka Music</a>
                     </Link>
@@ -105,6 +112,27 @@ export default function Footer() {
                     <li>
                     <Link href="https://discord.com/api/oauth2/authorize?client_id=1043099317801603112&permissions=37079040&scope=bot">
                         <a className="hover:underline text-lg font-medium">Music Station 2</a>
+                    </Link>
+                    </li>
+                </ul>
+                <ul class="text-gray-600 dark:text-gray-400">
+                    <li>
+                    <Link href="https://discord.com/api/oauth2/authorize?client_id=1019882909634666516&permissions=1515015630199&scope=applications.commands%20bot">
+                        <a className="hover:underline text-lg font-medium">Callista</a>
+                    </Link>
+                    </li>
+                </ul>
+                <ul class="text-gray-600 dark:text-gray-400">
+                    <li>
+                    <Link href="https://discord.com/api/oauth2/authorize?client_id=833621782115778601&permissions=2184306689&scope=bot">
+                        <a className="hover:underline text-lg font-medium">Amber Na</a>
+                    </Link>
+                    </li>
+                </ul>
+                <ul class="text-gray-600 dark:text-gray-400">
+                    <li>
+                    <Link href="https://discord.com/api/oauth2/authorize?client_id=1092311221476266004&permissions=2147483656&scope=bot">
+                        <a className="hover:underline text-lg font-medium">Erina</a>
                     </Link>
                     </li>
                 </ul>
