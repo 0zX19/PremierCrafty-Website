@@ -1,10 +1,9 @@
 import React from "react";
-import Image from "next/image";
-import Link from "next/link";
 
 export default function AboutCrafty() {
   return (
     <>
+<div className="py-10"></div>
     <div className="grid grid-cols-1 lg:grid-cols-12 gap-y-12 lg:gap-y-0 lg:gap-x-12 py-24">
       <div className="col-span-4">
           <div className="flex w-full justify-center">
