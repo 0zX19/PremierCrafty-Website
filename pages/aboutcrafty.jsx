@@ -8,28 +8,16 @@ export default function AboutCrafty() {
     <div className="grid grid-cols-1 lg:grid-cols-12 gap-y-12 lg:gap-y-0 lg:gap-x-12 py-24">
       <div className="col-span-4">
           <div className="flex w-full justify-center">
-              <img width="500" src="/img/banner2.jpg" />
+              <img width="500" src="/img/crafty.png" />
           </div>
+            <p className="text-white text-3xl">Premier Crafty</p>
+            <p className="text-slate-500 text-md font-medium">Craft Your Creativity</p>
             <h1 className="py-7 animateHeader text-xl font-extrabold text-center text-white">
-              Indonesian Market and Developers Team. Serving everything you need for your discord server. Starting Discord Bot Commissions, Server Builder, etc.
+            Welcome to Premier Crafty, a place that provides server building services, discord bots, design, which of course can make your server look more attractive
             </h1>
           </div>
           <div className="col-span-8 grid grid-cols-1 lg:grid-cols-1 gap-6 text-right">
-              <div>
-              <p className="flex place-items-center w-auto justify-center text-white text-center ms-25 mt-7 sm:text-left lg:text-left text-opacity-50 font-extrabold text-2xl">
-              <img src="/img/crafty.png" className="text-center sm:text-left lg:text-left h-9 lg:h-50 mr-2 sm:h-10 rounded-full"/>
-                {"Powered by Premier Crafty"}
-              </p>
-              </div>
-          </div>
-      </div>
-      <div className="py-10"></div>
-      <div>
-           <div className="py-4 mt-8 max-w-3xl mx-auto">
-            <h1 className="animateHeader text-4xl font-extrabold text-center text-white">
-              <i className={"text-amber-400 mr-2 fa-solid fa-scroll"}/> About
-              </h1>
-            </div>
+          <div>
             <div class="max-w-md mx-auto bg-gradient-to-br from-neutral-900/90 to-neutral-900/50 rounded-xl shadow-md overflow-hidden md:max-w-2xl">
                 <div class="md:flex">
                     <div class="p-8">
@@ -48,6 +36,9 @@ export default function AboutCrafty() {
                 </div>
                 </div>
             </div>
+          </div>
+      </div>
+      <div className="py-10"></div>
     </>
   )
   }
