@@ -10,8 +10,8 @@ export default function AboutCrafty() {
           <div className="flex w-full justify-center">
               <img width="500" src="/img/crafty.png" />
           </div>
-            <p className="text-white text-3xl">Premier Crafty</p>
-            <p className="text-slate-500 text-md font-medium">Craft Your Creativity</p>
+            <p className="text-white text-3xl text-center">Premier Crafty</p>
+            <p className="text-slate-500 text-md text-center font-medium">Craft Your Creativity</p>
             <h1 className="py-7 animateHeader text-xl font-extrabold text-center text-white">
             Welcome to Premier Crafty, a place that provides server building services, discord bots, design, which of course can make your server look more attractive
             </h1>
