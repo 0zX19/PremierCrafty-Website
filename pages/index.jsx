@@ -47,6 +47,9 @@ export default function Index() {
             </div>
           </div>
       </div>
+      <h2 className="text-3xl mt-12 text-center font-bold">
+        Product
+      </h2>
       <div className="grid place-items-center w-full">
         <div className="max-w-6xl px-4 py-12 content-center justify-center">
           <div className="grid md:grid-cols-2 grid-cols-1 gap-8">
