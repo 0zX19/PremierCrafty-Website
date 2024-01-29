@@ -13,8 +13,8 @@ export default function Index() {
       <img width="500" src="/img/crafty.png" />
       </div>
       <p className="text-white text-3xl text-center">Premier Crafty</p>
-            <p className="text-slate-500 text-md text-center font-medium">Craft Your Creativity</p>
-            <h1 className="py-7 animateHeader text-xl font-extrabold text-center text-white">
+            <p className="text-slate-500 text-md text-center font-medium text-xl">Craft Your Creativity</p>
+            <h1 className="animateHeader text-white text-opacity-50 text-center mt-5 text-xl">
             Welcome to Premier Crafty, a place that provides server building services, discord bots, design, which of course can make your server look more attractive
             </h1>
     </div>
