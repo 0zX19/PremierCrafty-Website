@@ -8,7 +8,7 @@ export default function FAQs() {
     <>
       <div className="py-10">
       <div className="flex w-full justify-center">
-      <img width="400" src="/img/crafty.png" />
+      <img width="400" src="/img/Faqs.webp" />
       </div>
            <div className="py-4 mt-8 max-w-3xl mx-auto">
             <h1 className="animateHeader text-4xl font-extrabold text-center text-white">
