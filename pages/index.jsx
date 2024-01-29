@@ -65,88 +65,60 @@ export default function Index() {
                 </div>
             </div>
           </div>
-      <div className="grid place-items-center w-full">
-        <div className="max-w-6xl px-4 py-12 content-center justify-center">
-          <div className="grid md:grid-cols-2 grid-cols-1 gap-8">
-            <div className="mt-5">
-              <img src="/img/discordbot.png" className="  h-5/6 object-contain w-full rounded-lg" />
+          <div className="py-20">
+        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 xl:grid-cols-3 gap-4 items-center justify-items-center lg:items-start mt-5 lg:mt-0 rounded-lg w-full h-auto justify-evenly">
+                {/* Discord bot */}
+                <a className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-evenly">
+                <img alt="discordbot" src="/img/discordbot.png" width="1024" className="rounded-lg" height="512" />
+                  <p className="text-indigo-500 text-xl font-semibold mt-5">Discord bot</p>
+                  <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>We serve custom discord bot with features choosen by customers.</p>
+                </a>
+                 {/* akhir Discord bot */}
+                
+                {/* Source code */}
+                <a className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-evenly">
+                <img alt="sourcecode" src="/img/sourcecode.png" width="1024" className="rounded-lg" height="512" />
+                  <p className="text-indigo-500 text-xl font-semibold mt-5">Source code</p>
+                  <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>We also serve discord bot source code with features choosen by customers. Completely made by us with our licence.</p>
+                </a>
+                {/* akhir Source code */}
+
+                {/* Template code */}
+                <a className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-evenly">
+                <img alt="templatecode" src="/img/templatecode.png" width="1024" className="rounded-lg" height="512" />
+                  <p className="text-indigo-500 text-xl font-semibold mt-5">Template code</p>
+                  <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>Template code mean ready to use to your discord bot, you can check from our official and particular bots.</p>
+                </a>
+                {/* Akhir Template code */}
             </div>
-            <div className="text-center py-24">
-              <h2 className="text-2xl text-white text-center leading-10 font-bold">
-              We server custom discord bot with features choosen by customers.
-              </h2>
-              <a href="https://discord.gg/SZAhEjH3b3" className={"mt-10 flex items-center px-4 justify-center gap-x-2 shadow-lg shadow-amber-600/20 cursor-pointer rounded-xl py-4 font-medium bg-gradient-to-r from-amber-700 to-amber-500 hover:opacity-80 transition duration-200 text-white"}>
-              <i className="fa fa-share-alt" /> Get Started
-            </a>
-            </div>
-          </div>
-           <div className="grid md:grid-cols-2 grid-cols-1 gap-8">
-            <div className="text-center py-24">
-              <h2 className="text-2xl text-white text-center leading-10 font-bold">
-              We also serve discord bot source code with features choosen by customers. Completely made by us with our licence.
-              </h2>
-              <a href="https://discord.gg/SZAhEjH3b3" className={"mt-10 flex items-center px-4 justify-center gap-x-2 shadow-lg shadow-amber-600/20 cursor-pointer rounded-xl py-4 font-medium bg-gradient-to-r from-amber-700 to-amber-500 hover:opacity-80 transition duration-200 text-white"}>
-              <i className="fa fa-share-alt" /> Get Started
-            </a>
-            </div>
-            <div className="mt-5">
-              <img src="/img/sourcecode.png" className="  h-5/6 object-contain w-full rounded-lg" />
-            </div>
-          </div>
-          <div className="grid md:grid-cols-2 grid-cols-1 gap-8">
-          <div className="mt-5">
-              <img src="/img/templatecode.png" className="  h-5/6 object-contain w-full rounded-lg" />
-            </div>
-            <div className="text-center py-24">
-              <h2 className="text-2xl text-white text-center leading-10 font-bold">
-              Template code mean ready to use to your discord bot, you can check from our official and particular bots.
-              </h2>
-              <a href="https://discord.gg/SZAhEjH3b3" className={"mt-10 flex items-center px-4 justify-center gap-x-2 shadow-lg shadow-amber-600/20 cursor-pointer rounded-xl py-4 font-medium bg-gradient-to-r from-amber-700 to-amber-500 hover:opacity-80 transition duration-200 text-white"}>
-              <i className="fa fa-share-alt" /> Get Started
-            </a>
-            </div>
-          </div>
-          <div className="grid md:grid-cols-2 grid-cols-1 gap-8">
-            <div className="text-center py-24">
-              <h2 className="text-2xl text-white text-center leading-10 font-bold">
-              You want to build a discord server but dont know how to setup? We can help you with experienced staff.
-              </h2>
-              <a href="https://discord.gg/SZAhEjH3b3" className={"mt-10 flex items-center px-4 justify-center gap-x-2 shadow-lg shadow-amber-600/20 cursor-pointer rounded-xl py-4 font-medium bg-gradient-to-r from-amber-700 to-amber-500 hover:opacity-80 transition duration-200 text-white"}>
-              <i className="fa fa-share-alt" /> Get Started
-            </a>
-            </div>
-            <div className="mt-5">
-              <img src="/img/serverbuilder.png" className="  h-5/6 object-contain w-full rounded-lg" />
-            </div>
-          </div>
-          <div className="grid md:grid-cols-2 grid-cols-1 gap-8">
-          <div className="mt-5">
-              <img src="/img/premiumapp.png" className="  h-5/6 object-contain w-full rounded-lg" />
-            </div>
-            <div className="text-center py-24">
-              <h2 className="text-2xl text-white text-center leading-10 font-bold">
-              You're watching a video or listening to a song through the media application but bothered by the number of ads? we can provide a variety of premium applications to free you from the many ads.
-              </h2>
-              <a href="https://discord.gg/SZAhEjH3b3" className={"mt-10 flex items-center px-4 justify-center gap-x-2 shadow-lg shadow-amber-600/20 cursor-pointer rounded-xl py-4 font-medium bg-gradient-to-r from-amber-700 to-amber-500 hover:opacity-80 transition duration-200 text-white"}>
-              <i className="fa fa-share-alt" /> Get Started
-            </a>
-            </div>
-          </div>
-          <div className="grid md:grid-cols-2 grid-cols-1 gap-8">
-            <div className="text-center py-24">
-              <h2 className="text-2xl text-white text-center leading-10 font-bold">
-              If you need some graphic design for your discord server or any productions, we serve any design you need.
-              </h2>
-              <a href="https://discord.gg/SZAhEjH3b3" className={"mt-10 flex items-center px-4 justify-center gap-x-2 shadow-lg shadow-amber-600/20 cursor-pointer rounded-xl py-4 font-medium bg-gradient-to-r from-amber-700 to-amber-500 hover:opacity-80 transition duration-200 text-white"}>
-              <i className="fa fa-share-alt" /> Get Started
-            </a>
-            </div>
-          <div className="mt-5">
-              <img src="/img/graphicdesgin.png" className="  h-5/6 object-contain w-full rounded-lg" />
-            </div>
-          </div>
         </div>
-      </div>
+        <div className="py-4 justify-items-center items-center w-full h-auto">
+        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 xl:grid-cols-3 w-full gap-4 items-center justify-items-center lg:items-start mt-5 lg:mt-0 rounded-lg h-auto justify-evenly">
+                {/* Server Builder */}
+                <a className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-evenly">
+                <img alt="serverbuilder" src="/img/serverbuilder.png" width="1024" className="rounded-lg" height="512" />
+                  <p className="text-indigo-500 text-xl font-semibold mt-5">Server Builder</p>
+                  <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>You want to build a discord server but dont know how to setup? We can help you with experienced staff.</p>
+                </a>
+                 {/* akhir Server Builder */}
+
+                {/* Apps Premium */}
+                <a className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-evenly">
+                <img alt="premiumapp" src="/img/premiumapp.png" width="1024" className="rounded-lg" height="512" />
+                  <p className="text-indigo-500 text-xl font-semibold mt-5">Apps Premium</p>
+                  <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>You're watching a video or listening to a song through the media application but bothered by the number of ads? we can provide a variety of premium applications to free you from the many ads.</p>
+                </a>
+                 {/* akhir Apps Premium */}
+
+                {/* Graphic Design*/}
+                <a className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-evenly">
+                <img alt="graphicdesign" src="/img/graphicdesgin.png" width="1024" className="rounded-lg" height="512" />
+                  <p className="text-indigo-500 text-xl font-semibold mt-5">Graphic Design</p>
+                  <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>If you need some graphic design for your discord server or any productions, we serve any design you need.</p>
+                </a>
+                 {/* akhir Graphic Design*/}
+            </div>
+    </div>
       <div className="py-10"></div>
     </>
       </>
