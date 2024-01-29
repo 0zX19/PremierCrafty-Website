@@ -6,6 +6,7 @@ import Tippy from '@tippyjs/react';
 export default function Staff() {
   return (
     <>
+    <div className="py-10"></div>
         <div className="py-4 mb-30 max-w-3xl mx-auto">
         <div className="flex w-full justify-center">
             <img width="500" height="100" src="/img/bck3.png" />
@@ -221,6 +222,7 @@ I am mer. Founder of <a className="text-blue" href="https://discord.gg/CV5WQuWf9
 {/* Akhir Staff */}
             </div>
         </div>
+        <div className="py-10"></div>
     </>
   )
   }

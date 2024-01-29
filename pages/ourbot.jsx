@@ -5,6 +5,7 @@ export default function ourbot() {
 
     return (
         <>
+        <div className="py-10"></div>
 <div className="py-4 mb-30 max-w-3xl mx-auto">
         <div className="flex w-full justify-center">
             <img width="500" height="100" src="/img/bck2.png" />
@@ -145,7 +146,7 @@ export default function ourbot() {
                  {/*  akhir Callista  */}
             </div>
         </div>
-        
+        <div className="py-10"></div>
         </>
     );
 };

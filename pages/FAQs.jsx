@@ -6,6 +6,7 @@ export default function FAQs() {
 	
   return (
     <>
+    <div className="py-25"></div>
       <div>
            <div className="py-4 mt-8 max-w-3xl mx-auto">
             <h1 className="animateHeader text-4xl font-extrabold text-center text-white">
@@ -36,6 +37,7 @@ export default function FAQs() {
                 </div>
                 </div>
             </div>
+            <div className="py-25"></div>
       </>
   )
 }

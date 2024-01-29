@@ -5,6 +5,7 @@ import Image from "next/image";
 export default function review() {
   return (
     <>
+    <div className="py-10"></div>
 <section className="py-4 place-content-center overflow-small" style={{ "overflow": 'auto' }}>
 <div className="py-10 mt-8 max-w-3xl mx-auto">
             <h1 className="animateHeader text-4xl font-extrabold text-center text-white">
@@ -216,6 +217,7 @@ export default function review() {
                 {/* -- End kaurama -- */}
     </div>
     </section>
+    <div className="py-10"></div>
     </>
   )
   }

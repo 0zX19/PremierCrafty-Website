@@ -3,6 +3,7 @@ import Image from "next/image";
 export default function Tos() {
   return (
     <div>
+      <div className="py-10"></div>
             <div className="w-full my-10">
             <div className="flex w-full justify-center">
       <img width="500" src="/img/bck4.png" />
@@ -45,6 +46,7 @@ export default function Tos() {
                 </div>
                 </div>
             </div>
+            <div className="py-10"></div>
     </div>
   );
 }
