@@ -57,7 +57,7 @@ export default function Page() {
             {
                     faqsData.map((f,k) => {
                         return(
-                            <div className="collapse bg-gradient-to-br from-neutral-900/90 to-neutral-900/50 md:mx-12  my-8 rounded-lg" key={k}>
+                            <div className="collapse my-8 rounded-lg" key={k}>
                                       <div style={{ zIndex: '-1' }} className="hidden xl:block undrag pointer-events-none opacity-10 -left-[10vw] absolute top-[8vw] h-[35vw] flex-shrink-0 grayscale rotate-[1deg]">
                               <Image width="600" height="600" src="/img/crafty.png" className="rounded-full" />
                                 </div>
