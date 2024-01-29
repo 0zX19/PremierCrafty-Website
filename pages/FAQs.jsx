@@ -52,6 +52,7 @@ const faqsData =  [
 
 export default function Page() {
     return (
+      <>
       <InnerPageContainer title="FAQs Source Code">
             {
                     faqsData.map((f,k) => {
@@ -76,5 +77,6 @@ export default function Page() {
                 }
             
       </InnerPageContainer>
+      </>
     )
   }
