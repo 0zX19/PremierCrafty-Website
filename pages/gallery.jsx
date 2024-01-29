@@ -8,9 +8,9 @@ export default function gallery() {
                   <div className="flex w-full justify-center">
                       <img width="500" src="/img/gallery.png" />
                   </div>
-                      <h1 className="py-7 animateHeader text-4xl font-extrabold text-center text-white">
-                        Gallery
-                      </h1>
+                  <p className="mt-6 text-xl animateHeader text-4xl font-extrabold text-center text-white">
+                    Time to add Cathy to your server.
+                    </p>
                       <div className="pb-8"/>
                   </div>
                   <div style={{ zIndex: '-1' }} className="hidden xl:block undrag pointer-events-none opacity-10 -left-[10vw] absolute top-[8vw] h-[35vw] flex-shrink-0 grayscale rotate-[1deg]">
