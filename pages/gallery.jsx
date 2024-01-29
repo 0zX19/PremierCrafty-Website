@@ -8,7 +8,7 @@ export default function gallery() {
                   <div className="flex w-full justify-center">
                       <img width="500" src="/img/gallery.png" />
                   </div>
-                  <p className="mt-6 text-xl animateHeader text-4xl font-extrabold text-center text-white">
+                  <p className="mt-6 animateHeader text-4xl font-extrabold text-center text-white">
                     Time to add Cathy to your server.
                     </p>
                       <div className="pb-8"/>
