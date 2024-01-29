@@ -11,7 +11,7 @@ export default function Index() {
     <div className="grid grid-cols-1 lg:grid-cols-12 gap-y-12 lg:gap-y-0 lg:gap-x-12 py-24">
       <div className="col-span-4">
           <div className="flex w-full justify-center">
-              <img width="500" src="/img/crafty.png" />
+              <img width="400" src="/img/crafty.png" />
           </div>
             <p className="text-white text-3xl text-center">Premier Crafty</p>
             <p className="text-slate-500 text-md text-center font-medium">Craft Your Creativity</p>
