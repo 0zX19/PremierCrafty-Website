@@ -3,16 +3,13 @@ import Image from "next/image";
 export default function gallery() {
   return (
     <>
-<div className="pb-8"/>
+<div className="py-10"></div>
 <div className="py-20 mb-30 max-w-3xl mx-auto">
-                  <div className="flex w-full justify-center">
-                      <img width="500" src="/img/gallery.png" />
-                  </div>
-                  <p className="mt-6 animateHeader text-4xl font-extrabold text-center text-white">
-                    Time to add Cathy to your server.
-                    </p>
-                      <div className="pb-8"/>
-                  </div>
+    <div className="flex w-full justify-center">
+      <img width="400" src="/img/gallery.png" />
+      </div>
+      <p className="mt-6 animateHeader text-4xl font-extrabold text-center text-white">Gallery</p>
+    </div>
                   <div style={{ zIndex: '-1' }} className="hidden xl:block undrag pointer-events-none opacity-10 -left-[10vw] absolute top-[8vw] h-[35vw] flex-shrink-0 grayscale rotate-[1deg]">
       <Image width="600" height="600" src="/img/crafty.png" className="rounded-full" />
         </div>
@@ -61,7 +58,7 @@ export default function gallery() {
                 <img src="/img/coffee.png" width="445" height="400" className="rounded-lg lg:hidden mb-5 mx-auto" />
             </div>
        </div>
-
+       <div className="py-10"></div>
     </>
   )
   }
