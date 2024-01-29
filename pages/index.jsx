@@ -10,7 +10,7 @@ export default function Index() {
 <div className="py-10"></div>
     <div className="py-20 mb-30 max-w-3xl mx-auto">
     <div className="flex w-full justify-center">
-      <img width="500" src="/img/cathy.png" />
+      <img width="500" src="/img/crafty.png" />
       </div>
       <p className="text-white text-3xl text-center">Premier Crafty</p>
             <p className="text-slate-500 text-md text-center font-medium">Craft Your Creativity</p>
@@ -18,24 +18,13 @@ export default function Index() {
             Welcome to Premier Crafty, a place that provides server building services, discord bots, design, which of course can make your server look more attractive
             </h1>
     </div>
-    <div className="grid grid-cols-1 lg:grid-cols-12 gap-y-12 lg:gap-y-0 lg:gap-x-12 py-24">
-      {/* <div className="">
-          <div className="flex w-full justify-center">
-              <img width="400" src="/img/crafty.png" />
-          </div>
-            <p className="text-white text-3xl text-center">Premier Crafty</p>
-            <p className="text-slate-500 text-md text-center font-medium">Craft Your Creativity</p>
-            <h1 className="py-7 animateHeader text-xl font-extrabold text-center text-white">
-            Welcome to Premier Crafty, a place that provides server building services, discord bots, design, which of course can make your server look more attractive
-            </h1>
-          </div> */}
-          <div style={{ zIndex: '-1' }} className="hidden xl:block undrag pointer-events-none opacity-10 -left-[10vw] absolute top-[8vw] h-[35vw] flex-shrink-0 grayscale rotate-[1deg]">
+    <div style={{ zIndex: '-1' }} className="hidden xl:block undrag pointer-events-none opacity-10 -left-[10vw] absolute top-[8vw] h-[35vw] flex-shrink-0 grayscale rotate-[1deg]">
       <Image width="600" height="600" src="/img/crafty.png" className="rounded-full" />
         </div>
         <div style={{ zIndex: '-1' }} className="hidden xl:block undrag opacity-10 pointer-events-none -right-[15vw] absolute top-[22vw] h-[90vw] grayscale -rotate-9">
         <Image width="600" height="600" src="/img/crafty.png" className="rounded-full" />
         </div>
-          <div className="col-span-4 grid grid-cols-1 lg:grid-cols-1 gap-6 text-right">
+    <div className="col-span-8 grid grid-cols-1 lg:grid-cols-1 gap-6 text-right">
           <div>
             <div class="max-w-md mx-auto bg-gradient-to-br from-neutral-900/90 to-neutral-900/50 rounded-xl shadow-md overflow-hidden md:max-w-2xl">
                 <div class="md:flex">
@@ -56,7 +45,6 @@ export default function Index() {
                 </div>
             </div>
           </div>
-      </div>
       <div className="grid place-items-center w-full">
         <div className="max-w-6xl px-4 py-12 content-center justify-center">
           <div className="grid md:grid-cols-2 grid-cols-1 gap-8">
