@@ -41,7 +41,7 @@
 //       </>
 //   )
 // }
-import InnerPageContainer from "@/components/Static/InnerPageContainer";
+import InnerPageContainer from "../components/Static/InnerPageContainer";
 const faqsData =  [
     {"question": "What is Source Code?", answer: "Surce Code is a pure code that has been made in such a way and its logic by the Premier Crafty and Dev Raiden team."},
     {"question": "Can I get a source code?", answer: " Of course you can, you can request to get a source code if you buy a discord bot product that we sell. And also you must obey the applicable regulations if you want to get a source code."},
