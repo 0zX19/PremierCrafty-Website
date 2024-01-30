@@ -4,9 +4,9 @@ export default function gallery() {
   return (
     <>
 <div className="py-10"></div>
-<div className="py-20 mb-30 max-w-3xl mx-auto">
+<div className="w-full my-10">
     <div className="flex w-full justify-center">
-      <img width="325" src="/img/gallery.png" />
+      <img width="500" src="/img/gallery.png" />
       </div>
       <p className="mt-6 animateHeader text-4xl font-extrabold text-center text-white">Gallery</p>
     </div>
