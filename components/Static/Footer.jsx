@@ -148,7 +148,7 @@ export default function Footer() {
                             </div>
                         </div>
                         <p className="text-white text-center sm:text-right text-opacity-50">
-                            Created From: <a href="https://github.com/0zX19" className="text-cyan-400">Andri Hermawan</a>
+                            Created by: <a href="https://github.com/0zX19" className="text-cyan-400">Andri Hermawan</a>
                         </p>
                     </div>
                 </div>
