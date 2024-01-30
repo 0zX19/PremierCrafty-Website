@@ -8,7 +8,17 @@ export default function Index() {
     <>
     <>
 <div className="py-10"></div>
-    <div className="py-20 mb-30 max-w-3xl mx-auto">
+<div className="hero py-12 bg-gradient-to-t from-blue-500 to-purple-700">
+            <div className="hero-content md:px-0 px-4 max-w-6xl flex-col lg:flex-row-reverse">
+                <img src="/img/crafty.png" className="max-w-sm  h-80 object-cover rounded-lg shadow-2xl" />
+                <div>
+                <h1 className="text-5xl text-slate-100 font-bold md:leading-none leading-tight md:mt-0 mt-10">Craft Your Creativity</h1>
+                <p className="py-2 text-xl text-slate-100 mt-4 pr-12"> Welcome to Premier Crafty, a place that provides server building services, discord bots, design, <br /> which of course can make your server look more attractive</p>
+                <Link href="/product"><button className="btn text-lg mt-16 px-12 btn-primary normal-case">Get Started</button></Link>
+                </div>
+            </div>
+        </div>
+    {/* <div className="py-20 mb-30 max-w-3xl mx-auto">
     <div className="flex w-full justify-center">
       <img width="290" src="/img/crafty.png" />
       </div>
@@ -17,7 +27,7 @@ export default function Index() {
             <h1 className="animateHeader text-white text-opacity-50 text-center mt-5 text-xl">
             Welcome to Premier Crafty, a place that provides server building services, discord bots, design, which of course can make your server look more attractive
             </h1>
-    </div>
+    </div> */}
     <div style={{ zIndex: '-1' }} className="hidden xl:block undrag pointer-events-none opacity-10 -left-[10vw] absolute top-[8vw] h-[35vw] flex-shrink-0 grayscale rotate-[1deg]">
       <Image width="600" height="600" src="/img/crafty.png" className="rounded-full" />
         </div>
