@@ -17,7 +17,7 @@ export default function Privacy() {
             <h1 className="animateHeader text-4xl font-extrabold text-center text-white">
             Privacy Policy
             </h1>
-            <div className="w-full py-4"/>
+            <div className="py-10"/>
             <div>
             <div class="max-w-md mx-auto bg-gradient-to-br from-neutral-900/90 to-neutral-900/50 rounded-xl shadow-lg shadow-blue-500 overflow-hidden md:max-w-2xl">
                 <div class="md:flex">
