@@ -8,7 +8,6 @@ export default function Index() {
     <>
     <>
 <div className="py-10"></div>
-<div className="hero py-12 bg-gradient-to-t from-blue-500 to-purple-700">
             <div className="hero-content md:px-0 px-4 max-w-6xl flex-col lg:flex-row-reverse">
                 <img src="/img/crafty.png" className="max-w-sm  h-80 object-cover rounded-lg shadow-2xl" />
                 <div>
@@ -17,7 +16,6 @@ export default function Index() {
                 <Link href="/product"><button className="btn text-lg mt-16 px-12 btn-primary normal-case">Get Started</button></Link>
                 </div>
             </div>
-        </div>
     {/* <div className="py-20 mb-30 max-w-3xl mx-auto">
     <div className="flex w-full justify-center">
       <img width="290" src="/img/crafty.png" />
