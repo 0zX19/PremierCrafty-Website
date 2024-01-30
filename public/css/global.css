@@ -45,7 +45,7 @@ body {
 }
 
 .dropdown::-webkit-scrollbar {
-  width: 5px;
+  width: 7px;
 }
 .dropdown::-webkit-scrollbar-track {
   background: rgb(0, 0, 0);
