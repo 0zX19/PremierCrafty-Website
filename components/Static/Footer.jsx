@@ -122,10 +122,10 @@ export default function Footer() {
                             </Link>
                             </div>
                         </div>
-                        <div className="col-span-3">
+                        <div className="col-span-2">
                             <p className="bg-gradient-to-r from-teal-500 via-purple-500 to-orange-500 bg-clip-text text-transparent mb-4 font-bold text-lg mt-3 sm:mt-0 sm:mb-3">About Premier Crafty</p>
                             <div>
-                            <p className="animateHeader text-white text-xl font-semibold mt-3 text-center"> 
+                            <p className="animateHeader text-white text-xl font-semibold mt-3 text-left text-wrap"> 
                             Premier Crafty is a Market Server for your discord server and user needs, we also provide other services such as Top Up Diamond Mobile Legend and Premium App, please check the Product Category to see some of the services we provide. Some of the provisions that we apply include:
                             </p>
                             </div>
