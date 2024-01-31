@@ -83,7 +83,7 @@ export default function About() {
             </div>
             <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 xl:grid-cols-2 lg:grid-cols-2 w-full gap-10 items-center justify-items-center lg:items-start mt-5 lg:mt-0 rounded-lg h-auto justify-evenly place-content-center ease-out duration-300">
                 {/* Public Bot */}
-                <a className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg shadow-blue-500 hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-center">
+                <a className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg shadow-blue-500 hover:shadow-xl transition-all duration-200  rounded-lg w-full text-center justify-center">
                   <p className="text-indigo-500 text-xl font-semibold mt-5">Public Bot</p>
                   <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>
                     ⏰ Hosting 30D | Rp50.000
@@ -94,7 +94,7 @@ export default function About() {
                  {/* akhir Public Bot */}
                 
                 {/* Source code */}
-                <a className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg shadow-blue-500 hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-center">
+                <a className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg shadow-blue-500 hover:shadow-xl transition-all duration-200  rounded-lg w-full text-center justify-center">
                   <p className="text-indigo-500 text-xl font-semibold mt-5">Private Bot</p>
                   <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>
                     ⏰ Hosting 30D | Rp35.000
