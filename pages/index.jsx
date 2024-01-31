@@ -9,8 +9,8 @@ export default function Index() {
     <>
 <div className="py-10"></div>
     <div className="w-full my-10">
-    <div class="md:flex">
-    <img width="400" className="rounded-lg justify-center" src="/img/crafty.png" />
+    <div class="flex w-full justify-center md:flex">
+    <img width="500" className="rounded-lg" src="/img/crafty.png" />
       </div>
       <p className="mt-6 animateHeader text-4xl font-extrabold text-center text-white">Premier Crafty</p>
             <p className="text-slate-500 text-md text-center font-medium text-xl">Craft Your Creativity</p>
