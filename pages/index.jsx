@@ -26,7 +26,7 @@ export default function Index() {
         </div>
     <div className="col-span-8 grid grid-cols-1 lg:grid-cols-1 gap-x-8 gap-y-4 text-center">
           <div>
-            <div class="max-w-md mx-auto w-full justify-evenly place-content-center bg-gradient-to-br bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl rounded-xl md:max-w-2xl">
+            <div class="max-w-md mx-auto bg-gradient-to-br bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl rounded-xl md:max-w-2xl">
                 <div class="md:flex">
                     <div class="p-8">
                     <h1 class="animateHeader text-gray-600 dark:text-gray-400 text-xl font-semibold mt-3 text-center">Premier Crafty is a Market Server for your discord server and user needs, we also provide other services such as Top Up Diamond Mobile Legend and Premium App, please check the Product Category to see some of the services we provide. Some of the provisions that we apply include:</h1>
