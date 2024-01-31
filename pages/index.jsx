@@ -8,7 +8,7 @@ export default function Index() {
     <>
     <>
 <div className="py-10"></div>
-    <div className="w-full my-10 md:max-w-2xl">
+    <div className="w-full my-11 md:flex">
     <div class="w-full justify-center md:flex">
     <img width="500" className="rounded-lg" src="/img/crafty.png" />
       </div>
