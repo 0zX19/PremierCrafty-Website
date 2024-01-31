@@ -24,7 +24,7 @@ export default function Index() {
         <div style={{ zIndex: '-1' }} className="hidden xl:block undrag opacity-10 pointer-events-none -right-[15vw] absolute top-[22vw] h-[90vw] grayscale -rotate-9">
         <Image width="600" height="600" src="/img/crafty.png" className="rounded-full" />
         </div>
-    <div className="col-span-8 grid grid-cols-1 lg:grid-cols-2 gap-x-8 gap-y-4 text-center">
+    <div className="col-span-8 grid grid-cols-2 lg:grid-cols-1 gap-x-8 gap-y-4 text-center">
           <div>
             <div class="max-w-md mx-auto bg-gradient-to-br from-neutral-900/90 to-neutral-900/50 rounded-xl shadow-md overflow-hidden md:max-w-2xl">
                 <div class="md:flex">
