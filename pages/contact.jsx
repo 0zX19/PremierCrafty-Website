@@ -7,7 +7,7 @@ export default function Contact() {
     <>
       <div className="py-20">
       <div className="w-full my-10">
-            <div className="flex w-full justify-center">
+            <div className="md:flex w-full justify-center">
       <img width="500" src="/img/bck4.png" />
       </div>
                 <h1 className="py-7 animateHeader text-4xl font-extrabold text-center text-white">
