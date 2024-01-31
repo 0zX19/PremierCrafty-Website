@@ -20,7 +20,7 @@ export default function About() {
         <Image width="600" height="600" src="/img/crafty.png" className="rounded-full" />
         </div>
       <div className="py-20">
-        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 xl:grid-cols-3 gap-4 items-center justify-items-center lg:items-start mt-5 lg:mt-0 rounded-lg w-full h-auto justify-evenly">
+        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 xl:grid-cols-3 w-full gap-10 items-center justify-items-center lg:items-start mt-5 lg:mt-0 rounded-lg h-auto justify-evenly place-content-center ease-out duration-300">
                 {/* Discord bot */}
                 <a className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-evenly">
                 <img alt="discordbot" src="/img/discordbot.png" width="1024" className="rounded-lg" height="512" />
