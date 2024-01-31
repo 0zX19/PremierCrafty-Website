@@ -14,7 +14,7 @@ export default function Index() {
       </div>
       <p className="mt-6 animateHeader text-4xl font-extrabold text-center text-white">Premier Crafty</p>
             <p className="text-slate-500 text-md text-center font-medium text-xl">Craft Your Creativity</p>
-            <h1 className="animateHeader text-white text-opacity-50 text-center mt-5 text-xl">
+            <h1 className="animateHeader text-gray-600 dark:text-gray-400 text-xl font-semibold mt-3 text-center">
             Welcome to Premier Crafty, a place that provides server building services, discord bots, design, which of course can make your server look more attractive
             </h1>
     </div>
