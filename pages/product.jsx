@@ -109,23 +109,34 @@ export default function About() {
                 </a>
                 {/* akhir Source code */}
             </div>
-            {/* <div class="max-w-md mx-auto bg-gradient-to-br from-neutral-900/90 to-neutral-900/50 rounded-xl shadow-lg shadow-blue-500 overflow-hidden md:max-w-2xl">
-                <div class=" flex w-full justify-center md:flex">
-                    <div class="p-8">
-                    <p class="mt-5 text-left list-inside text-white font-semibold">
-                    <p className="font-extrabold">Public Bot:</p>
-                    ⏰ Hosting 30D | Rp50.000
-                    <hr/>
-                    ⏰ Hosting 60D | Rp100.000
-                    <div className="py-2"></div>
-                    <p className="font-extrabold">Private Bot:</p>
-                    ⏰ Hosting 30D | Rp35.000
-                    <hr/>
-                    ⏰ Hosting 60D | Rp60.000                   
-                    </p>
-                    </div>
-                </div>
-                </div> */}
+            </div>
+
+            <div>
+            <h1 className="animateHeader text-4xl font-extrabold underline underline-offset-8 decoration-sky-500 text-center text-white">
+              <i className={"text-amber-400 mr-2"}/> Accepted Payment Method
+              </h1>
+            <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 xl:grid-cols-2 lg:grid-cols-2 w-full gap-10 items-center justify-items-center lg:items-start mt-5 lg:mt-0 rounded-lg h-auto justify-evenly place-content-center ease-out duration-300">
+            <div className="hidden md:flex items-center justify-center">
+                            <div>
+                            <ul>
+                                <li>
+                                <Link target="_blank">
+                                  <img width="60" className="rounded-lg" src="/img/logo dana.png" />
+                                </Link>
+                                <Link target="_blank">
+                                <img width="60" className="rounded-lg" src="/img/logo gopay.png" />
+                                </Link>
+                                <Link target="_blank">
+                                  <img width="60" className="rounded-lg" src="/img/shoopepay.png" />
+                                </Link>
+                                <Link target="_blank">
+                                <img width="60" className="rounded-lg" src="/img/logomandi.png" />
+                                </Link>
+                                </li>
+                                </ul>
+                            </div>
+                        </div>
+            </div>
             </div>
             <div className="py-20"/>
     </>
