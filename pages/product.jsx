@@ -5,6 +5,7 @@ import Link from "next/link";
 export default function About() {
   return (
     <>
+    <div className="py-20"/>
       <div className="py-20 mb-30 max-w-3xl mx-auto">
       <div className="md:flex w-full justify-center">
       <img width="500" src="/img/keranjang2.png" />
@@ -76,11 +77,34 @@ export default function About() {
     <hr className="my-6 border-4 border-blue-500/100 hover:border-slate-400 animate-pulse sm:mx-auto lg:my-8"/>
     <div>
            <div className="py-4 mt-8 max-w-3xl mx-auto">
-            <h1 className="animateHeader text-4xl font-extrabold text-center text-white">
+            <h1 className="animateHeader text-4xl font-extrabold underline underline-offset-8 decoration-sky-500 text-center text-white">
               <i className={"text-amber-400 mr-2"}/> Hosting
               </h1>
             </div>
-            <div class="max-w-md mx-auto bg-gradient-to-br from-neutral-900/90 to-neutral-900/50 rounded-xl shadow-md overflow-hidden md:max-w-2xl">
+            <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 xl:grid-cols-3 w-full gap-10 items-center justify-items-center lg:items-start mt-5 lg:mt-0 rounded-lg h-auto justify-evenly place-content-center ease-out duration-300">
+                {/* Public Bot */}
+                <a className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg shadow-blue-500 hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-evenly">
+                  <p className="text-indigo-500 text-xl font-semibold mt-5">Public Bot</p>
+                  <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>
+                    ⏰ Hosting 30D | Rp50.000
+                    <br />
+                    ⏰ Hosting 60D | Rp100.000
+                    </p>
+                </a>
+                 {/* akhir Public Bot */}
+                
+                {/* Source code */}
+                <a className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg shadow-blue-500 hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-evenly">
+                  <p className="text-indigo-500 text-xl font-semibold mt-5">Private Bot</p>
+                  <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>
+                    ⏰ Hosting 30D | Rp35.000
+                    <br/>
+                    ⏰ Hosting 60D | Rp60.000
+                    </p>
+                </a>
+                {/* akhir Source code */}
+            </div>
+            {/* <div class="max-w-md mx-auto bg-gradient-to-br from-neutral-900/90 to-neutral-900/50 rounded-xl shadow-lg shadow-blue-500 overflow-hidden md:max-w-2xl">
                 <div class=" flex w-full justify-center md:flex">
                     <div class="p-8">
                     <p class="mt-5 text-left list-inside text-white font-semibold">
@@ -96,8 +120,9 @@ export default function About() {
                     </p>
                     </div>
                 </div>
-                </div>
+                </div> */}
             </div>
+            <div className="py-20"/>
     </>
   )
   }
