@@ -118,29 +118,29 @@ export default function About() {
               <i className={"text-amber-400 mr-2"}/> Accepted Payment Method
               </h1>
             </div>
-            <div className="flex w-full md:flex place-items-center bg-neutral-800/10 hover:bg-neutral-800/20 justify-center sm:flex mt-2 mb-4 -mx-2 gap-10">
-              <div className="transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 mx-2 rounded-full items-center justify-center flex p-2 shadow-md">
+            <div className="flex w-full md:flex place-items-center justify-center sm:flex mt-2 mb-4 -mx-2 gap-10">
+              <div className="bg-blue-300 hover:bg-blue-300 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 mx-2 rounded-full items-center justify-center flex p-2 shadow-md">
               <Tippy content={`085715479394`} animation="shift-away" arrow={false}>
               <a >
               <img width="100" className="rounded-lg" src="/img/logo dana.png"/>
               </a>
               </Tippy>
               </div>
-              <div className="transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 mx-2 rounded-full items-center justify-center flex p-2 shadow-md">
+              <div className="bg-blue-300 hover:bg-blue-300 ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 mx-2 rounded-full items-center justify-center flex p-2 shadow-md">
               <Tippy content={`085715479394`} animation="shift-away" arrow={false}>
               <a >
               <img width="100" className="rounded-lg" src="/img/logo gopay.png"/>
               </a>
               </Tippy>
               </div>
-              <div className="transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 mx-2 rounded-full items-center justify-center flex p-2 shadow-md">
+              <div className="bg-blue-300 hover:bg-blue-300 ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 mx-2 rounded-full items-center justify-center flex p-2 shadow-md">
               <Tippy content={`085715479394`} animation="shift-away" arrow={false}>
               <a >
               <img width="100" className="rounded-lg" src="/img/shoopepay.png"/>
               </a>
               </Tippy>
               </div>
-              <div className="transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 mx-2 rounded-full items-center justify-center flex p-2 shadow-md">
+              <div className="bg-blue-300 hover:bg-blue-300 ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 mx-2 rounded-full items-center justify-center flex p-2 shadow-md">
               <Tippy content={`9000044146521`} animation="shift-away" arrow={false}>
               <a >
               <img width="100" className="rounded-lg" src="/img/logomandi.png"/>
