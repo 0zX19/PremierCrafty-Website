@@ -120,18 +120,10 @@ export default function About() {
                             <div>
                             <ul>
                                 <li>
-                                <Link target="_blank">
-                                  <img width="60" className="rounded-lg" src="/img/logo dana.png" />
-                                </Link>
-                                <Link target="_blank">
+                                <img width="60" className="rounded-lg" src="/img/logo dana.png" />
                                 <img width="60" className="rounded-lg" src="/img/logo gopay.png" />
-                                </Link>
-                                <Link target="_blank">
-                                  <img width="60" className="rounded-lg" src="/img/shoopepay.png" />
-                                </Link>
-                                <Link target="_blank">
+                                <img width="60" className="rounded-lg" src="/img/shoopepay.png" />
                                 <img width="60" className="rounded-lg" src="/img/logomandi.png" />
-                                </Link>
                                 </li>
                                 </ul>
                             </div>
