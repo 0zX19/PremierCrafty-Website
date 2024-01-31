@@ -76,7 +76,12 @@ export default function About() {
     </div>
     <hr className="my-6 border-4 border-blue-500/100 hover:border-slate-400 animate-pulse sm:mx-auto lg:my-8"/>
     <div>
-           <div className="py-4 mt-8 max-w-3xl mx-auto">
+           <div className="py-20 mt-8 max-w-3xl mx-auto">
+           <div className="w-full my-11">
+            <div class="w-full justify-center md:flex">
+            <img width="500" className="rounded-lg" src="/img/hosting.png" />
+              </div>
+            </div>
             <h1 className="animateHeader text-4xl font-extrabold underline underline-offset-8 decoration-sky-500 text-center text-white">
               <i className={"text-amber-400 mr-2"}/> Hosting
               </h1>
