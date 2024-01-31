@@ -85,7 +85,7 @@ export default function About() {
                 {/* Public Bot */}
                 <a className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg shadow-blue-500 hover:shadow-xl transition-all duration-200  rounded-lg w-full text-center justify-center">
                   <p className="text-indigo-500 text-xl font-semibold mt-5">Public Bot</p>
-                  <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>
+                  <p className="text-lg font-semibold text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>
                     ⏰ Hosting 30D | Rp50.000
                     <br />
                     ⏰ Hosting 60D | Rp100.000
@@ -96,7 +96,7 @@ export default function About() {
                 {/* Source code */}
                 <a className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg shadow-blue-500 hover:shadow-xl transition-all duration-200  rounded-lg w-full text-center justify-center">
                   <p className="text-indigo-500 text-xl font-semibold mt-5">Private Bot</p>
-                  <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>
+                  <p className="text-lg font-semibold text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>
                     ⏰ Hosting 30D | Rp35.000
                     <br/>
                     ⏰ Hosting 60D | Rp60.000
