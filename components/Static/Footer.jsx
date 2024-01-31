@@ -11,7 +11,7 @@ export default function Footer() {
                     <div className="mx-auto md:mx-auto grid grid-cols-2 gap-x-11 gap-y-11 md:grid-cols-3 lg:grid-cols-5">
                         <div className="col-span-1">
                             <div className="flex items-center space-x-6">
-                                <img src="/img/crafty.png" className="rounded-full w-15" />
+                                <img src="/img/crafty.png" className="rounded-full w-12" />
                                 <p className="font-semibold text-lg text-white">Premier Crafty</p>
                             </div>
                         </div>
