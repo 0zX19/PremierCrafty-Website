@@ -110,14 +110,10 @@ export default function About() {
                 {/* akhir Source code */}
             </div>
             </div>
-
-            <div>
             <h1 className="animateHeader text-4xl font-extrabold underline underline-offset-8 decoration-sky-500 text-center text-white">
               <i className={"text-amber-400 mr-2"}/> Accepted Payment Method
               </h1>
             <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 xl:grid-cols-2 lg:grid-cols-2 w-full gap-10 items-center justify-items-center lg:items-start mt-5 lg:mt-0 rounded-lg h-auto justify-evenly place-content-center ease-out duration-300">
-            <div className="hidden md:flex items-center justify-center">
-                            <div>
                             <ul>
                                 <li>
                                 <img width="90" className="rounded-lg" src="/img/logo dana.png" />
@@ -132,9 +128,6 @@ export default function About() {
                                 <img width="90" className="rounded-lg" src="/img/logomandi.png" />
                                 </li>
                                 </ul>
-                            </div>
-                        </div>
-            </div>
             </div>
             <div className="py-20"/>
     </>
