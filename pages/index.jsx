@@ -14,7 +14,7 @@ export default function Index() {
       </div>
       <p className="mt-6 animateHeader text-4xl font-extrabold text-center text-white">Premier Crafty</p>
             <p className="text-slate-600 text-md text-center font-medium text-xl">Craft Your Creativity</p>
-            <h1 className="animateHeader text-white text-opacity-50 text-center mt-5 text-xl">
+            <h1 className="animateHeader text-white text-center mt-5 text-xl">
             Welcome to Premier Crafty, a place that provides server building services, discord bots, design, which of course can make your server look more attractive
             </h1>
     </div>
@@ -29,7 +29,7 @@ export default function Index() {
             <div class="mx-auto bg-gradient-to-br bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl rounded-xl">
                 <div class="md:flex">
                     <div class="p-8">
-                    <h1 class="animateHeader text-gray-600 dark:text-gray-400 text-xl font-semibold mt-3 text-center">Premier Crafty is a Market Server for your discord server and user needs, we also provide other services such as Top Up Diamond Mobile Legend and Premium App, please check the Product Category to see some of the services we provide. Some of the provisions that we apply include:</h1>
+                    <h1 class="animateHeader text-white text-xl font-semibold mt-3 text-center">Premier Crafty is a Market Server for your discord server and user needs, we also provide other services such as Top Up Diamond Mobile Legend and Premium App, please check the Product Category to see some of the services we provide. Some of the provisions that we apply include:</h1>
                     <div className="select-none flex pb-6 justify-center mt-6 space-x-4 items-center text-gray-400">
                       <svg
                         xmlns="http://www.w3.org/2000/svg"
