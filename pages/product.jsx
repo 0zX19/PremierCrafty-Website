@@ -140,6 +140,13 @@ export default function About() {
               </a>
               </Tippy>
               </div>
+              <div className="bg-blue-100 hover:bg-blue-100 ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 mx-2 rounded-full items-center justify-center flex p-2 shadow-md">
+                <Tippy href="https://www.paypal.com/paypalme/andrih1997" content={`andrih1997`} animation="shift-away" arrow={false}>
+                  <a >
+                    <img width="90" className="rounded-lg" src="/img/paypal.png"/>
+                  </a>
+                </Tippy>
+              </div>
             </div>
             <div className="py-20"/>
     </>
