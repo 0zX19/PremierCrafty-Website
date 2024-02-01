@@ -1,6 +1,5 @@
 import Link from "next/link";
-import { Menu } from '@headlessui/react';
-import { ChevronDownIcon } from '@heroicons/react/solid';
+import Tippy from '@tippyjs/react';
 
 export default function Footer() {
 
@@ -128,6 +127,41 @@ export default function Footer() {
                             <p className="animateHeader text-white text-xl font-semibold mt-3 text-left text-wrap"> 
                             Premier Crafty is a Market Server for your discord server and user needs, we also provide other services such as Top Up Diamond Mobile Legend and Premium App, please check the Product Category to see some of the services we provide.
                             </p>
+                            </div>
+                        </div>
+                        <div className="col-span-5">
+                            <p className="bg-gradient-to-r from-teal-500 via-purple-500 to-orange-500 bg-clip-text text-transparent mb-4 font-bold text-lg mt-3 sm:mt-0 sm:mb-3">Accepted Payment Method</p>
+                            <div>
+                            <div className="flex w-full md:flex place-items-center justify-center mt-2 mb-4 -mx-2">
+                                <div className="bg-blue-100 hover:bg-blue-100 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 mx-2 rounded-full items-center justify-center flex p-2 shadow-md">
+                                <Tippy content={`085715479394`} animation="shift-away" arrow={false}>
+                                <a >
+                                <img width="100" className="rounded-lg" src="/img/logo dana.png"/>
+                                </a>
+                                </Tippy>
+                                </div>
+                                <div className="bg-blue-100 hover:bg-blue-100 ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 mx-2 rounded-full items-center justify-center flex p-2 shadow-md">
+                                <Tippy content={`085715479394`} animation="shift-away" arrow={false}>
+                                <a >
+                                <img width="100" className="rounded-lg" src="/img/logo gopay.png"/>
+                                </a>
+                                </Tippy>
+                                </div>
+                                <div className="bg-blue-100 hover:bg-blue-100 ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 mx-2 rounded-full items-center justify-center flex p-2 shadow-md">
+                                <Tippy content={`085715479394`} animation="shift-away" arrow={false}>
+                                <a >
+                                <img width="100" className="rounded-lg" src="/img/shoopepay.png"/>
+                                </a>
+                                </Tippy>
+                                </div>
+                                <div className="bg-blue-100 hover:bg-blue-100 ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 mx-2 rounded-full items-center justify-center flex p-2 shadow-md">
+                                <Tippy content={`9000044146521`} animation="shift-away" arrow={false}>
+                                <a >
+                                <img width="100" className="rounded-lg" src="/img/logomandi.png"/>
+                                </a>
+                                </Tippy>
+                                </div>
+                                </div>
                             </div>
                         </div>
                     </div>
