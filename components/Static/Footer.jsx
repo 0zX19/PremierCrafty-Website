@@ -132,7 +132,7 @@ export default function Footer() {
                         <div className="col-span-2">
                             <p className="bg-gradient-to-r from-teal-500 via-purple-500 to-orange-500 bg-clip-text text-transparent mb-4 font-bold text-lg mt-3 sm:mt-0 sm:mb-3">Accepted Payment Method</p>
                             <div>
-                            <div className="flex w-full md:flex place-items-center justify-center mt-2 mb-4 -mx-1">
+                            <div className="flex w-full md:flex place-items-center justify-center mt-2 mb-4 -mx-2">
                                 <div className="bg-blue-100 hover:bg-blue-100 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 mx-2 rounded-full items-center justify-center flex p-2 shadow-md">
                                 <Tippy content={`083 114 398 015`} animation="shift-away" arrow={false}>
                                 <a >
