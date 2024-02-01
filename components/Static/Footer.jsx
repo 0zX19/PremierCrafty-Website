@@ -129,7 +129,7 @@ export default function Footer() {
                             </p>
                             </div>
                         </div>
-                        <div className="col-span-5">
+                        <div className="col-span-2">
                             <p className="bg-gradient-to-r from-teal-500 via-purple-500 to-orange-500 bg-clip-text text-transparent mb-4 font-bold text-lg mt-3 sm:mt-0 sm:mb-3">Accepted Payment Method</p>
                             <div>
                             <div className="flex w-full md:flex place-items-center justify-center mt-2 mb-4 -mx-2">
