@@ -111,10 +111,10 @@ export default function About() {
                 {/* akhir Source code */}
             </div>
             </div>
-            <div className="py-18 mt-8 max-w-3xl mx-auto">
+            <div className="py-19 mt-9 max-w-3xl mx-auto">
            <div className="w-full my-11">
             </div>
-            <h1 className="animateHeader text-2xl md:text-2xl sm:text-2xl lg:text-4xl font-extrabold underline underline-offset-8 decoration-sky-500 text-center text-white">
+            <h1 className="animateHeader text-2xl md:text-3xl sm:text-3xl lg:text-4xl font-extrabold underline underline-offset-8 decoration-sky-500 text-center text-white">
               <i className={"text-amber-400 mr-2"}/> Accepted Payment Method
               </h1>
             </div>
