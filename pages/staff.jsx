@@ -27,7 +27,7 @@ export default function Staff() {
         
 {/* Owner */}
                 {/* Merta */}
-                <a href="https://discord.com/users/294048373969911819" target="_blank" rel="noreferrer" className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-evenly place-content-center">
+                <a href="https://discord.com/users/294048373969911819" target="_blank" rel="noreferrer" className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg shadow-blue-500 hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-evenly place-content-center">
                 <h5 className="mt-1 leading-tight text-2xl text-indigo-500 hover:underline text-center">Owner</h5>
                 <h2 className="mt-1 text-2xl font-semibold text-white hover:underline text-center">! ☠ | mer.</h2>
                   <img alt="Merta" src="/img/merta.png" width="1024" className="rounded-lg transition duration-700 ease-in-out" height="512" />
@@ -51,7 +51,7 @@ I am mer. Founder of <a className="text-blue" href="https://discord.gg/CV5WQuWf9
 
 {/* Developer */}
          {/* Toki */}
-            <a href="https://discord.com/users/242969117479403520" target="_blank" rel="noreferrer" className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-evenly place-content-center">
+            <a href="https://discord.com/users/242969117479403520" target="_blank" rel="noreferrer" className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg shadow-blue-500 hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-evenly place-content-center">
                 <h5 className="mt-1 leading-tight text-2xl text-indigo-500 hover:underline text-center">
                     Developer
                 </h5>
@@ -71,7 +71,7 @@ I am mer. Founder of <a className="text-blue" href="https://discord.gg/CV5WQuWf9
             {/* akhir Toki */}
 
         {/* Andri Hermawan */}
-        <a href="https://discord.com/users/795708124442918913" target="_blank" rel="noreferrer" className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-evenly place-content-center">
+        <a href="https://discord.com/users/795708124442918913" target="_blank" rel="noreferrer" className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg shadow-blue-500 hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-evenly place-content-center">
                 <h5 className="mt-1 leading-tight text-2xl text-indigo-500 hover:underline text-center">Developer</h5>
                 <h2 className="mt-1 text-2xl font-semibold text-white hover:underline text-center">Λndri Hermawan</h2>
                   <img alt="andri" src="/img/andri.png" width="1024" className="rounded-lg transition duration-700 ease-in-out" height="512" />
@@ -93,7 +93,7 @@ I am mer. Founder of <a className="text-blue" href="https://discord.gg/CV5WQuWf9
 
 
             {/* ninjaswf */}
-            <a href="https://discord.com/users/795708124442918913" target="_blank" rel="noreferrer" className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-evenly place-content-center">
+            <a href="https://discord.com/users/795708124442918913" target="_blank" rel="noreferrer" className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg shadow-blue-500 hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-evenly place-content-center">
                 <h5 className="mt-1 leading-tight text-2xl text-indigo-500 hover:underline text-center">Developer</h5>
                 <h2 className="mt-1 text-2xl font-semibold text-white hover:underline text-center">ninjaswf</h2>
                   <img alt="andri" src="/img/key.png" width="1024" className="rounded-lg transition duration-700 ease-in-out" height="512" />
@@ -122,7 +122,7 @@ I am mer. Founder of <a className="text-blue" href="https://discord.gg/CV5WQuWf9
 
 {/* Staff */}
         {/* Awan Amora */}
-            <a href="https://discord.com/users/515872234317807617" target="_blank" rel="noreferrer" className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-evenly place-content-center">
+            <a href="https://discord.com/users/515872234317807617" target="_blank" rel="noreferrer" className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg shadow-blue-500 hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-evenly place-content-center">
                 <h5 className="mt-1 leading-tight text-2xl text-indigo-500 hover:underline text-center">Staff</h5>
                 <h2 className="mt-1 text-2xl font-semibold text-white hover:underline text-center">Awan Amora</h2>
                   <img alt="awan" src="/img/awan2.jpg" width="1024" className="rounded-lg transition duration-700 ease-in-out" height="512" />
@@ -144,7 +144,7 @@ I am mer. Founder of <a className="text-blue" href="https://discord.gg/CV5WQuWf9
 
 
         {/* Claraaa */}
-            <a href="https://discord.com/users/750393138249465937" target="_blank" rel="noreferrer" className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-evenly place-content-center">
+            <a href="https://discord.com/users/750393138249465937" target="_blank" rel="noreferrer" className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg shadow-blue-500 hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-evenly place-content-center">
                 <h5 className="mt-1 leading-tight text-2xl text-indigo-500 hover:underline text-center">Staff</h5>
                 <h2 className="mt-1 text-2xl font-semibold text-white hover:underline text-center">Claraaa</h2>
                   <img alt="clara" src="/img/clara.jpg" width="1024" className="rounded-lg transition duration-700 ease-in-out" height="512" />
@@ -163,7 +163,7 @@ I am mer. Founder of <a className="text-blue" href="https://discord.gg/CV5WQuWf9
 
 
         {/* ElZestia */}
-                <a href="https://discord.com/users/497336267252432897" target="_blank" rel="noreferrer" className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-evenly place-content-center">
+                <a href="https://discord.com/users/497336267252432897" target="_blank" rel="noreferrer" className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg shadow-blue-500 hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-evenly place-content-center">
                 <h5 className="mt-1 leading-tight text-2xl text-indigo-500 hover:underline text-center">Developer</h5>
                 <h2 className="mt-1 text-2xl font-semibold text-white hover:underline text-center">ElZestia</h2>
                   <img alt="clara" src="/img/el.png" width="1024" className="rounded-lg transition duration-700 ease-in-out" height="512" />
@@ -178,7 +178,7 @@ I am mer. Founder of <a className="text-blue" href="https://discord.gg/CV5WQuWf9
         {/* Akhir ElZestia */}
 
                 {/* Almera */}
-                <a href="https://discord.com/users/955101736245264425" target="_blank" rel="noreferrer" className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-evenly place-content-center">
+                <a href="https://discord.com/users/955101736245264425" target="_blank" rel="noreferrer" className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg shadow-blue-500 hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-evenly place-content-center">
                 <h5 className="mt-1 leading-tight text-2xl text-indigo-500 hover:underline text-center">Staff</h5>
                 <h2 className="mt-1 text-2xl font-semibold text-white hover:underline text-center">Almera</h2>
                   <img alt="clara" src="/img/almera.png" width="1024" className="rounded-lg transition duration-700 ease-in-out" height="512" />
@@ -203,7 +203,7 @@ I am mer. Founder of <a className="text-blue" href="https://discord.gg/CV5WQuWf9
 
         
                 {/* bukanpausorca */}
-                <a href="https://discord.com/users/735195431927021728" target="_blank" rel="noreferrer" className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-evenly place-content-center">
+                <a href="https://discord.com/users/735195431927021728" target="_blank" rel="noreferrer" className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg shadow-blue-500 hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-evenly place-content-center">
                 <h5 className="mt-1 leading-tight text-2xl text-indigo-500 hover:underline text-center">Developer</h5>
                 <h2 className="mt-1 text-2xl font-semibold text-white hover:underline text-center">bukanpausorca</h2>
                   <img alt="clara" src="/img/bukanpausorca.png" width="1024" className="rounded-lg transition duration-700 ease-in-out" height="512" />

@@ -25,7 +25,7 @@ export default function ourbot() {
         <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 xl:grid-cols-3 gap-4 items-center justify-items-center lg:items-start mt-5 lg:mt-0 rounded-lg h-auto justify-evenly place-content-center ease-out duration-300">
 
                {/*  Amberna */}
-               <a href="https://discord.com/api/oauth2/authorize?client_id=833621782115778601&permissions=2184306689&scope=bot" target="_blank" rel="noreferrer" className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-evenly place-content-center">
+               <a href="https://discord.com/api/oauth2/authorize?client_id=833621782115778601&permissions=2184306689&scope=bot" target="_blank" rel="noreferrer" className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg shadow-blue-500 hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-evenly place-content-center">
                   <img alt="Amberna" src="/img/amberna.png" width="1024" className="rounded-lg" height="512" />
                   <div className="uppercase tracking-wide text-sm text-indigo-500 font-semibold mt-5">Amberna</div>
                   <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>Perfect Quality Music Bot.</p>
@@ -41,7 +41,7 @@ export default function ourbot() {
                 
                 
                 {/*  Haruka Music */}
-                <a href="https://discord.com/api/oauth2/authorize?client_id=944291538542940203&permissions=2196884800&scope=bot%20applications.commands" target="_blank" rel="noreferrer" className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-evenly place-content-center">
+                <a href="https://discord.com/api/oauth2/authorize?client_id=944291538542940203&permissions=2196884800&scope=bot%20applications.commands" target="_blank" rel="noreferrer" className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg shadow-blue-500 hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-evenly place-content-center">
                   <img alt="Haruka Music" src="https://cdn.discordapp.com/attachments/892640940286681088/892641374447468604/0d9c648b23dc8ba34d076d6ac43d8045.png" width="1024" className="rounded-lg" height="512" />
                   <div className="uppercase tracking-wide text-sm text-indigo-500 font-semibold mt-5">Haruka Music</div>
                   <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>Haruka Music A Best Quality Music Bot with Best Music Features for Greater Experience</p>
@@ -56,7 +56,7 @@ export default function ourbot() {
                  {/*  akhir Haruka Music  */}
 
                 {/*  Haruka */}
-                <a href="https://discord.com/api/oauth2/authorize?client_id=797688230869991456&permissions=1101725223184&scope=bot%20applications.commands" target="_blank" rel="noreferrer" className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-evenly place-content-center">
+                <a href="https://discord.com/api/oauth2/authorize?client_id=797688230869991456&permissions=1101725223184&scope=bot%20applications.commands" target="_blank" rel="noreferrer" className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg shadow-blue-500 hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-evenly place-content-center">
                   <img alt="Haruka" src="https://cdn.discordapp.com/attachments/892640940286681088/892641374447468604/0d9c648b23dc8ba34d076d6ac43d8045.png" width="1024" className="rounded-lg" height="512" />
                   <div className="uppercase tracking-wide text-sm text-indigo-500 font-semibold mt-5">Haruka</div>
                   <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>Haruka Multipurpose bot with 91 commands that can use for Music, Giveaways and Moderation, ETC.</p>
@@ -71,7 +71,7 @@ export default function ourbot() {
                  {/*  akhir Haruka  */}
 
                 {/* Music Station*/}
-                <a href="https://discord.com/api/oauth2/authorize?client_id=1048836503054327848&permissions=3524608&scope=bot" target="_blank" rel="noreferrer" className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-evenly place-content-center">
+                <a href="https://discord.com/api/oauth2/authorize?client_id=1048836503054327848&permissions=3524608&scope=bot" target="_blank" rel="noreferrer" className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg shadow-blue-500 hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-evenly place-content-center">
                   <img alt="Music Station" src="/img/musicstation.png" width="1024" className="rounded-lg" height="512" />
                   <div className="uppercase tracking-wide text-sm text-indigo-500 font-semibold mt-5">Music Station 🎧</div>
                   <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>A High Quality music with 24/7 in voice channel.its support Apple Music,Deezer,Soundcloud,Spotify and much more.</p>
@@ -86,7 +86,7 @@ export default function ourbot() {
                  {/*  akhir Music Station  */}
 
                 {/*  Music Station 1*/}
-                <a href="https://discord.com/api/oauth2/authorize?client_id=1043097465236238377&permissions=36964352&scope=bot" target="_blank" rel="noreferrer" className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-evenly place-content-center">
+                <a href="https://discord.com/api/oauth2/authorize?client_id=1043097465236238377&permissions=36964352&scope=bot" target="_blank" rel="noreferrer" className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg shadow-blue-500 hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-evenly place-content-center">
                   <img alt="Music Station" src="/img/musicstation1.png" width="1024" className="rounded-lg" height="512" />
                   <div className="uppercase tracking-wide text-sm text-indigo-500 font-semibold mt-5">Music Station 1</div>
                   <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>A High Quality music with 24/7 in voice channel.its support Apple Music,Deezer,Soundcloud,Spotify and much more.</p>
@@ -101,7 +101,7 @@ export default function ourbot() {
                  {/*  akhir Music Station 1  */}
 
                 {/*  Music Station 2*/}
-                <a href="https://discord.com/api/oauth2/authorize?client_id=1043097465236238377&permissions=36964352&scope=bot" target="_blank" rel="noreferrer" className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-evenly place-content-center">
+                <a href="https://discord.com/api/oauth2/authorize?client_id=1043097465236238377&permissions=36964352&scope=bot" target="_blank" rel="noreferrer" className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg shadow-blue-500 hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-evenly place-content-center">
                   <img alt="Music Station" src="/img/musicstation2.png" width="1024" className="rounded-lg" height="512" />
                   <div className="uppercase tracking-wide text-sm text-indigo-500 font-semibold mt-5">Music Station 2</div>
                   <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>A High Quality music with 24/7 in voice channel.its support Apple Music,Deezer,Soundcloud,Spotify and much more.</p>
@@ -116,7 +116,7 @@ export default function ourbot() {
                  {/*  akhir Music Station 2  */}
 
                 {/*  Erina*/}
-                <a href="https://discord.com/api/oauth2/authorize?client_id=1092311221476266004&permissions=2147483656&scope=bot" target="_blank" rel="noreferrer" className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-evenly place-content-center">
+                <a href="https://discord.com/api/oauth2/authorize?client_id=1092311221476266004&permissions=2147483656&scope=bot" target="_blank" rel="noreferrer" className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg shadow-blue-500 hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-evenly place-content-center">
                   <img alt="erina" src="/img/erina.png" width="1024" className="rounded-lg" height="512" />
                   <div className="uppercase tracking-wide text-sm text-indigo-500 font-semibold mt-5">Erina</div>
                   <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>some multipurpose that you can use for free, such as moderation, utility, NSFW and more.</p>
@@ -131,7 +131,7 @@ export default function ourbot() {
                  {/*  akhir Erina  */}
 
                 {/*  Callista*/}
-                <a href="https://discord.com/api/oauth2/authorize?client_id=1019882909634666516&permissions=1515015630199&scope=bot%20applications.commands" target="_blank" rel="noreferrer" className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-evenly place-content-center">
+                <a href="https://discord.com/api/oauth2/authorize?client_id=1019882909634666516&permissions=1515015630199&scope=bot%20applications.commands" target="_blank" rel="noreferrer" className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg shadow-blue-500 hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-evenly place-content-center">
                   <img alt="Callista" src="/img/callista.png" width="1024" className="rounded-lg" height="512" />
                   <div className="uppercase tracking-wide text-sm text-indigo-500 font-semibold mt-5">Callista</div>
                   <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>Stable & Easy to Use Multipurpose Bot</p>
