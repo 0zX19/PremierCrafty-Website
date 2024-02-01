@@ -155,8 +155,8 @@ export default function Footer() {
                                 </Tippy>
                                 </div>
                                 <div className="bg-blue-100 hover:bg-blue-100 ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 mx-2 rounded-lg items-center justify-center flex p-2 shadow-md">
-                                <Tippy href="https://www.paypal.com/paypalme/andrih1997" content={`andrih1997`} animation="shift-away" arrow={false}>
-                                <a >
+                                <Tippy  content={`andrih1997`} animation="shift-away" arrow={false}>
+                                <a target="_blank" href="https://www.paypal.com/paypalme/andrih1997">
                                 <img width="85" className="rounded-lg" src="/img/paypal.png"/>
                                 </a>
                                 </Tippy>
