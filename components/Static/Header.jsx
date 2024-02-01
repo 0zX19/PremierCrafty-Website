@@ -90,7 +90,7 @@ const Header = ({ $, NavItems }) => {
                             {NavItems.filter(a => a.link).map((item, itemIndex) => (
                                 <li key={itemIndex}>
                                     <Link href={item.href} >
-                                        <a className={`${router.asPath === item.href ? 'text-white/75 hover:text-amber-500' : 'border-black/0 text-white/75 hover:text-amber-500text-amber-500'} link link-underline link-underline-black transition-all duration-200 font-medium pb-3`}>
+                                        <a className={`${router.asPath === item.href ? 'text-white/75 hover:text-white' : 'border-black/0 text-white/75 hover:text-amber-500'} link link-underline link-underline-black transition-all duration-200 font-medium pb-3`}>
                                         <i className={`${router.asPath === item.href ? item.activeIcon : item.icon} mr-2`} /> {item.name}
                                         </a>
                                     </Link>
@@ -99,7 +99,7 @@ const Header = ({ $, NavItems }) => {
                             {NavItems.filter(a => !a.link).map((item, itemIndex) => (
                                 <li key={itemIndex}>
                                     <a target="_blank" href={item.href} >
-                                        <div className={`${router.asPath === item.href ? 'text-white/75 hover:text-amber-500' : 'border-black/0 text-white/75 hover:text-amber-500'} link link-underline link-underline-black transition-all duration-200 font-medium`}>
+                                        <div className={`${router.asPath === item.href ? 'text-white/75 hover:text-white' : 'border-black/0 text-white/75 hover:text-amber-500'} link link-underline link-underline-black transition-all duration-200 font-medium`}>
                                         <i className={`${router.asPath === item.href ? item.activeIcon : item.icon} mr-2`} /> {item.name}
                                         </div>
                                     </a>
