@@ -118,7 +118,7 @@ export default function About() {
               <i className={"text-amber-400 mr-2"}/> Accepted Payment Method
               </h1>
             </div>
-            <div className="flex w-full md:w-full sm:w-full lg:w-full justify-center mt-2 mb-4 mx-8 gap-16">
+            <div className="flex items-center justify-center mt-2 mb-4 mx-5 gap-16">
               <div className="bg-blue-100 hover:bg-blue-100 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 mx-2 rounded-lg items-center justify-center flex p-2 shadow-md">
               <Tippy content={`083 114 398 015`} animation="shift-away" arrow={false}>
               <a >
