@@ -73,14 +73,14 @@ const Header = ({ $, NavItems }) => {
     return (
         <>
             <header>
-                <div className="max-w-7xl px-5 mx-auto py-5 flex items-center text-center justify-between">
+                <div className="max-w-7xl px-5 mx-auto py-5 flex items-center justify-between">
                     <div className="flex items-center space-x-6">
                         <div className="flex items-center space-x-3">
                             <img src="/img/crafty.png" 
                                 className={`
                                     rounded-full 
                                 `}
-                                width="49" height="49"
+                                width="48" height="48"
                             />
                             <p className="invisible md:visible text-xl text-white font-semibold">
                               <a href="/"><span className="text-amber-400">Premier Crafty</span></a>
