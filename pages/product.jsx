@@ -75,7 +75,6 @@ export default function About() {
                  {/* akhir Graphic Design*/}
             </div>
     </div>
-    <hr className="my-6 border-4 border-blue-500/100 hover:border-slate-400 animate-pulse sm:mx-auto lg:my-8"/>
     <div>
            <div className="py-20 mt-8 max-w-3xl mx-auto">
            <div className="w-full my-11">
