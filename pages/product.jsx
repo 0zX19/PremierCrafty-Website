@@ -119,42 +119,42 @@ export default function About() {
               </h1>
             </div>
             <div className="grid grid-cols-6 flex-row w-full md:flex justify-items-center lg:items-start items-center justify-center mt-2 mb-4 mx-2 gap-x-8 gap-y-4">
-              <div className="basis-1/4 bg-blue-100 hover:bg-blue-100 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 mx-2 rounded-lg items-center justify-center flex p-2 shadow-md">
+              <div className="basis-1/4 bg-blue-100 hover:bg-blue-100 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 mx-2 rounded-lg items-center justify-center p-2 shadow-md">
                 <Tippy content={`083 114 398 015`} animation="shift-away" arrow={false}>
                   <a >
                     <img width="100" className="rounded-lg" src="/img/logo dana.png"/>
                   </a>
                 </Tippy>
               </div>
-              <div className="basis-1/4 bg-blue-100 hover:bg-blue-100 ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 mx-2 rounded-lg items-center justify-center flex p-2 shadow-md">
+              <div className="basis-1/4 bg-blue-100 hover:bg-blue-100 ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 mx-2 rounded-lg items-center justify-center p-2 shadow-md">
                 <Tippy content={`083 114 398 015`} animation="shift-away" arrow={false}>
                   <a >
                     <img width="100" className="rounded-lg" src="/img/logo gopay.png"/>
                   </a>
                 </Tippy>
               </div>
-              <div className="basis-1/4 bg-blue-100 hover:bg-blue-100 ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 mx-2 rounded-lg items-center justify-center flex p-2 shadow-md">
+              <div className="basis-1/4 bg-blue-100 hover:bg-blue-100 ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 mx-2 rounded-lg items-center justify-center p-2 shadow-md">
                 <Tippy content={`9000044146521|Merta Perdana`} animation="shift-away" arrow={false}>
                   <a >
                     <img width="100" className="rounded-lg" src="/img/logomandi.png"/>
                   </a>
                 </Tippy>
               </div>
-              <div className="basis-1/4 bg-blue-100 hover:bg-blue-100 ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 mx-2 rounded-lg items-center justify-center flex p-2 shadow-md">
+              <div className="basis-1/4 bg-blue-100 hover:bg-blue-100 ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 mx-2 rounded-lg items-center justify-center p-2 shadow-md">
                 <Tippy content={`andrih1997`} animation="shift-away" arrow={false}>
                   <a target="_blank" href="https://www.paypal.com/paypalme/andrih1997">
                     <img width="100" className="rounded-lg" src="/img/paypal.png"/>
                   </a>
                 </Tippy>
               </div>
-              <div className="basis-1/4 bg-blue-100 hover:bg-blue-100 ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 mx-2 rounded-lg items-center justify-center flex p-2 shadow-md">
+              <div className="basis-1/4 bg-blue-100 hover:bg-blue-100 ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 mx-2 rounded-lg items-center justify-center p-2 shadow-md">
                 <Tippy content={`08886934142`} animation="shift-away" arrow={false}>
                   <a>
                     <img width="100" className="rounded-lg" src="/img/logo ovo.png"/>
                   </a>
                 </Tippy>
               </div>
-              <div className="basis-1/4 bg-blue-100 hover:bg-blue-100 ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 mx-2 rounded-lg items-center justify-center flex p-2 shadow-md">
+              <div className="basis-1/4 bg-blue-100 hover:bg-blue-100 ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 mx-2 rounded-lg items-center justify-center p-2 shadow-md">
                 <Tippy content={`8550418127|Indri Cahyani`} animation="shift-away" arrow={false}>
                   <a>
                     <img width="100" className="rounded-lg" src="/img/bca.png"/>
