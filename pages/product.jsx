@@ -114,11 +114,11 @@ export default function About() {
             <div className="py-20 mt-10 max-w-3xl mx-auto">
            <div className="w-full my-11">
             </div>
-            <h1 className="animateHeader text-3xl md:text-3xl sm:text-3xl lg:text-4xl font-extrabold underline underline-offset-8 decoration-sky-500 text-center text-white">
+            <h1 className="animateHeader text-2xl md:text-2xl sm:text-2xl lg:text-4xl font-extrabold underline underline-offset-8 decoration-sky-500 text-center text-white">
               <i className={"text-amber-400 mr-2"}/> Accepted Payment Method
               </h1>
             </div>
-            <div className="flex w-full md:flex place-items-center justify-center mt-2 mb-3 -mx-2 gap-x-8 gap-y-4">
+            <div className="flex w-full md:flex items-center justify-center mt-2 mb-2 -mx-1 gap-x-8 gap-y-4">
               <div className="bg-blue-100 hover:bg-blue-100 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 mx-2 rounded-lg items-center justify-center flex p-2 shadow-md">
               <Tippy content={`083 114 398 015`} animation="shift-away" arrow={false}>
               <a >
