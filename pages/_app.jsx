@@ -57,7 +57,7 @@ export default function AwardApp({ Component, pageProps }) {
 
   return (
     <ThemeProvider defaultTheme='blue'>
-    <div className="mx-auto scroll-smooth w-full h-screen md:mind-h-screen sm:mind-h-screen lg:min-h-screen relative border-t-4 border-amber-600">
+    <div className="mx-auto scroll-smooth w-full land z-50 sm:z-50 lg:z-50 md:z-50h-screen md:mind-h-screen sm:mind-h-screen lg:min-h-screen relative border-t-4 border-amber-600">
       <div
         className="bg-gradient-to-b z-10 opacity-[25%] absolute top-0 w-full from-amber-600 to-transparent"
         style={{ height: "500px" }}
