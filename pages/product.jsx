@@ -111,7 +111,7 @@ export default function About() {
                 {/* akhir Source code */}
             </div>
             </div>
-            <div className="py-19 mt-9 mx-auto">
+            <div className="py-20 mt-10">
            <div className="w-full my-15">
             </div>
             <h1 className="animateHeader text-2xl md:text-2xl sm:text-2xl lg:text-4xl font-extrabold underline underline-offset-8 decoration-sky-500 text-center text-white">
