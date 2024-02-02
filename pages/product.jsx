@@ -134,7 +134,7 @@ export default function About() {
               </Tippy>
               </div>
               <div className="bg-blue-100 hover:bg-blue-100 ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 mx-3 rounded-lg items-center justify-center flex md:flex sm:flex p-2 shadow-md">
-              <Tippy content={`9000044146521`} animation="shift-away" arrow={false}>
+              <Tippy content={`9000044146521|Merta Perdana`} animation="shift-away" arrow={false}>
               <a >
               <img width="100" className="rounded-lg" src="/img/logomandi.png"/>
               </a>
@@ -144,6 +144,20 @@ export default function About() {
                 <Tippy content={`andrih1997`} animation="shift-away" arrow={false}>
                   <a target="_blank" href="https://www.paypal.com/paypalme/andrih1997">
                     <img width="100" className="rounded-lg" src="/img/paypal.png"/>
+                  </a>
+                </Tippy>
+              </div>
+              <div className="bg-blue-100 hover:bg-blue-100 ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 mx-3 rounded-lg items-center justify-center flex md:flex sm:flex p-2 shadow-md">
+                <Tippy content={`08886934142`} animation="shift-away" arrow={false}>
+                  <a>
+                    <img width="100" className="rounded-lg" src="/img/logo ovo.png"/>
+                  </a>
+                </Tippy>
+              </div>
+              <div className="bg-blue-100 hover:bg-blue-100 ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 mx-3 rounded-lg items-center justify-center flex md:flex sm:flex p-2 shadow-md">
+                <Tippy content={`8550418127|Indri Cahyani`} animation="shift-away" arrow={false}>
+                  <a>
+                    <img width="100" className="rounded-lg" src="/img/bca.webp"/>
                   </a>
                 </Tippy>
               </div>
