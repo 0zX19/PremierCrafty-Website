@@ -29,7 +29,7 @@ export default function Index() {
             <div class="mx-auto bg-gradient-to-br bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg shadow-blue-500 hover:shadow-xl rounded-xl">
                 <div class="md:flex">
                     <div class="p-8">
-                    <h1 class="animateHeader text-white text-xl font-semibold mt-3 text-center">Premier Crafty is a Market Server for your discord server and user needs, we also provide other services such as Top Up Diamond Mobile Legend and Premium App, please check the Product Category to see some of the services we provide. Some of the provisions that we apply include:</h1>
+                    <h1 class="animateHeader text-white text-lg font-semibold mt-2 text-left">Premier Crafty is a Market Server for your discord server and user needs, we also provide other services such as Top Up Diamond Mobile Legend and Premium App, please check the Product Category to see some of the services we provide. Some of the provisions that we apply include:</h1>
                     <div className="select-none flex pb-6 justify-center mt-6 space-x-4 items-center text-gray-400">
                       <svg
                         xmlns="http://www.w3.org/2000/svg"
