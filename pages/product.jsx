@@ -120,7 +120,7 @@ export default function About() {
             </div>
             <div className="col-span-auto">
 
-            <div className="grid-cols-6 flex-row md:flex justify-center items-center flex w-full h-full mt-2 mb-4 -mx-2">
+            <div className="grid-cols-6 flex-row md:flex sm:flex justify-center items-center flex w-full h-full mt-2 mb-4 -mx-2">
               <div className="basis-1/4 md:basis-1/3 bg-blue-100 hover:bg-blue-100 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 mx-2 rounded-lg items-center justify-center flex p-2 shadow-md">
                 <Tippy content={`083 114 398 015`} animation="shift-away" arrow={false}>
                   <a >
