@@ -163,15 +163,15 @@ export default function Footer() {
                                 </div>
                                 <div className="bg-blue-100 hover:bg-blue-100 ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 mx-2 rounded-lg items-center justify-center flex p-2 shadow-md">
                                 <Tippy  content={`08886934142`} animation="shift-away" arrow={false}>
-                                <a target="_blank" href="https://www.paypal.com/paypalme/andrih1997">
+                                <a>
                                 <img width="90" className="rounded-lg" src="/img/logo ovo.png"/>
                                 </a>
                                 </Tippy>
                                 </div>
                                 <div className="bg-blue-100 hover:bg-blue-100 ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 mx-2 rounded-lg items-center justify-center flex p-2 shadow-md">
                                 <Tippy  content={`8550418127|Indri Cahyani`} animation="shift-away" arrow={false}>
-                                <a target="_blank" href="https://www.paypal.com/paypalme/andrih1997">
-                                <img width="90" className="rounded-lg" src="/img/bca.webp"/>
+                                <a>
+                                <img width="90" className="rounded-lg" src="/img/bca.png"/>
                                 </a>
                                 </Tippy>
                                 </div>
