@@ -89,8 +89,10 @@ export default function Index() {
                 </div>
             </div>
           </div>
+          <div className="py-20 mt-20">
+
         {/* Discord Bot */}
-          <div className="mt-18 max-auto py-10">
+        <div className="mt-18 max-auto py-10">
             <div className="grid grid-flow-row sm:grid-flow-col grid-rows-2 md:grid-rows-1 sm:grid-cols-2 gap-x-8 py-9 sm:py-5">
             <div className="flex md:flex sm:flex w-full">
               <div className="w-full md:full">
@@ -208,6 +210,7 @@ export default function Index() {
             </div>
         </div>
       {/* Akhir Graphic Design */}
+          </div>
       <div className="py-10"></div>
     </>
       </>
