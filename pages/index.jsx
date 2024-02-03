@@ -123,7 +123,7 @@ export default function Index() {
               <div className="flex md:flex sm:flex w-full">
               <div className="w-full md:full">
                 <span className="undrag pointer-events-none -top-[10vw] h-[34vw] items-center justify-items-end">
-                  <img width="1024" height="512" src="/img/sourcecode.png"></img>
+                  <img width="470" height="512" src="/img/sourcecode.png"></img>
                 </span>
               </div>
             </div>
@@ -137,7 +137,7 @@ export default function Index() {
             <div className="flex md:flex sm:flex w-full">
               <div className="w-full md:full">
                 <span className="undrag pointer-events-none -top-[10vw] h-[34vw] items-center justify-items-end">
-                  <img width="1024" height="512" src="/img/templatecode.png"></img>
+                  <img width="470" height="512" src="/img/templatecode.png"></img>
                 </span>
               </div>
             </div>
@@ -163,7 +163,7 @@ export default function Index() {
               <div className="flex md:flex sm:flex w-full">
               <div className="w-full md:full">
                 <span className="undrag pointer-events-none -top-[10vw] h-[34vw] items-center justify-items-end">
-                  <img width="1024" height="512" src="/img/discordbot.png"></img>
+                  <img width="470" height="512" src="/img/discordbot.png"></img>
                 </span>
               </div>
             </div>
@@ -203,7 +203,7 @@ export default function Index() {
               <div className="flex md:flex sm:flex w-full">
               <div className="w-full md:full">
                 <span className="undrag pointer-events-none -top-[10vw] h-[34vw] items-center justify-items-end">
-                  <img width="1024" height="512" src="/img/graphicdesgin.png"></img>
+                  <img width="470" height="512" src="/img/graphicdesgin.png"></img>
                 </span>
               </div>
             </div>
