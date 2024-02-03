@@ -22,9 +22,9 @@ export default function Index() {
         </a>
       </div>
       <div className="flex w-full">
-        <div className="h-full w-full">
+        <div className="w-full">
           <span className="undrag pointer-events-none -top-[10vw] h-[34vw]">
-            <img width="500" src="/img/crafty.png"></img>
+            <img width="450" src="/img/crafty.png"></img>
           </span>
         </div>
       </div>
