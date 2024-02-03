@@ -175,7 +175,7 @@ export default function Index() {
             <div className="flex md:flex sm:flex w-full">
               <div className="w-full md:full">
                 <span className="undrag pointer-events-none -top-[10vw] h-[34vw] items-center justify-items-end">
-                  <img width="1024" height="512" src="/img/premiumapp.png"></img>
+                  <img width="800" height="512" src="/img/premiumapp.png"></img>
                 </span>
               </div>
             </div>
