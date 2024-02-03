@@ -8,7 +8,25 @@ export default function Index() {
     <>
     <>
 <div className="py-10"></div>
-    <div className="w-full my-11">
+<div className="mt-28 max-auto py-10">
+    <div className="grid grid-flow-row sm:grid-flow-col grid-rows-2 md:grid-rows-1 sm:grid-cols-2 gap-x-8 py-9 sm:py-5">
+      <div className="flex flex-col justify-center items-start row-start-2 sm:row-start-1">
+        <h1 className="antialiased text-2xl lg:text-3xl xl:text-3xl font-medium text-black-600 leading-relaxed">
+        Premier Crafty
+        </h1>
+        <p className="text-slate-600 text-md text-center font-medium text-xl">Craft Your Creativity</p>
+        <p className="antialiased text-black-500 mt-4 mb-6"> Welcome to Premier Crafty, a place that provides server building services, discord bots, design, which of course can make your server look more attractive</p>
+      </div>
+      <div className="flex w-full">
+        <div className="h-full w-full">
+          <span className="undrag pointer-events-none -top-[11vw] h-[35vw]">
+            <img alt="Lumaga" loading="lazy" width="2124" height="478" src="/img/crafty.png"></img>
+          </span>
+        </div>
+      </div>
+    </div>
+</div>
+    {/* <div className="w-full my-11">
     <div class="w-full justify-center md:flex">
     <img width="500" className="rounded-lg" src="/img/crafty.png" />
       </div>
@@ -17,7 +35,7 @@ export default function Index() {
             <h1 className="animateHeader text-white text-center mt-5 text-xl">
             Welcome to Premier Crafty, a place that provides server building services, discord bots, design, which of course can make your server look more attractive
             </h1>
-    </div>
+    </div> */}
     <div style={{ zIndex: '-1' }} className="hidden xl:block undrag pointer-events-none opacity-10 -left-[10vw] absolute top-[8vw] h-[35vw] flex-shrink-0 grayscale rotate-[1deg]">
       <Image width="600" height="600" src="/img/crafty.png" className="rounded-full" />
         </div>
