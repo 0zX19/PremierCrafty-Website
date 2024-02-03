@@ -9,11 +9,11 @@ export default function Index() {
     <>
 <div className="mt-18 max-auto py-10">
     <div className="grid grid-flow-row sm:grid-flow-col grid-rows-2 md:grid-rows-1 sm:grid-cols-2 gap-x-8 py-9 sm:py-5">
-      <div className="flex flex-col justify-between items-start row-start-2 sm:row-start-1 mr-9">
+      <div className="flex flex-col justify-center items-start row-start-2 sm:row-start-1 mr-9">
         <h1 className="antialiased text-white text-4xl font-semibold lg:text-4xl xl:text-5xl text-black-600 leading-relaxed">
         Premier Crafty
         </h1>
-        <p className="bg-gradient-to-r from-teal-500 via-purple-500 to-orange-500 bg-clip-text dark:bg-stone-50 rounded-lg px-3 bg-cover text-md text-center font-medium text-xl">Craft Your Creativity</p>
+        <p className="text-slate-700 dark:bg-stone-50 rounded-lg px-3 bg-cover text-md text-center font-medium text-xl">Craft Your Creativity</p>
         <p className="antialiased text-black-500 mt-4 mb-6 text-white"> Welcome to Premier Crafty, a place that provides server building services, discord bots, design, which of course can make your server look more attractive</p>
         <a target="__blank" href="https://discord.gg/GYNcxGSQ4B">
           <button className="transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-150 py-3 lg:py-4 px-12 lg:px-16 text-white dark:text-[#ffffff] font-semibold rounded-lg bg-[#353535] dark:bg-blue-500 hover:shadow-blue-md drop-shadow-2xl shadow-blue-md outline-none undefined">
@@ -22,7 +22,7 @@ export default function Index() {
           </button>
         </a>
       </div>
-      <div className="flex w-full">
+      <div className="flex md:flex sm:flex w-full">
         <div className="w-full">
           <span className="undrag pointer-events-none -top-[10vw] h-[34vw] items-center justify-between">
             <img width="450" src="/img/crafty.png"></img>
