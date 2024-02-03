@@ -91,7 +91,7 @@ export default function Index() {
           </div>
         {/* Discord Bot */}
           <div className="mt-18 max-auto py-10">
-            <div className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200 rounded-lg grid grid-flow-row sm:grid-flow-col grid-rows-2 md:grid-rows-1 sm:grid-cols-2 gap-x-8 py-9 sm:py-5">
+            <div className="grid grid-flow-row sm:grid-flow-col grid-rows-2 md:grid-rows-1 sm:grid-cols-2 gap-x-8 py-9 sm:py-5">
             <div className="flex md:flex sm:flex w-full">
               <div className="w-full md:full">
                 <span className="undrag pointer-events-none -top-[10vw] h-[34vw] items-center justify-items-end">
@@ -111,7 +111,7 @@ export default function Index() {
 
               {/* Source code */}
               <div className="mt-18 max-auto py-10">
-            <div className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200 rounded-lg grid grid-flow-row sm:grid-flow-col grid-rows-2 md:grid-rows-1 sm:grid-cols-2 gap-x-8 py-9 sm:py-5">
+            <div className="grid grid-flow-row sm:grid-flow-col grid-rows-2 md:grid-rows-1 sm:grid-cols-2 gap-x-8 py-9 sm:py-5">
               <div className="flex flex-col justify-center items-start row-start-2 sm:row-start-1 mr-9">
                 <h1 className="antialiased text-white text-4xl font-semibold lg:text-4xl xl:text-5xl text-black-600 leading-relaxed">
                 Source code
@@ -131,7 +131,7 @@ export default function Index() {
 
                     {/* Template code */}
                     <div className="mt-18 max-auto py-10">
-            <div className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200 rounded-lg grid grid-flow-row sm:grid-flow-col grid-rows-2 md:grid-rows-1 sm:grid-cols-2 gap-x-8 py-9 sm:py-5">
+            <div className="grid grid-flow-row sm:grid-flow-col grid-rows-2 md:grid-rows-1 sm:grid-cols-2 gap-x-8 py-9 sm:py-5">
             <div className="flex md:flex sm:flex w-full">
               <div className="w-full md:full">
                 <span className="undrag pointer-events-none -top-[10vw] h-[34vw] items-center justify-items-end">
@@ -151,7 +151,7 @@ export default function Index() {
 
           {/* Server Builder */}
           <div className="mt-18 max-auto py-10">
-            <div className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200 rounded-lg grid grid-flow-row sm:grid-flow-col grid-rows-2 md:grid-rows-1 sm:grid-cols-2 gap-x-8 py-9 sm:py-5">
+            <div className="grid grid-flow-row sm:grid-flow-col grid-rows-2 md:grid-rows-1 sm:grid-cols-2 gap-x-8 py-9 sm:py-5">
               <div className="flex flex-col justify-center items-start row-start-2 sm:row-start-1 mr-9">
                 <h1 className="antialiased text-white text-4xl font-semibold lg:text-4xl xl:text-5xl text-black-600 leading-relaxed">
                 Server Builder
@@ -171,7 +171,7 @@ export default function Index() {
 
                 {/* Apps Premium */}
                 <div className="mt-18 max-auto py-10">
-            <div className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200 rounded-lg grid grid-flow-row sm:grid-flow-col grid-rows-2 md:grid-rows-1 sm:grid-cols-2 gap-x-8 py-9 sm:py-5">
+            <div className="grid grid-flow-row sm:grid-flow-col grid-rows-2 md:grid-rows-1 sm:grid-cols-2 gap-x-8 py-9 sm:py-5">
             <div className="flex md:flex sm:flex w-full">
               <div className="w-full md:full">
                 <span className="undrag pointer-events-none -top-[10vw] h-[34vw] items-center justify-items-end">
@@ -191,7 +191,7 @@ export default function Index() {
 
                       {/* Graphic Design */}
                       <div className="mt-18 max-auto py-10">
-            <div className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200 rounded-lg grid grid-flow-row sm:grid-flow-col grid-rows-2 md:grid-rows-1 sm:grid-cols-2 gap-x-8 py-9 sm:py-5">
+            <div className="grid grid-flow-row sm:grid-flow-col grid-rows-2 md:grid-rows-1 sm:grid-cols-2 gap-x-8 py-9 sm:py-5">
               <div className="flex flex-col justify-center items-start row-start-2 sm:row-start-1 mr-9">
                 <h1 className="antialiased text-white text-4xl font-semibold lg:text-4xl xl:text-5xl text-black-600 leading-relaxed">
                 Graphic Design
