@@ -22,10 +22,10 @@ export default function Index() {
           </button>
         </a>
       </div>
-      <div className="w-full">
+      <div className="flex md:flex sm:flex w-full">
         <div className="w-full md:full">
-          <span className="undrag pointer-events-none -top-[10vw] h-[34vw] items-center justify-between">
-            <img width="450" src="/img/crafty.png"></img>
+          <span className="undrag pointer-events-none -top-[10vw] h-[34vw] items-center justify-items-end">
+            <img width="500" src="/img/crafty.png"></img>
           </span>
         </div>
       </div>
