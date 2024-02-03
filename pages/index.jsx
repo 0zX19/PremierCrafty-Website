@@ -7,7 +7,7 @@ export default function Index() {
   return (
     <>
     <>
-<div className="py-10"></div>
+<div className="py-7"></div>
 <div className="mt-28 max-auto py-10">
     <div className="grid grid-flow-row sm:grid-flow-col grid-rows-2 md:grid-rows-1 sm:grid-cols-2 gap-x-8 py-9 sm:py-5">
       <div className="flex flex-col justify-center items-start row-start-2 sm:row-start-1">
@@ -20,7 +20,7 @@ export default function Index() {
       <div className="flex w-full">
         <div className="h-full w-full">
           <span className="undrag pointer-events-none -top-[11vw] h-[35vw]">
-            <img alt="Lumaga" loading="lazy" width="700" height="578" src="/img/crafty.png"></img>
+            <img alt="Lumaga" loading="lazy" width="400" height="578" src="/img/crafty.png"></img>
           </span>
         </div>
       </div>
