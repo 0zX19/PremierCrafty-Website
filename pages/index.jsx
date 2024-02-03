@@ -128,6 +128,86 @@ export default function Index() {
             </div>
         </div>
       {/* Akhir Source code */}
+
+                    {/* Template code */}
+                    <div className="mt-18 max-auto py-10">
+            <div className="grid grid-flow-row sm:grid-flow-col grid-rows-2 md:grid-rows-1 sm:grid-cols-2 gap-x-8 py-9 sm:py-5">
+            <div className="flex md:flex sm:flex w-full">
+              <div className="w-full md:full">
+                <span className="undrag pointer-events-none -top-[10vw] h-[34vw] items-center justify-items-end">
+                  <img width="1024" height="512" src="/img/templatecode.png"></img>
+                </span>
+              </div>
+            </div>
+              <div className="flex flex-col justify-center items-start row-start-2 sm:row-start-1 mr-9">
+                <h1 className="antialiased text-white text-4xl font-semibold lg:text-4xl xl:text-5xl text-black-600 leading-relaxed">
+                Template code
+                </h1>
+                <p className="antialiased text-black-500 mt-4 mb-6 text-lg text-white"> Template code mean ready to use to your discord bot, you can check from our official and particular bots.</p>
+              </div>
+            </div>
+        </div>
+      {/* Akhir Template code */}
+
+          {/* Server Builder */}
+          <div className="mt-18 max-auto py-10">
+            <div className="grid grid-flow-row sm:grid-flow-col grid-rows-2 md:grid-rows-1 sm:grid-cols-2 gap-x-8 py-9 sm:py-5">
+              <div className="flex flex-col justify-center items-start row-start-2 sm:row-start-1 mr-9">
+                <h1 className="antialiased text-white text-4xl font-semibold lg:text-4xl xl:text-5xl text-black-600 leading-relaxed">
+                Server Builder
+                </h1>
+                <p className="antialiased text-black-500 mt-4 mb-6 text-lg text-white"> You want to build a discord server but dont know how to setup? We can help you with experienced staff.</p>
+              </div>
+              <div className="flex md:flex sm:flex w-full">
+              <div className="w-full md:full">
+                <span className="undrag pointer-events-none -top-[10vw] h-[34vw] items-center justify-items-end">
+                  <img width="1024" height="512" src="/img/discordbot.png"></img>
+                </span>
+              </div>
+            </div>
+            </div>
+        </div>
+      {/* Akhir Server Builder */}
+
+                {/* Apps Premium */}
+                <div className="mt-18 max-auto py-10">
+            <div className="grid grid-flow-row sm:grid-flow-col grid-rows-2 md:grid-rows-1 sm:grid-cols-2 gap-x-8 py-9 sm:py-5">
+            <div className="flex md:flex sm:flex w-full">
+              <div className="w-full md:full">
+                <span className="undrag pointer-events-none -top-[10vw] h-[34vw] items-center justify-items-end">
+                  <img width="1024" height="512" src="/img/premiumapp.png"></img>
+                </span>
+              </div>
+            </div>
+              <div className="flex flex-col justify-center items-start row-start-2 sm:row-start-1 mr-9">
+                <h1 className="antialiased text-white text-4xl font-semibold lg:text-4xl xl:text-5xl text-black-600 leading-relaxed">
+                Apps Premium
+                </h1>
+                <p className="antialiased text-black-500 mt-4 mb-6 text-lg text-white">You're watching a video or listening to a song through the media application but bothered by the number of ads? we can provide a variety of premium applications to free you from the many ads.</p>
+              </div>
+            </div>
+        </div>
+      {/* Akhir Apps Premium */}
+
+                      {/* Graphic Design */}
+                      <div className="mt-18 max-auto py-10">
+            <div className="grid grid-flow-row sm:grid-flow-col grid-rows-2 md:grid-rows-1 sm:grid-cols-2 gap-x-8 py-9 sm:py-5">
+              <div className="flex flex-col justify-center items-start row-start-2 sm:row-start-1 mr-9">
+                <h1 className="antialiased text-white text-4xl font-semibold lg:text-4xl xl:text-5xl text-black-600 leading-relaxed">
+                Graphic Design
+                </h1>
+                <p className="antialiased text-black-500 mt-4 mb-6 text-lg text-white">If you need some graphic design for your discord server or any productions, we serve any design you need.</p>
+              </div>
+              <div className="flex md:flex sm:flex w-full">
+              <div className="w-full md:full">
+                <span className="undrag pointer-events-none -top-[10vw] h-[34vw] items-center justify-items-end">
+                  <img width="1024" height="512" src="/img/graphicdesgin.png"></img>
+                </span>
+              </div>
+            </div>
+            </div>
+        </div>
+      {/* Akhir Graphic Design */}
       <div className="py-10"></div>
     </>
       </>
