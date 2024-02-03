@@ -7,7 +7,6 @@ export default function Index() {
   return (
     <>
     <>
-<div className="py-7"></div>
 <div className="mt-20 max-auto py-10">
     <div className="grid grid-flow-row sm:grid-flow-col grid-rows-2 md:grid-rows-1 sm:grid-cols-2 gap-x-8 py-9 sm:py-5">
       <div className="flex flex-col justify-center items-start row-start-2 sm:row-start-1">
