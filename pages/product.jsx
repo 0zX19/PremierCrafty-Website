@@ -24,7 +24,7 @@ export default function About() {
       <div className="py-20">
         <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 xl:grid-cols-3 w-full gap-10 items-center justify-items-center lg:items-start mt-5 lg:mt-0 rounded-lg h-auto justify-evenly place-content-center ease-out duration-300">
                 {/* Discord bot */}
-                <a className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg shadow-blue-500 hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-evenly">
+                <a className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-evenly">
                 <img alt="discordbot" src="/img/discordbot.png" width="1024" className="rounded-lg" height="512" />
                   <p className="text-indigo-500 text-xl font-semibold mt-5">Discord bot</p>
                   <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>We serve custom discord bot with features choosen by customers.</p>
@@ -32,7 +32,7 @@ export default function About() {
                  {/* akhir Discord bot */}
                 
                 {/* Source code */}
-                <a className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg shadow-blue-500 hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-evenly">
+                <a className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-evenly">
                 <img alt="sourcecode" src="/img/sourcecode.png" width="1024" className="rounded-lg" height="512" />
                   <p className="text-indigo-500 text-xl font-semibold mt-5">Source code</p>
                   <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>We also serve discord bot source code with features choosen by customers. Completely made by us with our licence.</p>
@@ -40,7 +40,7 @@ export default function About() {
                 {/* akhir Source code */}
 
                 {/* Template code */}
-                <a className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg shadow-blue-500 hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-evenly">
+                <a className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-evenly">
                 <img alt="templatecode" src="/img/templatecode.png" width="1024" className="rounded-lg" height="512" />
                   <p className="text-indigo-500 text-xl font-semibold mt-5">Template code</p>
                   <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>Template code mean ready to use to your discord bot, you can check from our official and particular bots.</p>
@@ -51,7 +51,7 @@ export default function About() {
         <div className="py-4 justify-items-center items-center w-full h-auto">
         <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 xl:grid-cols-3 w-full gap-10 items-center justify-items-center lg:items-start mt-5 lg:mt-0 rounded-lg h-auto justify-evenly place-content-center ease-out duration-300">
                 {/* Server Builder */}
-                <a className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg shadow-blue-500 hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-evenly">
+                <a className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-evenly">
                 <img alt="serverbuilder" src="/img/discordbot.png" width="1024" className="rounded-lg" height="512" />
                   <p className="text-indigo-500 text-xl font-semibold mt-5">Server Builder</p>
                   <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>You want to build a discord server but dont know how to setup? We can help you with experienced staff.</p>
@@ -59,7 +59,7 @@ export default function About() {
                  {/* akhir Server Builder */}
 
                 {/* Apps Premium */}
-                <a className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg shadow-blue-500 hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-evenly">
+                <a className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-evenly">
                 <img alt="premiumapp" src="/img/premiumapp.png" width="1024" className="rounded-lg" height="512" />
                   <p className="text-indigo-500 text-xl font-semibold mt-5">Apps Premium</p>
                   <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>You're watching a video or listening to a song through the media application but bothered by the number of ads? we can provide a variety of premium applications to free you from the many ads.</p>
@@ -67,7 +67,7 @@ export default function About() {
                  {/* akhir Apps Premium */}
 
                 {/* Graphic Design*/}
-                <a className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg shadow-blue-500 hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-evenly">
+                <a className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-evenly">
                 <img alt="graphicdesign" src="/img/graphicdesgin.png" width="1024" className="rounded-lg" height="512" />
                   <p className="text-indigo-500 text-xl font-semibold mt-5">Graphic Design</p>
                   <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>If you need some graphic design for your discord server or any productions, we serve any design you need.</p>
@@ -88,7 +88,7 @@ export default function About() {
             </div>
             <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 xl:grid-cols-2 lg:grid-cols-2 w-full gap-10 items-center justify-items-center lg:items-start mt-5 lg:mt-0 rounded-lg h-auto justify-evenly place-content-center ease-out duration-300">
                 {/* Public Bot */}
-                <a className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg shadow-blue-500 hover:shadow-xl transition-all duration-200  rounded-lg w-full text-center justify-center">
+                <a className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200  rounded-lg w-full text-center justify-center">
                   <p className="text-indigo-500 text-xl font-semibold mt-5">Public Bot</p>
                   <p className="text-lg font-semibold text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>
                     ⏰ Hosting 30D | Rp50.000
@@ -99,7 +99,7 @@ export default function About() {
                  {/* akhir Public Bot */}
                 
                 {/* Source code */}
-                <a className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg shadow-blue-500 hover:shadow-xl transition-all duration-200  rounded-lg w-full text-center justify-center">
+                <a className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200  rounded-lg w-full text-center justify-center">
                   <p className="text-indigo-500 text-xl font-semibold mt-5">Private Bot</p>
                   <p className="text-lg font-semibold text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>
                     ⏰ Hosting 30D | Rp35.000

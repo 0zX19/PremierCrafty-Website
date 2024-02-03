@@ -24,7 +24,7 @@ export default function BotCathy() {
         <Image width="600" height="600" src="/img/crafty.png" className="rounded-full" />
         </div>
         <div className="flex items-center max-w-3xl mx-auto">
-      <div className="bg-gradient-to-br from-neutral-900/90 to-neutral-900/50 shadow-lg shadow-blue-500 rounded-lg w-full h-auto mt-6" height="300">
+      <div className="bg-gradient-to-br from-neutral-900/90 to-neutral-900/50 shadow-lg rounded-lg w-full h-auto mt-6" height="300">
                                 <div className="relative">
                                     <div className="flex flex-col lg:flex-row justify-between w-full p-6 px-8 items-center h-full">
                                     <div className="flex flex-col lg:justify-start justify-center items-center lg:items-start mt-5 lg:mt-0 w-full">
