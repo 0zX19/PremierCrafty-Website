@@ -17,7 +17,7 @@ export default function Index() {
         <p className="antialiased text-black-500 mt-4 mb-6 text-white"> Welcome to Premier Crafty, a place that provides server building services, discord bots, design, which of course can make your server look more attractive</p>
         <a target="__blank" href="https://discord.gg/GYNcxGSQ4B">
           <button className="transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-150 py-3 lg:py-4 px-12 lg:px-16 text-white dark:text-[#ffffff] font-semibold rounded-lg bg-[#353535] dark:bg-blue-500 hover:shadow-blue-md outline-none undefined">
-          <i className={`cursor-pointer fa-brands fa-discord fa-sm text-white mr-4`}/>
+          <i className={`cursor-pointer fa-brands fa-discord fa-sm text-white mr-3`}/>
           Join Our Server
           </button>
         </a>
