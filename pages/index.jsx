@@ -13,13 +13,13 @@ export default function Index() {
         <h1 className="antialiased text-white text-4xl font-semibold lg:text-4xl xl:text-5xl text-black-600 leading-relaxed">
         Premier Crafty
         </h1>
-        <p className="text-slate-600 text-md text-center font-medium text-xl">Craft Your Creativity</p>
+        <p className="text-slate-500 text-md text-center font-medium text-xl">Craft Your Creativity</p>
         <p className="antialiased text-black-500 mt-4 mb-6 text-white"> Welcome to Premier Crafty, a place that provides server building services, discord bots, design, which of course can make your server look more attractive</p>
       </div>
       <div className="flex w-full">
         <div className="h-full w-full">
           <span className="undrag pointer-events-none -top-[11vw] h-[35vw]">
-            <img alt="Lumaga" loading="lazy" width="500" height="578" src="/img/crafty.png"></img>
+            <img alt="Lumaga" loading="lazy" width="500" src="/img/crafty.png"></img>
           </span>
         </div>
       </div>
