@@ -30,7 +30,7 @@ export default function Index() {
       </div>
     </div>
 </div>
-<div className="mt-19"></div>
+<div className="py-20 h-full"/>
     {/* <div className="w-full my-11">
     <div class="w-full justify-center md:flex">
     <img width="500" className="rounded-lg" src="/img/crafty.png" />
