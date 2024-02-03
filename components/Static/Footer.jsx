@@ -200,7 +200,7 @@ export default function Footer() {
                                     <a className="ps-8 hover:underline text-lg font-medium"><i className={`transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 fa-brands fa-paypal fa-lg text-white`} /></a>
                                 </Link>
                                 <Link target="_blank" href="https://github.com/0zX19">
-                                    <a className="ps-8 hover:underline text-lg font-medium"><i className={`transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 fa-brands fa-paypal fa-lg text-white`} /></a>
+                                    <a className="ps-8 hover:underline text-lg font-medium"><i className={`transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 fa-brands fa-github fa-lg text-white`} /></a>
                                 </Link>
                                 </li>
                                 </ul>
