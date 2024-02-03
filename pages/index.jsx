@@ -89,60 +89,45 @@ export default function Index() {
                 </div>
             </div>
           </div>
-          <div className="py-20">
-        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 xl:grid-cols-3 gap-4 items-center justify-items-center lg:items-start mt-5 lg:mt-0 rounded-lg w-full h-auto justify-evenly">
-                {/* Discord bot */}
-                <a className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-evenly">
-                <img alt="discordbot" src="/img/discordbot.png" width="1024" className="rounded-lg" height="512" />
-                  <p className="text-indigo-500 text-xl font-semibold mt-5">Discord bot</p>
-                  <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>We serve custom discord bot with features choosen by customers.</p>
-                </a>
-                 {/* akhir Discord bot */}
-                
-                {/* Source code */}
-                <a className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-evenly">
-                <img alt="sourcecode" src="/img/sourcecode.png" width="1024" className="rounded-lg" height="512" />
-                  <p className="text-indigo-500 text-xl font-semibold mt-5">Source code</p>
-                  <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>We also serve discord bot source code with features choosen by customers. Completely made by us with our licence.</p>
-                </a>
-                {/* akhir Source code */}
-
-                {/* Template code */}
-                <a className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-evenly">
-                <img alt="templatecode" src="/img/templatecode.png" width="1024" className="rounded-lg" height="512" />
-                  <p className="text-indigo-500 text-xl font-semibold mt-5">Template code</p>
-                  <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>Template code mean ready to use to your discord bot, you can check from our official and particular bots.</p>
-                </a>
-                {/* Akhir Template code */}
+        {/* Discord Bot */}
+          <div className="mt-18 max-auto py-10">
+            <div className="grid grid-flow-row sm:grid-flow-col grid-rows-2 md:grid-rows-1 sm:grid-cols-2 gap-x-8 py-9 sm:py-5">
+            <div className="flex md:flex sm:flex w-full">
+              <div className="w-full md:full">
+                <span className="undrag pointer-events-none -top-[10vw] h-[34vw] items-center justify-items-end">
+                  <img width="470" src="/img/discordbot.png"></img>
+                </span>
+              </div>
+            </div>
+              <div className="flex flex-col justify-center items-start row-start-2 sm:row-start-1 mr-9">
+                <h1 className="antialiased text-white text-4xl font-semibold lg:text-4xl xl:text-5xl text-black-600 leading-relaxed">
+                Discord bot
+                </h1>
+                <p className="antialiased text-black-500 mt-4 mb-6 text-lg text-white"> We serve custom discord bot with features choosen by customers.</p>
+              </div>
             </div>
         </div>
-        <div className="py-4 justify-items-center items-center w-full h-auto">
-        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 xl:grid-cols-3 w-full gap-4 items-center justify-items-center lg:items-start mt-5 lg:mt-0 rounded-lg h-auto justify-evenly">
-                {/* Server Builder */}
-                <a className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-evenly">
-                <img alt="serverbuilder" src="/img/discordbot.png" width="1024" className="rounded-lg" height="512" />
-                  <p className="text-indigo-500 text-xl font-semibold mt-5">Server Builder</p>
-                  <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>You want to build a discord server but dont know how to setup? We can help you with experienced staff.</p>
-                </a>
-                 {/* akhir Server Builder */}
+      {/* Akhir Discord Bot */}
 
-                {/* Apps Premium */}
-                <a className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-evenly">
-                <img alt="premiumapp" src="/img/premiumapp.png" width="1024" className="rounded-lg" height="512" />
-                  <p className="text-indigo-500 text-xl font-semibold mt-5">Apps Premium</p>
-                  <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>You're watching a video or listening to a song through the media application but bothered by the number of ads? we can provide a variety of premium applications to free you from the many ads.</p>
-                </a>
-                 {/* akhir Apps Premium */}
-
-                {/* Graphic Design*/}
-                <a className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-evenly">
-                <img alt="graphicdesign" src="/img/graphicdesgin.png" width="1024" className="rounded-lg" height="512" />
-                  <p className="text-indigo-500 text-xl font-semibold mt-5">Graphic Design</p>
-                  <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>If you need some graphic design for your discord server or any productions, we serve any design you need.</p>
-                </a>
-                 {/* akhir Graphic Design*/}
+              {/* Source code */}
+              <div className="mt-18 max-auto py-10">
+            <div className="grid grid-flow-row sm:grid-flow-col grid-rows-2 md:grid-rows-1 sm:grid-cols-2 gap-x-8 py-9 sm:py-5">
+              <div className="flex flex-col justify-center items-start row-start-2 sm:row-start-1 mr-9">
+                <h1 className="antialiased text-white text-4xl font-semibold lg:text-4xl xl:text-5xl text-black-600 leading-relaxed">
+                Source code
+                </h1>
+                <p className="antialiased text-black-500 mt-4 mb-6 text-lg text-white"> We also serve discord bot source code with features choosen by customers. Completely made by us with our licence.</p>
+              </div>
+              <div className="flex md:flex sm:flex w-full">
+              <div className="w-full md:full">
+                <span className="undrag pointer-events-none -top-[10vw] h-[34vw] items-center justify-items-end">
+                  <img width="1024" height="512" src="/img/sourcecode.png"></img>
+                </span>
+              </div>
             </div>
-    </div>
+            </div>
+        </div>
+      {/* Akhir Source code */}
       <div className="py-10"></div>
     </>
       </>
