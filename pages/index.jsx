@@ -1,6 +1,7 @@
 import Link from "next/link";
 import Image from "next/image";
 import Tippy from '@tippyjs/react';
+import { BsBoxArrowRight  } from "react-icons/bs";
 
 export default function Index() {
 	
@@ -10,22 +11,22 @@ export default function Index() {
 <div className="mt-18 max-auto py-20">
     <div className="grid grid-flow-row sm:grid-flow-col grid-rows-2 md:grid-rows-1 sm:grid-cols-2 gap-x-8 py-9 sm:py-5">
       <div className="flex flex-col justify-center items-start row-start-2 sm:row-start-1 mr-10">
-        <h1 className="antialiased text-white text-4xl font-semibold lg:text-4xl xl:text-5xl text-black-600 leading-relaxed">
+        <h1 className="antialiased text-white text-4xl font-bold lg:text-4xl xl:text-5xl text-black-600 leading-relaxed">
         Premier Crafty
         </h1>
         <p className="text-slate-700 hover:text-slate-700 bg-stone-50 dark:bg-stone-50 hover:dark:bg-stone-50 rounded-lg px-3 bg-cover text-md text-center font-medium text-xl">Craft Your Creativity</p>
         <p className="antialiased text-black-500 mt-4 mb-6 text-lg text-white"> Welcome to Premier Crafty, a place that provides <a className="font-semibold text-white">server building services</a>, <a className="font-semibold text-white">discord bots</a>, <a className="font-semibold text-white">design</a>, which of course can make your server look more attractive</p>
         <a target="__blank" href="https://discord.gg/GYNcxGSQ4B">
           <button className="transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-150 py-3 lg:py-4 px-12 lg:px-16 text-white dark:text-[#ffffff] font-semibold rounded-lg bg-blue-500 dark:bg-blue-500 hover:shadow-blue-md drop-shadow-2xl shadow-blue-md outline-none undefined">
-          <i className={`cursor-pointer fa-brands fa-discord fa-sm text-white mr-2`}/>
-          Join Our Server
+          {/* <i className={`cursor-pointer fa-brands fa-discord fa-sm text-white mr-2`}/> */}
+          <BsBoxArrowRight className="mr-3"/> Join Our Server
           </button>
         </a>
       </div>
       <div className="flex md:flex sm:flex w-full">
         <div className="w-full h-full justify-between">
           <span className="undrag pointer-events-none -top-[10vw] h-[34vw] items-center justify-between shadow-2xl">
-            <img width="490" src="/img/banner2.jpg" className="rounded-lg"></img>
+            <img width="510" src="/img/banner2.jpg" className="rounded-lg"></img>
           </span>
         </div>
       </div>
