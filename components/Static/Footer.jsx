@@ -5,13 +5,13 @@ export default function Footer() {
 
     return (
         <>
-            <footer className="mx-auto py-10 pt-10 lg:pt-10 sm:pt-10 md:pt-10 pb-15 lg:pb-15 sm:pb-15 md:pb-10">
+            <footer className="max-w-screen-2xl py-10 pt-10 lg:pt-10 sm:pt-10 md:pt-10 pb-15 lg:pb-15 sm:pb-15 md:pb-10">
                 <div className="pt-10 mx-auto md:mx-auto">
                     <div className="mx-auto md:mx-auto grid grid-cols-2 gap-x-11 gap-y-11 md:grid-cols-5 lg:grid-cols-4">
                         <div className="col-span-2">
                             <div className="flex items-center space-x-6">
-                                <img src="/img/crafty.png" className="rounded-full w-13" />
-                                <p className="font-bold text-xl text-white">Premier Crafty</p>
+                                <img src="/img/crafty.png" className="rounded-full w-12" />
+                                <p className="font-bold text-lg text-white">Premier Crafty</p>
                             </div>
                         </div>
                         <div className="col-span-1">
