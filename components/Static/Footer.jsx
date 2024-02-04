@@ -5,7 +5,7 @@ export default function Footer() {
 
     return (
         <>
-            <footer className="max-w-screen-2xl py-10 pt-10 lg:pt-10 sm:pt-10 md:pt-10 pb-15 lg:pb-15 sm:pb-15 md:pb-10">
+            <footer className="max-w-screen-xl w-full mx-auto px-6 sm:px-8 lg:px-8 py-10 pt-10 lg:pt-10 sm:pt-10 md:pt-10 pb-15 lg:pb-15 sm:pb-15 md:pb-10">
                 <div className="pt-10 mx-auto md:mx-auto">
                     <div className="mx-auto md:mx-auto grid grid-cols-2 gap-x-11 gap-y-11 md:grid-cols-5 lg:grid-cols-4">
                         <div className="col-span-2">
