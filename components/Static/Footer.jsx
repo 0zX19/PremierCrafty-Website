@@ -148,7 +148,7 @@ export default function Footer() {
                                 </Tippy>
                                 </div>
                                 <div className="basis-1/4 md:basis-1/3 bg-blue-100 hover:bg-blue-100 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 mx-2 rounded-lg items-center justify-center flex p-2 shadow-md">
-                                <Tippy content={`9000044146521|Merta Perdana`} animation="shift-away" arrow={false}>
+                                <Tippy content={`9000044146521 a/n Putu Merta Perdana`} animation="shift-away" arrow={false}>
                                 <a >
                                 <img width="95" className="rounded-lg" src="/img/logomandi.png"/>
                                 </a>
@@ -169,7 +169,7 @@ export default function Footer() {
                                 </Tippy>
                                 </div>
                                 <div className="basis-1/4 bg-blue-100 hover:bg-blue-100 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 mx-2 rounded-lg items-center justify-center flex p-2 shadow-md">
-                                <Tippy  content={`8550418127|Indri Cahyani`} animation="shift-away" arrow={false}>
+                                <Tippy  content={`8550418127 a/n Indri Cahyani`} animation="shift-away" arrow={false}>
                                 <a>
                                 <img width="95" className="rounded-lg" src="/img/bca.png"/>
                                 </a>
