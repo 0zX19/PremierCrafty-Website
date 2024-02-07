@@ -135,7 +135,7 @@ export default function About() {
                 </Tippy>
               </div>
               <div className="basis-1/4 md:basis-1/3 bg-blue-100 hover:bg-blue-100 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 mx-2 rounded-lg items-center justify-center flex p-2 shadow-md">
-                <Tippy content={`9000044146521|Merta Perdana`} animation="shift-away" arrow={false}>
+                <Tippy content={`9000044146521 a/n Putu Merta Perdana`} animation="shift-away" arrow={false}>
                   <a >
                     <img width="100" className="rounded-lg" src="/img/logomandi.png"/>
                   </a>
