@@ -176,6 +176,16 @@ const Header = ({ $, NavItems }) => {
                             <i className="fa-brands fa-discord text-zin-900"/>
                             </a>
                         </Link>
+                        <Link href="https://www.paypal.com/paypalme/andrih1997">
+                            <a className="drop-shadow-md w-11 h-11 flex items-center justify-center shadow-lg gap-x-2 shadow-amber-600/20 rounded-xl py-2.5 font-medium px-7 bg-gradient-to-tl from-amber-500 to-amber-700 text-white hover:opacity-80 transition-all duration-200 relative">
+                            <i className="fa-brands fa-discord text-zin-900"/>
+                            </a>
+                        </Link>
+                        <Link href="/FAQs">
+                            <a className="drop-shadow-md w-11 h-11 flex items-center justify-center shadow-lg gap-x-2 shadow-amber-600/20 rounded-xl py-2.5 font-medium px-7 bg-gradient-to-tl from-amber-500 to-amber-700 text-white hover:opacity-80 transition-all duration-200 relative">
+                            <i className="fa fa-question-circle text-zin-900"/>
+                            </a>
+                        </Link>
                     </div>
                 </div>
             </header>
