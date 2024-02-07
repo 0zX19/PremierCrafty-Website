@@ -178,7 +178,7 @@ const Header = ({ $, NavItems }) => {
                         </Link>
                         <Link href="https://www.paypal.com/paypalme/andrih1997">
                             <a className="drop-shadow-md w-11 h-11 flex items-center justify-center shadow-lg gap-x-2 shadow-amber-600/20 rounded-xl py-2.5 font-medium px-7 bg-gradient-to-tl from-amber-500 to-amber-700 text-white hover:opacity-80 transition-all duration-200 relative">
-                            <i className="fa-brands fa-discord text-zin-900"/>
+                            <i className="fa-brands fa-paypal text-zin-900"/>
                             </a>
                         </Link>
                         <Link href="/FAQs">
