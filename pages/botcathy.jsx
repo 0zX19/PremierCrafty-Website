@@ -116,7 +116,7 @@ export default function BotCathy() {
           </div>
       </div>
       <div className="py-10"></div>
-          <div className="grid grid-cols-1 lg:grid-cols-2 col-start-2 col-span-2 gap-x-8 gap-y-4">// col-span-2 grid grid-cols-1 lg:grid-cols-2 gap-x-8 gap-y-4
+          <div className="grid grid-cols-1 lg:grid-cols-2 col-start-2 col-span-2 gap-x-8 gap-y-4">
             <div className="bg-gradient-to-br from-neutral-900/90 to-neutral-900/50 drop-shadow-lg max-w-md mx-auto w-full rounded-xl overflow-hidden transform transition-all hover:scale-100 delay-300 duration-500">
             <img src="/img/help2.png" width="1024" className="hidden bg-no-repeat bg-center mb-5 mx-auto lg:block rounded-x bg-contain" />
             <img src="/img/help2.png" width="550" height="400" className="lg:hidden rounded-xl mb-5 max-w-md mx-auto bg-center bg-contain" />  
