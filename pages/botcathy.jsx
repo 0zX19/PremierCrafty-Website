@@ -115,15 +115,16 @@ export default function BotCathy() {
                 </div>
           </div>
       </div>
+      <div className="py-10"></div>
           <div className="col-span-1 grid grid-cols-1 lg:grid-cols-2 gap-x-8 gap-y-4">
             <div className="bg-gradient-to-br from-neutral-900/90 to-neutral-900/50 drop-shadow-lg max-w-md mx-auto w-full rounded-xl overflow-hidden transform transition-all hover:scale-100 delay-300 duration-500">
             <img src="/img/help2.png" width="1024" className="hidden bg-no-repeat bg-center mb-5 mx-auto lg:block rounded-x bg-contain" />
-            <img src="/img/help2.png" width="556" height="400" className="lg:hidden rounded-xl mb-5 max-w-md mx-auto bg-center bg-contain" />  
+            <img src="/img/help2.png" width="550" height="400" className="lg:hidden rounded-xl mb-5 max-w-md mx-auto bg-center bg-contain" />  
                 <div className="md:flex">
                     <div className="md:shrink-0">
                     </div>
                     <div className="p-8">
-                    <h2 className="mt-1 leading-tight text-2xl font-semibold text-indigo-500 hover:underline text-center">Cathy</h2>
+                    <h2 className="mt-1 leading-tight text-2xl font-semibold text-white text-center">Cathy</h2>
                     <p className="mt-2 text-center text-white-500/150 list-inside text-slate-500">Multipurpose discord bot using Indonesian language, helpfull for your server events and daily activity</p>
                     </div>
                 </div>
@@ -137,6 +138,7 @@ export default function BotCathy() {
                 <iframe src="https://discord.com/widget?id=921023335356313600&theme=dark" className="hidden bg-no-repeat bg-center mb-5 mx-auto lg:block rounded-xl bg-contain" width="309" height="500" allowtransparency="true" sandbox="allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts"></iframe>     
                 </div>
             </div>
+            <div className="py-10"></div>
       </>
   )
 }
