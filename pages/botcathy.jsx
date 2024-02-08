@@ -52,6 +52,7 @@ export default function BotCathy() {
       </div>
         </div>
       </div>
+      <div className="py-10"></div>
       <div className="py-10 max-w-3xl mx-auto">
       <h2 className="animateHeader text-4xl font-extrabold text-center text-white hover:border-slate-400">
        Features
