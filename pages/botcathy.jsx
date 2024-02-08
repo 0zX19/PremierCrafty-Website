@@ -52,7 +52,6 @@ export default function BotCathy() {
       </div>
         </div>
       </div>
-      <hr className="my-6 border-4 border-blue-500/100 hover:border-slate-400 animate-pulse sm:mx-auto lg:my-8"/>
       <div className="py-10 max-w-3xl mx-auto">
       <h2 className="animateHeader text-4xl font-extrabold text-center text-white hover:border-slate-400">
        Features
@@ -116,9 +115,8 @@ export default function BotCathy() {
                 </div>
           </div>
       </div>
-      <hr className="my-6 border-4 border-blue-500/100 hover:border-slate-400 animate-pulse sm:mx-auto lg:my-8"/>
           <div className="col-span-1 grid grid-cols-1 lg:grid-cols-2 gap-x-8 gap-y-4">
-            <div className="max-w-md mx-auto w-full rounded-xl overflow-hidden transform transition-all hover:scale-100 delay-300 duration-500">
+            <div className="bg-gradient-to-br from-neutral-900/90 to-neutral-900/50 drop-shadow-lg max-w-md mx-auto w-full rounded-xl overflow-hidden transform transition-all hover:scale-100 delay-300 duration-500">
             <img src="/img/help2.png" width="1024" className="hidden bg-no-repeat bg-center mb-5 mx-auto lg:block rounded-x bg-contain" />
             <img src="/img/help2.png" width="556" height="400" className="lg:hidden rounded-xl mb-5 max-w-md mx-auto bg-center bg-contain" />  
                 <div className="md:flex">
