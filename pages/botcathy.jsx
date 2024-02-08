@@ -126,7 +126,7 @@ export default function BotCathy() {
                     </div>
                     <div className="p-8">
                     <h2 className="mt-1 leading-tight text-2xl font-semibold text-white text-center">Cathy</h2>
-                    <p className="mt-2 text-center text-white-500/150 list-inside text-slate-500">Multipurpose discord bot using Indonesian language, helpfull for your server events and daily activity</p>
+                    <p className="mt-2 text-center text-white-500/150 list-inside text-slate-500">Multipurpose discord bot using english language, helpfull for your server events and daily activity</p>
                     </div>
                 </div>
                 </div>
