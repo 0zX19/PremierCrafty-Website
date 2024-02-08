@@ -25,7 +25,7 @@ export default function FAQs() {
                 <div class="md:flex">
                     <div class="p-8">
                     <h1 class="animateHeader text-white text-xl font-semibold mt-3 list-inside text-sky-300/100 text-opacity-50">FAQs Source Code</h1>
-                    <p class="mt-5 text-left list-inside text-gray-600 dark:text-gray-400 font-semibold">
+                    <p class="mt-5 text-left list-inside text-gray-400 dark:text-gray-400 font-semibold">
                     <p class="text-white">Q: What is Source Code?</p>
                     A: Surce Code is a pure code that has been made in such a way and its logic by the <a className="text-purple-600 hover:underline dark:text-purple-500">Premier Crafty</a> and <a className="text-purple-600 hover:underline dark:text-purple-500">Dev Raiden</a> team.
                     <div className="py-2"></div>
@@ -39,6 +39,7 @@ export default function FAQs() {
                 </div>
                 </div>
             </div>
+            <div className="py-10"></div>
       </>
   )
 }
