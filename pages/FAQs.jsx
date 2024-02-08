@@ -1,7 +1,6 @@
 import Link from "next/link";
 import Image from "next/image";
 import Tippy from '@tippyjs/react';
-import { motion } from "framer-motion";
 
 export default function FAQs() {
 	
@@ -22,12 +21,6 @@ export default function FAQs() {
         <div style={{ zIndex: '-1' }} className="hidden xl:block undrag opacity-10 pointer-events-none -right-[15vw] absolute top-[13vw] h-[90vw] grayscale -rotate-9">
         <Image width="600" height="600" src="/img/crafty.png" className="rounded-full" />
         </div>
-        <motion.div
-      initial={{
-        opacity: 0,
-      }}
-      animate={{ opacity: 1 }}
-    >
       <section className="about-section">
         <nav className="accordion arrows" id="commands">
           <header className="box">
@@ -156,7 +149,6 @@ export default function FAQs() {
           <input type="radio" name="accordion" id="acc-close" />
         </nav>
       </section>
-    </motion.div>
             {/* <div class="max-w-md mx-auto bg-gradient-to-br from-neutral-900/90 to-neutral-900/50 rounded-xl shadow-md overflow-hidden md:max-w-2xl">
                 <div class="md:flex">
                     <div class="p-8">
