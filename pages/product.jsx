@@ -84,7 +84,7 @@ export default function About() {
               </div>
             </div>
             <h1 className="animateHeader text-4xl font-extrabold underline underline-offset-8 decoration-sky-500 text-center text-white">
-              <i className={"text-amber-400 mr-2"}/> Hosting
+              <i className={"text-amber-400 mr-2"}/> Hosting Bot
               </h1>
             </div>
             <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 xl:grid-cols-2 lg:grid-cols-2 w-full gap-10 items-center justify-items-center lg:items-start mt-5 lg:mt-0 rounded-lg h-auto justify-evenly place-content-center ease-out duration-300">
