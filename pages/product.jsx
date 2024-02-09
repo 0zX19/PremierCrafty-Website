@@ -89,10 +89,10 @@ export default function About() {
             <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 xl:grid-cols-2 lg:grid-cols-2 w-full gap-10 items-center justify-items-center lg:items-start mt-5 lg:mt-0 rounded-lg h-auto justify-evenly place-content-center ease-out duration-300">
             {/* Public Bot */}
             <div className="max-w-sm rounded overflow-hidden shadow-lg">
-              <img className="w-full" src="/img/cloud-vps.jpg" alt="Sunset in the mountains"/>
+              <img className="w-full" src="/img/server.png" alt="Sunset in the mountains"/>
               <div className="px-6 py-4">
-                <div className="font-bold text-xl mb-2">Public Bot</div>
-                <p className="text-gray-700 text-base">
+                <div className="text-indigo-500 font-bold text-xl mb-2">Public Bot</div>
+                <p className="text-white text-base">
                     ⏰ Hosting 30D | Rp50.000
                     <br/>
                     ⏰ Hosting 60D | Rp100.000        
@@ -113,8 +113,8 @@ export default function About() {
             <div className="max-w-sm rounded overflow-hidden shadow-lg">
               <img className="w-full" src="/img/product-1.jpg" alt="Sunset in the mountains"/>
               <div className="px-6 py-4">
-                <div className="font-bold text-xl mb-2">Private Bot</div>
-                <p className="text-gray-700 text-base">
+                <div className="text-indigo-500 font-bold text-xl mb-2">Private Bot</div>
+                <p className="text-white text-base">
                     ⏰ Hosting 30D | Rp35.000
                     <br/>
                     ⏰ Hosting 60D | Rp60.000      
