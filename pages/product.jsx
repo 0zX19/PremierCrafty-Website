@@ -91,8 +91,8 @@ export default function About() {
             <div className="max-w-sm rounded overflow-hidden shadow-lg">
               <img className="w-full" src="/img/server.png" alt="Sunset in the mountains"/>
               <div className="px-6 py-4">
-                <div className="text-indigo-500 font-bold text-xl mb-2">Public Bot</div>
-                <p className="text-white text-base">
+                <div className="text-indigo-500 font-bold text-xl mb-2 text-center">Public Bot</div>
+                <p className="text-white text-base text-center">
                     ⏰ Hosting 30D | Rp50.000
                     <br/>
                     ⏰ Hosting 60D | Rp100.000        
@@ -113,8 +113,8 @@ export default function About() {
             <div className="max-w-sm rounded overflow-hidden shadow-lg">
               <img className="w-full" src="/img/server.png" alt="Sunset in the mountains"/>
               <div className="px-6 py-4">
-                <div className="text-indigo-500 font-bold text-xl mb-2">Private Bot</div>
-                <p className="text-white text-base">
+                <div className="text-indigo-500 font-bold text-xl text-center mb-2">Private Bot</div>
+                <p className="text-white text-base text-center">
                     ⏰ Hosting 30D | Rp35.000
                     <br/>
                     ⏰ Hosting 60D | Rp60.000      
