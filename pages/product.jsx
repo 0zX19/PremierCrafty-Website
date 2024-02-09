@@ -87,26 +87,70 @@ export default function About() {
               </h1>
             </div>
             <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 xl:grid-cols-2 lg:grid-cols-2 w-full gap-10 items-center justify-items-center lg:items-start mt-5 lg:mt-0 rounded-lg h-auto justify-evenly place-content-center ease-out duration-300">
+            {/* Public Bot */}
+            <div className="max-w-sm rounded overflow-hidden shadow-lg">
+              <img className="w-full" src="/img/cloud-vps.jpg" alt="Sunset in the mountains"/>
+              <div className="px-6 py-4">
+                <div className="font-bold text-xl mb-2">Public Bot</div>
+                <p className="text-gray-700 text-base">
+                    ⏰ Hosting 30D | Rp50.000
+                    <br/>
+                    ⏰ Hosting 60D | Rp100.000        
+                    </p>
+              </div>
+              <div className="px-6 pt-4 pb-2">
+              <a target="__blank" href="https://discord.gg/GYNcxGSQ4B">
+                <button className="transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-150 py-3 lg:py-4 px-12 lg:px-16 text-white dark:text-[#ffffff] font-semibold rounded-lg bg-blue-500 dark:bg-blue-500 hover:shadow-blue-md drop-shadow-2xl shadow-blue-md outline-none undefined">
+                <i className={`cursor-pointer fa-brands fa-discord fa-sm text-white mr-2`}/>
+                Get Started
+                </button>
+              </a>
+              </div>
+            </div>
+            {/* Akhir Public Bot */}
+
+          {/* Private Bot */}
+            <div className="max-w-sm rounded overflow-hidden shadow-lg">
+              <img className="w-full" src="/img/product-1.jpg" alt="Sunset in the mountains"/>
+              <div className="px-6 py-4">
+                <div className="font-bold text-xl mb-2">Private Bot</div>
+                <p className="text-gray-700 text-base">
+                    ⏰ Hosting 30D | Rp35.000
+                    <br/>
+                    ⏰ Hosting 60D | Rp60.000      
+                    </p>
+              </div>
+              <div className="px-6 pt-4 pb-2">
+              <a target="__blank" href="https://discord.gg/GYNcxGSQ4B">
+                <button className="transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-150 py-3 lg:py-4 px-12 lg:px-16 text-white dark:text-[#ffffff] font-semibold rounded-lg bg-blue-500 dark:bg-blue-500 hover:shadow-blue-md drop-shadow-2xl shadow-blue-md outline-none undefined">
+                <i className={`cursor-pointer fa-brands fa-discord fa-sm text-white mr-2`}/>
+                Get Started
+                </button>
+              </a>
+              </div>
+            </div>
+            {/* Akhir Private Bot */}
+                
                 {/* Public Bot */}
-                <a className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200  rounded-lg w-full text-center justify-center">
+                {/* <a className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200  rounded-lg w-full text-center justify-center">
                   <p className="text-indigo-500 text-xl font-semibold mt-5">Public Bot</p>
                   <p className="text-lg font-semibold text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>
                     ⏰ Hosting 30D | Rp50.000
                     <br/>
                     ⏰ Hosting 60D | Rp100.000
                     </p>
-                </a>
+                </a> */}
                  {/* akhir Public Bot */}
                 
                 {/* Source code */}
-                <a className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200  rounded-lg w-full text-center justify-center">
+                {/* <a className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200  rounded-lg w-full text-center justify-center">
                   <p className="text-indigo-500 text-xl font-semibold mt-5">Private Bot</p>
                   <p className="text-lg font-semibold text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>
                     ⏰ Hosting 30D | Rp35.000
                     <br/>
                     ⏰ Hosting 60D | Rp60.000
                     </p>
-                </a>
+                </a> */}
                 {/* akhir Source code */}
             </div>
             </div>
