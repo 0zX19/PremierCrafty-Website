@@ -94,9 +94,9 @@ export default function About() {
               <div className="px-6 py-4">
                 <div className="text-indigo-500 font-bold text-xl mb-2 text-center">Public Bot</div>
                 <p className="text-white text-base text-center">
-                    ⏰ <a className="font-semibold text-lg">Rp50.000</a><a className="text-sm text-gray-400 dark:text-gray-400">/bln</a>
+                    ⏰ <a className="font-semibold text-lg">Rp50.000</a><a className="text-sm text-gray-400 dark:text-gray-400 font-semibold">/bln</a>
                     <br/>
-                    ⏰ <a className="font-semibold text-lg">Rp100.000</a><a className="text-sm text-gray-400 dark:text-gray-400">/2 bln</a>
+                    ⏰ <a className="font-semibold text-lg">Rp100.000</a><a className="text-sm text-gray-400 dark:text-gray-400 font-semibold">/2 bln</a>
                     </p>
               </div>
               <div className="px-6 pt-4 pb-2">
@@ -117,9 +117,9 @@ export default function About() {
               <div className="px-6 py-4">
                 <div className="text-indigo-500 font-bold text-xl text-center mb-2">Private Bot</div>
                 <p className="text-white text-base text-center">
-                    ⏰ <a className="font-semibold text-lg">Rp35.000</a><a className="text-sm text-gray-400 dark:text-gray-400">/bln</a>
+                    ⏰ <a className="font-semibold text-lg">Rp35.000</a><a className="text-sm text-gray-400 dark:text-gray-400 font-semibold">/bln</a>
                     <br/>
-                    ⏰ <a className="font-semibold text-lg">Rp60.000</a><a className="text-sm text-gray-400 dark:text-gray-400">/2 bln</a>
+                    ⏰ <a className="font-semibold text-lg">Rp60.000</a><a className="text-sm text-gray-400 dark:text-gray-400 font-semibold">/2 bln</a>
                     </p>
               </div>
               <div className="px-6 pt-4 pb-2">
