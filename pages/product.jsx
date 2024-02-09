@@ -111,7 +111,7 @@ export default function About() {
 
           {/* Private Bot */}
             <div className="max-w-sm rounded overflow-hidden shadow-lg">
-              <img className="w-full" src="/img/server2.png" alt="Sunset in the mountains"/>
+              <img className="w-full" src="/img/server.png" alt="Sunset in the mountains"/>
               <div className="px-6 py-4">
                 <div className="text-indigo-500 font-bold text-xl mb-2">Private Bot</div>
                 <p className="text-white text-base">
