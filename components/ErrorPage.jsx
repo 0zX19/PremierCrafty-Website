@@ -8,13 +8,19 @@ const ErrorPage = ({ code, message }) => {
     
     return <>
         <Head>
-            <title>{code} | Haruka</title>
+            <title>{code} | Premier Crafty</title>
         </Head>
 
         <div className="max-w-7xl text-center py-20 mx-auto">
         <div className="flex w-full justify-center">
       <img width="400" src="/img/bck3.png" />
       </div>
+      <div style={{ zIndex: '-1' }} className="hidden xl:block undrag pointer-events-none opacity-10 -left-[10vw] absolute top-[8vw] h-[35vw] flex-shrink-0 grayscale rotate-[1deg]">
+      <Image width="600" height="600" src="/img/crafty.png" className="rounded-full" />
+        </div>
+        <div style={{ zIndex: '-1' }} className="hidden xl:block undrag opacity-10 pointer-events-none -right-[15vw] absolute top-[13vw] h-[90vw] grayscale -rotate-9">
+        <Image width="600" height="600" src="/img/crafty.png" className="rounded-full" />
+        </div>
             <h1 className="text-4xl font-extrabold text-white">{code}</h1>
             <p className="text-xl font-thin text-white text-opacity-75">{message}</p>
             <button
