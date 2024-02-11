@@ -1,6 +1,7 @@
 import Head from "next/head";
 import { useRouter } from "next/router";
 import { useState } from "react";
+import Image from "next/image";
 
 const ErrorPage = ({ code, message }) => {
     const [clicked, setClicked] = useState(false);
