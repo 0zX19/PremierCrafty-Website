@@ -5,7 +5,7 @@ import "tailwindcss/tailwind.css";
 import NProgress from "nprogress";
 import Router, { useRouter } from "next/router";
 import Head from "next/head";
-
+import { UncontrolledAlert } from "reactstrap";
 import Header from "../components/Static/Header.jsx";
 import Footer from "../components/Static/Footer.jsx";
 
@@ -70,6 +70,24 @@ export default function AwardApp({ Component, pageProps }) {
       <main className="transition-all duration-200 z-10 absolute inset-0 px-5 min-w-[85vh] max-w-screen-2xl lg:min-w-[85vh] min-h-[85vh] md:min-h-[85vh] sm:px-90 w-full mx-auto">
         <Header NavItems={NavItems} />
         <div className="block px-5 md:px-0">
+        <UncontrolledAlert color="warning">
+        <span className="alert-icon">
+          <i className="ni ni-like-2"></i>
+        </span>
+        <span className="alert-text">
+          <strong>Warning!</strong>{" "}
+          The shop is closed, open tomorrow
+        </span>
+      </UncontrolledAlert>
+      {/* <UncontrolledAlert color="primary">
+        <span className="alert-icon">
+          <i className="ni ni-like-2"></i>
+        </span>
+        <span className="alert-text">
+          <strong>Primary!</strong>{" "}
+          This is a primary alert—check it out!
+        </span>
+      </UncontrolledAlert> */}
           <Component {...pageProps} />
         </div>
         <Footer />
