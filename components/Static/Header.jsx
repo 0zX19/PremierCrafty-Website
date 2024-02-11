@@ -73,7 +73,7 @@ const Header = ({ $, NavItems }) => {
     return (
         <>
             <header>
-            <div role="alert" className="mx-auto py-5 lg:px-20">
+            <div role="alert" className="mx-auto py-5 lg:px-30">
                 <div class="bg-red-500 text-white font-bold rounded-t px-4 py-2">
                     STORE CLOSED
                 </div>
