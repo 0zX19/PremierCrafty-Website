@@ -70,15 +70,6 @@ export default function AwardApp({ Component, pageProps }) {
       <main className="transition-all duration-200 z-10 absolute inset-0 px-5 min-w-[85vh] max-w-screen-2xl lg:min-w-[85vh] min-h-[85vh] md:min-h-[85vh] sm:px-90 w-full mx-auto">
         <Header NavItems={NavItems} />
         <div className="block px-5 md:px-0">
-        <UncontrolledAlert color="warning">
-        <span className="alert-icon">
-          <i className="ni ni-like-2"></i>
-        </span>
-        <span className="alert-text">
-          <strong>Warning!</strong>{" "}
-          The shop is closed, open tomorrow
-        </span>
-      </UncontrolledAlert>
       {/* <UncontrolledAlert color="primary">
         <span className="alert-icon">
           <i className="ni ni-like-2"></i>
@@ -90,6 +81,15 @@ export default function AwardApp({ Component, pageProps }) {
       </UncontrolledAlert> */}
           <Component {...pageProps} />
         </div>
+        <UncontrolledAlert color="warning">
+        <span className="alert-icon">
+          <i className="ni ni-like-2"></i>
+        </span>
+        <span className="alert-text">
+          <strong>Warning!</strong>{" "}
+          The shop is closed, open tomorrow
+        </span>
+      </UncontrolledAlert>
         <Footer />
       </main>
       <div>
