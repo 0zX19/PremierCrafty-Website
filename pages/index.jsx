@@ -17,7 +17,7 @@ export default function Index() {
         <p className="text-slate-700 hover:text-slate-700 bg-stone-50 dark:bg-stone-50 hover:dark:bg-stone-50 rounded-lg px-3 bg-cover text-md text-center font-medium text-xl">Craft Your Creativity</p>
         <p className="antialiased text-black-500 mt-4 mb-6 text-lg text-white"> Welcome to Premier Crafty, a place that provides <a className="font-semibold text-white">server building services</a>, <a className="font-semibold text-white">discord bots</a>, <a className="font-semibold text-white">design</a>, which of course can make your server look more attractive</p>
         <a target="__blank" href="https://discord.gg/GYNcxGSQ4B">
-          <button className="transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-150 py-3 lg:py-4 px-8 lg:px-16 text-white dark:text-[#ffffff] font-semibold rounded-lg bg-blue-500 dark:bg-blue-500 hover:shadow-blue-md drop-shadow-2xl shadow-blue-md outline-none undefined">
+          <button className="transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-150 py-3 lg:py-4 px-12 lg:px-13 text-white dark:text-[#ffffff] font-semibold rounded-lg bg-blue-500 dark:bg-blue-500 hover:shadow-blue-md drop-shadow-2xl shadow-blue-md outline-none undefined">
           <i className={`cursor-pointer fa-brands fa-discord fa-sm text-white mr-2`}/>
           Join Our Server
           </button>
