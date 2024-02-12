@@ -111,7 +111,7 @@ export default function Index() {
             </div>
         </div>
       {/* Akhir Discord Bot */}
-
+      <div className="py-10"/>
               {/* Source code */}
               <div className="mt-18 max-auto py-10">
             <div className="grid grid-flow-row sm:grid-flow-col grid-rows-2 md:grid-rows-1 sm:grid-cols-2 gap-x-8 py-9 sm:py-5">
@@ -131,7 +131,7 @@ export default function Index() {
             </div>
         </div>
       {/* Akhir Source code */}
-
+      <div className="py-10"/>
                     {/* Template code */}
                     <div className="mt-18 max-auto py-10">
             <div className="grid grid-flow-row sm:grid-flow-col grid-rows-2 md:grid-rows-1 sm:grid-cols-2 gap-x-8 py-9 sm:py-5">
@@ -151,7 +151,7 @@ export default function Index() {
             </div>
         </div>
       {/* Akhir Template code */}
-
+      <div className="py-10"/>
           {/* Server Builder */}
           <div className="mt-18 max-auto py-10">
             <div className="grid grid-flow-row sm:grid-flow-col grid-rows-2 md:grid-rows-1 sm:grid-cols-2 gap-x-8 py-9 sm:py-5">
@@ -171,7 +171,7 @@ export default function Index() {
             </div>
         </div>
       {/* Akhir Server Builder */}
-
+      <div className="py-10"/>
                 {/* Apps Premium */}
                 <div className="mt-18 max-auto py-10">
             <div className="grid grid-flow-row sm:grid-flow-col grid-rows-2 md:grid-rows-1 sm:grid-cols-2 gap-x-8 py-9 sm:py-5">
@@ -191,7 +191,7 @@ export default function Index() {
             </div>
         </div>
       {/* Akhir Apps Premium */}
-
+      <div className="py-10"/>
                       {/* Graphic Design */}
                       <div className="mt-18 max-auto py-10">
             <div className="grid grid-flow-row sm:grid-flow-col grid-rows-2 md:grid-rows-1 sm:grid-cols-2 gap-x-8 py-9 sm:py-5">
