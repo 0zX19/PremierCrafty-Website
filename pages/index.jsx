@@ -103,7 +103,7 @@ export default function Index() {
               </div>
             </div>
               <div className="flex flex-col justify-center items-start row-start-2 sm:row-start-1 mr-9">
-                <h1 className="antialiased text-white text-4xl font-semibold lg:text-4xl xl:text-5xl text-black-600 leading-relaxed">
+                <h1 className="antialiased text-4xl font-semibold lg:text-4xl xl:text-5xl text-black-600 leading-relaxed text-slate-700 hover:text-slate-700 bg-stone-50 dark:bg-stone-50 hover:dark:bg-stone-50 rounded-lg px-3">
                 Discord bot
                 </h1>
                 <p className="antialiased text-black-500 mt-4 mb-6 text-lg text-white"> We serve custom discord bot with features choosen by customers.</p>
@@ -116,7 +116,7 @@ export default function Index() {
               <div className="mt-18 max-auto py-10">
             <div className="grid grid-flow-row sm:grid-flow-col grid-rows-2 md:grid-rows-1 sm:grid-cols-2 gap-x-8 py-9 sm:py-5">
               <div className="flex flex-col justify-center items-start row-start-2 sm:row-start-1 mr-9">
-                <h1 className="antialiased text-white text-4xl font-semibold lg:text-4xl xl:text-5xl text-black-600 leading-relaxed">
+                <h1 className="antialiased text-slate-700 hover:text-slate-700 bg-stone-50 dark:bg-stone-50 hover:dark:bg-stone-50 rounded-lg px-3 text-4xl font-semibold lg:text-4xl xl:text-5xl text-black-600 leading-relaxed">
                 Source code
                 </h1>
                 <p className="antialiased text-black-500 mt-4 mb-6 text-lg text-white"> We also serve discord bot source code with features choosen by customers. Completely made by us with our licence.</p>
@@ -143,7 +143,7 @@ export default function Index() {
               </div>
             </div>
               <div className="flex flex-col justify-center items-start row-start-2 sm:row-start-1 mr-9">
-                <h1 className="antialiased text-white text-4xl font-semibold lg:text-4xl xl:text-5xl text-black-600 leading-relaxed">
+                <h1 className="antialiased text-slate-700 hover:text-slate-700 bg-stone-50 dark:bg-stone-50 hover:dark:bg-stone-50 rounded-lg px-3 text-4xl font-semibold lg:text-4xl xl:text-5xl text-black-600 leading-relaxed">
                 Template code
                 </h1>
                 <p className="antialiased text-black-500 mt-4 mb-6 text-lg text-white"> Template code mean ready to use to your discord bot, you can check from our official and particular bots.</p>
@@ -156,7 +156,7 @@ export default function Index() {
           <div className="mt-18 max-auto py-10">
             <div className="grid grid-flow-row sm:grid-flow-col grid-rows-2 md:grid-rows-1 sm:grid-cols-2 gap-x-8 py-9 sm:py-5">
               <div className="flex flex-col justify-center items-start row-start-2 sm:row-start-1 mr-9">
-                <h1 className="antialiased text-white text-4xl font-semibold lg:text-4xl xl:text-5xl text-black-600 leading-relaxed">
+                <h1 className="antialiased text-slate-700 hover:text-slate-700 bg-stone-50 dark:bg-stone-50 hover:dark:bg-stone-50 rounded-lg px-3 text-4xl font-semibold lg:text-4xl xl:text-5xl text-black-600 leading-relaxed">
                 Server Builder
                 </h1>
                 <p className="antialiased text-black-500 mt-4 mb-6 text-lg text-white"> You want to build a discord server but dont know how to setup? We can help you with experienced staff.</p>
@@ -183,7 +183,7 @@ export default function Index() {
               </div>
             </div>
               <div className="flex flex-col justify-center items-start row-start-2 sm:row-start-1 mr-9">
-                <h1 className="antialiased text-white text-4xl font-semibold lg:text-4xl xl:text-5xl text-black-600 leading-relaxed">
+                <h1 className="antialiased text-slate-700 hover:text-slate-700 bg-stone-50 dark:bg-stone-50 hover:dark:bg-stone-50 rounded-lg px-3 text-4xl font-semibold lg:text-4xl xl:text-5xl text-black-600 leading-relaxed">
                 Apps Premium
                 </h1>
                 <p className="antialiased text-black-500 mt-4 mb-6 text-lg text-white">You're watching a video or listening to a song through the media application but bothered by the number of ads? we can provide a variety of premium applications to free you from the many ads.</p>
@@ -196,7 +196,7 @@ export default function Index() {
                       <div className="mt-18 max-auto py-10">
             <div className="grid grid-flow-row sm:grid-flow-col grid-rows-2 md:grid-rows-1 sm:grid-cols-2 gap-x-8 py-9 sm:py-5">
               <div className="flex flex-col justify-center items-start row-start-2 sm:row-start-1 mr-9">
-                <h1 className="antialiased text-white text-4xl font-semibold lg:text-4xl xl:text-5xl text-black-600 leading-relaxed">
+                <h1 className="antialiased text-slate-700 hover:text-slate-700 bg-stone-50 dark:bg-stone-50 hover:dark:bg-stone-50 rounded-lg px-3 text-4xl font-semibold lg:text-4xl xl:text-5xl text-black-600 leading-relaxed">
                 Graphic Design
                 </h1>
                 <p className="antialiased text-black-500 mt-4 mb-6 text-lg text-white">If you need some graphic design for your discord server or any productions, we serve any design you need.</p>
