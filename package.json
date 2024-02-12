@@ -17,6 +17,7 @@
         "isomorphic-unfetch": "^3.1.0",
         "reactstrap": "^9.2.2",
         "flowbite-react": "^0.7.2",
+        "lightbox.js-react": "1.0.0",
         "swr": "^1.2.1",
         "autoprefixer": "^10.2.6",
         "axios": "^0.24.0",
