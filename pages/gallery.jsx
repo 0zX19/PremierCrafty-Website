@@ -19,16 +19,16 @@ export default function gallery() {
         <Image width="600" height="600" src="/img/crafty.png" className="rounded-full" />
         </div>
         <SlideshowLightbox className='grid grid-cols-1 lg:grid-cols-3 col-start-3 col-span-3 gap-x-8 gap-y-4' showThumbnails={true}>
-        <img src="/img/takberjudul.png" width="1024" className="rounded-lg hidden bg-no-repeat bg-center mb-5 mx-auto lg:block rounded-x bg-contain" />
-        <img src="/img/The Pier.png" width="1024" className="rounded-lg hidden bg-no-repeat bg-center mb-5 mx-auto lg:block rounded-x bg-contain" />     
-        <img src="/img/2.png" width="1024" className="rounded-lg hidden bg-no-repeat bg-center mb-5 mx-auto lg:block rounded-x bg-contain" />
-        <img src="/img/koper.png" width="1024" className="rounded-lg hidden bg-no-repeat bg-center mb-5 mx-auto lg:block rounded-x bg-contain" />
-        <img src="/img/waifumoe.jpeg" width="1024" className="rounded-lg hidden bg-no-repeat bg-center mb-5 mx-auto lg:block rounded-x bg-contain" />
-        <img src="/img/mystic_bubbletea.png" width="1024" className="rounded-lg hidden bg-no-repeat bg-center mb-5 mx-auto lg:block rounded-x bg-contain" />
-        <img src="/img/kaijufrenz.png" width="1024" className="rounded-lg hidden bg-no-repeat bg-center mb-5 mx-auto lg:block rounded-x bg-contain" />
-        <img src="/img/cookie.png" width="1024" className="rounded-lg hidden bg-no-repeat bg-center mb-5 mx-auto lg:block rounded-x bg-contain" />
-        <img src="/img/Coffee and cookie.png" width="1024" className="rounded-lg hidden bg-no-repeat bg-center mb-5 mx-auto lg:block rounded-x bg-contain" />
-        <img src="/img/coffee.png" width="1024" className="rounded-lg hidden bg-no-repeat bg-center mb-5 mx-auto lg:block rounded-x bg-contain" />
+        <img src="/img/takberjudul.png" width="1024" className="rounded-lg hidden lg:hidden bg-no-repeat bg-center mb-5 mx-auto lg:block rounded-x bg-contain" />
+        <img src="/img/The Pier.png" width="1024" className="rounded-lg hidden lg:hidden bg-no-repeat bg-center mb-5 mx-auto lg:block rounded-x bg-contain" />     
+        <img src="/img/2.png" width="1024" className="rounded-lg hidden lg:hidden bg-no-repeat bg-center mb-5 mx-auto lg:block rounded-x bg-contain" />
+        <img src="/img/koper.png" width="1024" className="rounded-lg hidden lg:hidden bg-no-repeat bg-center mb-5 mx-auto lg:block rounded-x bg-contain" />
+        <img src="/img/waifumoe.jpeg" width="1024" className="rounded-lg hidden lg:hidden bg-no-repeat bg-center mb-5 mx-auto lg:block rounded-x bg-contain" />
+        <img src="/img/mystic_bubbletea.png" width="1024" className="rounded-lg hidden lg:hidden bg-no-repeat bg-center mb-5 mx-auto lg:block rounded-x bg-contain" />
+        <img src="/img/kaijufrenz.png" width="1024" className="rounded-lg hidden lg:hidden bg-no-repeat bg-center mb-5 mx-auto lg:block rounded-x bg-contain" />
+        <img src="/img/cookie.png" width="1024" className="rounded-lg hidden lg:hidden bg-no-repeat bg-center mb-5 mx-auto lg:block rounded-x bg-contain" />
+        <img src="/img/Coffee and cookie.png" width="1024" className="rounded-lg hidden lg:hidden bg-no-repeat bg-center mb-5 mx-auto lg:block rounded-x bg-contain" />
+        <img src="/img/coffee.png" width="1024" className="rounded-lg hidden lg:hidden bg-no-repeat bg-center mb-5 mx-auto lg:block rounded-x bg-contain" />
         </SlideshowLightbox>
         {/* <div className="grid grid-cols-1 lg:grid-cols-3 col-start-3 col-span-3 gap-x-8 gap-y-4">
             <div className="max-w-lg lg:mx-auto md:mx-auto mx-auto w-full overflow-hidden hover:scale-100">
