@@ -66,7 +66,7 @@ export default function AwardApp({ Component, pageProps }) {
          Premier Crafty - Development
         </title>
       </Head>
-      <main className="transition-all duration-200 z-10 absolute inset-0 px-5 min-w-[85vh] max-w-screen-2xl lg:min-w-[85vh] min-h-[85vh] md:min-h-[85vh] sm:px-90 w-full mx-auto">
+      <main className="md:mind-h-screen sm:mind-h-screen lg:min-h-screen land relative z-50 sm:z-50 lg:z-50 md:z-50 justify-evenly items-center mx-auto">
         <Header NavItems={NavItems} />
         <div className="block px-5 md:px-0">
           <Component {...pageProps} />
