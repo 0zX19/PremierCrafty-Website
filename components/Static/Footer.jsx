@@ -6,7 +6,7 @@ export default function Footer() {
     return (
         <>
             <footer className="mx-auto py-10 pt-10 lg:pt-10 sm:pt-10 md:pt-10 pb-15 lg:pb-15 sm:pb-15 md:pb-10">
-            <div class="bg-indigo-900 text-center py-4 lg:px-4 max-w-md mx-auto md:max-w-2xl py-2">
+            <div class="bg-indigo-900 text-center py-4 lg:px-4">
                 <div class="p-2 bg-indigo-800 items-center text-indigo-100 leading-none lg:rounded-full flex lg:inline-flex" role="alert">
                     <span class="flex rounded-full bg-indigo-500 uppercase px-2 py-1 text-xs font-bold mr-3">News</span>
                     <span class="font-semibold mr-2 text-left flex-auto">Shop Open Order from 9.00 AM - 22.00 PM</span>
