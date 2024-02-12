@@ -16,7 +16,7 @@ export default function gallery() {
         <div style={{ zIndex: '-1' }} className="hidden xl:block undrag opacity-10 pointer-events-none -right-[15vw] absolute top-[13vw] h-[90vw] grayscale -rotate-9">
         <Image width="600" height="600" src="/img/crafty.png" className="rounded-full" />
         </div>
-        <div id="default-carousel" class="relative w-full" data-carousel="slide">
+        <div id="default-carousel" className="relative w-full" data-carousel="slide">
     {/* <!-- Carousel wrapper --> */}
     <div className="relative h-56 overflow-hidden rounded-lg md:h-96">
          {/* <!-- Item 1 --> */}
