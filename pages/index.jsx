@@ -106,7 +106,7 @@ export default function Index() {
                 <h1 className="antialiased text-4xl font-semibold lg:text-4xl xl:text-5xl text-black-600 leading-relaxed text-slate-700 hover:text-slate-700 bg-stone-50 dark:bg-stone-50 hover:dark:bg-stone-50 rounded-lg px-3">
                 Discord bot
                 </h1>
-                <p className="antialiased text-black-500 mt-4 mb-6 text-lg text-white"> We serve custom discord bot with features choosen by customers.</p>
+                <p className="antialiased text-black-500 mt-4 mb-6 text-lg text-white font-semibold"> We serve custom discord bot with features choosen by customers.</p>
               </div>
             </div>
         </div>
@@ -119,7 +119,7 @@ export default function Index() {
                 <h1 className="antialiased text-slate-700 hover:text-slate-700 bg-stone-50 dark:bg-stone-50 hover:dark:bg-stone-50 rounded-lg px-3 text-4xl font-semibold lg:text-4xl xl:text-5xl text-black-600 leading-relaxed">
                 Source code
                 </h1>
-                <p className="antialiased text-black-500 mt-4 mb-6 text-lg text-white"> We also serve discord bot source code with features choosen by customers. Completely made by us with our licence.</p>
+                <p className="antialiased text-black-500 mt-4 mb-6 text-lg text-white font-semibold"> We also serve discord bot source code with features choosen by customers. Completely made by us with our licence.</p>
               </div>
               <div className="flex md:flex sm:flex w-full">
               <div className="w-full md:full">
@@ -146,7 +146,7 @@ export default function Index() {
                 <h1 className="antialiased text-slate-700 hover:text-slate-700 bg-stone-50 dark:bg-stone-50 hover:dark:bg-stone-50 rounded-lg px-3 text-4xl font-semibold lg:text-4xl xl:text-5xl text-black-600 leading-relaxed">
                 Template code
                 </h1>
-                <p className="antialiased text-black-500 mt-4 mb-6 text-lg text-white"> Template code mean ready to use to your discord bot, you can check from our official and particular bots.</p>
+                <p className="antialiased text-black-500 mt-4 mb-6 text-lg text-white font-semibold"> Template code mean ready to use to your discord bot, you can check from our official and particular bots.</p>
               </div>
             </div>
         </div>
@@ -159,7 +159,7 @@ export default function Index() {
                 <h1 className="antialiased text-slate-700 hover:text-slate-700 bg-stone-50 dark:bg-stone-50 hover:dark:bg-stone-50 rounded-lg px-3 text-4xl font-semibold lg:text-4xl xl:text-5xl text-black-600 leading-relaxed">
                 Server Builder
                 </h1>
-                <p className="antialiased text-black-500 mt-4 mb-6 text-lg text-white"> You want to build a discord server but dont know how to setup? We can help you with experienced staff.</p>
+                <p className="antialiased text-black-500 mt-4 mb-6 text-lg text-white font-semibold"> You want to build a discord server but dont know how to setup? We can help you with experienced staff.</p>
               </div>
               <div className="flex md:flex sm:flex w-full">
               <div className="w-full md:full">
@@ -186,7 +186,7 @@ export default function Index() {
                 <h1 className="antialiased text-slate-700 hover:text-slate-700 bg-stone-50 dark:bg-stone-50 hover:dark:bg-stone-50 rounded-lg px-3 text-4xl font-semibold lg:text-4xl xl:text-5xl text-black-600 leading-relaxed">
                 Apps Premium
                 </h1>
-                <p className="antialiased text-black-500 mt-4 mb-6 text-lg text-white">You're watching a video or listening to a song through the media application but bothered by the number of ads? we can provide a variety of premium applications to free you from the many ads.</p>
+                <p className="antialiased text-black-500 mt-4 mb-6 text-lg text-white font-semibold">You're watching a video or listening to a song through the media application but bothered by the number of ads? we can provide a variety of premium applications to free you from the many ads.</p>
               </div>
             </div>
         </div>
@@ -199,7 +199,7 @@ export default function Index() {
                 <h1 className="antialiased text-slate-700 hover:text-slate-700 bg-stone-50 dark:bg-stone-50 hover:dark:bg-stone-50 rounded-lg px-3 text-4xl font-semibold lg:text-4xl xl:text-5xl text-black-600 leading-relaxed">
                 Graphic Design
                 </h1>
-                <p className="antialiased text-black-500 mt-4 mb-6 text-lg text-white">If you need some graphic design for your discord server or any productions, we serve any design you need.</p>
+                <p className="antialiased text-black-500 mt-4 mb-6 text-lg text-white font-semibold">If you need some graphic design for your discord server or any productions, we serve any design you need.</p>
               </div>
               <div className="flex md:flex sm:flex w-full">
               <div className="w-full md:full">
