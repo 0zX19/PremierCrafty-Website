@@ -17,7 +17,8 @@ module.exports = {
     mode: 'jit',
     content: [
         './pages/**/*.{js,ts,jsx,tsx}',
-        './components/**/*.{js,ts,jsx,tsx}'
+        './components/**/*.{js,ts,jsx,tsx}',
+        'node_modules/flowbite-react/lib/esm/**/*.js'
     ],
     darkMode: 'media',
     theme: {
@@ -57,5 +58,6 @@ module.exports = {
     },
     plugins: [
         require('@tailwindcss/line-clamp'),
+        require('flowbite/plugin'),
     ],
 };
