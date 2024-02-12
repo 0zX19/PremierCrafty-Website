@@ -14,7 +14,7 @@ export default function Index() {
         <h1 className="antialiased text-white text-4xl font-bold lg:text-4xl xl:text-5xl text-black-600 leading-relaxed">
         Premier Crafty
         </h1>
-        <p className="bg-gradient-to-r from-teal-500 via-purple-500 to-orange-500 bg-clip-text bg-stone-50 dark:bg-stone-50 hover:dark:bg-stone-50 rounded-lg px-3 bg-cover text-md text-center font-medium text-xl">Craft Your Creativity</p>
+        <p className="text-slate-700 hover:text-slate-700 bg-stone-50 dark:bg-stone-50 hover:dark:bg-stone-50 rounded-lg px-3 bg-cover text-md text-center font-medium text-xl">Craft Your Creativity</p>
         <p className="antialiased text-black-500 mt-4 mb-6 text-lg text-white"> Welcome to Premier Crafty, a place that provides <a className="font-semibold text-white">server building services</a>, <a className="font-semibold text-white">discord bots</a>, <a className="font-semibold text-white">design</a>, which of course can make your server look more attractive</p>
         <a target="__blank" href="https://discord.gg/GYNcxGSQ4B">
           <button className="transition hover:-translate-y-1 hover:scale-110 duration-150 py-3 lg:py-4 px-12 lg:px-13 text-white dark:text-[#ffffff] font-semibold rounded-lg bg-blue-500 dark:bg-blue-500 hover:shadow-blue-md drop-shadow-2xl shadow-blue-md outline-none undefined">
@@ -103,7 +103,7 @@ export default function Index() {
               </div>
             </div>
               <div className="flex flex-col justify-center items-start row-start-2 sm:row-start-1 mr-9">
-                <h1 className="antialiased text-4xl font-semibold lg:text-4xl xl:text-5xl text-black-600 leading-relaxed bg-gradient-to-r from-teal-500 via-purple-500 to-orange-500 bg-clip-text bg-stone-50 dark:bg-stone-50 hover:dark:bg-stone-50 rounded-lg px-3">
+                <h1 className="antialiased text-4xl font-semibold lg:text-4xl xl:text-5xl text-black-600 leading-relaxed text-slate-700 hover:text-slate-700 bg-stone-50 dark:bg-stone-50 hover:dark:bg-stone-50 rounded-lg px-3">
                 Discord bot
                 </h1>
                 <p className="antialiased text-black-500 mt-4 mb-6 text-lg text-white font-semibold"> We serve custom discord bot with features choosen by customers.</p>
@@ -116,7 +116,7 @@ export default function Index() {
               <div className="mt-18 max-auto py-10">
             <div className="grid grid-flow-row sm:grid-flow-col grid-rows-2 md:grid-rows-1 sm:grid-cols-2 gap-x-8 py-9 sm:py-5">
               <div className="flex flex-col justify-center items-start row-start-2 sm:row-start-1 mr-9">
-                <h1 className="antialiased bg-gradient-to-r from-teal-500 via-purple-500 to-orange-500 bg-clip-text bg-stone-50 dark:bg-stone-50 hover:dark:bg-stone-50 rounded-lg px-3 text-4xl font-semibold lg:text-4xl xl:text-5xl text-black-600 leading-relaxed">
+                <h1 className="antialiased text-slate-700 hover:text-slate-700 bg-stone-50 dark:bg-stone-50 hover:dark:bg-stone-50 rounded-lg px-3 text-4xl font-semibold lg:text-4xl xl:text-5xl text-black-600 leading-relaxed">
                 Source code
                 </h1>
                 <p className="antialiased text-black-500 mt-4 mb-6 text-lg text-white font-semibold"> We also serve discord bot source code with features choosen by customers. Completely made by us with our licence.</p>
@@ -143,7 +143,7 @@ export default function Index() {
               </div>
             </div>
               <div className="flex flex-col justify-center items-start row-start-2 sm:row-start-1 mr-9">
-                <h1 className="antialiased bg-gradient-to-r from-teal-500 via-purple-500 to-orange-500 bg-clip-text bg-stone-50 dark:bg-stone-50 hover:dark:bg-stone-50 rounded-lg px-3 text-4xl font-semibold lg:text-4xl xl:text-5xl text-black-600 leading-relaxed">
+                <h1 className="antialiased text-slate-700 hover:text-slate-700 bg-stone-50 dark:bg-stone-50 hover:dark:bg-stone-50 rounded-lg px-3 text-4xl font-semibold lg:text-4xl xl:text-5xl text-black-600 leading-relaxed">
                 Template code
                 </h1>
                 <p className="antialiased text-black-500 mt-4 mb-6 text-lg text-white font-semibold"> Template code mean ready to use to your discord bot, you can check from our official and particular bots.</p>
@@ -156,7 +156,7 @@ export default function Index() {
           <div className="mt-18 max-auto py-10">
             <div className="grid grid-flow-row sm:grid-flow-col grid-rows-2 md:grid-rows-1 sm:grid-cols-2 gap-x-8 py-9 sm:py-5">
               <div className="flex flex-col justify-center items-start row-start-2 sm:row-start-1 mr-9">
-                <h1 className="antialiased bg-gradient-to-r from-teal-500 via-purple-500 to-orange-500 bg-clip-text bg-stone-50 dark:bg-stone-50 hover:dark:bg-stone-50 rounded-lg px-3 text-4xl font-semibold lg:text-4xl xl:text-5xl text-black-600 leading-relaxed">
+                <h1 className="antialiased text-slate-700 hover:text-slate-700 bg-stone-50 dark:bg-stone-50 hover:dark:bg-stone-50 rounded-lg px-3 text-4xl font-semibold lg:text-4xl xl:text-5xl text-black-600 leading-relaxed">
                 Server Builder
                 </h1>
                 <p className="antialiased text-black-500 mt-4 mb-6 text-lg text-white font-semibold"> You want to build a discord server but dont know how to setup? We can help you with experienced staff.</p>
@@ -183,7 +183,7 @@ export default function Index() {
               </div>
             </div>
               <div className="flex flex-col justify-center items-start row-start-2 sm:row-start-1 mr-9">
-                <h1 className="antialiased bg-gradient-to-r from-teal-500 via-purple-500 to-orange-500 bg-clip-text bg-stone-50 dark:bg-stone-50 hover:dark:bg-stone-50 rounded-lg px-3 text-4xl font-semibold lg:text-4xl xl:text-5xl text-black-600 leading-relaxed">
+                <h1 className="antialiased text-slate-700 hover:text-slate-700 bg-stone-50 dark:bg-stone-50 hover:dark:bg-stone-50 rounded-lg px-3 text-4xl font-semibold lg:text-4xl xl:text-5xl text-black-600 leading-relaxed">
                 Apps Premium
                 </h1>
                 <p className="antialiased text-black-500 mt-4 mb-6 text-lg text-white font-semibold">You're watching a video or listening to a song through the media application but bothered by the number of ads? we can provide a variety of premium applications to free you from the many ads.</p>
@@ -196,7 +196,7 @@ export default function Index() {
                       <div className="mt-18 max-auto py-10">
             <div className="grid grid-flow-row sm:grid-flow-col grid-rows-2 md:grid-rows-1 sm:grid-cols-2 gap-x-8 py-9 sm:py-5">
               <div className="flex flex-col justify-center items-start row-start-2 sm:row-start-1 mr-9">
-                <h1 className="antialiased bg-gradient-to-r from-teal-500 via-purple-500 to-orange-500 bg-clip-text bg-stone-50 dark:bg-stone-50 hover:dark:bg-stone-50 rounded-lg px-3 text-4xl font-semibold lg:text-4xl xl:text-5xl text-black-600 leading-relaxed">
+                <h1 className="antialiased text-slate-700 hover:text-slate-700 bg-stone-50 dark:bg-stone-50 hover:dark:bg-stone-50 rounded-lg px-3 text-4xl font-semibold lg:text-4xl xl:text-5xl text-black-600 leading-relaxed">
                 Graphic Design
                 </h1>
                 <p className="antialiased text-black-500 mt-4 mb-6 text-lg text-white font-semibold">If you need some graphic design for your discord server or any productions, we serve any design you need.</p>
