@@ -180,8 +180,8 @@ export default function Footer() {
                         </div>
                     </div>
                     <div className="mt-10 grid content-center grid-cols-1 sm:grid-cols-2 md:grid-cols-3">
-                        <p className="text-white text-center sm:text-left text-opacity-50">
-                        Copyright &copy; {new Date().getFullYear()} <a href="https://discord.gg/CV5WQuWf9G" className="text-purple-600 hover:underline dark:text-purple-500">Premier Crafty</a>. All rights reserved.
+                        <p className="text-white text-center sm:text-left">
+                        Copyright &copy; {new Date().getFullYear()} <a href="https://discord.gg/CV5WQuWf9G" className="text-indigo-600 hover:underline dark:text-indigo-600">Premier Crafty</a>. All rights reserved.
                         </p>
                         <div className="hidden md:flex items-center justify-center">
                             <div>
