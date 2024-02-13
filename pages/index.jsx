@@ -17,7 +17,7 @@ export default function Index() {
         <p className="text-slate-700 hover:text-slate-700 bg-stone-50 dark:bg-stone-50 hover:dark:bg-stone-50 rounded-lg px-3 bg-cover text-md text-center font-semibold text-xl">Craft Your Creativity</p>
         <p className="antialiased text-black-500 mt-4 mb-6 text-lg text-white font-semibold"> Welcome to Premier Crafty, a place that provides <a className="font-semibold text-white">server building services</a>, <a className="font-semibold text-white">discord bots</a>, <a className="font-semibold text-white">design</a>, which of course can make your server look more attractive</p>
         <a target="__blank" href="https://discord.gg/GYNcxGSQ4B">
-          <button className="font-semibold mt-2 flex justify-between text-white bg-gradient-to-r from-cyan-500 to-blue-500 hover:bg-gradient-to-bl focus:ring-4 focus:outline-none focus:ring-cyan-300 dark:focus:ring-cyan-800 rounded-lg text-sm text-center py-3 lg:py-4 px-12 lg:px-13 items-center transition hover:-translate-y-1 hover:scale-110 hover:bg-indigo-500 delay-150 duration-300 drop-shadow-2xl">
+          <button className="ring-2 ring-blue-500 ring-offset-4 ring-offset-slate-50 dark:ring-offset-slate-900 font-semibold mt-2 flex justify-between text-white bg-gradient-to-r from-cyan-500 to-blue-500 hover:bg-gradient-to-bl focus:ring-4 focus:outline-none focus:ring-cyan-300 dark:focus:ring-cyan-800 rounded-lg text-sm text-center py-3 lg:py-4 px-12 lg:px-13 items-center transition hover:-translate-y-1 hover:scale-110 hover:bg-indigo-500 delay-150 duration-300 drop-shadow-2xl">
           <i className={`cursor-pointer fa-brands fa-discord fa-sm text-white mr-2`}/>
           Join Our Server
           </button>
@@ -49,9 +49,9 @@ export default function Index() {
         <div style={{ zIndex: '-1' }} className="hidden xl:block undrag opacity-10 pointer-events-none -right-[15vw] absolute top-[13vw] h-[90vw] grayscale -rotate-9">
         <Image width="600" height="600" src="/img/crafty.png" className="rounded-full" />
         </div>
-    <div className="col-span-1 grid md:grid grid-cols-1 md:grid-cols-1 lg:grid-cols-1 gap-x-8 gap-y-4 text-center max-auto">
+    <div className="col-span-1 grid md:grid grid-cols-1 md:grid-cols-1 lg:grid-cols-1 gap-x-8 gap-y-4 text-center">
           <div>
-            <div class="mx-auto bg-gradient-to-br bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl rounded-xl">
+            <div class="ring-2 ring-blue-500 ring-offset-4 ring-offset-slate-50 dark:ring-offset-slate-900 bg-gradient-to-br bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl rounded-xl">
                 <div class="md:flex">
                     <div class="p-8">
                     <h1 class="animateHeader text-lg font-normal text-white/90 mt-2 text-left">Premier Crafty is a Market Server for your discord server and user needs, we also provide other services such as Top Up Diamond Mobile Legend and Premium App, please check the Product Category to see some of the services we provide. Some of the provisions that we apply include:</h1>
