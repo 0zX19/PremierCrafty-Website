@@ -6,12 +6,10 @@ export default function gallery() {
   return (
     <>
 <div className="py-10"></div>
-<div className="w-full my-10">
-    <div className="rounded-lg w-full bg-no-repeat bg-center mb-5 mx-auto lg:block rounded-x bg-contain">
-      <img width="1024" src="/img/gallery.png" />
+    <div className="md:flex w-full justify-center">
+      <img width="500" src="/img/gallery.png" />
       </div>
       <p className="mt-6 animateHeader text-4xl font-extrabold text-center text-white">Gallery</p>
-    </div>
     <div style={{ zIndex: '-1' }} className="hidden xl:block undrag pointer-events-none opacity-10 -left-[10vw] absolute top-[8vw] h-[35vw] flex-shrink-0 grayscale rotate-[1deg]">
       <Image width="600" height="600" src="/img/crafty.png" className="rounded-full" />
         </div>
