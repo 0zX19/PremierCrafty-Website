@@ -18,7 +18,7 @@ export default function gallery() {
         <div style={{ zIndex: '-1' }} className="hidden xl:block undrag opacity-10 pointer-events-none -right-[15vw] absolute top-[13vw] h-[90vw] grayscale -rotate-9">
         <Image width="600" height="600" src="/img/crafty.png" className="rounded-full" />
         </div>
-        <SlideshowLightbox className='grid grid-cols-1 lg:grid-cols-3 col-start-3 col-span-3 gap-x-8 gap-y-4' modalClose="clickOutside" showThumbnails={true} imgAnimation="fade" fullScreen={true}>
+        <SlideshowLightbox className='container mx-auto grid grid-cols-1 lg:grid-cols-3 col-start-3 col-span-3 gap-x-8 gap-y-4' modalClose="clickOutside" showThumbnails={true} imgAnimation="fade" fullScreen={true}>
         <img src="/img/takberjudul.png" width="1024" className="rounded-lg w-full bg-no-repeat bg-center mb-5 mx-auto lg:block rounded-x bg-contain" />
         <img src="/img/The Pier.png" width="1024" className="rounded-lg w-full bg-no-repeat bg-center mb-5 mx-auto lg:block rounded-x bg-contain" />     
         <img src="/img/2.png" width="1024" className="rounded-lg w-full bg-no-repeat bg-center mb-5 mx-auto lg:block rounded-x bg-contain" />
