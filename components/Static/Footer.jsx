@@ -188,7 +188,7 @@ export default function Footer() {
                             <ul class="text-gray-600 dark:text-gray-400">
                                 <li>
                                 <Link target="_blank" href="https://instagram.com/premiercrafty/">
-                                    <a className="text-lg font-medium"><img src="/img/instagram.png" className={`w-10 h-10 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 fa-brands fa-instagram fa-lg text-white`} /></a>
+                                    <a className="text-lg font-medium"><img src="/img/instagram.png" className={`w-6 h-6 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 fa-brands fa-instagram fa-lg text-white`} /></a>
                                 </Link>
                                 <Link target="_blank" href="https://discord.gg/CV5WQuWf9G">
                                     <a className="ps-8 text-lg font-medium"><i className={`transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 fa-brands fa-discord fa-lg text-white`} /></a>
