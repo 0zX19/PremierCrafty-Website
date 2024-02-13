@@ -2,14 +2,14 @@ import { Menu, Transition } from "@headlessui/react";
 import Link from "next/link";
 import Image from "next/image";
 
-export default function review() {
+export default function testimonial() {
   return (
     <>
     <div className="py-10"></div>
 <section className="py-4 place-content-center overflow-small" style={{ "overflow": 'auto' }}>
 <div className="py-10 mt-8 max-w-3xl mx-auto">
             <h1 className="animateHeader text-4xl font-extrabold text-center text-white">
-            💘 Customers love it
+            💘 Testimonial
               </h1>
             </div>
             <div style={{ zIndex: '-1' }} className="hidden xl:block undrag pointer-events-none opacity-10 -left-[10vw] absolute top-[8vw] h-[35vw] flex-shrink-0 grayscale rotate-[1deg]">

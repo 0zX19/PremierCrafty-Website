@@ -32,8 +32,8 @@ export default function Footer() {
                             </Link>
                             </div>
                             <div>
-                            <Link href="/review">
-                                <a className="text-white hover:underline text-lg font-medium">Review</a>
+                            <Link href="/testimonial">
+                                <a className="text-white hover:underline text-lg font-medium">Testimonial</a>
                             </Link>
                             </div>
                             <div>
