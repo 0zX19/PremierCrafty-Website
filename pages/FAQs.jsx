@@ -11,9 +11,9 @@ export default function FAQs() {
       <img width="500" src="/img/Faqs.webp" />
       </div>
            <div className="py-4 mt-8 max-w-3xl mx-auto">
-           <h3 class="text-3xl sm:text-4xl leading-normal font-extrabold tracking-tight text-gray-900">
-                Frequently Asked <span class="text-indigo-600">Questions</span>
-            </h3>
+            <h1 className="animateHeader text-4xl font-extrabold text-center text-white">
+            Frequently Asked <span class="text-indigo-600">Questions</span>
+              </h1>
             </div>
             <div style={{ zIndex: '-1' }} className="hidden xl:block undrag pointer-events-none opacity-10 -left-[10vw] absolute top-[8vw] h-[35vw] flex-shrink-0 grayscale rotate-[1deg]">
       <Image width="600" height="600" src="/img/crafty.png" className="rounded-full" />
