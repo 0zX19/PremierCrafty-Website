@@ -49,7 +49,33 @@ export default function Index() {
         <div style={{ zIndex: '-1' }} className="hidden xl:block undrag opacity-10 pointer-events-none -right-[15vw] absolute top-[13vw] h-[90vw] grayscale -rotate-9">
         <Image width="600" height="600" src="/img/crafty.png" className="rounded-full" />
         </div>
-    <div className="col-span-1 grid md:grid grid-cols-1 md:grid-cols-1 lg:grid-cols-1 gap-x-8 gap-y-4 text-center max-auto">
+        <div class="max-w-screen-xl mx-auto p-5 sm:p-10 md:p-16">
+
+    <div className="rounded overflow-hidden flex flex-col max-w-xl mx-auto">
+
+        <a>
+            <img className="w-full" src="/img/bck4.png"/>
+        </a>
+        <div className="relative -mt-16 px-10 pt-5 pb-16 bg-white m-10">
+        <h1 class="animateHeader text-lg font-normal text-white/90 mt-2 text-left">Premier Crafty is a Market Server for your discord server and user needs, we also provide other services such as Top Up Diamond Mobile Legend and Premium App, please check the Product Category to see some of the services we provide. Some of the provisions that we apply include:</h1>
+            <p className="text-gray-500 text-sm">
+                Today, I’m covering one of my favorite parts of the Nordstrom Anniversary Sale: the activewear!
+            </p>
+            <p class="mt-5 text-left list-inside text-white font-semibold">
+                    1. Shop Open Order from 9.00 AM - 22.00 PM
+                    <div className="py-2"></div>
+                    2. If the customer opens the ticket above our open order hours, it will be responded or worked on the next day
+                    <div className="py-2"></div>
+                    3. Especially for discord・bot we do not accept projects that harm other parties such as spamming, scamming, raids etc.
+                    <div className="py-2"></div>
+                    4. Please Open Ticket if you want to ask for more details or are ready to make an order transaction
+                    </p>
+        </div>
+
+    </div>
+
+</div>
+    {/* <div className="col-span-1 grid md:grid grid-cols-1 md:grid-cols-1 lg:grid-cols-1 gap-x-8 gap-y-4 text-center max-auto">
           <div>
             <div class="mx-auto bg-gradient-to-br bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl rounded-xl">
                 <div class="md:flex">
@@ -89,7 +115,7 @@ export default function Index() {
                 </div>
                 </div>
             </div>
-          </div>
+          </div> */}
           <div className="py-20 mt-20">
 
         {/* Discord Bot */}
