@@ -50,7 +50,7 @@ export default function Index() {
         <Image width="600" height="600" src="/img/crafty.png" className="rounded-full" />
         </div>
     <div className="bg-gradient-to-tr from-pink-300 to-blue-300 col-span-1 grid md:grid grid-cols-1 md:grid-cols-1 lg:grid-cols-1 gap-x-8 gap-y-4 text-center max-auto">
-          <div>
+          <div className="bg-white p-7 rounded-md">
             <div class="mx-auto bg-gradient-to-br bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl rounded-xl">
                 <div class="md:flex">
                     <div class="p-8">
