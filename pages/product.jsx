@@ -34,7 +34,7 @@ export default function About() {
                 
                 {/* Source code */}
                 <a className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-evenly">
-                <img alt="sourcecode" src="/img/sourcecode.png" width="1024" className="rounded-lg" height="512" />
+                <img alt="sourcecode" src="/img/dev.png" width="1024" className="rounded-lg" height="512" />
                   <p className="text-indigo-500 text-xl font-semibold mt-5">Source code</p>
                   <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>We also serve discord bot source code with features choosen by customers. Completely made by us with our licence.</p>
                 </a>
