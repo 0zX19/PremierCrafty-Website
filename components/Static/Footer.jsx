@@ -197,7 +197,7 @@ export default function Footer() {
                                     <a className="ps-8 text-lg font-medium"><img src="/img/gmail.png" className={`w-7 h-7 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 fa-brands fa-instagram fa-lg text-white`} /></a>
                                 </Link>
                                 <Link target="_blank" href="https://www.paypal.com/paypalme/andrih1997">
-                                    <a className="ps-8 text-lg font-medium"><img src="/img/paypal.png" className={`w-7 h-7 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 fa-brands fa-instagram fa-lg text-white`} /></a>
+                                    <a className="ps-8 text-lg font-medium"><img src="/img/paypalnew.png" className={`w-7 h-7 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 fa-brands fa-instagram fa-lg text-white`} /></a>
                                 </Link>
                                 <Link target="_blank" href="https://github.com/0zX19">
                                     <a className="ps-8 text-lg font-medium"><img src="/img/github.png" className={`w-7 h-7 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 fa-brands fa-instagram fa-lg text-white`} /></a>
