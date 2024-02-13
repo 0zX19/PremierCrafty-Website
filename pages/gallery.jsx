@@ -7,7 +7,7 @@ export default function gallery() {
     <>
 <div className="py-10"></div>
     <div className="md:flex w-full justify-center">
-      <img width="500" src="/img/gallery.png" />
+      <img width="600" src="/img/gallery.png" />
       </div>
       <p className="mt-6 animateHeader text-4xl font-extrabold text-center text-white">Gallery</p>
       <div className="py-15"/>

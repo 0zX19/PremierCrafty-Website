@@ -8,7 +8,7 @@ export default function ourbot() {
         <div className="py-10"></div>
 <div className="py-4 mb-30 max-w-3xl mx-auto">
         <div className="md:flex w-full justify-center">
-            <img width="500" height="100" src="/img/bot.png" />
+            <img width="600" height="100" src="/img/bot.png" />
         </div>
             <h1 className="py-7 animateHeader text-4xl font-extrabold text-center text-white">
             Our Bots

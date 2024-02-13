@@ -8,7 +8,7 @@ export default function BotCathy() {
     <>
       <div className="w-full my-10">
         <div className="md:flex w-full justify-center">
-      <img width="500" className="rounded-lg" src="/img/cathy.png" />
+      <img width="600" className="rounded-lg" src="/img/cathy.png" />
       </div>
       <p className="mt-6 animateHeader text-4xl font-extrabold text-center text-white">
         Time to add Cathy to your server.

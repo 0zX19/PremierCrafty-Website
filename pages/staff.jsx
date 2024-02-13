@@ -9,7 +9,7 @@ export default function Staff() {
     <div className="py-10"></div>
         <div className="w-full my-10">
         <div className="md:flex w-full justify-center">
-            <img width="500" src="/img/bck3.png" />
+            <img width="600" src="/img/bck3.png" />
         </div>
             <h1 className="py-7 animateHeader text-4xl font-extrabold text-center text-white">
                 Staff & Teams
