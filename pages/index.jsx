@@ -10,7 +10,7 @@ export default function Index() {
     <>
 <div className="mt-19 max-auto py-20">
     <div className="grid grid-flow-row sm:grid-flow-col grid-rows-2 md:grid-rows-1 sm:grid-cols-2 gap-x-8 py-9 sm:py-5">
-      <div className="flex flex-col justify-center items-start row-start-2 sm:row-start-1 mr-10 px-10">
+      <div className="flex sm:flex-col flex-col justify-center items-start row-start-2 sm:row-start-2 sm:row-start-1 mr-10">
         <h1 className="antialiased text-white text-4xl font-bold lg:text-4xl xl:text-5xl text-black-600 leading-relaxed">
         Premier Crafty
         </h1>
