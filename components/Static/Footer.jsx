@@ -18,32 +18,32 @@ export default function Footer() {
                             <p className="bg-gradient-to-r from-teal-500 via-purple-500 to-orange-500 bg-clip-text text-transparent mb-4 font-bold text-lg mt-3 sm:mt-0 sm:mb-3">Company</p>
                             <div>
                             <Link href="/ourbot">
-                                <a className="text-white hover:underline text-lg font-medium">Our Bots</a>
+                                <a className="text-white text-lg font-medium">Our Bots</a>
                             </Link>
                             </div>
                             <div>
                             <Link href="/">
-                                <a className="text-white hover:underline text-lg font-medium">Bot Cathy</a>
+                                <a className="text-white text-lg font-medium">Bot Cathy</a>
                             </Link>
                             </div>
                             <div>
                             <Link href="/staff">
-                                <a className="text-white hover:underline text-lg font-medium">Staff & Teams</a>
+                                <a className="text-white text-lg font-medium">Staff & Teams</a>
                             </Link>
                             </div>
                             <div>
                             <Link href="/testimonial">
-                                <a className="text-white hover:underline text-lg font-medium">Testimonial</a>
+                                <a className="text-white text-lg font-medium">Testimonial</a>
                             </Link>
                             </div>
                             <div>
                             <Link href="/product">
-                               <a className="text-white hover:underline text-lg font-medium">Product</a>
+                               <a className="text-white text-lg font-medium">Product</a>
                             </Link>
                             </div>
                             <div>
                             <Link href="/gallery">
-                                <a className="text-white hover:underline text-lg font-medium">Gallery</a>
+                                <a className="text-white text-lg font-medium">Gallery</a>
                             </Link>
                             </div>
                         </div>
@@ -51,12 +51,12 @@ export default function Footer() {
                             <p className="bg-gradient-to-r from-teal-500 via-purple-500 to-orange-500 bg-clip-text text-transparent mb-4 font-bold text-lg mt-3 sm:mt-0 sm:mb-3">Legal</p>
                             <div>
                             <Link href="/privacy">
-                                <a className="text-white hover:underline text-lg font-medium">Privacy Policy</a>
+                                <a className="text-white text-lg font-medium">Privacy Policy</a>
                             </Link>
                             </div>
                             <div>
                             <Link href="/tos">
-                                <a className="text-white hover:underline text-lg font-medium">Terms Of Service</a>
+                                <a className="text-white text-lg font-medium">Terms Of Service</a>
                             </Link>
                             </div>
                         </div>
@@ -64,47 +64,47 @@ export default function Footer() {
                             <p className="bg-gradient-to-r from-teal-500 via-purple-500 to-orange-500 bg-clip-text text-transparent mb-4 font-bold text-lg mt-3 sm:mt-0 sm:mb-3">Our Bots</p>
                             <div>
                             <Link href="https://discord.com/api/oauth2/authorize?client_id=909383364555988993&permissions=1618568661073&scope=bot">
-                                <a className="text-white hover:underline text-lg font-medium">Cathy</a>
+                                <a className="text-white text-lg font-medium">Cathy</a>
                             </Link>
                             </div>
                             <div>
                             <Link href="https://discord.com/api/oauth2/authorize?client_id=797688230869991456&permissions=1101725223184&scope=bot%20applications.commands">
-                                <a className="text-white hover:underline text-lg font-medium">Haruka</a>
+                                <a className="text-white text-lg font-medium">Haruka</a>
                             </Link>
                             </div>
                             <div>
                             <Link href="https://discord.com/api/oauth2/authorize?client_id=944291538542940203&permissions=2196884800&scope=bot%20applications.commands">
-                                <a className="text-white hover:underline text-lg font-medium">Haruka Music</a>
+                                <a className="text-white text-lg font-medium">Haruka Music</a>
                             </Link>
                             </div>
                             <div>
                             <Link href="https://discord.com/api/oauth2/authorize?client_id=1048836503054327848&permissions=3524608&scope=bot">
-                                <a className="text-white hover:underline text-lg font-medium">Music Station 🎧</a>
+                                <a className="text-white text-lg font-medium">Music Station 🎧</a>
                             </Link>
                             </div>
                             <div>
                             <Link href="https://discord.com/api/oauth2/authorize?client_id=1043097465236238377&permissions=36964352&scope=bot">
-                                <a className="text-white hover:underline text-lg font-medium">Music Station 1</a>
+                                <a className="text-white text-lg font-medium">Music Station 1</a>
                             </Link>
                             </div>
                             <div>
                             <Link href="https://discord.com/api/oauth2/authorize?client_id=1043099317801603112&permissions=37079040&scope=bot">
-                                <a className="text-white hover:underline text-lg font-medium">Music Station 2</a>
+                                <a className="text-white text-lg font-medium">Music Station 2</a>
                             </Link>
                             </div>
                             <div>
                             <Link href="https://discord.com/api/oauth2/authorize?client_id=1019882909634666516&permissions=1515015630199&scope=applications.commands%20bot">
-                                <a className="text-white hover:underline text-lg font-medium">Callista</a>
+                                <a className="text-white text-lg font-medium">Callista</a>
                             </Link>
                             </div>
                             <div>
                             <Link href="https://discord.com/api/oauth2/authorize?client_id=833621782115778601&permissions=2184306689&scope=bot">
-                                <a className="text-white hover:underline text-lg font-medium">Amber Na</a>
+                                <a className="text-white text-lg font-medium">Amber Na</a>
                             </Link>
                             </div>
                             <div>
                             <Link href="https://discord.com/api/oauth2/authorize?client_id=1092311221476266004&permissions=2147483656&scope=bot">
-                                <a className="text-white hover:underline text-lg font-medium">Erina</a>
+                                <a className="text-white text-lg font-medium">Erina</a>
                             </Link>
                             </div>
                         </div>
@@ -112,12 +112,12 @@ export default function Footer() {
                             <p className="bg-gradient-to-r from-teal-500 via-purple-500 to-orange-500 bg-clip-text text-transparent mb-4 font-bold text-lg mt-3 sm:mt-0 sm:mb-3">Help And Support</p>
                             <div>
                             <Link href="/contact">
-                                <a className="text-white hover:underline text-lg font-medium">Contact Us</a>
+                                <a className="text-white text-lg font-medium">Contact Us</a>
                             </Link>
                             </div>
                             <div>
                             <Link href="/FAQs">
-                                <a className="text-white hover:underline text-lg font-medium">FAQs</a>
+                                <a className="text-white text-lg font-medium">FAQs</a>
                             </Link>
                             </div>
                         </div>
@@ -181,33 +181,33 @@ export default function Footer() {
                     </div>
                     <div className="mt-10 grid content-center grid-cols-1 sm:grid-cols-2 md:grid-cols-3">
                         <p className="text-white text-center sm:text-left">
-                        Copyright &copy; {new Date().getFullYear()} <a href="https://discord.gg/CV5WQuWf9G" className="text-indigo-600 hover:underline dark:text-indigo-600">Premier Crafty</a>. All rights reserved.
+                        Copyright &copy; {new Date().getFullYear()} <a target="__blank" href="https://discord.gg/CV5WQuWf9G" className="text-indigo-600 dark:text-indigo-600">Premier Crafty</a>. All rights reserved.
                         </p>
                         <div className="hidden md:flex items-center justify-center">
                             <div>
                             <ul class="text-gray-600 dark:text-gray-400">
                                 <li>
                                 <Link target="_blank" href="https://instagram.com/premiercrafty/">
-                                    <a className="hover:underline text-lg font-medium"><i className={`transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 fa-brands fa-instagram fa-lg text-white`} /></a>
+                                    <a className="text-lg font-medium"><i className={`transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 fa-brands fa-instagram fa-lg text-white`} /></a>
                                 </Link>
                                 <Link target="_blank" href="https://discord.gg/CV5WQuWf9G">
-                                    <a className="ps-8 hover:underline text-lg font-medium"><i className={`transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 fa-brands fa-discord fa-lg text-white`} /></a>
+                                    <a className="ps-8 text-lg font-medium"><i className={`transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 fa-brands fa-discord fa-lg text-white`} /></a>
                                 </Link>
                                 <Link target="_blank" href="mailto:chevlax.ab@gmail.com">
-                                    <a className="ps-8 hover:underline text-lg font-medium"><i className={`transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 fa-brands fa-google fa-lg text-white`} /></a>
+                                    <a className="ps-8 text-lg font-medium"><i className={`transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 fa-brands fa-google fa-lg text-white`} /></a>
                                 </Link>
                                 <Link target="_blank" href="https://www.paypal.com/paypalme/andrih1997">
-                                    <a className="ps-8 hover:underline text-lg font-medium"><i className={`transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 fa-brands fa-paypal fa-lg text-white`} /></a>
+                                    <a className="ps-8 text-lg font-medium"><i className={`transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 fa-brands fa-paypal fa-lg text-white`} /></a>
                                 </Link>
                                 <Link target="_blank" href="https://github.com/0zX19">
-                                    <a className="ps-8 hover:underline text-lg font-medium"><i className={`transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 fa-brands fa-github fa-lg text-white`} /></a>
+                                    <a className="ps-8 text-lg font-medium"><i className={`transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 fa-brands fa-github fa-lg text-white`} /></a>
                                 </Link>
                                 </li>
                                 </ul>
                             </div>
                         </div>
-                        <p className="text-white text-center sm:text-right text-opacity-50">
-                            Created by: <a href="https://github.com/0zX19" className="text-cyan-400">Andri Hermawan</a>
+                        <p className="text-white text-center sm:text-right">
+                            Created by: <a target="__blank" href="https://github.com/0zX19" className="text-indigo-600 dark:text-indigo-600">Andri Hermawan</a>
                         </p>
                     </div>
                 </div>
