@@ -188,19 +188,19 @@ export default function Footer() {
                             <ul class="text-gray-600 dark:text-gray-400">
                                 <li>
                                 <Link target="_blank" href="https://instagram.com/premiercrafty/">
-                                    <a className="text-lg font-medium"><img src="/img/instagram.png" className={`w-6 h-6 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 fa-brands fa-instagram fa-lg text-white`} /></a>
+                                    <a className="text-lg font-medium"><img src="/img/instagram.png" className={`w-7 h-7 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 fa-brands fa-instagram fa-lg text-white`} /></a>
                                 </Link>
                                 <Link target="_blank" href="https://discord.gg/CV5WQuWf9G">
-                                    <a className="ps-8 text-lg font-medium"><i className={`transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 fa-brands fa-discord fa-lg text-white`} /></a>
+                                    <a className="ps-8 text-lg font-medium"><img src="/img/discord.png" className={`w-7 h-7 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 fa-brands fa-instagram fa-lg text-white`} /></a>
                                 </Link>
                                 <Link target="_blank" href="mailto:chevlax.ab@gmail.com">
-                                    <a className="ps-8 text-lg font-medium"><i className={`transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 fa-brands fa-google fa-lg text-white`} /></a>
+                                    <a className="ps-8 text-lg font-medium"><img src="/img/gmail.png" className={`w-7 h-7 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 fa-brands fa-instagram fa-lg text-white`} /></a>
                                 </Link>
                                 <Link target="_blank" href="https://www.paypal.com/paypalme/andrih1997">
-                                    <a className="ps-8 text-lg font-medium"><i className={`transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 fa-brands fa-paypal fa-lg text-white`} /></a>
+                                    <a className="ps-8 text-lg font-medium"><img src="/img/paypal.png" className={`w-7 h-7 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 fa-brands fa-instagram fa-lg text-white`} /></a>
                                 </Link>
                                 <Link target="_blank" href="https://github.com/0zX19">
-                                    <a className="ps-8 text-lg font-medium"><i className={`transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 fa-brands fa-github fa-lg text-white`} /></a>
+                                    <a className="ps-8 text-lg font-medium"><img src="/img/github.png" className={`w-7 h-7 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 fa-brands fa-instagram fa-lg text-white`} /></a>
                                 </Link>
                                 </li>
                                 </ul>
