@@ -98,7 +98,7 @@ export default function Index() {
             <div className="flex md:flex sm:flex w-full">
               <div className="w-full md:full">
                 <span className="undrag pointer-events-none -top-[10vw] h-[34vw] items-center justify-items-end">
-                  <img width="470" src="/img/discordbot.png"></img>
+                  <img width="600" src="/img/discordbot.png"></img>
                 </span>
               </div>
             </div>
@@ -124,7 +124,7 @@ export default function Index() {
               <div className="flex md:flex sm:flex w-full">
               <div className="w-full md:full">
                 <span className="undrag pointer-events-none -top-[10vw] h-[34vw] items-center justify-items-end">
-                  <img width="590" height="512" src="/img/dev.png"></img>
+                  <img width="600" height="512" src="/img/dev.png"></img>
                 </span>
               </div>
             </div>
@@ -138,7 +138,7 @@ export default function Index() {
             <div className="flex md:flex sm:flex w-full">
               <div className="w-full md:full">
                 <span className="undrag pointer-events-none -top-[10vw] h-[34vw] items-center justify-items-end">
-                  <img width="590" height="512" src="/img/templatecode.png"></img>
+                  <img width="600" height="512" src="/img/templatecode.png"></img>
                 </span>
               </div>
             </div>
@@ -164,7 +164,7 @@ export default function Index() {
               <div className="flex md:flex sm:flex w-full">
               <div className="w-full md:full">
                 <span className="undrag pointer-events-none -top-[10vw] h-[34vw] items-center justify-items-end">
-                  <img width="470" height="512" src="/img/discordbot.png"></img>
+                  <img width="600" height="512" src="/img/discordbot.png"></img>
                 </span>
               </div>
             </div>
@@ -204,7 +204,7 @@ export default function Index() {
               <div className="flex md:flex sm:flex w-full">
               <div className="w-full md:full">
                 <span className="undrag pointer-events-none -top-[10vw] h-[34vw] items-center justify-items-end">
-                  <img width="470" height="512" src="/img/graphicdesign.png"></img>
+                  <img width="600" height="512" src="/img/graphicdesign.png"></img>
                 </span>
               </div>
             </div>
