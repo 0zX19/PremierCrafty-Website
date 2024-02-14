@@ -49,7 +49,7 @@ export default function Index() {
         <div style={{ zIndex: '-1' }} className="hidden xl:block undrag opacity-10 pointer-events-none -right-[15vw] absolute top-[13vw] h-[90vw] grayscale -rotate-9">
         <Image width="600" height="600" src="/img/crafty.png" className="rounded-full" />
         </div>
-    <div className="col-span-1 grid md:grid grid-cols-1 md:grid-cols-1 lg:grid-cols-2 gap-x-8 gap-y-4 text-center">
+    <div className="grid grid-flow-row sm:grid-flow-col grid-rows-2 md:grid-rows-1 sm:grid-cols-2 gap-x-8 py-9 sm:py-5">
           <div>
             <div class="ring-2 ring-blue-500 ring-offset-4 ring-offset-slate-50 dark:ring-offset-slate-900 bg-gradient-to-br bg-neutral-800/10 hover:bg-neutral-800/20 p-5 shadow-lg hover:shadow-xl rounded-xl">
                 <div class="md:flex">
