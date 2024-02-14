@@ -57,7 +57,7 @@ export default function Index() {
             </div>
         </div>
         <div className="py-12 px-6 lg:px-12 max-w-xl lg:max-w-5xl lg:w-1/2 rounded-t-none border lg:rounded-lg">
-        <h2 class="animateHeader text-lg font-normal text-white/90 mt-2 text-center">Premier Crafty is a Market Server for your discord server and user needs, we also provide other services such as Top Up Diamond Mobile Legend and Premium App, please check the Product Category to see some of the services we provide. Some of the provisions that we apply include:</h2>
+        <h2 className="animateHeader text-lg font-normal text-white/90 mt-2 text-center">Premier Crafty is a Market Server for your discord server and user needs, we also provide other services such as Top Up Diamond Mobile Legend and Premium App, please check the Product Category to see some of the services we provide. Some of the provisions that we apply include:</h2>
             <p className="mt-4 text-gray-600">
                     1. Shop Open Order from 9.00 AM - 22.00 PM
                     <div className="py-2"></div>
