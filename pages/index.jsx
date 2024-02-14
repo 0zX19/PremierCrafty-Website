@@ -49,7 +49,31 @@ export default function Index() {
         <div style={{ zIndex: '-1' }} className="hidden xl:block undrag opacity-10 pointer-events-none -right-[15vw] absolute top-[13vw] h-[90vw] grayscale -rotate-9">
         <Image width="600" height="600" src="/img/crafty.png" className="rounded-full" />
         </div>
-    <div className="col-span-1 grid md:grid grid-cols-1 md:grid-cols-1 lg:grid-cols-1 gap-x-8 gap-y-4 text-center">
+        <div className="px-2 py-20 w-full flex justify-center">
+    <div className="bg-white lg:mx-8 lg:flex lg:max-w-5xl lg:shadow-lg rounded-lg">
+        <div className="lg:w-1/2">
+            <div className="lg:scale-110 h-80 bg-cover lg:h-full rounded-b-none border lg:rounded-lg"
+                style="background-image:url('https://images.unsplash.com/photo-1517694712202-14dd9538aa97')">
+            </div>
+        </div>
+        <div className="py-12 px-6 lg:px-12 max-w-xl lg:max-w-5xl lg:w-1/2 rounded-t-none border lg:rounded-lg">
+        <h2 class="animateHeader text-lg font-normal text-white/90 mt-2 text-center">Premier Crafty is a Market Server for your discord server and user needs, we also provide other services such as Top Up Diamond Mobile Legend and Premium App, please check the Product Category to see some of the services we provide. Some of the provisions that we apply include:</h2>
+            <p className="mt-4 text-gray-600">
+                    1. Shop Open Order from 9.00 AM - 22.00 PM
+                    <div className="py-2"></div>
+                    2. If the customer opens the ticket above our open order hours, it will be responded or worked on the next day
+                    <div className="py-2"></div>
+                    3. Especially for discord・bot we do not accept projects that harm other parties such as spamming, scamming, raids etc.
+                    <div className="py-2"></div>
+                    4. Please Open Ticket if you want to ask for more details or are ready to make an order transaction
+            </p>
+            <div className="mt-8">
+                <a href="#" className="bg-gray-900 text-gray-100 px-5 py-3 font-semibold rounded">Start Now</a>
+            </div>
+        </div>
+    </div>
+</div>
+    {/* <div className="col-span-1 grid md:grid grid-cols-1 md:grid-cols-1 lg:grid-cols-1 gap-x-8 gap-y-4 text-center">
           <div>
             <div class="ring-2 ring-blue-500 ring-offset-4 ring-offset-slate-50 dark:ring-offset-slate-900 bg-gradient-to-br bg-neutral-800/10 hover:bg-neutral-800/20 p-5 shadow-lg hover:shadow-xl rounded-xl">
                 <div class="md:flex">
@@ -89,7 +113,7 @@ export default function Index() {
                 </div>
                 </div>
             </div>
-          </div>
+          </div> */}
           <div className="py-20 mt-20">
 
         {/* Discord Bot */}
