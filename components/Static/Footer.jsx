@@ -32,7 +32,7 @@ export default function Footer() {
                             </Link>
                             </div>
                             <div>
-                            <Link href="/feednack">
+                            <Link href="/feedback">
                                 <a className="text-white text-lg font-medium">Feedback</a>
                             </Link>
                             </div>
