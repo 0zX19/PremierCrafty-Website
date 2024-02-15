@@ -28,16 +28,13 @@ export default function Staff() {
 {/* Owner */}
                 {/* Merta */}
                 <a className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-evenly place-content-center">
-                <h5 className="mt-1 leading-tight text-2xl text-indigo-500 text-center">Owner</h5>
+                <h5 className="mt-1 leading-tight text-2xl text-indigo-500 text-center font-semibold">Owner</h5>
                 <h2 className="mt-1 text-2xl font-semibold text-white text-center">! ☠ | mer.</h2>
                   <img alt="Merta" src="/img/merta.png" width="1024" className="rounded-lg transition duration-700 ease-in-out" height="512" />
                   <div className="uppercase tracking-wide text-sm text-indigo-500 font-semibold mt-5">IT Support</div>
                   <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}> Hi people.
 I am mer. Founder of <a className="text-blue" href="https://discord.gg/CV5WQuWf9G">Premier Crafty</a> and engineer of any discord servers. I am using discord since 2016 and start to be a server engineer since 2018. Currently starting a shop for custom discord bot, server engineer, etc. You can join our official server to check more details of us ❤</p>
                 <div class="mt-6 pr-4 lg:pb-0 w-4/5 lg:w-full mx-auto flex flex-wrap items-center justify-evenly">
-                <a target="_blank" rel="norefferer" href="https://discord.gg/CV5WQuWf9G" className="text-gray-400 hover:text-gray-900 dark:hover:text-white shadow-lg transition-all ease-out duration-300">
-                    <img src="/img/discord.png" className={`w-6 h-6 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 text-white`} />
-                </a>
                 <a target="_blank" rel="norefferer" href="https://discord.com/users/294048373969911819" className="text-gray-400 hover:text-gray-900 dark:hover:text-white shadow-lg transition-all ease-out duration-300">
                     <img src="/img/discord.png" className={`w-6 h-6 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 text-white`} />
                 </a>
@@ -52,7 +49,7 @@ I am mer. Founder of <a className="text-blue" href="https://discord.gg/CV5WQuWf9
 {/* Developer */}
          {/* Toki */}
             <a className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-evenly place-content-center">
-                <h5 className="mt-1 leading-tight text-2xl text-indigo-500 text-center">
+                <h5 className="mt-1 leading-tight text-2xl text-indigo-500 text-center font-semibold">
                     Developer
                 </h5>
                 <h2 className="mt-1 text-2xl font-semibold text-white text-center">1intan99</h2>
@@ -61,10 +58,10 @@ I am mer. Founder of <a className="text-blue" href="https://discord.gg/CV5WQuWf9
                   <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>Just a simple person.</p>
                 <div class="mt-6 pr-4 lg:pb-0 w-4/5 lg:w-full mx-auto flex flex-wrap items-center justify-evenly">
                 <a target="_blank" rel="norefferer" href="https://discord.com/users/242969117479403520" className="text-gray-400 hover:text-gray-900 dark:hover:text-white shadow-lg transition-all ease-out duration-300">
-                    <i className={`cursor-pointer fa-brands fa-discord fa-2x text-white`}/>
+                    <img src="/img/discord.png" className={`w-6 h-6 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 text-white`} />
                 </a>
                 <a target="_blank" rel="norefferer" href="https://github.com/ameliakiara" className="text-gray-400 hover:text-gray-900 dark:hover:text-white shadow-lg transition-all ease-out duration-300">
-                    <i className={`cursor-pointer fa-brands fa-github fa-2x text-white`}/>
+                    <img src="/img/github.png" className={`w-6 h-6 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 text-white`} />
                 </a>
 			</div>
                 </a>
@@ -72,7 +69,7 @@ I am mer. Founder of <a className="text-blue" href="https://discord.gg/CV5WQuWf9
 
         {/* Andri Hermawan */}
         <a className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-evenly place-content-center">
-                <h5 className="mt-1 leading-tight text-2xl text-indigo-500 text-center">Developer</h5>
+                <h5 className="mt-1 leading-tight text-2xl text-indigo-500 text-center font-semibold">Developer</h5>
                 <h2 className="mt-1 text-2xl font-semibold text-white text-center">Λndri Hermawan</h2>
                   <img alt="andri" src="/img/andri.png" width="1024" className="rounded-lg transition duration-700 ease-in-out" height="512" />
                   <div className="uppercase tracking-wide text-sm text-indigo-500 font-semibold mt-5">Web Developer/Discord Bot Developer</div>
@@ -94,7 +91,7 @@ I am mer. Founder of <a className="text-blue" href="https://discord.gg/CV5WQuWf9
 
             {/* ninjaswf */}
             <a className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-evenly place-content-center">
-                <h5 className="mt-1 leading-tight text-2xl text-indigo-500 text-center">Developer</h5>
+                <h5 className="mt-1 leading-tight text-2xl text-indigo-500 text-center font-semibold">Developer</h5>
                 <h2 className="mt-1 text-2xl font-semibold text-white text-center">ninjaswf</h2>
                   <img alt="andri" src="/img/key.png" width="1024" className="rounded-lg transition duration-700 ease-in-out" height="512" />
                   <div className="uppercase tracking-wide text-sm text-indigo-500 font-semibold mt-5">Bot Discord Developer</div>
@@ -123,7 +120,7 @@ I am mer. Founder of <a className="text-blue" href="https://discord.gg/CV5WQuWf9
 {/* Staff */}
         {/* Awan Amora */}
             <a className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-evenly place-content-center">
-                <h5 className="mt-1 leading-tight text-2xl text-indigo-500 text-center">Staff</h5>
+                <h5 className="mt-1 leading-tight text-2xl text-indigo-500 text-center font-semibold">Staff</h5>
                 <h2 className="mt-1 text-2xl font-semibold text-white text-center">Awan Amora</h2>
                   <img alt="awan" src="/img/awan2.jpg" width="1024" className="rounded-lg transition duration-700 ease-in-out" height="512" />
                   <div className="uppercase tracking-wide text-sm text-indigo-500 font-semibold mt-5">Media Digital</div>
@@ -145,7 +142,7 @@ I am mer. Founder of <a className="text-blue" href="https://discord.gg/CV5WQuWf9
 
         {/* Claraaa */}
             <a className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-evenly place-content-center">
-                <h5 className="mt-1 leading-tight text-2xl text-indigo-500 text-center">Staff</h5>
+                <h5 className="mt-1 leading-tight text-2xl text-indigo-500 text-center font-semibold">Staff</h5>
                 <h2 className="mt-1 text-2xl font-semibold text-white text-center">Claraaa</h2>
                   <img alt="clara" src="/img/clara.jpg" width="1024" className="rounded-lg transition duration-700 ease-in-out" height="512" />
                   <div className="uppercase tracking-wide text-sm text-indigo-500 font-semibold mt-5">Marketing</div>
@@ -164,7 +161,7 @@ I am mer. Founder of <a className="text-blue" href="https://discord.gg/CV5WQuWf9
 
         {/* ElZestia */}
                 <a className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-evenly place-content-center">
-                <h5 className="mt-1 leading-tight text-2xl text-indigo-500 text-center">Developer</h5>
+                <h5 className="mt-1 leading-tight text-2xl text-indigo-500 text-center font-semibold">Developer</h5>
                 <h2 className="mt-1 text-2xl font-semibold text-white text-center">ElZestia</h2>
                   <img alt="clara" src="/img/el.png" width="1024" className="rounded-lg transition duration-700 ease-in-out" height="512" />
                   <div className="uppercase tracking-wide text-sm text-indigo-500 font-semibold mt-5">Web Developer/Bot Discord Developer</div>
@@ -174,7 +171,7 @@ I am mer. Founder of <a className="text-blue" href="https://discord.gg/CV5WQuWf9
 
                 {/* Almera */}
                 <a className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-evenly place-content-center">
-                <h5 className="mt-1 leading-tight text-2xl text-indigo-500 text-center">Staff</h5>
+                <h5 className="mt-1 leading-tight text-2xl text-indigo-500 text-center font-semibold">Staff</h5>
                 <h2 className="mt-1 text-2xl font-semibold text-white text-center">Almera</h2>
                   <img alt="clara" src="/img/almera.png" width="1024" className="rounded-lg transition duration-700 ease-in-out" height="512" />
                   <div className="uppercase tracking-wide text-sm text-indigo-500 font-semibold mt-5">Designer</div>
