@@ -55,7 +55,7 @@ export default function Index() {
       <div class="ring-2 ring-blue-500 ring-offset-4 ring-offset-slate-50 dark:ring-offset-slate-900 bg-gradient-to-br bg-neutral-800/10 hover:bg-neutral-800/20 p-5 shadow-lg hover:shadow-xl rounded-xl">
                 <div class="md:flex">
                     <div class="p-8">
-                    <h1 class="animateHeader text-lg font-normal text-white/90 mt-2 text-left">Premier Crafty is a Market Server for your discord server and user needs, we also provide other services such as Top Up Diamond Mobile Legend and Premium App, please check the Product Category to see some of the services we provide. Some of the provisions that we apply include:</h1>
+                    <h1 class="animateHeader text-lg font-semibold text-white/90 mt-2 text-left">Premier Crafty is a Market Server for your discord server and user needs, we also provide other services such as Top Up Diamond Mobile Legend and Premium App, please check the Product Category to see some of the services we provide. Some of the provisions that we apply include:</h1>
                     <div className="select-none flex pb-6 justify-center mt-6 space-x-4 items-center text-gray-400">
                       <svg
                         xmlns="http://www.w3.org/2000/svg"
