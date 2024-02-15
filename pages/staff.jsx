@@ -76,13 +76,13 @@ I am mer. Founder of <a className="text-blue" href="https://discord.gg/CV5WQuWf9
                   <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>Hi there 👋</p>
                 <div class="mt-6 pr-4 lg:pb-0 w-4/5 lg:w-full mx-auto flex flex-wrap items-center justify-evenly">
                 <a target="_blank" rel="norefferer" href="https://discord.com/users/795708124442918913" className="text-gray-400 hover:text-gray-900 dark:hover:text-white shadow-lg transition-all ease-out duration-300">
-                    <i className={`cursor-pointer fa-brands fa-discord fa-2x text-white`}/>
+                    <img src="/img/discord.png" className={`w-6 h-6 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 text-white`} />
                 </a>
                 <a target="_blank" rel="norefferer" href="https://github.com/0zX19" className="text-gray-400 hover:text-gray-900 dark:hover:text-white shadow-lg transition-all ease-out duration-300">
-                    <i className={`cursor-pointer fa-brands fa-github fa-2x text-white`}/>
+                    <img src="/img/github.png" className={`w-6 h-6 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 text-white`} />
                 </a>
                 <a target="_blank" rel="norefferer" href="https://instagram.com/andrih_19/" className="text-gray-400 hover:text-gray-900 dark:hover:text-white shadow-lg transition-all ease-out duration-300">
-                    <i className={`cursor-pointer fa-brands fa-instagram fa-2x text-white`}/>
+                    <img src="/img/instagram.png" className={`w-6 h-6 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 text-white`} />
                 </a>
 			</div>
                 </a>
@@ -98,19 +98,19 @@ I am mer. Founder of <a className="text-blue" href="https://discord.gg/CV5WQuWf9
                   <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>Heyy im keyy, from indonesia, If you spend your whole life waiting for the storm, you’ll never enjoy the sunshine.</p>
                 <div class="mt-6 pr-4 lg:pb-0 w-4/5 lg:w-full mx-auto flex flex-wrap items-center justify-evenly">
                 <a target="_blank" rel="norefferer" href="https://discord.com/users/332879996383264768" className="text-gray-400 hover:text-gray-900 dark:hover:text-white shadow-lg transition-all ease-out duration-300">
-                    <i className={`cursor-pointer fa-brands fa-discord fa-2x text-white`}/>
+                    <img src="/img/discord.png" className={`w-6 h-6 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 text-white`} />
                 </a>
                 <a target="_blank" rel="norefferer" href="https://github.com/Keyyskuy" className="text-gray-400 hover:text-gray-900 dark:hover:text-white shadow-lg transition-all ease-out duration-300">
-                    <i className={`cursor-pointer fa-brands fa-github fa-2x text-white`}/>
+                    <img src="/img/github.png" className={`w-6 h-6 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 text-white`} />
                 </a>
                 <a target="_blank" rel="norefferer" href="https://www.instagram.com/spookyyend/" className="text-gray-400 hover:text-gray-900 dark:hover:text-white shadow-lg transition-all ease-out duration-300">
-                    <i className={`cursor-pointer fa-brands fa-instagram fa-2x text-white`}/>
+                    <img src="/img/instagram.png" className={`w-6 h-6 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 text-white`} />
                 </a>
                 <a target="_blank" rel="norefferer" href="mailto:2021.shoob@gmail.com" className="text-gray-400 hover:text-gray-900 dark:hover:text-white shadow-lg transition-all ease-out duration-300">
-                    <i className={`cursor-pointer fa-duotone fa-mailbox fa-2x text-white`}/>
+                    <img src="/img/gmail.png" className={`w-6 h-6 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 text-white`} />
                 </a>
                 <a target="_blank" rel="norefferer" href="https://www.youtube.com/@SpookyyEnd" className="text-gray-400 hover:text-gray-900 dark:hover:text-white shadow-lg transition-all ease-out duration-300">
-                    <i className={`cursor-pointer fa-brands fa-youtube fa-2x text-white`}/>
+                    <img src="/img/youtube.png" className={`w-6 h-6 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 text-white`} />
                 </a>
 			</div>
                 </a>
@@ -127,13 +127,13 @@ I am mer. Founder of <a className="text-blue" href="https://discord.gg/CV5WQuWf9
                   <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}> hi everyone im awan, such an honor to be your assistant.</p>
                 <div class="mt-6 pr-4 lg:pb-0 w-4/5 lg:w-full mx-auto flex flex-wrap items-center justify-evenly">
                 <a target="_blank" rel="norefferer" href="mailto:felgun11@gmail.com" className="text-gray-400 hover:text-gray-900 dark:hover:text-white shadow-lg transition-all ease-out duration-300">
-                    <i className={`cursor-pointer fa-duotone fa-mailbox fa-2x text-white`}/>
+                    <img src="/img/gmail.png" className={`w-6 h-6 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 text-white`} />
                 </a>
                 <a target="_blank" rel="norefferer" href="https://discord.com/users/515872234317807617" className="text-gray-400 hover:text-gray-900 dark:hover:text-white shadow-lg transition-all ease-out duration-300">
-                    <i className={`cursor-pointer fa-brands fa-discord fa-2x text-white`}/>
+                    <img src="/img/discord.png" className={`w-6 h-6 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 text-white`} />
                 </a>
                 <a target="_blank" rel="norefferer" href="https://www.instagram.com/lowkeyfely/" className="text-gray-400 hover:text-gray-900 dark:hover:text-white shadow-lg transition-all ease-out duration-300">
-                    <i className={`cursor-pointer fa-brands fa-instagram fa-2x text-white`}/>
+                    <img src="/img/instagram.png" className={`w-6 h-6 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 text-white`} />
                 </a>
 			</div>
                 </a>
@@ -149,10 +149,10 @@ I am mer. Founder of <a className="text-blue" href="https://discord.gg/CV5WQuWf9
                   <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>im Claraa, from Vietnam. Part of Premier Crafty as a marketing staff.</p>
                 <div class="mt-6 pr-4 lg:pb-0 w-4/5 lg:w-full mx-auto flex flex-wrap items-center justify-evenly">
                 <a target="_blank" rel="norefferer" href="mailto:claracathrine09@gmail.com" className="text-gray-400 hover:text-gray-900 dark:hover:text-white shadow-lg transition-all ease-out duration-300">
-                    <i className={`cursor-pointer fa-duotone fa-mailbox fa-2x text-white`}/>
+                    <img src="/img/gmail.png" className={`w-6 h-6 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 text-white`} />
                 </a>
                 <a target="_blank" rel="norefferer" href="https://discord.com/users/750393138249465937" className="text-gray-400 hover:text-gray-900 dark:hover:text-white shadow-lg transition-all ease-out duration-300">
-                    <i className={`cursor-pointer fa-brands fa-discord fa-2x text-white`}/>
+                    <img src="/img/discord.png" className={`w-6 h-6 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 text-white`} />
                 </a>
 			</div>
                 </a>
@@ -178,16 +178,16 @@ I am mer. Founder of <a className="text-blue" href="https://discord.gg/CV5WQuWf9
                   <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>Hi! Im Almeera, freelance design and part of Premier Crafty Crew. If you need VA/VO or dubber, you can contact me by clicking button bellows. I'm active in sosial media, mostly IG and Discord.</p>
                 <div class="mt-6 pr-4 lg:pb-0 w-4/5 lg:w-full mx-auto flex flex-wrap items-center justify-evenly">
                 <a target="_blank" rel="norefferer" href="mailto:chaca.roissa@gmail.com" className="text-gray-400 hover:text-gray-900 dark:hover:text-white shadow-lg transition-all ease-out duration-300">
-                    <i className={`cursor-pointer fa-duotone fa-mailbox fa-2x text-white`}/>
+                    <img src="/img/gmail.png" className={`w-6 h-6 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 text-white`} />
                 </a>
                 <a target="_blank" rel="norefferer" href="https://discord.com/users/955101736245264425" className="text-gray-400 hover:text-gray-900 dark:hover:text-white shadow-lg transition-all ease-out duration-300">
-                    <i className={`cursor-pointer fa-brands fa-discord fa-2x text-white`}/>
+                    <img src="/img/discord.png" className={`w-6 h-6 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 text-white`} />
                 </a>
                 <a target="_blank" rel="norefferer" href=" https://www.instagram.com/cha.reine" className="text-gray-400 hover:text-gray-900 dark:hover:text-white shadow-lg transition-all ease-out duration-300">
-                    <i className={`cursor-pointer fa-brands fa-instagram fa-2x text-white`}/>
+                    <img src="/img/instagram.png" className={`w-6 h-6 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 text-white`} />
                 </a>
-                <a target="_blank" rel="norefferer" href=" https://www.instagram.com/cha.reine" className="text-gray-400 hover:text-gray-900 dark:hover:text-white shadow-lg transition-all ease-out duration-300">
-                    <i className={`cursor-pointer fa-brands fa-tiktok fa-2x text-white`}/>
+                <a target="_blank" rel="norefferer" href=" https://www.tiktok.com/@_lovelyal" className="text-gray-400 hover:text-gray-900 dark:hover:text-white shadow-lg transition-all ease-out duration-300">
+                    <img src="/img/tiktok.png" className={`w-6 h-6 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 text-white`} />
                 </a>
 			</div>
                 </a>
@@ -203,10 +203,10 @@ I am mer. Founder of <a className="text-blue" href="https://discord.gg/CV5WQuWf9
                   <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>Just think of life as a game. You don't need to win, the important thing is to have fun.</p>
                 <div class="mt-6 pr-4 lg:pb-0 w-4/5 lg:w-full mx-auto flex flex-wrap items-center justify-evenly">
                 <a target="_blank" rel="norefferer" href=" https://twitter.com/ibalkocak_" className="text-gray-400 hover:text-gray-900 dark:hover:text-white shadow-lg transition-all ease-out duration-300">
-                    <i className={`cursor-pointer fa-brands fa-twitter fa-2x text-white`}/>
+                    <img src="/img/twitter.png" className={`w-6 h-6 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 text-white`} />
                 </a>
                 <a target="_blank" rel="norefferer" href="https://github.com/MomoPi-Dark" className="text-gray-400 hover:text-gray-900 dark:hover:text-white shadow-lg transition-all ease-out duration-300">
-                    <i className={`cursor-pointer fa-brands fa-github fa-2x text-white`}/>
+                    <img src="/img/github.png" className={`w-6 h-6 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 text-white`} />
                 </a>
                 </div>
                 </a>
