@@ -32,8 +32,8 @@ export default function Footer() {
                             </Link>
                             </div>
                             <div>
-                            <Link href="/testimonial">
-                                <a className="text-white text-lg font-medium">Testimonial</a>
+                            <Link href="/feednack">
+                                <a className="text-white text-lg font-medium">Feedback</a>
                             </Link>
                             </div>
                             <div>
