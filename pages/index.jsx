@@ -89,7 +89,7 @@ export default function Index() {
                       </div>
             </div>
             <div className="flex md:flex sm:flex xs:flex w-full">
-              <div className="w-full justify-between">
+              <div className="w-full justify-center">
               <iframe src="https://discord.com/widget?id=921023335356313600&theme=dark" className="lg:hidden rounded-xl mb-5 max-w-md mx-auto bg-center bg-contain" width="400" height="500" allowtransparency="true" sandbox="allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts"></iframe>     
                       <div className="md:flex">
                           <div className="md:shrink-0">
