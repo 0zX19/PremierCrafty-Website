@@ -1,6 +1,7 @@
 import Link from "next/link";
 import Image from "next/image";
 import Tippy from '@tippyjs/react';
+import { BsRobot, BsShareFill  } from "react-icons/bs";
 
 export default function BotCathy() {
 	
