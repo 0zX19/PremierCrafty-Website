@@ -11,7 +11,7 @@ export default function BotCathy() {
       <img width="600" className="rounded-lg" src="/img/cathy.png" />
       </div>
       <p className="mt-6 animateHeader text-4xl font-extrabold text-center text-white">
-        Time to add Cathy to your server.
+        Time to add Cathy to <span class="text-indigo-600">your server</span>.
         </p>
         <p className="animateHeader text-white text-opacity-50 text-center mt-5 text-xl">
         Multipurpose discord bot using english language, helpfull for your server events and daily activity
@@ -62,10 +62,10 @@ export default function BotCathy() {
           <div className="col-span-4">
             <p className="text-white text-4xl font-bold text-center" dangerouslySetInnerHTML={{ __html:"Cathy" }} />
             <p className="text-white text-md font-medium text-gray-500/75" dangerouslySetInnerHTML={{ __html: "How about creating the best environment to relax yourself with your own emotions?" }}/>
-            <a href="https://discord.com/api/oauth2/authorize?client_id=909383364555988993&permissions=1618568661073&scope=bot" className={"mt-10 flex items-center px-4 justify-center gap-x-2 shadow-lg shadow-amber-600/20 cursor-pointer rounded-xl py-4 font-medium bg-gradient-to-r from-amber-700 to-amber-500 hover:opacity-80 transition duration-200 text-white"}>
+            <a href="https://discord.com/api/oauth2/authorize?client_id=909383364555988993&permissions=1618568661073&scope=bot" className={"mt-10 flex items-center px-4 justify-center gap-x-2 shadow-lg shadow-amber-600/20 cursor-pointer rounded-xl py-4 font-medium bg-gradient-to-r from-cyan-500 to-blue-500 hover:bg-gradient-to-bl focus:ring-4 focus:outline-none focus:ring-cyan-300 dark:focus:ring-cyan-800 hover:bg-indigo-500 text-white"}>
               <i className="fas fa-robot mr-2" /> Invite Cathy
             </a>
-            <a href="https://discord.gg/CV5WQuWf9G" className={"mt-10 flex items-center px-4 justify-center gap-x-2 shadow-lg shadow-amber-600/20 cursor-pointer rounded-xl py-4 font-medium bg-gradient-to-r from-amber-700 to-amber-500 hover:opacity-80 transition duration-200 text-white"}>
+            <a href="https://discord.gg/CV5WQuWf9G" className={"mt-10 flex items-center px-4 justify-center gap-x-2 shadow-lg shadow-amber-600/20 cursor-pointer rounded-xl py-4 font-medium bg-gradient-to-r from-cyan-500 to-blue-500 hover:bg-gradient-to-bl focus:ring-4 focus:outline-none focus:ring-cyan-300 dark:focus:ring-cyan-800 hover:bg-indigo-500 text-white"}>
               <i className="fa fa-share-alt" /> Join Our Server
             </a>
           </div>
