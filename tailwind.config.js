@@ -59,5 +59,6 @@ module.exports = {
     plugins: [
         require('@tailwindcss/line-clamp'),
         require('flowbite/plugin'),
+        require('daisyui'),
     ],
 };
