@@ -21,199 +21,44 @@ export default function Staff() {
         <div style={{ zIndex: '-1' }} className="hidden xl:block undrag opacity-10 pointer-events-none -right-[15vw] absolute top-[13vw] h-[90vw] grayscale -rotate-9">
         <Image width="600" height="600" src="/img/crafty.png" className="rounded-full" />
         </div>
-<div className="py-4 place-content-center">
-<div className="py-4"/>
-        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 xl:grid-cols-3 w-full gap-10 items-center justify-items-center lg:items-start mt-5 lg:mt-0 rounded-lg h-auto justify-evenly place-content-center ease-out duration-300">
-        
-{/* Owner */}
-                {/* Merta */}
-                <a className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-evenly place-content-center">
-                <h5 className="mt-1 leading-tight text-2xl text-indigo-500 text-center font-semibold">Owner</h5>
-                <h2 className="mt-1 text-2xl font-semibold text-white text-center">! ☠ | mer.</h2>
-                  <img alt="Merta" src="/img/merta.png" width="1024" className="rounded-lg transition duration-700 ease-in-out" height="512" />
-                  <div className="uppercase tracking-wide text-sm text-indigo-500 font-semibold mt-5">IT Support</div>
-                  <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}> Hi people.
-I am mer. Founder of <a className="text-blue" href="https://discord.gg/CV5WQuWf9G">Premier Crafty</a> and engineer of any discord servers. I am using discord since 2016 and start to be a server engineer since 2018. Currently starting a shop for custom discord bot, server engineer, etc. You can join our official server to check more details of us ❤</p>
-                <div class="mt-6 pr-4 lg:pb-0 w-4/5 lg:w-full mx-auto flex flex-wrap items-center justify-evenly">
-                <a target="_blank" rel="norefferer" href="https://discord.com/users/294048373969911819" className="text-gray-400 hover:text-gray-900 dark:hover:text-white shadow-lg transition-all ease-out duration-300">
-                    <img src="/img/discord.png" className={`w-6 h-6 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 text-white`} />
-                </a>
-                <a target="_blank" rel="norefferer" href="https://github.com/mertaperdana" className="text-gray-400 hover:text-gray-900 dark:hover:text-white shadow-lg transition-all ease-out duration-300">
-                    <img src="/img/instagram.png" className={`w-6 h-6 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 text-white`} />
-                </a>
+        <section className="py-6 dark:bg-gray-800 dark:text-gray-100">
+	<div className="container flex flex-col items-center justify-center p-4 mx-auto space-y-8 sm:p-10">
+		<h1 className="text-4xl font-bold leadi text-center sm:text-5xl">Our team</h1>
+		<p className="max-w-2xl text-center dark:text-gray-400">At a assumenda quas cum earum ut itaque commodi saepe rem aspernatur quam natus quis nihil quod, hic explicabo doloribus magnam neque, exercitationem eius sunt!</p>
+		<div className="flex flex-row flex-wrap-reverse justify-center">
+			<div className="flex flex-col justify-center m-8 text-center">
+				<img alt="" className="self-center flex-shrink-0 w-24 h-24 mb-4 bg-center bg-cover rounded-full dark:bg-gray-500" src="https://source.unsplash.com/100x100/?portrait?0" />
+				<p className="text-xl font-semibold leadi">Leroy Jenkins</p>
+				<p className="dark:text-gray-400">Visual Designer</p>
 			</div>
-                </a>
-                {/* akhir Merta */}
-{/* Akhir Owner */}
-
-{/* Developer */}
-         {/* Toki */}
-            <a className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-evenly place-content-center">
-                <h5 className="mt-1 leading-tight text-2xl text-indigo-500 text-center font-semibold">
-                    Developer
-                </h5>
-                <h2 className="mt-1 text-2xl font-semibold text-white text-center">1intan99</h2>
-                  <img alt="toki" src="/img/lintang.png" width="1024" className="rounded-lg transition duration-700 ease-in-out" height="512" />
-                  <div className="uppercase tracking-wide text-sm text-indigo-500 font-semibold mt-5">Bot Discord Developer</div>
-                  <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>Just a simple person.</p>
-                <div class="mt-6 pr-4 lg:pb-0 w-4/5 lg:w-full mx-auto flex flex-wrap items-center justify-evenly">
-                <a target="_blank" rel="norefferer" href="https://discord.com/users/242969117479403520" className="text-gray-400 hover:text-gray-900 dark:hover:text-white shadow-lg transition-all ease-out duration-300">
-                    <img src="/img/discord.png" className={`w-6 h-6 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 text-white`} />
-                </a>
-                <a target="_blank" rel="norefferer" href="https://github.com/ameliakiara" className="text-gray-400 hover:text-gray-900 dark:hover:text-white shadow-lg transition-all ease-out duration-300">
-                    <img src="/img/github.png" className={`w-6 h-6 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 text-white`} />
-                </a>
+			<div className="flex flex-col justify-center m-8 text-center">
+				<img alt="" className="self-center flex-shrink-0 w-24 h-24 mb-4 bg-center bg-cover rounded-full dark:bg-gray-500" src="https://source.unsplash.com/100x100/?portrait?1" />
+				<p className="text-xl font-semibold leadi">Leroy Jenkins</p>
+				<p className="dark:text-gray-400">Visual Designer</p>
 			</div>
-                </a>
-            {/* akhir Toki */}
-
-        {/* Andri Hermawan */}
-        <a className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-evenly place-content-center">
-                <h5 className="mt-1 leading-tight text-2xl text-indigo-500 text-center font-semibold">Developer</h5>
-                <h2 className="mt-1 text-2xl font-semibold text-white text-center">Λndri Hermawan</h2>
-                  <img alt="andri" src="/img/andri.png" width="1024" className="rounded-lg transition duration-700 ease-in-out" height="512" />
-                  <div className="uppercase tracking-wide text-sm text-indigo-500 font-semibold mt-5">Web Developer/Discord Bot Developer</div>
-                  <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>Hi there 👋</p>
-                <div class="mt-6 pr-4 lg:pb-0 w-4/5 lg:w-full mx-auto flex flex-wrap items-center justify-evenly">
-                <a target="_blank" rel="norefferer" href="https://discord.com/users/795708124442918913" className="text-gray-400 hover:text-gray-900 dark:hover:text-white shadow-lg transition-all ease-out duration-300">
-                    <img src="/img/discord.png" className={`w-6 h-6 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 text-white`} />
-                </a>
-                <a target="_blank" rel="norefferer" href="https://github.com/0zX19" className="text-gray-400 hover:text-gray-900 dark:hover:text-white shadow-lg transition-all ease-out duration-300">
-                    <img src="/img/github.png" className={`w-6 h-6 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 text-white`} />
-                </a>
-                <a target="_blank" rel="norefferer" href="https://instagram.com/andrih_19/" className="text-gray-400 hover:text-gray-900 dark:hover:text-white shadow-lg transition-all ease-out duration-300">
-                    <img src="/img/instagram.png" className={`w-6 h-6 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 text-white`} />
-                </a>
+			<div className="flex flex-col justify-center m-8 text-center">
+				<img alt="" className="self-center flex-shrink-0 w-24 h-24 mb-4 bg-center bg-cover rounded-full dark:bg-gray-500" src="https://source.unsplash.com/100x100/?portrait?2" />
+				<p className="text-xl font-semibold leadi">Leroy Jenkins</p>
+				<p className="dark:text-gray-400">Visual Designer</p>
 			</div>
-                </a>
-            {/* akhir Andri Hermawan */}
-
-
-            {/* ninjaswf */}
-            <a className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-evenly place-content-center">
-                <h5 className="mt-1 leading-tight text-2xl text-indigo-500 text-center font-semibold">Developer</h5>
-                <h2 className="mt-1 text-2xl font-semibold text-white text-center">ninjaswf</h2>
-                  <img alt="andri" src="/img/key.png" width="1024" className="rounded-lg transition duration-700 ease-in-out" height="512" />
-                  <div className="uppercase tracking-wide text-sm text-indigo-500 font-semibold mt-5">Bot Discord Developer</div>
-                  <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>Heyy im keyy, from indonesia, If you spend your whole life waiting for the storm, you’ll never enjoy the sunshine.</p>
-                <div class="mt-6 pr-4 lg:pb-0 w-4/5 lg:w-full mx-auto flex flex-wrap items-center justify-evenly">
-                <a target="_blank" rel="norefferer" href="https://discord.com/users/332879996383264768" className="text-gray-400 hover:text-gray-900 dark:hover:text-white shadow-lg transition-all ease-out duration-300">
-                    <img src="/img/discord.png" className={`w-6 h-6 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 text-white`} />
-                </a>
-                <a target="_blank" rel="norefferer" href="https://github.com/Keyyskuy" className="text-gray-400 hover:text-gray-900 dark:hover:text-white shadow-lg transition-all ease-out duration-300">
-                    <img src="/img/github.png" className={`w-6 h-6 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 text-white`} />
-                </a>
-                <a target="_blank" rel="norefferer" href="https://www.instagram.com/spookyyend/" className="text-gray-400 hover:text-gray-900 dark:hover:text-white shadow-lg transition-all ease-out duration-300">
-                    <img src="/img/instagram.png" className={`w-6 h-6 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 text-white`} />
-                </a>
-                <a target="_blank" rel="norefferer" href="mailto:2021.shoob@gmail.com" className="text-gray-400 hover:text-gray-900 dark:hover:text-white shadow-lg transition-all ease-out duration-300">
-                    <img src="/img/gmail.png" className={`w-6 h-6 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 text-white`} />
-                </a>
-                <a target="_blank" rel="norefferer" href="https://www.youtube.com/@SpookyyEnd" className="text-gray-400 hover:text-gray-900 dark:hover:text-white shadow-lg transition-all ease-out duration-300">
-                    <img src="/img/youtube.png" className={`w-6 h-6 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 text-white`} />
-                </a>
+			<div className="flex flex-col justify-center m-8 text-center">
+				<img alt="" className="self-center flex-shrink-0 w-24 h-24 mb-4 bg-center bg-cover rounded-full dark:bg-gray-500" src="https://source.unsplash.com/100x100/?portrait?3" />
+				<p className="text-xl font-semibold leadi">Leroy Jenkins</p>
+				<p className="dark:text-gray-400">Visual Designer</p>
 			</div>
-                </a>
-            {/* akhir ninjaswf */}
-{/* Akhir Developer */}
-
-{/* Staff */}
-        {/* Awan Amora */}
-            <a className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-evenly place-content-center">
-                <h5 className="mt-1 leading-tight text-2xl text-indigo-500 text-center font-semibold">Staff</h5>
-                <h2 className="mt-1 text-2xl font-semibold text-white text-center">Awan Amora</h2>
-                  <img alt="awan" src="/img/awan2.jpg" width="1024" className="rounded-lg transition duration-700 ease-in-out" height="512" />
-                  <div className="uppercase tracking-wide text-sm text-indigo-500 font-semibold mt-5">Media Digital</div>
-                  <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}> hi everyone im awan, such an honor to be your assistant.</p>
-                <div class="mt-6 pr-4 lg:pb-0 w-4/5 lg:w-full mx-auto flex flex-wrap items-center justify-evenly">
-                <a target="_blank" rel="norefferer" href="mailto:felgun11@gmail.com" className="text-gray-400 hover:text-gray-900 dark:hover:text-white shadow-lg transition-all ease-out duration-300">
-                    <img src="/img/gmail.png" className={`w-6 h-6 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 text-white`} />
-                </a>
-                <a target="_blank" rel="norefferer" href="https://discord.com/users/515872234317807617" className="text-gray-400 hover:text-gray-900 dark:hover:text-white shadow-lg transition-all ease-out duration-300">
-                    <img src="/img/discord.png" className={`w-6 h-6 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 text-white`} />
-                </a>
-                <a target="_blank" rel="norefferer" href="https://www.instagram.com/lowkeyfely/" className="text-gray-400 hover:text-gray-900 dark:hover:text-white shadow-lg transition-all ease-out duration-300">
-                    <img src="/img/instagram.png" className={`w-6 h-6 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 text-white`} />
-                </a>
+			<div className="flex flex-col justify-center m-8 text-center">
+				<img alt="" className="self-center flex-shrink-0 w-24 h-24 mb-4 bg-center bg-cover rounded-full dark:bg-gray-500" src="https://source.unsplash.com/100x100/?portrait?4" />
+				<p className="text-xl font-semibold leadi">Leroy Jenkins</p>
+				<p className="dark:text-gray-400">Visual Designer</p>
 			</div>
-                </a>
-            {/* akhir Awan Amora */}
-
-
-        {/* Claraaa */}
-            <a className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-evenly place-content-center">
-                <h5 className="mt-1 leading-tight text-2xl text-indigo-500 text-center font-semibold">Staff</h5>
-                <h2 className="mt-1 text-2xl font-semibold text-white text-center">Claraaa</h2>
-                  <img alt="clara" src="/img/clara.jpg" width="1024" className="rounded-lg transition duration-700 ease-in-out" height="512" />
-                  <div className="uppercase tracking-wide text-sm text-indigo-500 font-semibold mt-5">Marketing</div>
-                  <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>im Claraa, from Vietnam. Part of Premier Crafty as a marketing staff.</p>
-                <div class="mt-6 pr-4 lg:pb-0 w-4/5 lg:w-full mx-auto flex flex-wrap items-center justify-evenly">
-                <a target="_blank" rel="norefferer" href="mailto:claracathrine09@gmail.com" className="text-gray-400 hover:text-gray-900 dark:hover:text-white shadow-lg transition-all ease-out duration-300">
-                    <img src="/img/gmail.png" className={`w-6 h-6 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 text-white`} />
-                </a>
-                <a target="_blank" rel="norefferer" href="https://discord.com/users/750393138249465937" className="text-gray-400 hover:text-gray-900 dark:hover:text-white shadow-lg transition-all ease-out duration-300">
-                    <img src="/img/discord.png" className={`w-6 h-6 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 text-white`} />
-                </a>
+			<div className="flex flex-col justify-center m-8 text-center">
+				<img alt="" className="self-center flex-shrink-0 w-24 h-24 mb-4 bg-center bg-cover rounded-full dark:bg-gray-500" src="https://source.unsplash.com/100x100/?portrait?5" />
+				<p className="text-xl font-semibold leadi">Leroy Jenkins</p>
+				<p className="dark:text-gray-400">Visual Designer</p>
 			</div>
-                </a>
-        {/* Akhir Claraaa */}
-
-
-        {/* ElZestia */}
-                <a className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-evenly place-content-center">
-                <h5 className="mt-1 leading-tight text-2xl text-indigo-500 text-center font-semibold">Developer</h5>
-                <h2 className="mt-1 text-2xl font-semibold text-white text-center">ElZestia</h2>
-                  <img alt="clara" src="/img/el.png" width="1024" className="rounded-lg transition duration-700 ease-in-out" height="512" />
-                  <div className="uppercase tracking-wide text-sm text-indigo-500 font-semibold mt-5">Web Developer/Bot Discord Developer</div>
-                  <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>Yes</p>
-                </a>
-        {/* Akhir ElZestia */}
-
-                {/* Almera */}
-                <a className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-evenly place-content-center">
-                <h5 className="mt-1 leading-tight text-2xl text-indigo-500 text-center font-semibold">Staff</h5>
-                <h2 className="mt-1 text-2xl font-semibold text-white text-center">Almera</h2>
-                  <img alt="clara" src="/img/almera.png" width="1024" className="rounded-lg transition duration-700 ease-in-out" height="512" />
-                  <div className="uppercase tracking-wide text-sm text-indigo-500 font-semibold mt-5">Designer</div>
-                  <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>Hi! Im Almeera, freelance design and part of Premier Crafty Crew. If you need VA/VO or dubber, you can contact me by clicking button bellows. I'm active in sosial media, mostly IG and Discord.</p>
-                <div class="mt-6 pr-4 lg:pb-0 w-4/5 lg:w-full mx-auto flex flex-wrap items-center justify-evenly">
-                <a target="_blank" rel="norefferer" href="mailto:chaca.roissa@gmail.com" className="text-gray-400 hover:text-gray-900 dark:hover:text-white shadow-lg transition-all ease-out duration-300">
-                    <img src="/img/gmail.png" className={`w-6 h-6 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 text-white`} />
-                </a>
-                <a target="_blank" rel="norefferer" href="https://discord.com/users/955101736245264425" className="text-gray-400 hover:text-gray-900 dark:hover:text-white shadow-lg transition-all ease-out duration-300">
-                    <img src="/img/discord.png" className={`w-6 h-6 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 text-white`} />
-                </a>
-                <a target="_blank" rel="norefferer" href=" https://www.instagram.com/cha.reine" className="text-gray-400 hover:text-gray-900 dark:hover:text-white shadow-lg transition-all ease-out duration-300">
-                    <img src="/img/instagram.png" className={`w-6 h-6 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 text-white`} />
-                </a>
-                <a target="_blank" rel="norefferer" href=" https://www.tiktok.com/@_lovelyal" className="text-gray-400 hover:text-gray-900 dark:hover:text-white shadow-lg transition-all ease-out duration-300">
-                    <img src="/img/tiktok.png" className={`w-6 h-6 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 text-white`} />
-                </a>
-			</div>
-                </a>
-        {/* Akhir Almera */}
-
-        
-                {/* bukanpausorca */}
-                <a className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-evenly place-content-center">
-                <h5 className="mt-1 leading-tight text-2xl text-indigo-500 text-center">Developer</h5>
-                <h2 className="mt-1 text-2xl font-semibold text-white text-center">bukanpausorca</h2>
-                  <img alt="clara" src="/img/bukanpausorca.png" width="1024" className="rounded-lg transition duration-700 ease-in-out" height="512" />
-                  <div className="uppercase tracking-wide text-sm text-indigo-500 font-semibold mt-5">Bot Discord Developer</div>
-                  <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>Just think of life as a game. You don't need to win, the important thing is to have fun.</p>
-                <div class="mt-6 pr-4 lg:pb-0 w-4/5 lg:w-full mx-auto flex flex-wrap items-center justify-evenly">
-                <a target="_blank" rel="norefferer" href=" https://twitter.com/ibalkocak_" className="text-gray-400 hover:text-gray-900 dark:hover:text-white shadow-lg transition-all ease-out duration-300">
-                    <img src="/img/twitter.png" className={`w-6 h-6 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 text-white`} />
-                </a>
-                <a target="_blank" rel="norefferer" href="https://github.com/MomoPi-Dark" className="text-gray-400 hover:text-gray-900 dark:hover:text-white shadow-lg transition-all ease-out duration-300">
-                    <img src="/img/github.png" className={`w-6 h-6 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 text-white`} />
-                </a>
-                </div>
-                </a>
-        {/* Akhir bukanpausorca */}
-{/* Akhir Staff */}
-            </div>
-        </div>
+		</div>
+	</div>
+</section>
         <div className="py-10"></div>
     </>
   )
