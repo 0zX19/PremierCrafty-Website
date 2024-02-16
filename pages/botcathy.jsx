@@ -14,7 +14,7 @@ export default function BotCathy() {
       <p className="mt-6 animateHeader text-4xl font-extrabold text-center text-white">
         Time to add Cathy to <span class="text-indigo-600">your server</span>.
         </p>
-        <p className="animateHeader text-white text-opacity-50 text-center mt-5 text-xl">
+        <p className="animateHeader text-white text-opacity-50 text-center mt-5 text-xl font-semibold">
         Multipurpose discord bot using english language, helpfull for your server events and daily activity
 	      </p>
         <div className="animateHeader mt-10 flex flex-wrap items-center justify-center gap-x-5 gap-y-5" width="16">
