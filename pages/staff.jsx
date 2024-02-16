@@ -142,7 +142,7 @@ export default function Staff() {
                     <img src="/img/discord.png" className={`w-6 h-6 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 text-white`} />
                 </a>
                 <a target="_blank" rel="norefferer" href="https://github.com/ameliakiara" className="text-gray-400 hover:text-gray-900 dark:hover:text-white shadow-lg transition-all ease-out duration-300">
-                    <img src="/img/github.png" className={`w-6 h-6 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 text-white`} />
+                    <img src="/img/github new.png" className={`w-6 h-6 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 text-white`} />
                 </a>
 				</div>
 			</div>
@@ -158,7 +158,7 @@ export default function Staff() {
                     <img src="/img/discord.png" className={`w-6 h-6 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 text-white`} />
                 </a>
                 <a target="_blank" rel="norefferer" href="https://github.com/0zX19" className="text-gray-400 hover:text-gray-900 dark:hover:text-white shadow-lg transition-all ease-out duration-300">
-                    <img src="/img/github.png" className={`w-6 h-6 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 text-white`} />
+                    <img src="/img/github new.png" className={`w-6 h-6 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 text-white`} />
                 </a>
                 <a target="_blank" rel="norefferer" href="https://instagram.com/andrih_19/" className="text-gray-400 hover:text-gray-900 dark:hover:text-white shadow-lg transition-all ease-out duration-300">
                     <img src="/img/instagram.png" className={`w-6 h-6 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 text-white`} />
