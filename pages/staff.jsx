@@ -21,54 +21,6 @@ export default function Staff() {
         <div style={{ zIndex: '-1' }} className="hidden xl:block undrag opacity-10 pointer-events-none -right-[15vw] absolute top-[13vw] h-[90vw] grayscale -rotate-9">
         <Image width="600" height="600" src="/img/crafty.png" className="rounded-full" />
         </div>
-        <section className="bg-white dark:bg-gray-900 rounded-lg">
-	<div className="container px-6 py-10 mx-auto">
-	<h1 class="text-2xl font-semibold text-center text-gray-800 capitalize lg:text-3xl dark:text-white">Our Executive Staff</h1>
-		<div className="grid grid-cols-1 gap-8 mt-8 xl:mt-16 md:grid-cols-2 xl:grid-cols-4">
-        {/* Almera */}
-		<div class="flex flex-col items-center p-8 transition-colors duration-300 transform border cursor-pointer rounded-xl hover:border-transparent group hover:bg-blue-600 dark:border-gray-700 dark:hover:border-transparent">
-			<img class="object-cover w-32 h-32 rounded-full ring-4 ring-gray-300" src="/img/almera.png" alt=""/>
-
-                <h1 class="mt-4 text-2xl font-semibold text-gray-700 capitalize dark:text-white group-hover:text-white">Almera</h1>
-
-                <p class="mt-2 text-gray-500 capitalize dark:text-gray-300 group-hover:text-gray-300">Designer</p>
-
-                <div class="flex items-center justify-center p-3 space-x-3">
-                <a target="_blank" rel="norefferer" href="mailto:chaca.roissa@gmail.com" className="text-gray-400 hover:text-gray-900 dark:hover:text-white shadow-lg transition-all ease-out duration-300">
-                    <img src="/img/gmail.png" className={`w-6 h-6 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 text-white`} />
-                </a>
-                <a target="_blank" rel="norefferer" href="https://discord.com/users/955101736245264425" className="text-gray-400 hover:text-gray-900 dark:hover:text-white shadow-lg transition-all ease-out duration-300">
-                    <img src="/img/discord.png" className={`w-6 h-6 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 text-white`} />
-                </a>
-                <a target="_blank" rel="norefferer" href=" https://www.instagram.com/cha.reine" className="text-gray-400 hover:text-gray-900 dark:hover:text-white shadow-lg transition-all ease-out duration-300">
-                    <img src="/img/instagram.png" className={`w-6 h-6 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 text-white`} />
-                </a>
-                <a target="_blank" rel="norefferer" href=" https://www.tiktok.com/@_lovelyal" className="text-gray-400 hover:text-gray-900 dark:hover:text-white shadow-lg transition-all ease-out duration-300">
-                    <img src="/img/tiktok.png" className={`w-6 h-6 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 text-white`} />
-                </a>
-                </div>
-            </div>
-            {/* Claraaa */}
-			<div class="flex flex-col items-center p-8 transition-colors duration-300 transform border cursor-pointer rounded-xl hover:border-transparent group hover:bg-blue-600 dark:border-gray-700 dark:hover:border-transparent">
-			<img class="object-cover w-32 h-32 rounded-full ring-4 ring-gray-300" src="/img/clara.jpg" alt=""/>
-
-                <h1 class="mt-4 text-2xl font-semibold text-gray-700 capitalize dark:text-white group-hover:text-white">Claraaa</h1>
-
-                <p class="mt-2 text-gray-500 capitalize dark:text-gray-300 group-hover:text-gray-300">Marketing</p>
-
-                <div class="flex items-center justify-center p-3 space-x-3">
-                <a target="_blank" rel="norefferer" href="mailto:claracathrine09@gmail.com" className="text-gray-400 hover:text-gray-900 dark:hover:text-white shadow-lg transition-all ease-out duration-300">
-                    <img src="/img/gmail.png" className={`w-6 h-6 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 text-white`} />
-                </a>
-                <a target="_blank" rel="norefferer" href="https://discord.com/users/750393138249465937" className="text-gray-400 hover:text-gray-900 dark:hover:text-white shadow-lg transition-all ease-out duration-300">
-                    <img src="/img/discord.png" className={`w-6 h-6 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 text-white`} />
-                </a>
-                </div>
-            </div>
-		</div>
-	</div>
-</section>
-<div className="py-20 mt-20"/>
 <section class="bg-white dark:bg-gray-900 rounded-lg">
     <div class="container px-6 py-10 mx-auto">
         <h1 class="text-2xl font-semibold text-center text-gray-800 capitalize lg:text-3xl dark:text-white">Our Executive Developer</h1>
@@ -179,6 +131,53 @@ export default function Staff() {
             </div>
         </div>
     </div>
+</section>
+<section className="bg-white dark:bg-gray-900 rounded-lg">
+	<div className="container px-6 py-10 mx-auto">
+	<h1 class="text-2xl font-semibold text-center text-gray-800 capitalize lg:text-3xl dark:text-white">Our Executive Staff</h1>
+		<div className="grid grid-cols-1 gap-8 mt-8 xl:mt-16 md:grid-cols-2 xl:grid-cols-4">
+        {/* Almera */}
+		<div class="flex flex-col items-center p-8 transition-colors duration-300 transform border cursor-pointer rounded-xl hover:border-transparent group hover:bg-blue-600 dark:border-gray-700 dark:hover:border-transparent">
+			<img class="object-cover w-32 h-32 rounded-full ring-4 ring-gray-300" src="/img/almera.png" alt=""/>
+
+                <h1 class="mt-4 text-2xl font-semibold text-gray-700 capitalize dark:text-white group-hover:text-white">Almera</h1>
+
+                <p class="mt-2 text-gray-500 capitalize dark:text-gray-300 group-hover:text-gray-300">Designer</p>
+
+                <div class="flex items-center justify-center p-3 space-x-3">
+                <a target="_blank" rel="norefferer" href="mailto:chaca.roissa@gmail.com" className="text-gray-400 hover:text-gray-900 dark:hover:text-white shadow-lg transition-all ease-out duration-300">
+                    <img src="/img/gmail.png" className={`w-6 h-6 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 text-white`} />
+                </a>
+                <a target="_blank" rel="norefferer" href="https://discord.com/users/955101736245264425" className="text-gray-400 hover:text-gray-900 dark:hover:text-white shadow-lg transition-all ease-out duration-300">
+                    <img src="/img/discord.png" className={`w-6 h-6 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 text-white`} />
+                </a>
+                <a target="_blank" rel="norefferer" href=" https://www.instagram.com/cha.reine" className="text-gray-400 hover:text-gray-900 dark:hover:text-white shadow-lg transition-all ease-out duration-300">
+                    <img src="/img/instagram.png" className={`w-6 h-6 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 text-white`} />
+                </a>
+                <a target="_blank" rel="norefferer" href=" https://www.tiktok.com/@_lovelyal" className="text-gray-400 hover:text-gray-900 dark:hover:text-white shadow-lg transition-all ease-out duration-300">
+                    <img src="/img/tiktok.png" className={`w-6 h-6 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 text-white`} />
+                </a>
+                </div>
+            </div>
+            {/* Claraaa */}
+			<div class="flex flex-col items-center p-8 transition-colors duration-300 transform border cursor-pointer rounded-xl hover:border-transparent group hover:bg-blue-600 dark:border-gray-700 dark:hover:border-transparent">
+			<img class="object-cover w-32 h-32 rounded-full ring-4 ring-gray-300" src="/img/clara.jpg" alt=""/>
+
+                <h1 class="mt-4 text-2xl font-semibold text-gray-700 capitalize dark:text-white group-hover:text-white">Claraaa</h1>
+
+                <p class="mt-2 text-gray-500 capitalize dark:text-gray-300 group-hover:text-gray-300">Marketing</p>
+
+                <div class="flex items-center justify-center p-3 space-x-3">
+                <a target="_blank" rel="norefferer" href="mailto:claracathrine09@gmail.com" className="text-gray-400 hover:text-gray-900 dark:hover:text-white shadow-lg transition-all ease-out duration-300">
+                    <img src="/img/gmail.png" className={`w-6 h-6 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 text-white`} />
+                </a>
+                <a target="_blank" rel="norefferer" href="https://discord.com/users/750393138249465937" className="text-gray-400 hover:text-gray-900 dark:hover:text-white shadow-lg transition-all ease-out duration-300">
+                    <img src="/img/discord.png" className={`w-6 h-6 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 text-white`} />
+                </a>
+                </div>
+            </div>
+		</div>
+	</div>
 </section>
         <div className="py-10"></div>
      </>
