@@ -39,11 +39,6 @@ export default function AwardApp({ Component, pageProps }) {
     },
     {
       link: true,
-      name: "Contact Us",
-      href: "/contact",
-    },
-    {
-      link: true,
       name: "Product",
       href: "/product",
     },
