@@ -31,7 +31,7 @@ export default function Index() {
         </a>
         </div>
       </div>
-      <div className="skeleton flex md:flex sm:flex w-full">
+      <div className="flex md:flex sm:flex w-full">
         <div className="w-full h-full justify-between">
           <span className="undrag pointer-events-none -top-[10vw] h-[34vw] items-center justify-between shadow-2xl">
             <img width="650" src="/img/banner2.jpg" className="rounded-lg drop-shadow-xl"></img>
