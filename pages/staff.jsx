@@ -152,7 +152,7 @@ export default function Staff() {
                 </div>
             </div>
 			<div class="flex flex-col items-center p-8 transition-colors duration-300 transform border cursor-pointer rounded-xl hover:border-transparent group hover:bg-blue-600 dark:border-gray-700 dark:hover:border-transparent">
-                <img class="object-cover w-32 h-32 rounded-full ring-4 ring-gray-300" src="/img/key.png" alt=""/>
+                <img class="object-cover w-32 h-32 rounded-full ring-4 ring-gray-300" src="/img/el.png" alt=""/>
 
                 <h1 class="mt-4 text-2xl font-semibold text-gray-700 capitalize dark:text-white group-hover:text-white">ElZestia</h1>
 
