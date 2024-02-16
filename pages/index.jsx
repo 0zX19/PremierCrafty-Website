@@ -283,7 +283,7 @@ export default function Index() {
         </div>
       {/* Akhir Graphic Design */}
           </div>
-          <section className="bg-gradient-to-br from-neutral-900/90 to-neutral-900/50 rounded-lg">
+          <section className="ring-2 ring-blue-500 ring-offset-4 ring-offset-slate-50 dark:ring-offset-slate-900 bg-gradient-to-br from-neutral-900/90 to-neutral-900/50 rounded-lg">
           <div className="container flex flex-col justify-center px-4 py-8 mx-auto md:p-8">
             <h2 className="text-2xl font-semibold sm:text-4xl text-white">Frequently Asked <span class="text-indigo-600">Questions</span></h2>
             <p className="mt-4 mb-8 dark:text-gray-400">FAQs Source Code</p>
