@@ -2,11 +2,9 @@ import Link from "next/link";
 import Image from "next/image";
 import Tippy from '@tippyjs/react';
 import { BsBoxArrowRight  } from "react-icons/bs";
-import { useRouter } from "next/router";
-import { useState } from "react";
 
 export default function Index() {
-	const [clicked, setClicked] = useState(false);
+	
   return (
     <>
     <>
@@ -20,24 +18,16 @@ export default function Index() {
         <p className="antialiased text-black-500 mt-4 mb-6 text-lg text-white font-semibold"> Welcome to Premier Crafty, a place that provides <a className="font-semibold text-white">server building services</a>, <a className="font-semibold text-white">discord bots</a>, <a className="font-semibold text-white">design</a>, which of course can make your server look more attractive</p>
         <div className="flex flex-col space-y-4 sm:items-center sm:justify-center sm:flex-row sm:space-y-0 sm:space-x-4 lg:justify-start">
         <a target="__blank" href="https://discord.gg/GYNcxGSQ4B">
-           <button
-                className="ring-2 ring-blue-500 ring-offset-4 ring-offset-slate-50 dark:ring-offset-slate-900 font-semibold mt-2 flex justify-between text-white bg-gradient-to-r from-cyan-500 to-blue-500 hover:bg-gradient-to-bl focus:ring-4 focus:outline-none focus:ring-cyan-300 dark:focus:ring-cyan-800 rounded-lg text-sm text-center py-3 lg:py-4 px-12 lg:px-13 items-center hover:bg-indigo-500 delay-150 drop-shadow-2xl"
-                onClick={() => {
-                    setClicked(true);
-                }}
-            >
-                {clicked ? <i className="fad fa-spinner-third fa-spin text-white" /> : <><i className='cursor-pointer fa-brands fa-discord fa-sm text-white mr-2' />Join Our Server</>}
-            </button>
+          <button className="ring-2 ring-blue-500 ring-offset-4 ring-offset-slate-50 dark:ring-offset-slate-900 font-semibold mt-2 flex justify-between text-white bg-gradient-to-r from-cyan-500 to-blue-500 hover:bg-gradient-to-bl focus:ring-4 focus:outline-none focus:ring-cyan-300 dark:focus:ring-cyan-800 rounded-lg text-sm text-center py-3 lg:py-4 px-12 lg:px-13 items-center hover:bg-indigo-500 delay-150 drop-shadow-2xl">
+          <i className={`cursor-pointer fa-brands fa-discord fa-sm text-white mr-2`}/>
+          Join Our Server
+          </button>
         </a>
         <a target="__blank" href="/FAQs">
-        <button
-                className="ring-2 ring-blue-500 ring-offset-4 ring-offset-slate-50 dark:ring-offset-slate-900 font-semibold mt-2 flex justify-between text-white bg-gradient-to-r from-cyan-500 to-blue-500 hover:bg-gradient-to-bl focus:ring-4 focus:outline-none focus:ring-cyan-300 dark:focus:ring-cyan-800 rounded-lg text-sm text-center py-3 lg:py-4 px-12 lg:px-13 items-center hover:bg-indigo-500 delay-150 drop-shadow-2xl"
-                onClick={() => {
-                    setClicked(true);
-                }}
-            >
-                {clicked ? <i className="fad fa-spinner-third fa-spin text-white" /> : <><i className='cursor-pointer fa fa-question-circle fa-sm text-white mr-2' />FAQs</>}
-            </button>
+          <button className="ring-2 ring-blue-500 ring-offset-4 ring-offset-slate-50 dark:ring-offset-slate-900 font-semibold mt-2 flex justify-between text-white bg-gradient-to-r from-cyan-500 to-blue-500 hover:bg-gradient-to-bl focus:ring-4 focus:outline-none focus:ring-cyan-300 dark:focus:ring-cyan-800 rounded-lg text-sm text-center py-3 lg:py-4 px-12 lg:px-13 items-center hover:bg-indigo-500 delay-150 drop-shadow-2xl">
+          <i className={`cursor-pointer fa fa-question-circle fa-sm text-white mr-2`}/>
+          FAQs
+          </button>
         </a>
         </div>
       </div>
