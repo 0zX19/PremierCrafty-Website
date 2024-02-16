@@ -7,7 +7,6 @@ import { useState } from "react";
 
 export default function Index() {
 	const [clicked, setClicked] = useState(false);
-const router = useRouter();
   return (
     <>
     <>
@@ -25,7 +24,6 @@ const router = useRouter();
                 className="ring-2 ring-blue-500 ring-offset-4 ring-offset-slate-50 dark:ring-offset-slate-900 font-semibold mt-2 flex justify-between text-white bg-gradient-to-r from-cyan-500 to-blue-500 hover:bg-gradient-to-bl focus:ring-4 focus:outline-none focus:ring-cyan-300 dark:focus:ring-cyan-800 rounded-lg text-sm text-center py-3 lg:py-4 px-12 lg:px-13 items-center hover:bg-indigo-500 delay-150 drop-shadow-2xl"
                 onClick={() => {
                     setClicked(true);
-                    router.back();
                 }}
             >
                 {clicked ? <i className="fad fa-spinner-third fa-spin text-white" /> : <><i className='cursor-pointer fa-brands fa-discord fa-sm text-white mr-2' />Join Our Server</>}
@@ -36,7 +34,6 @@ const router = useRouter();
                 className="ring-2 ring-blue-500 ring-offset-4 ring-offset-slate-50 dark:ring-offset-slate-900 font-semibold mt-2 flex justify-between text-white bg-gradient-to-r from-cyan-500 to-blue-500 hover:bg-gradient-to-bl focus:ring-4 focus:outline-none focus:ring-cyan-300 dark:focus:ring-cyan-800 rounded-lg text-sm text-center py-3 lg:py-4 px-12 lg:px-13 items-center hover:bg-indigo-500 delay-150 drop-shadow-2xl"
                 onClick={() => {
                     setClicked(true);
-                    router.back();
                 }}
             >
                 {clicked ? <i className="fad fa-spinner-third fa-spin text-white" /> : <><i className='cursor-pointer fa fa-question-circle fa-sm text-white mr-2' />FAQs</>}
