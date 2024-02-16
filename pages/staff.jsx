@@ -24,7 +24,7 @@ export default function Staff() {
         <section className="py-6">
 	<div className="container flex flex-col items-center justify-center p-4 mx-auto sm:p-10">
 		<div className="flex flex-row flex-wrap-reverse justify-center mt-8">
-         {/* Almera */}
+         {/* bukanpausorca */}
         <div className="flex flex-col justify-center w-full px-8 mx-6 my-12 text-center rounded-md md:w-96 lg:w-80 xl:w-64 dark:bg-gray-100 dark:text-gray-800">
 				<img alt="" className="self-center flex-shrink-0 w-24 h-24 -mt-12 bg-center bg-cover rounded-full dark:bg-gray-500" src="/img/bukanpausorca.png" />
 				<div className="flex-1 my-4">
@@ -33,7 +33,7 @@ export default function Staff() {
 				</div>
 				<div className="flex items-center justify-center p-3 space-x-3 border-t-2">
                 <a target="_blank" rel="norefferer" href=" https://twitter.com/ibalkocak_" className="text-gray-400 hover:text-gray-900 dark:hover:text-white shadow-lg transition-all ease-out duration-300">
-                    <img src="/img/twitter.png" className={`w-6 h-6 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 text-white`} />
+                    <img src="/img/x new.png" className={`w-6 h-6 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 text-white`} />
                 </a>
                 <a target="_blank" rel="noopener noreferrer" href="https://github.com/MomoPi-Dark" title="GitHub" className="text-gray-400 hover:text-gray-900 dark:hover:text-white shadow-lg transition-all ease-out duration-300">
 						<svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 32 32" className="w-5 h-5">
