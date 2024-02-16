@@ -16,7 +16,7 @@ export default function FAQs() {
         <div style={{ zIndex: '-1' }} className="hidden xl:block undrag opacity-10 pointer-events-none -right-[15vw] absolute top-[13vw] h-[90vw] grayscale -rotate-9">
         <Image width="600" height="600" src="/img/crafty.png" className="rounded-full" />
         </div>
-        <section className="dark:bg-gray-800 dark:text-gray-100">
+        <section className="bg-gradient-to-br from-neutral-900/90 to-neutral-900/50">
           <div className="container flex flex-col justify-center px-4 py-8 mx-auto md:p-8">
             <h2 className="text-2xl font-semibold sm:text-4xl">Frequently Asked <span class="text-indigo-600">Questions</span></h2>
             <p className="mt-4 mb-8 dark:text-gray-400">FAQs Source Code</p>
