@@ -229,7 +229,7 @@ export default function Index() {
             <div className="space-y-4">
               <details className="w-full border rounded-lg">
                 <summary className="px-4 py-6 focus:outline-none focus-visible:ri text-white">What is Source Code?</summary>
-                <p className="px-4 py-6 pt-0 ml-4 -mt-4 text-gray-400 dark:text-gray-400">A: Surce Code is a pure code that has been made in such a way and its logic by the <a className="text-purple-600 hover:underline dark:text-purple-500">Premier Crafty</a> and <a className="text-purple-600 hover:underline dark:text-purple-500">Dev Raiden</a> team.</p>
+                <p className="px-4 py-6 pt-0 ml-4 -mt-4 text-gray-400 dark:text-gray-400">Source Code is a pure code that has been made in such a way and its logic by the <a className="text-purple-600 hover:underline dark:text-purple-500">Premier Crafty</a> and <a className="text-purple-600 hover:underline dark:text-purple-500">Dev Raiden</a> team.</p>
               </details>
               <details className="w-full border rounded-lg">
                 <summary className="px-4 py-6 focus:outline-none focus-visible:ri text-white">Can I get a source code?</summary>
