@@ -24,6 +24,57 @@ export default function BotCathy() {
         <Image width="600" height="600" src="/img/crafty.png" className="rounded-full" />
         </div>
         <div className="flex items-center max-w-3xl mx-auto">
+      <div className="bg-gradient-to-br from-neutral-900/90 to-neutral-900/50 shadow-lg shadow-blue-500 rounded-lg w-full h-auto mt-6" height="300">
+                                <div className="relative">
+                                    <div className="flex flex-col lg:flex-row justify-between w-full p-6 px-8 items-center h-full">
+                                    <div className="flex flex-col lg:justify-start justify-center items-center lg:items-start mt-5 lg:mt-0 w-full">
+                                        <div className="flex items-center">
+                                        <p className="flex items-center text-white text-4xl font-semibold">
+                                        Cathy
+                                        </p>
+                                        </div>
+                                        <div className="py-2 right-5"/>
+                                        <div className="text-center gap-5">
+                                          <Tippy content={`Add to Discord`} animation="shift-away" arrow={false}>
+                                        <button className="relative middle none font-sans font-medium text-center uppercase transition-all disabled:opacity-50 disabled:shadow-none disabled:pointer-events-none w-10 max-w-[40px] h-10 max-h-[40px] rounded-lg text-xs text-light-blue-500 hover:bg-light-blue-500/10 active:bg-light-blue-500/30">
+                                            <span className="absolute top-1/2 left-1/2 transform -translate-y-1/2 -translate-x-1/2">
+                                            <Link
+                                                href="https://discord.com/api/oauth2/authorize?client_id=909383364555988993&permissions=1618568661073&scope=bot"
+                                              >
+                                            <BsRobot  className="text-xl font-medium transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 text-white" alt="Instagram" width="150" />
+                                              </Link>
+                                            </span>
+                                        </button>
+                                          </Tippy>
+                                        <Tippy content={`Support Server`} animation="shift-away" arrow={false}>
+                                        <button className="relative middle none font-sans font-medium text-center uppercase transition-all disabled:opacity-50 disabled:shadow-none disabled:pointer-events-none w-10 max-w-[40px] h-10 max-h-[40px] rounded-lg text-xs text-light-blue-500 hover:bg-light-blue-500/10 active:bg-light-blue-500/30">
+                                            <span className="absolute top-1/2 left-1/2 transform -translate-y-1/2 -translate-x-1/2">
+                                            <Link
+                                                href="https://discord.gg/CV5WQuWf9G"
+                                              >
+                                            <BsShareFill  className="text-xl font-medium transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 text-white" alt="Discord" width="150" />
+                                              </Link>
+                                            </span>
+                                        </button>
+                                        </Tippy>
+                                  </div>
+                                        <p className="text-white/50 text-md mt-3">
+                                        <a className="text-white font-sans subpixel-antialiased text-center font-semibold">A cool multipurpose discord bot which can server all your needs</a>
+                                        </p>
+                                    </div>
+                                    <div className={`order-first lg:order-last flex-shrink-0 relative w-[160px] h-[160px] rounded-full pulse-avatar-online `}>
+                                    <img alt="cathy" src={`/img/cathy.png`} width="160" height="160" className={`bg-neutral-700 w-[160px] h-[160px] rounded-full`} />
+                                        <div className={`bg-[#46f154] rounded-full px-[4px] py-[1px] flex items-center absolute bottom-0 right-4`}>
+                                        <Tippy content="Online" animation="shift-away" arrow={false}>
+                                            <i className={`fad fa-circle text-2xl text-online`} />
+                                        </Tippy>
+                                        </div>
+                                    </div>
+                                    </div>
+                                </div>
+                            </div>
+      </div>
+        {/* <div className="flex items-center max-w-3xl mx-auto">
       <div className="bg-gradient-to-br from-neutral-900/90 to-neutral-900/50 shadow-lg rounded-lg w-full h-auto mt-6" height="300">
                                 <div className="relative">
                                     <div className="flex flex-col lg:flex-row justify-between w-full p-6 px-8 items-center h-full">
@@ -49,7 +100,7 @@ export default function BotCathy() {
                                     </div>
                                 </div>
                             </div>
-      </div>
+      </div> */}
         </div>
       </div>
       <div className="py-10"></div>
@@ -61,7 +112,7 @@ export default function BotCathy() {
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-y-12 lg:gap-y-0 lg:gap-x-12 py-4">
           <div className="col-span-4">
             <p className="text-white text-4xl font-bold text-center" dangerouslySetInnerHTML={{ __html:"Cathy" }} />
-            <p className="text-white text-md font-medium text-gray-500/75" dangerouslySetInnerHTML={{ __html: "How about creating the best environment to relax yourself with your own emotions?" }}/>
+            <p className="text-white text-md font-medium text-gray-500/75" dangerouslySetInnerHTML={{ __html: "A cool multipurpose discord bot which can server all your needs" }}/>
             <a href="https://discord.com/api/oauth2/authorize?client_id=909383364555988993&permissions=1618568661073&scope=bot" className={"mt-10 flex items-center px-4 justify-center gap-x-2 shadow-lg shadow-amber-600/20 cursor-pointer rounded-xl py-4 font-medium bg-gradient-to-r from-cyan-500 to-blue-500 hover:bg-gradient-to-bl focus:ring-4 focus:outline-none focus:ring-cyan-300 dark:focus:ring-cyan-800 hover:bg-indigo-500 text-white"}>
               <i className="fas fa-robot mr-2" /> Invite Cathy
             </a>
