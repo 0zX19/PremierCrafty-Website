@@ -68,6 +68,7 @@ export default function Staff() {
 		</div>
 	</div>
 </section>
+<div className="py-20 mt-20"/>
 <section class="bg-white dark:bg-gray-900 rounded-lg">
     <div class="container px-6 py-10 mx-auto">
         <h1 class="text-2xl font-semibold text-center text-gray-800 capitalize lg:text-3xl dark:text-white">Our Executive Developer</h1>
@@ -180,6 +181,6 @@ export default function Staff() {
     </div>
 </section>
         <div className="py-10"></div>
-    </>
+     </>
   )
   }
