@@ -18,13 +18,13 @@ export default function Index() {
         <p className="antialiased text-black-500 mt-4 mb-6 text-lg text-white font-semibold"> Welcome to Premier Crafty, a place that provides <a className="font-semibold text-white">server building services</a>, <a className="font-semibold text-white">discord bots</a>, <a className="font-semibold text-white">design</a>, which of course can make your server look more attractive</p>
         <div className="flex flex-col space-y-4 sm:items-center sm:justify-center sm:flex-row sm:space-y-0 sm:space-x-4 lg:justify-start">
         <a target="__blank" href="https://discord.gg/GYNcxGSQ4B">
-          <button className="ring-2 ring-blue-500 ring-offset-4 ring-offset-slate-50 dark:ring-offset-slate-900 font-semibold mt-2 flex justify-between text-white bg-gradient-to-r from-cyan-500 to-blue-500 hover:bg-gradient-to-bl focus:ring-4 focus:outline-none focus:ring-cyan-300 dark:focus:ring-cyan-800 rounded-lg text-sm text-center py-3 lg:py-4 px-12 lg:px-13 items-center hover:bg-indigo-500 delay-150 drop-shadow-2xl">
+          <button className="font-semibold mt-2 flex justify-between text-white bg-gradient-to-r from-cyan-500 to-blue-500 hover:bg-gradient-to-bl focus:ring-4 focus:outline-none focus:ring-cyan-300 dark:focus:ring-cyan-800 rounded-lg text-sm text-center py-3 lg:py-4 px-12 lg:px-13 items-center hover:bg-indigo-500 delay-150 drop-shadow-2xl">
           <i className={`cursor-pointer fa-brands fa-discord fa-sm text-white mr-2`}/>
           Join Our Server
           </button>
         </a>
         <a target="__blank" href="/FAQs">
-          <button className="ring-2 ring-blue-500 ring-offset-4 ring-offset-slate-50 dark:ring-offset-slate-900 font-semibold mt-2 flex justify-between text-white bg-gradient-to-r from-cyan-500 to-blue-500 hover:bg-gradient-to-bl focus:ring-4 focus:outline-none focus:ring-cyan-300 dark:focus:ring-cyan-800 rounded-lg text-sm text-center py-3 lg:py-4 px-12 lg:px-13 items-center hover:bg-indigo-500 delay-150 drop-shadow-2xl">
+          <button className="font-semibold mt-2 flex justify-between text-white bg-gradient-to-r from-cyan-500 to-blue-500 hover:bg-gradient-to-bl focus:ring-4 focus:outline-none focus:ring-cyan-300 dark:focus:ring-cyan-800 rounded-lg text-sm text-center py-3 lg:py-4 px-12 lg:px-13 items-center hover:bg-indigo-500 delay-150 drop-shadow-2xl">
           <i className={`cursor-pointer fa fa-question-circle fa-sm text-white mr-2`}/>
           FAQs
           </button>
@@ -41,16 +41,6 @@ export default function Index() {
     </div>
 </div>
 <div className="py-20 h-full"/>
-    {/* <div className="w-full my-11">
-    <div class="w-full justify-center md:flex">
-    <img width="500" className="rounded-lg" src="/img/crafty.png" />
-      </div>
-      <p className="mt-6 animateHeader text-4xl font-extrabold text-center text-white">Premier Crafty</p>
-            <p className="text-slate-600 text-md text-center font-medium text-xl">Craft Your Creativity</p>
-            <h1 className="animateHeader text-white text-center mt-5 text-xl">
-            Welcome to Premier Crafty, a place that provides server building services, discord bots, design, which of course can make your server look more attractive
-            </h1>
-    </div> */}
     <div style={{ zIndex: '-1' }} className="hidden xl:block undrag pointer-events-none opacity-10 -left-[10vw] absolute top-[8vw] h-[35vw] flex-shrink-0 grayscale rotate-[1deg]">
       <Image width="600" height="600" src="/img/crafty.png" className="rounded-full" />
         </div>
