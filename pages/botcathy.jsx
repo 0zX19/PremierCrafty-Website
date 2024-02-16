@@ -112,8 +112,8 @@ export default function BotCathy() {
       </div>
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-y-12 lg:gap-y-0 lg:gap-x-12 py-4">
           <div className="col-span-4">
-            <p className="text-white text-4xl font-bold text-left" dangerouslySetInnerHTML={{ __html:"Cathy" }} />
-            <p className="mt-2 text-center text-white-500/150 list-inside text-slate-500" dangerouslySetInnerHTML={{ __html: "A cool multipurpose discord bot which can server all your needs" }}/>
+            <p className="text-white text-4xl font-bold text-center" dangerouslySetInnerHTML={{ __html:"Cathy" }} />
+            <p className="mt-2 text-lefter text-white-500/150 list-inside text-slate-500 font-sans subpixel-antialiased font-semibold" dangerouslySetInnerHTML={{ __html: "A cool multipurpose discord bot which can server all your needs" }}/>
             <a href="https://discord.com/api/oauth2/authorize?client_id=909383364555988993&permissions=1618568661073&scope=bot" className={"mt-10 flex items-center px-4 justify-center gap-x-2 shadow-lg shadow-amber-600/20 cursor-pointer rounded-xl py-4 font-medium bg-gradient-to-r from-cyan-500 to-blue-500 hover:bg-gradient-to-bl focus:ring-4 focus:outline-none focus:ring-cyan-300 dark:focus:ring-cyan-800 hover:bg-indigo-500 text-white"}>
               <i className="fas fa-robot mr-2" /> Invite Cathy
             </a>
@@ -151,7 +151,7 @@ export default function BotCathy() {
                     <div className="p-8">
                     <h2 className="mt-1 leading-tight text-2xl font-semibold text-white text-center">
                     <i className={`text-2xl text-amber-500 fa fa-ticket`} /> Ticket</h2>
-                    <p className="mt-2 text-center text-white-500/150 list-inside text-slate-500">This is a system ticket, the special command is very perfect and detailed</p>
+                    <p className="mt-2 text-center text-white-500/150 list-inside text-slate-500 font-sans subpixel-antialiased font-semibold">This is a system ticket, the special command is very perfect and detailed</p>
                     </div>
                 </div>
                 </div>
