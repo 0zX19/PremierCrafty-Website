@@ -18,19 +18,19 @@ export default function FAQs() {
         </div>
         <section className="bg-gradient-to-br from-neutral-900/90 to-neutral-900/50">
           <div className="container flex flex-col justify-center px-4 py-8 mx-auto md:p-8">
-            <h2 className="text-2xl font-semibold sm:text-4xl">Frequently Asked <span class="text-indigo-600">Questions</span></h2>
+            <h2 className="text-2xl font-semibold sm:text-4xl text-white">Frequently Asked <span class="text-indigo-600">Questions</span></h2>
             <p className="mt-4 mb-8 dark:text-gray-400">FAQs Source Code</p>
             <div className="space-y-4">
               <details className="w-full border rounded-lg">
-                <summary className="px-4 py-6 focus:outline-none focus-visible:ri">What is Source Code?</summary>
+                <summary className="px-4 py-6 focus:outline-none focus-visible:ri text-white">What is Source Code?</summary>
                 <p className="px-4 py-6 pt-0 ml-4 -mt-4 dark:text-gray-400">A: Surce Code is a pure code that has been made in such a way and its logic by the <a className="text-purple-600 hover:underline dark:text-purple-500">Premier Crafty</a> and <a className="text-purple-600 hover:underline dark:text-purple-500">Dev Raiden</a> team.</p>
               </details>
               <details className="w-full border rounded-lg">
-                <summary className="px-4 py-6 focus:outline-none focus-visible:ri">Can I get a source code?</summary>
+                <summary className="px-4 py-6 focus:outline-none focus-visible:ri text-white">Can I get a source code?</summary>
                 <p className="px-4 py-6 pt-0 ml-4 -mt-4 dark:text-gray-400">Of course you can, you can request to get a source code if you buy a discord bot product that we sell. And also you must obey the applicable regulations if you want to get a source code.</p>
               </details>
               <details className="w-full border rounded-lg">
-                <summary className="px-4 py-6 focus:outline-none focus-visible:ri">Are there additional costs if you take the source code?</summary>
+                <summary className="px-4 py-6 focus:outline-none focus-visible:ri text-white">Are there additional costs if you take the source code?</summary>
                 <p className="px-4 py-6 pt-0 ml-4 -mt-4 dark:text-gray-400">There, you can ask further questions on the ticket that you will make later.</p>
               </details>
             </div>
