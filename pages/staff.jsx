@@ -176,7 +176,7 @@ export default function Staff() {
 
                 <p class="mt-2 text-gray-500 capitalize dark:text-gray-300 group-hover:text-gray-300">IT Support</p>
 
-                <div class="flex mt-3 -mx-2">
+                <div class="flex items-center justify-center p-3 space-x-3 border-t-2">
 				<a target="_blank" rel="norefferer" href="https://discord.com/users/294048373969911819" className="text-gray-400 hover:text-gray-900 dark:hover:text-white shadow-lg transition-all ease-out duration-300">
                     <img src="/img/discord.png" className={`w-6 h-6 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 text-white`} />
                 </a>
@@ -193,7 +193,7 @@ export default function Staff() {
 
                 <p class="mt-2 text-gray-500 capitalize dark:text-gray-300 group-hover:text-gray-300">Developer</p>
 
-                <div class="flex mt-3 -mx-2">
+                <div class="flex items-center justify-center p-3 space-x-3 border-t-2">
 				<a target="_blank" rel="norefferer" href="https://discord.com/users/242969117479403520" className="text-gray-400 hover:text-gray-900 dark:hover:text-white shadow-lg transition-all ease-out duration-300">
                     <img src="/img/discord.png" className={`w-6 h-6 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 text-white`} />
                 </a>
@@ -210,7 +210,7 @@ export default function Staff() {
 
                 <p class="mt-2 text-gray-500 capitalize dark:text-gray-300 group-hover:text-gray-300">Developer</p>
 
-                <div class="flex mt-3 -mx-2">
+                <div class="flex items-center justify-center p-3 space-x-3 border-t-2">
                 <a target="_blank" rel="norefferer" href="https://discord.com/users/795708124442918913" className="text-gray-400 hover:text-gray-900 dark:hover:text-white shadow-lg transition-all ease-out duration-300">
                     <img src="/img/discord.png" className={`w-6 h-6 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 text-white`} />
                 </a>
@@ -230,7 +230,7 @@ export default function Staff() {
 
                 <p class="mt-2 text-gray-500 capitalize dark:text-gray-300 group-hover:text-gray-300">Developer</p>
 
-                <div class="flex mt-3 -mx-2">
+                <div class="flex items-center justify-center p-3 space-x-3 border-t-2">
                 <a target="_blank" rel="norefferer" href="https://discord.com/users/332879996383264768" className="text-gray-400 hover:text-gray-900 dark:hover:text-white shadow-lg transition-all ease-out duration-300">
                     <img src="/img/discord.png" className={`w-6 h-6 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 text-white`} />
                 </a>
