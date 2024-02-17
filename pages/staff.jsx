@@ -11,9 +11,12 @@ export default function Staff() {
         <div className="md:flex w-full justify-center">
             <img width="600" src="/img/bck3.png" />
         </div>
-            <h1 className="py-7 animateHeader text-4xl font-extrabold text-center text-white">
-                Staff & Teams
-            </h1>
+            <h1 className="text-2xl font-semibold text-center text-gray-800 capitalize lg:text-3xl dark:text-white">Staff & Teams</h1>
+              <div className="flex justify-center mx-auto mt-6">
+                <span className="inline-block w-40 h-1 bg-blue-500 rounded-full"></span>
+                <span className="inline-block w-3 h-1 mx-1 bg-blue-500 rounded-full"></span>
+                <span className="inline-block w-1 h-1 bg-blue-500 rounded-full"></span>
+            </div>
         </div>
         <div style={{ zIndex: '-1' }} className="hidden xl:block undrag pointer-events-none opacity-10 -left-[10vw] absolute top-[8vw] h-[35vw] flex-shrink-0 grayscale rotate-[1deg]">
       <Image width="600" height="600" src="/img/crafty.png" className="rounded-full" />
@@ -24,6 +27,11 @@ export default function Staff() {
 <section class="bg-white dark:bg-gray-900 rounded-lg">
     <div class="container px-6 py-10 mx-auto">
         <h1 class="text-2xl font-semibold text-center text-gray-800 capitalize lg:text-3xl dark:text-white">Our Executive Developer</h1>
+        <div className="flex justify-center mx-auto mt-6">
+                <span className="inline-block w-40 h-1 bg-blue-500 rounded-full"></span>
+                <span className="inline-block w-3 h-1 mx-1 bg-blue-500 rounded-full"></span>
+                <span className="inline-block w-1 h-1 bg-blue-500 rounded-full"></span>
+            </div>
         <div class="grid grid-cols-1 gap-8 mt-8 xl:mt-16 md:grid-cols-2 xl:grid-cols-4">
             <div class="flex flex-col items-center p-8 transition-colors duration-300 transform border cursor-pointer rounded-xl hover:border-transparent group hover:bg-blue-600 dark:border-gray-700 dark:hover:border-transparent">
 			<img class="object-cover w-32 h-32 rounded-full ring-4 ring-gray-300" src="/img/merta.png" alt=""/>
@@ -132,9 +140,14 @@ export default function Staff() {
         </div>
     </div>
 </section>
-<section className="bg-white dark:bg-gray-900 rounded-lg">
+<section className="bg-white dark:bg-gray-900 rounded-lg py-20">
 	<div className="container px-6 py-10 mx-auto">
 	<h1 class="text-2xl font-semibold text-center text-gray-800 capitalize lg:text-3xl dark:text-white">Our Executive Staff</h1>
+    <div className="flex justify-center mx-auto mt-6">
+                <span className="inline-block w-40 h-1 bg-blue-500 rounded-full"></span>
+                <span className="inline-block w-3 h-1 mx-1 bg-blue-500 rounded-full"></span>
+                <span className="inline-block w-1 h-1 bg-blue-500 rounded-full"></span>
+            </div>
 		<div className="grid grid-cols-1 gap-8 mt-8 xl:mt-16 md:grid-cols-2 xl:grid-cols-4">
         {/* Almera */}
 		<div class="flex flex-col items-center p-8 transition-colors duration-300 transform border cursor-pointer rounded-xl hover:border-transparent group hover:bg-blue-600 dark:border-gray-700 dark:hover:border-transparent">
