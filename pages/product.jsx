@@ -100,8 +100,39 @@ export default function About() {
               <div className="absolute inset-0 z-10 bg-gradient-to-t from-black"></div>
               <div className="absolute inset-x-0 bottom-0 z-20 p-4">
                 <p className="mb-1 text-sm text-white text-opacity-80">Andrea Felsted • <time>18 Nov 2022</time></p>
-                <h3 className="text-xl font-medium text-white">Migrating to Sailboat UI</h3>
-                <p className="mt-1 text-white text-opacity-80">Sailboat UI is a modern UI component library for Tailwind CSS. Get started with 150+ open source components.</p>
+                <h3 className="text-xl font-medium text-white">BUILDER SERVER DISCORD / PEMBUATAN SERVER DISCORD - BUNDLE</h3>
+                <p className="mt-1 text-white text-opacity-80 overflow-scroll">
+━━━━━━━━━━━━━━━━━━━━━━
+𝗦𝗘𝗥𝗩𝗘𝗥 𝗗𝗜𝗦𝗖𝗢𝗥𝗗 𝗕𝗨𝗜𝗟𝗗𝗘𝗥
+━━━━━━━━━━━━━━━━━━━━━━
+➜ 𝘑𝘢𝘴𝘢 𝘱𝘦𝘮𝘣𝘶𝘢𝘵𝘢𝘯 𝘚𝘦𝘳𝘷𝘦𝘳 𝘋𝘪𝘴𝘤𝘰𝘳𝘥.
+➜ 𝘛𝘺𝘱𝘦 𝘚𝘦𝘳𝘷𝘦𝘳 𝘉𝘶𝘪𝘭𝘥 :
+ᴥ 𝗦𝗧𝗔𝗡𝗗𝗔𝗥𝗗
+✿ 𝘉𝘶𝘪𝘭𝘥
+✿ 𝘉𝘰𝘵 𝘐𝘯𝘷𝘪𝘵𝘦
+
+ᴥ 𝗕𝗨𝗡𝗗𝗟𝗘
+✿ 𝘉𝘶𝘪𝘭𝘥
+✿ 𝘙𝘰𝘭𝘦
+✿ 𝘗𝘦𝘳𝘮𝘪𝘴𝘴𝘪𝘰𝘯
+✿ 𝘉𝘰𝘵 𝘪𝘯𝘷𝘪𝘵𝘦
+✿ 𝘚𝘦𝘵𝘶𝘱
+➜ 𝘏𝘢𝘳𝘨𝘢 𝘪𝘯𝘪 𝗧𝗜𝗗𝗔𝗞 𝗧𝗘𝗥𝗠𝗔𝗦𝗨𝗞 𝘊𝘶𝘴𝘵𝘰𝘮 𝘥𝘪𝘭𝘶𝘢𝘳 𝘓𝘪𝘴𝘵 𝘬𝘢𝘮𝘪.
+
+━━━━━━━━━━━━━━━━━━━━━━
+𝗪𝗔𝗞𝗧𝗨 𝗣𝗘𝗡𝗚𝗘𝗥𝗝𝗔𝗔𝗡
+━━━━━━━━━━━━━━━━━━━━━━
+➜ 1 - 3 𝘏𝘢𝘳𝘪 𝘒𝘦𝘳𝘫𝘢
+➜ 𝘞𝘢𝘬𝘵𝘶 𝘢𝘬𝘢𝘯 𝘭𝘦𝘣𝘪𝘩 𝘭𝘢𝘮𝘢 , 𝘑𝘪𝘬𝘢 𝘵𝘦𝘳𝘥𝘢𝘱𝘢𝘵 𝘙𝘦𝘲𝘶𝘦𝘴𝘵.
+
+━━━━━━━━━━━━━━━━━━━━━━
+𝗛𝗔𝗥𝗨𝗦 𝗗𝗜𝗣𝗘𝗥𝗛𝗔𝗧𝗜𝗞𝗔𝗡 !
+━━━━━━━━━━━━━━━━━━━━━━
+➜ 𝘚𝘦𝘵𝘦𝘭𝘢𝘩 𝘱𝘦𝘮𝘣𝘢𝘺𝘢𝘳𝘢𝘯 𝘵𝘦𝘳𝘬𝘰𝘯𝘧𝘪𝘳𝘮𝘢𝘴𝘪 , 𝘮𝘢𝘬𝘢 𝘬𝘢𝘮𝘪 𝘢𝘬𝘢𝘯 𝘮𝘦𝘯𝘨𝘪𝘳𝘪𝘮𝘬𝘢𝘯 𝘓𝘪𝘯𝘬 𝘚𝘦𝘳𝘷𝘦𝘳 𝘋𝘪𝘴𝘤𝘰𝘳𝘥 , 𝘥𝘢𝘯 𝘮𝘦𝘮𝘶𝘭𝘢𝘪 𝘱𝘦𝘯𝘨𝘦𝘳𝘫𝘢𝘢𝘯 .
+➜ 𝘔𝘢𝘴𝘢 𝘎𝘢𝘳𝘢𝘯𝘴𝘪 7 𝘏𝘢𝘳𝘪 , 𝘴𝘦𝘵𝘦𝘭𝘢𝘩 𝘴𝘦𝘳𝘢𝘩 𝘵𝘦𝘳𝘪𝘮𝘢 𝘱𝘦𝘴𝘢𝘯𝘢𝘯.
+
+┗ 𝘽𝙪𝙙𝙖𝙮𝙖𝙠𝙖𝙣 𝙈𝙚𝙢𝙗𝙖𝙘𝙖 / 𝘽𝙚𝙧𝙩𝙖𝙣𝙮𝙖 , 𝙈𝙚𝙢𝙗𝙚𝙡𝙞 𝙗𝙚𝙧𝙖𝙧𝙩𝙞 𝙢𝙚𝙣𝙜𝙚𝙧𝙩𝙞 & 𝙥𝙖𝙝𝙖𝙢.
+                </p>
               </div>
             </div>
 
