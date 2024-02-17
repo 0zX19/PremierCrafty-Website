@@ -20,7 +20,7 @@ export default function gallery() {
 </div>
     <a target="_blank" rel="norefferer" href="https://discord.com/users/955101736245264425">
     <p class="max-w-2xl mx-auto mt-6 text-center text-gray-500 dark:text-gray-300">
-        This is a work created by <span className="text-indigo-600">Almera</span>
+        This is a work created by <img className="object-cover w-10 h-10 rounded-full ring ring-gray-300 dark:ring-gray-600" src="/img/almera.png" alt=""/><span className="text-indigo-600">Almera</span>
         </p>
     </a>
       <div className="py-20"/>
