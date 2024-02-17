@@ -82,7 +82,7 @@ export default function About() {
               <i className={"text-amber-400 mr-2"}/> Shop Showcase
               </h1>
             </div>
-            <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 xl:grid-cols-2 lg:grid-cols-2 w-full gap-10 items-center justify-items-center lg:items-start mt-5 lg:mt-0 rounded-lg h-auto justify-evenly place-content-center ease-out duration-300">
+            <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 xl:grid-cols-3 lg:grid-cols-3 w-full gap-10 items-center justify-items-center lg:items-start mt-5 lg:mt-0 rounded-lg h-auto justify-evenly place-content-center ease-out duration-300">
             {/* productserverbuilder */}
 
             <div className="relative flex flex-col text-gray-700 bg-white shadow-md bg-clip-border rounded-xl w-96">
@@ -126,7 +126,7 @@ export default function About() {
             </div>
             {/* Akhir productserverbuilder */}
 
-          {/* Private Bot */}
+          {/* WELCOMER BOT */}
           <div className="relative flex flex-col text-gray-700 bg-white shadow-md bg-clip-border rounded-xl w-96">
               <div className="relative mx-4 mt-4 overflow-hidden drop-shadow-xl text-gray-700 bg-white bg-clip-border rounded-xl h-90">
                 <img
@@ -159,6 +159,40 @@ export default function About() {
                 </a>
               </div>
             </div>
+             {/* Akhir WELCOMER BOT */}
+
+          {/* WELCOMER BOT */}
+          <div className="relative flex flex-col text-gray-700 bg-white shadow-md bg-clip-border rounded-xl w-96">
+              <div className="relative mx-4 mt-4 overflow-hidden drop-shadow-xl text-gray-700 bg-white bg-clip-border rounded-xl h-90">
+                <img
+                  src="/img/invitetracker.jpg"
+                  alt="card-image" className="object-cover w-full h-full" />
+              </div>
+              <div className="p-6">
+                <div className="flex items-center justify-between mb-2">
+                  <p className="block font-sans text-base antialiased font-medium leading-relaxed text-blue-gray-900">
+                  DISCORD INVITE TRACKER BOT
+                  </p>
+                  {/* <p className="block font-sans text-base antialiased font-medium leading-relaxed text-blue-gray-900">
+                    $95.00
+                  </p> */}
+                </div>
+                <p className="leading-loose block font-sans text-sm tex-left antialiased font-normal leading-normal text-gray-700 opacity-75">
+                ➜ 𝘊𝘰𝘮𝘮𝘢𝘯𝘥 𝘓𝘪𝘴𝘵 : 𝙇𝙚𝙖𝙙𝙚𝙧𝙗𝙤𝙖𝙧𝙙 , 𝙎𝙩𝙖𝙩𝙨 , 𝙄𝙣𝙫𝙞𝙩𝙚 𝙇𝙞𝙨𝙩 , 𝙍𝙚𝙨𝙚𝙩.
+                ➜ 𝘉𝘰𝘵 𝘪𝘯𝘪 𝘣𝘦𝘳𝘧𝘶𝘯𝘨𝘴𝘪 𝘶𝘯𝘵𝘶𝘬 𝘮𝘦𝘯𝘨𝘩𝘪𝘵𝘶𝘯𝘨 𝘣𝘦𝘳𝘢𝘱𝘢 𝘣𝘢𝘯𝘺𝘢𝘬 𝘮𝘦𝘮𝘣𝘦𝘳 𝘺𝘢𝘯𝘨 𝘮𝘦𝘮𝘣𝘢𝘸𝘢 𝘵𝘦𝘮𝘢𝘯𝘯𝘺𝘢 𝘶𝘯𝘵𝘶𝘬 𝘫𝘰𝘪𝘯 𝘬𝘦 𝘴𝘦𝘳𝘷𝘦𝘳 𝘵𝘦𝘳𝘴𝘦𝘣𝘶𝘵. 𝘉𝘪𝘢𝘴𝘢𝘯𝘺𝘢 𝘥𝘪𝘨𝘶𝘯𝘢𝘬𝘢𝘯 𝘶𝘯𝘵𝘶𝘬 𝘮𝘦𝘭𝘢𝘬𝘶𝘬𝘢𝘯 𝘨𝘪𝘷𝘦𝘢𝘸𝘢𝘺 𝘪𝘯𝘷𝘪𝘵𝘦 𝘮𝘦𝘮𝘣𝘦𝘳 , 𝘥𝘦𝘯𝘨𝘢𝘯 𝘓𝘦𝘢𝘥𝘦𝘳𝘣𝘰𝘢𝘳𝘥 𝘥𝘢𝘱𝘢𝘵 𝘮𝘦𝘮𝘶𝘥𝘢𝘩𝘬𝘢𝘯 𝘮𝘦𝘯𝘨𝘦𝘵𝘢𝘩𝘶𝘪 𝘴𝘪𝘢𝘱𝘢 𝘱𝘦𝘮𝘦𝘯𝘢𝘯𝘨𝘯𝘺𝘢 .
+                </p>
+              </div>
+              <div className="p-6 pt-0">
+                <a target="__blank" href="https://discord.gg/GYNcxGSQ4B">
+                <button
+                  className="text-white align-middle select-none font-sans font-bold text-center uppercase transition-all disabled:opacity-50 disabled:shadow-none disabled:pointer-events-none text-xs py-3 px-6 rounded-lg shadow-gray-900/10 hover:shadow-gray-900/20 focus:opacity-[0.85] active:opacity-[0.85] active:shadow-none block w-full bg-gradient-to-r from-cyan-500 to-blue-500 hover:bg-gradient-to-bl focus:ring-4 focus:outline-none focus:ring-cyan-300 dark:focus:ring-cyan-800 text-blue-gray-900 shadow-none hover:scale-105 hover:shadow-none focus:scale-105 focus:shadow-none active:scale-100"
+                  type="button">
+                  Add to Cart
+                </button>
+                </a>
+              </div>
+            </div>
+             {/* Akhir WELCOMER BOT */}
             </div>
             </div>
             <div className="py-20 mt-20">
