@@ -93,9 +93,52 @@ export default function About() {
             <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 xl:grid-cols-2 lg:grid-cols-2 w-full gap-10 items-center justify-items-center lg:items-start mt-5 lg:mt-0 rounded-lg h-auto justify-evenly place-content-center ease-out duration-300">
             {/* Public Bot */}
 
-            <div className="relative mx-auto max-w-md overflow-hidden rounded-lg bg-white shadow">
+            <div className="relative flex flex-col text-gray-700 bg-white shadow-md bg-clip-border rounded-xl w-96">
+  <div className="relative mx-4 mt-4 overflow-hidden text-gray-700 bg-white bg-clip-border rounded-xl h-96">
+    <img
+      src="/img/productserverbuilder.jpg"
+      alt="card-image" className="object-cover w-full h-full" />
+  </div>
+  <div className="p-6">
+    <div className="flex items-center justify-between mb-2">
+      <p className="block font-sans text-base antialiased font-medium leading-relaxed text-blue-gray-900">
+      BUILDER SERVER DISCORD / PEMBUATAN SERVER DISCORD - BUNDLE
+      </p>
+      {/* <p className="block font-sans text-base antialiased font-medium leading-relaxed text-blue-gray-900">
+        $95.00
+      </p> */}
+    </div>
+    <p className="block font-sans text-sm antialiased font-normal leading-normal text-gray-700 opacity-75">
+━━━━━━━━━━━━━━━━━━━━━━
+𝗦𝗘𝗥𝗩𝗘𝗥 𝗗𝗜𝗦𝗖𝗢𝗥𝗗 𝗕𝗨𝗜𝗟𝗗𝗘𝗥
+━━━━━━━━━━━━━━━━━━━━━━
+➜ 𝘑𝘢𝘴𝘢 𝘱𝘦𝘮𝘣𝘶𝘢𝘵𝘢𝘯 𝘚𝘦𝘳𝘷𝘦𝘳 𝘋𝘪𝘴𝘤𝘰𝘳𝘥.
+➜ 𝘛𝘺𝘱𝘦 𝘚𝘦𝘳𝘷𝘦𝘳 𝘉𝘶𝘪𝘭𝘥 :
+ᴥ 𝗦𝗧𝗔𝗡𝗗𝗔𝗥𝗗
+✿ 𝘉𝘶𝘪𝘭𝘥
+✿ 𝘉𝘰𝘵 𝘐𝘯𝘷𝘪𝘵𝘦
+
+ᴥ 𝗕𝗨𝗡𝗗𝗟𝗘
+✿ 𝘉𝘶𝘪𝘭𝘥
+✿ 𝘙𝘰𝘭𝘦
+✿ 𝘗𝘦𝘳𝘮𝘪𝘴𝘴𝘪𝘰𝘯
+✿ 𝘉𝘰𝘵 𝘪𝘯𝘷𝘪𝘵𝘦
+✿ 𝘚𝘦𝘵𝘶𝘱
+➜ 𝘏𝘢𝘳𝘨𝘢 𝘪𝘯𝘪 𝗧𝗜𝗗𝗔𝗞 𝗧𝗘𝗥𝗠𝗔𝗦𝗨𝗞 𝘊𝘶𝘴𝘵𝘰𝘮 𝘥𝘪𝘭𝘶𝘢𝘳 𝘓𝘪𝘴𝘵 𝘬𝘢𝘮𝘪.
+    </p>
+  </div>
+  {/* <div className="p-6 pt-0">
+    <button
+      className="align-middle select-none font-sans font-bold text-center uppercase transition-all disabled:opacity-50 disabled:shadow-none disabled:pointer-events-none text-xs py-3 px-6 rounded-lg shadow-gray-900/10 hover:shadow-gray-900/20 focus:opacity-[0.85] active:opacity-[0.85] active:shadow-none block w-full bg-blue-gray-900/10 text-blue-gray-900 shadow-none hover:scale-105 hover:shadow-none focus:scale-105 focus:shadow-none active:scale-100"
+      type="button">
+      Add to Cart
+    </button>
+  </div> */}
+</div>
+ 
+            {/* <div className="relative mx-auto max-w-md overflow-hidden rounded-lg bg-white shadow">
               <div>
-                <img src="https://images.unsplash.com/photo-1480714378408-67cf0d13bc1b?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=2070&q=80" class="w-full object-cover" alt="" />
+                <img src="/img/productserverbuilder.jpg" class="w-full object-cover" alt="" />
               </div>
               <div className="absolute inset-0 z-10 bg-gradient-to-t from-black"></div>
               <div className="absolute inset-x-0 bottom-0 z-20 p-4">
@@ -134,7 +177,7 @@ export default function About() {
 ┗ 𝘽𝙪𝙙𝙖𝙮𝙖𝙠𝙖𝙣 𝙈𝙚𝙢𝙗𝙖𝙘𝙖 / 𝘽𝙚𝙧𝙩𝙖𝙣𝙮𝙖 , 𝙈𝙚𝙢𝙗𝙚𝙡𝙞 𝙗𝙚𝙧𝙖𝙧𝙩𝙞 𝙢𝙚𝙣𝙜𝙚𝙧𝙩𝙞 & 𝙥𝙖𝙝𝙖𝙢.
                 </p>
               </div>
-            </div>
+            </div> */}
 
             {/* Akhir Public Bot */}
 
