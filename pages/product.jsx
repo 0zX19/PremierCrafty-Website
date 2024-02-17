@@ -100,19 +100,6 @@ export default function About() {
                     $95.00
                   </p> */}
                 </div>
-                <p className="leading-loose block font-sans text-sm tex-left antialiased font-normal leading-normal text-gray-700 opacity-75">
-            ᴥ 𝗦𝗧𝗔𝗡𝗗𝗔𝗥𝗗
-            ✿ 𝘉𝘶𝘪𝘭𝘥
-            ✿ 𝘉𝘰𝘵 𝘐𝘯𝘷𝘪𝘵𝘦
-
-            ᴥ 𝗕𝗨𝗡𝗗𝗟𝗘
-            ✿ 𝘉𝘶𝘪𝘭𝘥
-            ✿ 𝘙𝘰𝘭𝘦
-            ✿ 𝘗𝘦𝘳𝘮𝘪𝘴𝘴𝘪𝘰𝘯
-            ✿ 𝘉𝘰𝘵 𝘪𝘯𝘷𝘪𝘵𝘦
-            ✿ 𝘚𝘦𝘵𝘶𝘱
-            ➜ 𝘏𝘢𝘳𝘨𝘢 𝘪𝘯𝘪 𝗧𝗜𝗗𝗔𝗞 𝗧𝗘𝗥𝗠𝗔𝗦𝗨𝗞 𝘊𝘶𝘴𝘵𝘰𝘮 𝘥𝘪𝘭𝘶𝘢𝘳 𝘓𝘪𝘴𝘵 𝘬𝘢𝘮𝘪.
-                </p>
               </div>
               <div className="p-6 pt-0">
                 <a target="__blank" href="https://discord.gg/GYNcxGSQ4B">
@@ -142,12 +129,6 @@ export default function About() {
                     $95.00
                   </p> */}
                 </div>
-                <p className="leading-loose block font-sans text-sm tex-left antialiased font-normal leading-normal text-gray-700 opacity-75">
-                ➜ 𝘉𝘰𝘵 𝘪𝘯𝘪 𝘣𝘦𝘳𝘧𝘶𝘯𝘨𝘴𝘪 𝘶𝘯𝘵𝘶𝘬 𝘮𝘦𝘯𝘨𝘦𝘵𝘢𝘩𝘶𝘪 𝘮𝘦𝘮𝘣𝘦𝘳 𝘺𝘢𝘯𝘨 𝘣𝘢𝘳𝘶 𝘴𝘢𝘫𝘢 𝘫𝘰𝘪𝘯 𝘥𝘪 𝘴𝘦𝘳𝘷𝘦𝘳 𝘬𝘢𝘭𝘪𝘢𝘯 .
-                ➜ 𝘛𝘺𝘱𝘦 𝘉𝘰𝘵 𝘞𝘦𝘭𝘤𝘰𝘮𝘦𝘳 :
-                ¹ 𝙸𝚖𝚊𝚐𝚎
-                ² 𝙼𝚎𝚜𝚜𝚊𝚐𝚎
-                </p>
               </div>
               <div className="p-6 pt-0">
                 <a target="__blank" href="https://discord.gg/GYNcxGSQ4B">
@@ -177,10 +158,6 @@ export default function About() {
                     $95.00
                   </p> */}
                 </div>
-                <p className="leading-loose block font-sans text-sm tex-left antialiased font-normal leading-normal text-gray-700 opacity-75">
-                ➜ 𝘊𝘰𝘮𝘮𝘢𝘯𝘥 𝘓𝘪𝘴𝘵 : 𝙇𝙚𝙖𝙙𝙚𝙧𝙗𝙤𝙖𝙧𝙙 , 𝙎𝙩𝙖𝙩𝙨 , 𝙄𝙣𝙫𝙞𝙩𝙚 𝙇𝙞𝙨𝙩 , 𝙍𝙚𝙨𝙚𝙩.
-                ➜ 𝘉𝘰𝘵 𝘪𝘯𝘪 𝘣𝘦𝘳𝘧𝘶𝘯𝘨𝘴𝘪 𝘶𝘯𝘵𝘶𝘬 𝘮𝘦𝘯𝘨𝘩𝘪𝘵𝘶𝘯𝘨 𝘣𝘦𝘳𝘢𝘱𝘢 𝘣𝘢𝘯𝘺𝘢𝘬 𝘮𝘦𝘮𝘣𝘦𝘳 𝘺𝘢𝘯𝘨 𝘮𝘦𝘮𝘣𝘢𝘸𝘢 𝘵𝘦𝘮𝘢𝘯𝘯𝘺𝘢 𝘶𝘯𝘵𝘶𝘬 𝘫𝘰𝘪𝘯 𝘬𝘦 𝘴𝘦𝘳𝘷𝘦𝘳 𝘵𝘦𝘳𝘴𝘦𝘣𝘶𝘵. 𝘉𝘪𝘢𝘴𝘢𝘯𝘺𝘢 𝘥𝘪𝘨𝘶𝘯𝘢𝘬𝘢𝘯 𝘶𝘯𝘵𝘶𝘬 𝘮𝘦𝘭𝘢𝘬𝘶𝘬𝘢𝘯 𝘨𝘪𝘷𝘦𝘢𝘸𝘢𝘺 𝘪𝘯𝘷𝘪𝘵𝘦 𝘮𝘦𝘮𝘣𝘦𝘳 , 𝘥𝘦𝘯𝘨𝘢𝘯 𝘓𝘦𝘢𝘥𝘦𝘳𝘣𝘰𝘢𝘳𝘥 𝘥𝘢𝘱𝘢𝘵 𝘮𝘦𝘮𝘶𝘥𝘢𝘩𝘬𝘢𝘯 𝘮𝘦𝘯𝘨𝘦𝘵𝘢𝘩𝘶𝘪 𝘴𝘪𝘢𝘱𝘢 𝘱𝘦𝘮𝘦𝘯𝘢𝘯𝘨𝘯𝘺𝘢 .
-                </p>
               </div>
               <div className="p-6 pt-0">
                 <a target="__blank" href="https://discord.gg/GYNcxGSQ4B">
@@ -211,11 +188,6 @@ export default function About() {
                     $95.00
                   </p> */}
                 </div>
-                <p className="leading-loose block font-sans text-sm tex-left antialiased font-normal leading-normal text-gray-700 opacity-75">
-                ➜ 𝘉𝘰𝘵 𝘓𝘦𝘷𝘦𝘭 / 𝘙𝘢𝘯𝘬 𝘬𝘩𝘶𝘴𝘶𝘴 𝘋𝘪𝘴𝘤𝘰𝘳𝘥.
-                ➜ 𝘉𝘰𝘵 𝘪𝘯𝘪 𝘣𝘦𝘳𝘧𝘶𝘯𝘨𝘴𝘪 𝘶𝘯𝘵𝘶𝘬 𝘮𝘦𝘯𝘨𝘩𝘪𝘵𝘶𝘯𝘨 𝘣𝘢𝘯𝘺𝘢𝘬𝘯𝘺𝘢 𝘛𝘦𝘹𝘵 𝘺𝘢𝘯𝘨 𝘮𝘦𝘮𝘣𝘦𝘳 𝘛𝘺𝘱𝘪𝘯𝘨 & 𝘓𝘢𝘮𝘢𝘯𝘺𝘢 𝘮𝘦𝘮𝘣𝘦𝘳 𝘝𝘰𝘪𝘤𝘦.
-                ➜ 𝘊𝘰𝘮𝘮𝘢𝘯𝘥 𝘓𝘪𝘴𝘵 : 𝙍𝙚𝙜𝙞𝙨𝙩𝙚𝙧 , 𝙍𝙖𝙣𝙠 𝙋𝙧𝙤𝙛𝙞𝙡𝙚 , 𝙑𝙤𝙞𝙘𝙚 𝙇𝙚𝙖𝙙𝙚𝙧𝙗𝙤𝙖𝙧𝙙 , 𝙏𝙚𝙭𝙩 𝙇𝙚𝙖𝙙𝙚𝙧𝙗𝙤𝙖𝙧𝙙 , 𝙍𝙖𝙣𝙠 𝙇𝙚𝙖𝙙𝙚𝙧𝙗𝙤𝙖𝙧𝙙 , 𝙍𝙚𝙨𝙚𝙩 𝙍𝙖𝙣𝙠.
-                </p>
               </div>
               <div className="p-6 pt-0">
                 <a target="__blank" href="https://discord.gg/GYNcxGSQ4B">
@@ -245,28 +217,6 @@ export default function About() {
                     $95.00
                   </p> */}
                 </div>
-                <p className="overscroll-contain leading-loose block font-sans text-sm tex-left antialiased font-normal leading-normal text-gray-700 opacity-75">
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-𝗢𝗪𝗢 / 𝗖𝗢𝗪𝗢𝗡𝗖𝗬 / 𝗢𝗪𝗢𝗖𝗔𝗦𝗛 𝗗𝗜𝗦𝗖𝗢𝗥𝗗
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-𝘔𝘢𝘵𝘢 𝘶𝘢𝘯𝘨 𝘽𝙊𝙏 𝙊𝙒𝙊 𝘿𝙄𝙎𝘾𝙊𝙍𝘿 , 𝘥𝘪𝘱𝘦𝘳𝘨𝘶𝘯𝘢𝘬𝘢𝘯 𝘶𝘯𝘵𝘶𝘬 𝘮𝘦𝘯𝘨𝘶𝘱𝘨𝘳𝘢𝘥𝘦 / 𝘣𝘦𝘳𝘣𝘶𝘳𝘶 𝘩𝘦𝘸𝘢𝘯 𝘥𝘦𝘯𝘨𝘢𝘯 𝘳𝘢𝘯𝘬 𝘵𝘦𝘳𝘢𝘵𝘢𝘴 & 𝘵𝘦𝘳𝘣𝘢𝘪𝘬.
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-𝗦𝗜𝗦𝗧𝗘𝗠 𝗣𝗘𝗡𝗚𝗜𝗥𝗜𝗠𝗔𝗡
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-➜ 𝘚𝘦𝘵𝘦𝘭𝘢𝘩 𝘱𝘦𝘮𝘣𝘢𝘺𝘢𝘳𝘢𝘯 𝘵𝘦𝘳𝘬𝘰𝘯𝘧𝘪𝘳𝘮𝘢𝘴𝘪 , 𝘮𝘢𝘬𝘢 𝘬𝘢𝘮𝘪 𝘢𝘬𝘢𝘯 𝘮𝘦𝘯𝘨𝘪𝘳𝘪𝘮𝘬𝘢𝘯 𝘓𝘪𝘯𝘬 𝘚𝘦𝘳𝘷𝘦𝘳 𝘋𝘪𝘴𝘤𝘰𝘳𝘥 .
-➜ 𝘗𝘦𝘯𝘨𝘪𝘳𝘪𝘮𝘢𝘯 𝘊𝘰𝘸𝘰𝘯𝘤𝘺 / 𝘖𝘸𝘰 / 𝘖𝘸𝘰𝘬𝘦𝘴 𝘢𝘬𝘢𝘯 𝘥𝘪𝘭𝘢𝘬𝘶𝘬𝘢𝘯 𝘥𝘪 𝘚𝘦𝘳𝘷𝘦𝘳 𝘋𝘪𝘴𝘤𝘰𝘳𝘥.
-➜ 𝘛𝘪𝘥𝘢𝘬 𝘱𝘦𝘳𝘭𝘶 𝘮𝘦𝘯𝘶𝘯𝘨𝘨𝘶 𝘴𝘢𝘮𝘱𝘢𝘪 𝘱𝘦𝘯𝘨𝘪𝘳𝘪𝘮𝘢𝘯 𝘥𝘳 𝘴𝘪𝘴𝘵𝘦𝘮 𝘴𝘢𝘮𝘱𝘢𝘪 𝘬𝘦 𝘬𝘢𝘭𝘪𝘢𝘯.
-
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-𝗛𝗔𝗥𝗨𝗦 𝗗𝗜𝗣𝗘𝗥𝗛𝗔𝗧𝗜𝗞𝗔𝗡 !
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-➜ 𝘏𝘢𝘳𝘢𝘱 𝘮𝘦𝘯𝘢𝘯𝘺𝘢𝘬𝘢𝘯 𝘵𝘦𝘳𝘭𝘦𝘣𝘪𝘩 𝘥𝘢𝘩𝘶𝘭𝘶 𝘬𝘦𝘵𝘦𝘳𝘴𝘦𝘥𝘪𝘢𝘢𝘯 𝘭𝘪𝘮𝘪𝘵 𝘩𝘢𝘳𝘪𝘢𝘯 ( 𝘴𝘵𝘰𝘤𝘬 𝘴𝘦𝘭𝘢𝘭𝘶 𝘳𝘦𝘢𝘥𝘺 , 𝘵𝘦𝘳𝘬𝘢𝘥𝘢𝘯𝘨 𝘭𝘪𝘮𝘪𝘵 𝘶𝘯𝘵𝘶𝘬 𝘱𝘦𝘯𝘨𝘪𝘳𝘪𝘮𝘢𝘯 ).
-➜ 𝙈𝙞𝙣𝙞𝙢𝙖𝙡 𝙇𝙀𝙑𝙀𝙇 10 , 𝘶𝘯𝘵𝘶𝘬 𝘮𝘦𝘮𝘶𝘥𝘢𝘩𝘬𝘢𝘯 𝘱𝘦𝘯𝘦𝘳𝘪𝘮𝘢𝘢𝘯 𝘓𝘪𝘮𝘪𝘵 𝘮𝘪𝘯𝘪𝘮𝘢𝘭 500𝘒 𝘊𝘰𝘸𝘰𝘯𝘤𝘺 / 𝘖𝘸𝘰𝘬𝘦𝘴.
-➜ 𝙅𝙞𝙠𝙖 𝙖𝙠𝙪𝙣 𝙊𝙬𝙤 𝙠𝙖𝙡𝙞𝙖𝙣 𝙇𝙞𝙢𝙞𝙩 𝙖𝙩𝙖𝙪 𝙗𝙚𝙧𝙖𝙙𝙖 𝙙𝙞𝙗𝙖𝙬𝙖𝙝 𝙇𝙚𝙫𝙚𝙡 10, 𝘢𝘬𝘢𝘯 𝘮𝘦𝘮𝘱𝘦𝘳𝘭𝘢𝘮𝘣𝘢𝘵 𝘱𝘦𝘯𝘨𝘪𝘳𝘪𝘮𝘢𝘯 (𝘗𝘦𝘯𝘨𝘪𝘳𝘪𝘮𝘢𝘯 𝘴𝘦𝘤𝘢𝘳𝘢 𝘣𝘦𝘳𝘬𝘢𝘭𝘢 𝘴𝘦𝘴𝘶𝘢𝘪 𝘭𝘪𝘮𝘪𝘵 𝘬𝘢𝘭𝘪𝘢𝘯) 𝘢𝘵𝘢𝘶 𝘬𝘢𝘭𝘪𝘢𝘯 𝘮𝘦𝘯𝘢𝘪𝘬𝘢𝘯 𝘥𝘶𝘭𝘶 𝘓𝘦𝘷𝘦𝘭 𝘢𝘬𝘶𝘯 𝘖𝘸𝘰 𝘬𝘢𝘭𝘪𝘢𝘯 .
-
-┗ 𝘽𝙪𝙙𝙖𝙮𝙖𝙠𝙖𝙣 𝙈𝙚𝙢𝙗𝙖𝙘𝙖 / 𝘽𝙚𝙧𝙩𝙖𝙣𝙮𝙖 , 𝙈𝙚𝙢𝙗𝙚𝙡𝙞 𝙗𝙚𝙧𝙖𝙧𝙩𝙞 𝙢𝙚𝙣𝙜𝙚𝙧𝙩𝙞 & 𝙥𝙖𝙝𝙖𝙢.
-                </p>
               </div>
               <div className="p-6 pt-0">
                 <a target="__blank" href="https://discord.gg/GYNcxGSQ4B">
