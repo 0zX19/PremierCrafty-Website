@@ -73,6 +73,7 @@ export default function AwardApp({ Component, pageProps }) {
         <script src="https://unpkg.com/tippy.js@4"/>
         <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js" />
         <script src="/js/main.js?i=2" />
+        <script src="./node_modules/preline/dist/preline.js"/>
       </div>
     </div>
     </ThemeProvider>
