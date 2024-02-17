@@ -85,7 +85,7 @@ export default function About() {
             <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 xl:grid-cols-3 lg:grid-cols-3 w-full gap-10 items-center justify-items-center lg:items-start mt-5 lg:mt-0 rounded-lg h-auto justify-evenly place-content-center ease-out duration-300">
             {/* productserverbuilder */}
 
-            <div className="relative flex flex-col text-gray-700 bg-white shadow-md bg-clip-border rounded-xl w-96">
+            <div className="relative flex flex-col text-gray-700 bg-white shadow-md bg-clip-border rounded-xl w-90">
               <div className="relative mx-4 mt-4 overflow-hidden drop-shadow-xl text-gray-700 bg-white bg-clip-border rounded-xl h-90">
                 <img
                   src="/img/productserverbuilder.jpg"
@@ -127,7 +127,7 @@ export default function About() {
             {/* Akhir productserverbuilder */}
 
           {/* WELCOMER BOT */}
-          <div className="relative flex flex-col text-gray-700 bg-white shadow-md bg-clip-border rounded-xl w-96">
+          <div className="relative flex flex-col text-gray-700 bg-white shadow-md bg-clip-border rounded-xl w-90">
               <div className="relative mx-4 mt-4 overflow-hidden drop-shadow-xl text-gray-700 bg-white bg-clip-border rounded-xl h-90">
                 <img
                   src="/img/welcomeimage.jpg"
@@ -162,7 +162,7 @@ export default function About() {
              {/* Akhir WELCOMER BOT */}
 
           {/* WELCOMER BOT */}
-          <div className="relative flex flex-col text-gray-700 bg-white shadow-md bg-clip-border rounded-xl w-96">
+          <div className="relative flex flex-col text-gray-700 bg-white shadow-md bg-clip-border rounded-xl w-90">
               <div className="relative mx-4 mt-4 overflow-hidden drop-shadow-xl text-gray-700 bg-white bg-clip-border rounded-xl h-90">
                 <img
                   src="/img/invitetracker.jpg"
