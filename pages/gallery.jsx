@@ -18,6 +18,11 @@ export default function gallery() {
     <span className="inline-block w-3 h-1 mx-1 bg-blue-500 rounded-full"></span>
     <span className="inline-block w-1 h-1 bg-blue-500 rounded-full"></span>
 </div>
+    <a target="_blank" rel="norefferer" href="https://discord.com/users/955101736245264425">
+    <p class="max-w-2xl mx-auto mt-6 text-center text-gray-500 dark:text-gray-300">
+        This is a work created by <span className="text-indigo-600">Almera</span>
+        </p>
+    </a>
       <div className="py-20"/>
     <div style={{ zIndex: '-1' }} className="hidden xl:block undrag pointer-events-none opacity-10 -left-[10vw] absolute top-[8vw] h-[35vw] flex-shrink-0 grayscale rotate-[1deg]">
       <Image width="600" height="600" src="/img/crafty.png" className="rounded-full" />
