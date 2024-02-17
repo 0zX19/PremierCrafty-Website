@@ -15,7 +15,6 @@ export default function About() {
         <Image width="600" height="600" src="/img/crafty.png" className="rounded-full" />
         </div>
     <div>
-           <div className="py-20 mt-8 max-w-3xl mx-auto">
            <div className="w-full my-11">
             <div class="w-full justify-center md:flex">
             <img width="500" className="rounded-lg" src="/img/hosting.png" />
@@ -24,7 +23,6 @@ export default function About() {
             <h1 className="animateHeader text-4xl font-extrabold underline underline-offset-8 decoration-sky-500 text-center text-white">
               <i className={"text-amber-400 mr-2"}/> Hosting Bot
               </h1>
-            </div>
             <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 xl:grid-cols-2 lg:grid-cols-2 w-full gap-10 items-center justify-items-center lg:items-start mt-5 lg:mt-0 rounded-lg h-auto justify-evenly place-content-center ease-out duration-300">
             {/* Public Bot */}
             <div className="max-w-lg bg-neutral-800/10 hover:bg-neutral-800/20  rounded overflow-hidden shadow-lg w-full">
