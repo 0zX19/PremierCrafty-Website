@@ -22,6 +22,9 @@ export default function Product() {
         <span className="inline-block w-3 h-1 mx-1 bg-blue-500 rounded-full"></span>
         <span className="inline-block w-1 h-1 bg-blue-500 rounded-full"></span>
     </div>
+    <p class="max-w-2xl mx-auto mt-6 text-center text-gray-500 dark:text-gray-300">
+    We guarantee and protect the privacy and security of your data by using the latest and best technology.
+            </p>
     <div className="py-20 mt-8 max-w-3xl mx-auto">
            <div className="w-full my-11">
             <div class="w-full justify-center md:flex">
