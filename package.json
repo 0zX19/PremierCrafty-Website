@@ -13,6 +13,7 @@
         "@tippyjs/react": "^4.2.6",
         "@windui/snackbar": "^1.2.0",
         "@windui/window": "^1.0.0",
+        "@preline/carousel": "2.0.2",
         "animate.css": "^4.1.1",
         "preline": "2.0.3",
         "isomorphic-unfetch": "^3.1.0",

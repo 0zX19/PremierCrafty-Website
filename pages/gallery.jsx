@@ -23,17 +23,17 @@ export default function gallery() {
     <div className="hs-carousel-body absolute top-0 bottom-0 start-0 flex flex-nowrap transition-transform duration-700 opacity-0">
       <div className="hs-carousel-slide">
         <div className="flex justify-center h-full bg-gray-100 p-6">
-          <span className="self-center text-4xl transition duration-700">First slide</span>
+        <img src="/img/takberjudul.png" width="1024" className="rounded-lg hidden bg-no-repeat bg-center mb-5 mx-auto lg:block rounded-x bg-contain" />
         </div>
       </div>
       <div className="hs-carousel-slide">
         <div className="flex justify-center h-full bg-gray-200 p-6">
-          <span className="self-center text-4xl transition duration-700">Second slide</span>
+        <img src="/img/The Pier.png" width="1024" className="rounded-lg hidden bg-no-repeat bg-center mb-5 mx-auto lg:block rounded-x bg-contain" />
         </div>
       </div>
       <div className="hs-carousel-slide">
         <div className="flex justify-center h-full bg-gray-300 p-6">
-          <span className="self-center text-4xl transition duration-700">Third slide</span>
+        <img src="/img/2.png" width="1024" className="rounded-lg hidden bg-no-repeat bg-center mb-5 mx-auto lg:block rounded-x bg-contain" />
         </div>
       </div>
     </div>
