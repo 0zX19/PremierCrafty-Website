@@ -286,9 +286,12 @@ export default function Product() {
             <div className="py-20 mt-20">
            <div className="w-full my-15">
             </div>
-            <h1 className="animateHeader text-2xl md:text-2xl sm:text-2xl lg:text-4xl font-extrabold underline underline-offset-8 decoration-sky-500 text-center text-white">
-              <i className={"text-amber-400 mr-2"}/> Accepted Payment Method
-              </h1>
+              <h1 className="text-2xl font-semibold text-center text-gray-800 capitalize lg:text-3xl dark:text-white">Accepted Payment Method</h1>
+              <div className="flex justify-center mx-auto mt-6">
+                <span className="inline-block w-40 h-1 bg-blue-500 rounded-full"></span>
+                <span className="inline-block w-3 h-1 mx-1 bg-blue-500 rounded-full"></span>
+                <span className="inline-block w-1 h-1 bg-blue-500 rounded-full"></span>
+            </div>
             </div>
             <div className="col-span-auto">
 
