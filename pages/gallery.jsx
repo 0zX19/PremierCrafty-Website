@@ -71,7 +71,14 @@ export default function gallery() {
 				sources={[
 					'/img/takberjudul.png',
 					'/img/The Pier.png',
-					'/img/2.png'
+					'/img/2.png',
+                    '/img/koper.png',
+                    '/img/waifumoe.jpeg',
+                    '/img/mystic_bubbletea.png',
+                    '/img/kaijufrenz.png',
+                    '/img/cookie.png',
+                    '/img/Coffee and cookie.png',
+                    '/img/coffee.png',
 				]}
 			/>
         {/* <SlideshowLightbox className='container mx-auto grid grid-cols-1 lg:grid-cols-3 col-start-3 col-span-3 gap-x-8 gap-y-4' modalClose="clickOutside" showThumbnails={true} imgAnimation="fade" fullScreen={true}>
