@@ -8,14 +8,6 @@ export default function About() {
   return (
     <>
     <div className="py-20"/>
-      <div className="py-20 mb-30 max-w-3xl mx-auto">
-      <div className="md:flex w-full justify-center">
-      <img width="600" src="/img/keranjang2.png" />
-      </div>
-        <p className="animateHeader text-4xl font-extrabold text-center text-white">
-        Our Products
-	  </p>
-      </div>
       <div style={{ zIndex: '-1' }} className="hidden xl:block undrag pointer-events-none opacity-10 -left-[10vw] absolute top-[8vw] h-[35vw] flex-shrink-0 grayscale rotate-[1deg]">
       <Image width="600" height="600" src="/img/crafty.png" className="rounded-full" />
         </div>
@@ -83,11 +75,11 @@ export default function About() {
            <div className="py-20 mt-8 max-w-3xl mx-auto">
            <div className="w-full my-11">
             <div class="w-full justify-center md:flex">
-            <img width="500" className="rounded-lg" src="/img/hosting.png" />
+            <img width="500" className="rounded-lg" src="/img/keranjang2.png" />
               </div>
             </div>
             <h1 className="animateHeader text-4xl font-extrabold underline underline-offset-8 decoration-sky-500 text-center text-white">
-              <i className={"text-amber-400 mr-2"}/> Hosting Bot
+              <i className={"text-amber-400 mr-2"}/> Shop Showcase
               </h1>
             </div>
             <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 xl:grid-cols-2 lg:grid-cols-2 w-full gap-10 items-center justify-items-center lg:items-start mt-5 lg:mt-0 rounded-lg h-auto justify-evenly place-content-center ease-out duration-300">
@@ -102,16 +94,13 @@ export default function About() {
   <div className="p-6">
     <div className="flex items-center justify-between mb-2">
       <p className="block font-sans text-base antialiased font-medium leading-relaxed text-blue-gray-900">
-      BUILDER SERVER DISCORD / PEMBUATAN SERVER DISCORD - BUNDLE
+      BUILDER SERVER DISCORD / PEMBUATAN SERVER DISCORD
       </p>
       {/* <p className="block font-sans text-base antialiased font-medium leading-relaxed text-blue-gray-900">
         $95.00
       </p> */}
     </div>
-    <p className="block font-sans text-sm antialiased font-normal leading-normal text-gray-700 opacity-75">
-━━━━━━━━━━━━━━━━━━━━━━
-𝗦𝗘𝗥𝗩𝗘𝗥 𝗗𝗜𝗦𝗖𝗢𝗥𝗗 𝗕𝗨𝗜𝗟𝗗𝗘𝗥
-━━━━━━━━━━━━━━━━━━━━━━
+    <p className="leading-loose block font-sans text-sm tex-left antialiased font-normal leading-normal text-gray-700 opacity-75">
 ➜ 𝘑𝘢𝘴𝘢 𝘱𝘦𝘮𝘣𝘶𝘢𝘵𝘢𝘯 𝘚𝘦𝘳𝘷𝘦𝘳 𝘋𝘪𝘴𝘤𝘰𝘳𝘥.
 ➜ 𝘛𝘺𝘱𝘦 𝘚𝘦𝘳𝘷𝘦𝘳 𝘉𝘶𝘪𝘭𝘥 :
 ᴥ 𝗦𝗧𝗔𝗡𝗗𝗔𝗥𝗗
@@ -127,13 +116,15 @@ export default function About() {
 ➜ 𝘏𝘢𝘳𝘨𝘢 𝘪𝘯𝘪 𝗧𝗜𝗗𝗔𝗞 𝗧𝗘𝗥𝗠𝗔𝗦𝗨𝗞 𝘊𝘶𝘴𝘵𝘰𝘮 𝘥𝘪𝘭𝘶𝘢𝘳 𝘓𝘪𝘴𝘵 𝘬𝘢𝘮𝘪.
     </p>
   </div>
-  {/* <div className="p-6 pt-0">
+  <div className="p-6 pt-0">
+    <a target="__blank" href="https://discord.gg/GYNcxGSQ4B">
     <button
       className="align-middle select-none font-sans font-bold text-center uppercase transition-all disabled:opacity-50 disabled:shadow-none disabled:pointer-events-none text-xs py-3 px-6 rounded-lg shadow-gray-900/10 hover:shadow-gray-900/20 focus:opacity-[0.85] active:opacity-[0.85] active:shadow-none block w-full bg-blue-gray-900/10 text-blue-gray-900 shadow-none hover:scale-105 hover:shadow-none focus:scale-105 focus:shadow-none active:scale-100"
       type="button">
       Add to Cart
     </button>
-  </div> */}
+    </a>
+  </div>
 </div>
  
             {/* <div className="relative mx-auto max-w-md overflow-hidden rounded-lg bg-white shadow">
