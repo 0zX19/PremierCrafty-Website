@@ -10,7 +10,7 @@ export default function Index() {
     <>
 <div className="mt-19 max-auto py-20">
     <div className="grid grid-flow-row sm:grid-flow-col grid-rows-2 md:grid-rows-1 sm:grid-cols-2 gap-x-8 py-9 sm:py-5">
-      <div className="flex flex-col justify-center items-start row-start-2 sm:row-start-1 mr-5 gap-x-8 animate-fade-right animate-twice animate-ease-in-out animate-fill-both">
+      <div className="flex flex-col justify-center items-start row-start-2 sm:row-start-1 mr-5 gap-x-8 animate-fade-right animate-once animate-ease-in-out animate-alternate animate-fill-backwards">
         <h2 className="antialiased text-white text-4xl font-bold lg:text-4xl xl:text-5xl text-black-600 leading-relaxed">
         Premier <span class="text-amber-400">Crafty</span>
         </h2>
@@ -34,7 +34,7 @@ export default function Index() {
       <div className="flex md:flex sm:flex w-full">
         <div className="w-full h-full justify-between">
           <span className="undrag pointer-events-none -top-[10vw] h-[34vw] items-center justify-between shadow-2xl">
-            <img width="650" src="/img/banner2.jpg" className="rounded-lg drop-shadow-xl animate-fade-left animate-twice animate-ease-in-out animate-fill-both"></img>
+            <img width="650" src="/img/banner2.jpg" className="rounded-lg drop-shadow-xl animate-fade-left animate-once animate-ease-in-out animate-alternate animate-fill-backwards"></img>
           </span>
         </div>
       </div>
