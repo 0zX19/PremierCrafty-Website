@@ -86,46 +86,44 @@ export default function About() {
             {/* Public Bot */}
 
             <div className="relative flex flex-col text-gray-700 bg-white shadow-md bg-clip-border rounded-xl w-96">
-  <div className="relative mx-4 mt-4 overflow-hidden text-gray-700 bg-white bg-clip-border rounded-xl h-96">
-    <img
-      src="/img/productserverbuilder.jpg"
-      alt="card-image" className="object-cover w-full h-full" />
-  </div>
-  <div className="p-6">
-    <div className="flex items-center justify-between mb-2">
-      <p className="block font-sans text-base antialiased font-medium leading-relaxed text-blue-gray-900">
-      BUILDER SERVER DISCORD / PEMBUATAN SERVER DISCORD
-      </p>
-      {/* <p className="block font-sans text-base antialiased font-medium leading-relaxed text-blue-gray-900">
-        $95.00
-      </p> */}
-    </div>
-    <p className="leading-loose block font-sans text-sm tex-left antialiased font-normal leading-normal text-gray-700 opacity-75">
-➜ 𝘑𝘢𝘴𝘢 𝘱𝘦𝘮𝘣𝘶𝘢𝘵𝘢𝘯 𝘚𝘦𝘳𝘷𝘦𝘳 𝘋𝘪𝘴𝘤𝘰𝘳𝘥.
-➜ 𝘛𝘺𝘱𝘦 𝘚𝘦𝘳𝘷𝘦𝘳 𝘉𝘶𝘪𝘭𝘥 :
-ᴥ 𝗦𝗧𝗔𝗡𝗗𝗔𝗥𝗗
-✿ 𝘉𝘶𝘪𝘭𝘥
-✿ 𝘉𝘰𝘵 𝘐𝘯𝘷𝘪𝘵𝘦
+              <div className="relative mx-4 mt-4 overflow-hidden text-gray-700 bg-white bg-clip-border rounded-xl h-90">
+                <img
+                  src="/img/productserverbuilder.jpg"
+                  alt="card-image" className="object-cover w-full h-full" />
+              </div>
+              <div className="p-6">
+                <div className="flex items-center justify-between mb-2">
+                  <p className="block font-sans text-base antialiased font-medium leading-relaxed text-blue-gray-900">
+                  BUILDER SERVER DISCORD / PEMBUATAN SERVER DISCORD
+                  </p>
+                  {/* <p className="block font-sans text-base antialiased font-medium leading-relaxed text-blue-gray-900">
+                    $95.00
+                  </p> */}
+                </div>
+                <p className="leading-loose block font-sans text-sm tex-left antialiased font-normal leading-normal text-gray-700 opacity-75">
+            ᴥ 𝗦𝗧𝗔𝗡𝗗𝗔𝗥𝗗
+            ✿ 𝘉𝘶𝘪𝘭𝘥
+            ✿ 𝘉𝘰𝘵 𝘐𝘯𝘷𝘪𝘵𝘦
 
-ᴥ 𝗕𝗨𝗡𝗗𝗟𝗘
-✿ 𝘉𝘶𝘪𝘭𝘥
-✿ 𝘙𝘰𝘭𝘦
-✿ 𝘗𝘦𝘳𝘮𝘪𝘴𝘴𝘪𝘰𝘯
-✿ 𝘉𝘰𝘵 𝘪𝘯𝘷𝘪𝘵𝘦
-✿ 𝘚𝘦𝘵𝘶𝘱
-➜ 𝘏𝘢𝘳𝘨𝘢 𝘪𝘯𝘪 𝗧𝗜𝗗𝗔𝗞 𝗧𝗘𝗥𝗠𝗔𝗦𝗨𝗞 𝘊𝘶𝘴𝘵𝘰𝘮 𝘥𝘪𝘭𝘶𝘢𝘳 𝘓𝘪𝘴𝘵 𝘬𝘢𝘮𝘪.
-    </p>
-  </div>
-  <div className="p-6 pt-0">
-    <a target="__blank" href="https://discord.gg/GYNcxGSQ4B">
-    <button
-      className="align-middle select-none font-sans font-bold text-center uppercase transition-all disabled:opacity-50 disabled:shadow-none disabled:pointer-events-none text-xs py-3 px-6 rounded-lg shadow-gray-900/10 hover:shadow-gray-900/20 focus:opacity-[0.85] active:opacity-[0.85] active:shadow-none block w-full bg-gradient-to-r from-cyan-500 to-blue-500 hover:bg-gradient-to-bl focus:ring-4 focus:outline-none focus:ring-cyan-300 dark:focus:ring-cyan-800 text-blue-gray-900 shadow-none hover:scale-105 hover:shadow-none focus:scale-105 focus:shadow-none active:scale-100"
-      type="button">
-      Add to Cart
-    </button>
-    </a>
-  </div>
-</div>
+            ᴥ 𝗕𝗨𝗡𝗗𝗟𝗘
+            ✿ 𝘉𝘶𝘪𝘭𝘥
+            ✿ 𝘙𝘰𝘭𝘦
+            ✿ 𝘗𝘦𝘳𝘮𝘪𝘴𝘴𝘪𝘰𝘯
+            ✿ 𝘉𝘰𝘵 𝘪𝘯𝘷𝘪𝘵𝘦
+            ✿ 𝘚𝘦𝘵𝘶𝘱
+            ➜ 𝘏𝘢𝘳𝘨𝘢 𝘪𝘯𝘪 𝗧𝗜𝗗𝗔𝗞 𝗧𝗘𝗥𝗠𝗔𝗦𝗨𝗞 𝘊𝘶𝘴𝘵𝘰𝘮 𝘥𝘪𝘭𝘶𝘢𝘳 𝘓𝘪𝘴𝘵 𝘬𝘢𝘮𝘪.
+                </p>
+              </div>
+              <div className="p-6 pt-0">
+                <a target="__blank" href="https://discord.gg/GYNcxGSQ4B">
+                <button
+                  className="text-white align-middle select-none font-sans font-bold text-center uppercase transition-all disabled:opacity-50 disabled:shadow-none disabled:pointer-events-none text-xs py-3 px-6 rounded-lg shadow-gray-900/10 hover:shadow-gray-900/20 focus:opacity-[0.85] active:opacity-[0.85] active:shadow-none block w-full bg-gradient-to-r from-cyan-500 to-blue-500 hover:bg-gradient-to-bl focus:ring-4 focus:outline-none focus:ring-cyan-300 dark:focus:ring-cyan-800 text-blue-gray-900 shadow-none hover:scale-105 hover:shadow-none focus:scale-105 focus:shadow-none active:scale-100"
+                  type="button">
+                  Add to Cart
+                </button>
+                </a>
+              </div>
+            </div>
  
             {/* <div className="relative mx-auto max-w-md overflow-hidden rounded-lg bg-white shadow">
               <div>
