@@ -18,7 +18,7 @@ export default function gallery() {
     <span className="inline-block w-3 h-1 mx-1 bg-blue-500 rounded-full"></span>
     <span className="inline-block w-1 h-1 bg-blue-500 rounded-full"></span>
 </div>
-      <div className="py-15"/>
+      <div className="py-20"/>
     <div style={{ zIndex: '-1' }} className="hidden xl:block undrag pointer-events-none opacity-10 -left-[10vw] absolute top-[8vw] h-[35vw] flex-shrink-0 grayscale rotate-[1deg]">
       <Image width="600" height="600" src="/img/crafty.png" className="rounded-full" />
         </div>
