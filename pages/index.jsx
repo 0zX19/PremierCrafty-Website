@@ -49,7 +49,7 @@ export default function Index() {
         </div>
         <div className="mt-19 max-auto py-20">
           <div className="grid grid-flow-row sm:grid-flow-col grid-rows-2 md:grid-rows-1 sm:grid-cols-2 gap-x-8 py-9 sm:py-5">
-            <div className="flex flex-col justify-center items-start row-start-2 sm:row-start-1 mr-5 gap-x-8 ">
+            <div className="flex flex-col justify-center items-start row-start-2 sm:row-start-1 mr-5 gap-x-8 animate-fade-right animate-once animate-ease-in">
             <div class="ring-2 ring-blue-500 bg-gradient-to-br bg-neutral-800/10 hover:bg-neutral-800/20 p-5 shadow-lg hover:shadow-xl rounded-xl">
                       <div class="md:flex">
                           <div class="p-8">
@@ -72,7 +72,7 @@ export default function Index() {
                       </div>
                       </div>
             </div>
-            <div className="flex md:flex sm:flex xs:flex w-full">
+            <div className="flex md:flex sm:flex xs:flex w-full animate-fade-left animate-once animate-ease-in">
               <div className="w-full justify-center">
               <iframe src="https://discord.com/widget?id=921023335356313600&theme=dark" className="lg:hidden rounded-xl mb-5 max-w-md mx-auto bg-center bg-contain" width="400" height="500" allowtransparency="true" sandbox="allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts"></iframe>     
                       <div className="md:flex">
