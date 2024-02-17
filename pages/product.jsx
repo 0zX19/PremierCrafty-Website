@@ -65,6 +65,11 @@ export default function Product() {
 
           {/* Private Bot */}
             <div className="max-w-lg bg-neutral-800/10 hover:bg-neutral-800/20  rounded overflow-hidden shadow-lg w-full">
+            <div className="relative mx-4 mt-4 overflow-hidden drop-shadow-xl text-gray-700 bg-white bg-clip-border rounded-xl h-66">
+                <img
+                  src="/img/cloudvps.png"
+                  alt="card-image" className="object-cover w-full h-full" />
+              </div>
               <div className="px-6 py-4">
               <h3 className="text-indigo-500 font-bold text-xl text-center mb-2">Private Bot</h3>
                 <p className="text-white text-base text-center">
