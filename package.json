@@ -15,6 +15,7 @@
         "@windui/window": "^1.0.0",
         "@preline/carousel": "2.0.2",
         "fslightbox-react": "1.7.6",
+        "tailwindcss-animate": "1.0.7",
         "animate.css": "^4.1.1",
         "preline": "2.0.3",
         "isomorphic-unfetch": "^3.1.0",
