@@ -161,7 +161,7 @@ export default function About() {
             </div>
              {/* Akhir WELCOMER BOT */}
 
-          {/* WELCOMER BOT */}
+          {/* INVITE TRACKER BOT */}
           <div className="relative flex flex-col text-gray-700 bg-white shadow-md bg-clip-border rounded-xl w-90">
               <div className="relative mx-4 mt-4 overflow-hidden drop-shadow-xl text-gray-700 bg-white bg-clip-border rounded-xl h-90">
                 <img
@@ -192,7 +192,93 @@ export default function About() {
                 </a>
               </div>
             </div>
-             {/* Akhir WELCOMER BOT */}
+             {/* Akhir INVITE TRACKER BOT */}
+
+
+                       {/* DISCORD LEVELING BOT*/}
+          <div className="relative flex flex-col text-gray-700 bg-white shadow-md bg-clip-border rounded-xl w-90">
+              <div className="relative mx-4 mt-4 overflow-hidden drop-shadow-xl text-gray-700 bg-white bg-clip-border rounded-xl h-90">
+                <img
+                  src="/img/levelingbot.jpg"
+                  alt="card-image" className="object-cover w-full h-full" />
+              </div>
+              <div className="p-6">
+                <div className="flex items-center justify-between mb-2">
+                  <p className="block font-sans text-base antialiased font-medium leading-relaxed text-blue-gray-900">
+                  DISCORD LEVELING BOT
+                  </p>
+                  {/* <p className="block font-sans text-base antialiased font-medium leading-relaxed text-blue-gray-900">
+                    $95.00
+                  </p> */}
+                </div>
+                <p className="leading-loose block font-sans text-sm tex-left antialiased font-normal leading-normal text-gray-700 opacity-75">
+                ➜ 𝘉𝘰𝘵 𝘓𝘦𝘷𝘦𝘭 / 𝘙𝘢𝘯𝘬 𝘬𝘩𝘶𝘴𝘶𝘴 𝘋𝘪𝘴𝘤𝘰𝘳𝘥.
+                ➜ 𝘉𝘰𝘵 𝘪𝘯𝘪 𝘣𝘦𝘳𝘧𝘶𝘯𝘨𝘴𝘪 𝘶𝘯𝘵𝘶𝘬 𝘮𝘦𝘯𝘨𝘩𝘪𝘵𝘶𝘯𝘨 𝘣𝘢𝘯𝘺𝘢𝘬𝘯𝘺𝘢 𝘛𝘦𝘹𝘵 𝘺𝘢𝘯𝘨 𝘮𝘦𝘮𝘣𝘦𝘳 𝘛𝘺𝘱𝘪𝘯𝘨 & 𝘓𝘢𝘮𝘢𝘯𝘺𝘢 𝘮𝘦𝘮𝘣𝘦𝘳 𝘝𝘰𝘪𝘤𝘦.
+                ➜ 𝘊𝘰𝘮𝘮𝘢𝘯𝘥 𝘓𝘪𝘴𝘵 : 𝙍𝙚𝙜𝙞𝙨𝙩𝙚𝙧 , 𝙍𝙖𝙣𝙠 𝙋𝙧𝙤𝙛𝙞𝙡𝙚 , 𝙑𝙤𝙞𝙘𝙚 𝙇𝙚𝙖𝙙𝙚𝙧𝙗𝙤𝙖𝙧𝙙 , 𝙏𝙚𝙭𝙩 𝙇𝙚𝙖𝙙𝙚𝙧𝙗𝙤𝙖𝙧𝙙 , 𝙍𝙖𝙣𝙠 𝙇𝙚𝙖𝙙𝙚𝙧𝙗𝙤𝙖𝙧𝙙 , 𝙍𝙚𝙨𝙚𝙩 𝙍𝙖𝙣𝙠.
+                </p>
+              </div>
+              <div className="p-6 pt-0">
+                <a target="__blank" href="https://discord.gg/GYNcxGSQ4B">
+                <button
+                  className="text-white align-middle select-none font-sans font-bold text-center uppercase transition-all disabled:opacity-50 disabled:shadow-none disabled:pointer-events-none text-xs py-3 px-6 rounded-lg shadow-gray-900/10 hover:shadow-gray-900/20 focus:opacity-[0.85] active:opacity-[0.85] active:shadow-none block w-full bg-gradient-to-r from-cyan-500 to-blue-500 hover:bg-gradient-to-bl focus:ring-4 focus:outline-none focus:ring-cyan-300 dark:focus:ring-cyan-800 text-blue-gray-900 shadow-none hover:scale-105 hover:shadow-none focus:scale-105 focus:shadow-none active:scale-100"
+                  type="button">
+                  Add to Cart
+                </button>
+                </a>
+              </div>
+            </div>
+             {/* Akhir DISCORD LEVELING BOT*/}
+
+              {/* DISCORD BOT OWO*/}
+          <div className="relative flex flex-col text-gray-700 bg-white shadow-md bg-clip-border rounded-xl w-90">
+              <div className="relative mx-4 mt-4 overflow-hidden drop-shadow-xl text-gray-700 bg-white bg-clip-border rounded-xl h-90">
+                <img
+                  src="/img/owocash.jpg"
+                  alt="card-image" className="object-cover w-full h-full" />
+              </div>
+              <div className="p-6">
+                <div className="flex items-center justify-between mb-2">
+                  <p className="block font-sans text-base antialiased font-medium leading-relaxed text-blue-gray-900">
+                  DISCORD BOT OWO - Cowoncy / Owokes / Owocash
+                  </p>
+                  {/* <p className="block font-sans text-base antialiased font-medium leading-relaxed text-blue-gray-900">
+                    $95.00
+                  </p> */}
+                </div>
+                <p className="overscroll-contain leading-loose block font-sans text-sm tex-left antialiased font-normal leading-normal text-gray-700 opacity-75">
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+𝗢𝗪𝗢 / 𝗖𝗢𝗪𝗢𝗡𝗖𝗬 / 𝗢𝗪𝗢𝗖𝗔𝗦𝗛 𝗗𝗜𝗦𝗖𝗢𝗥𝗗
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+𝘔𝘢𝘵𝘢 𝘶𝘢𝘯𝘨 𝘽𝙊𝙏 𝙊𝙒𝙊 𝘿𝙄𝙎𝘾𝙊𝙍𝘿 , 𝘥𝘪𝘱𝘦𝘳𝘨𝘶𝘯𝘢𝘬𝘢𝘯 𝘶𝘯𝘵𝘶𝘬 𝘮𝘦𝘯𝘨𝘶𝘱𝘨𝘳𝘢𝘥𝘦 / 𝘣𝘦𝘳𝘣𝘶𝘳𝘶 𝘩𝘦𝘸𝘢𝘯 𝘥𝘦𝘯𝘨𝘢𝘯 𝘳𝘢𝘯𝘬 𝘵𝘦𝘳𝘢𝘵𝘢𝘴 & 𝘵𝘦𝘳𝘣𝘢𝘪𝘬.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+𝗦𝗜𝗦𝗧𝗘𝗠 𝗣𝗘𝗡𝗚𝗜𝗥𝗜𝗠𝗔𝗡
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+➜ 𝘚𝘦𝘵𝘦𝘭𝘢𝘩 𝘱𝘦𝘮𝘣𝘢𝘺𝘢𝘳𝘢𝘯 𝘵𝘦𝘳𝘬𝘰𝘯𝘧𝘪𝘳𝘮𝘢𝘴𝘪 , 𝘮𝘢𝘬𝘢 𝘬𝘢𝘮𝘪 𝘢𝘬𝘢𝘯 𝘮𝘦𝘯𝘨𝘪𝘳𝘪𝘮𝘬𝘢𝘯 𝘓𝘪𝘯𝘬 𝘚𝘦𝘳𝘷𝘦𝘳 𝘋𝘪𝘴𝘤𝘰𝘳𝘥 .
+➜ 𝘗𝘦𝘯𝘨𝘪𝘳𝘪𝘮𝘢𝘯 𝘊𝘰𝘸𝘰𝘯𝘤𝘺 / 𝘖𝘸𝘰 / 𝘖𝘸𝘰𝘬𝘦𝘴 𝘢𝘬𝘢𝘯 𝘥𝘪𝘭𝘢𝘬𝘶𝘬𝘢𝘯 𝘥𝘪 𝘚𝘦𝘳𝘷𝘦𝘳 𝘋𝘪𝘴𝘤𝘰𝘳𝘥.
+➜ 𝘛𝘪𝘥𝘢𝘬 𝘱𝘦𝘳𝘭𝘶 𝘮𝘦𝘯𝘶𝘯𝘨𝘨𝘶 𝘴𝘢𝘮𝘱𝘢𝘪 𝘱𝘦𝘯𝘨𝘪𝘳𝘪𝘮𝘢𝘯 𝘥𝘳 𝘴𝘪𝘴𝘵𝘦𝘮 𝘴𝘢𝘮𝘱𝘢𝘪 𝘬𝘦 𝘬𝘢𝘭𝘪𝘢𝘯.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+𝗛𝗔𝗥𝗨𝗦 𝗗𝗜𝗣𝗘𝗥𝗛𝗔𝗧𝗜𝗞𝗔𝗡 !
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+➜ 𝘏𝘢𝘳𝘢𝘱 𝘮𝘦𝘯𝘢𝘯𝘺𝘢𝘬𝘢𝘯 𝘵𝘦𝘳𝘭𝘦𝘣𝘪𝘩 𝘥𝘢𝘩𝘶𝘭𝘶 𝘬𝘦𝘵𝘦𝘳𝘴𝘦𝘥𝘪𝘢𝘢𝘯 𝘭𝘪𝘮𝘪𝘵 𝘩𝘢𝘳𝘪𝘢𝘯 ( 𝘴𝘵𝘰𝘤𝘬 𝘴𝘦𝘭𝘢𝘭𝘶 𝘳𝘦𝘢𝘥𝘺 , 𝘵𝘦𝘳𝘬𝘢𝘥𝘢𝘯𝘨 𝘭𝘪𝘮𝘪𝘵 𝘶𝘯𝘵𝘶𝘬 𝘱𝘦𝘯𝘨𝘪𝘳𝘪𝘮𝘢𝘯 ).
+➜ 𝙈𝙞𝙣𝙞𝙢𝙖𝙡 𝙇𝙀𝙑𝙀𝙇 10 , 𝘶𝘯𝘵𝘶𝘬 𝘮𝘦𝘮𝘶𝘥𝘢𝘩𝘬𝘢𝘯 𝘱𝘦𝘯𝘦𝘳𝘪𝘮𝘢𝘢𝘯 𝘓𝘪𝘮𝘪𝘵 𝘮𝘪𝘯𝘪𝘮𝘢𝘭 500𝘒 𝘊𝘰𝘸𝘰𝘯𝘤𝘺 / 𝘖𝘸𝘰𝘬𝘦𝘴.
+➜ 𝙅𝙞𝙠𝙖 𝙖𝙠𝙪𝙣 𝙊𝙬𝙤 𝙠𝙖𝙡𝙞𝙖𝙣 𝙇𝙞𝙢𝙞𝙩 𝙖𝙩𝙖𝙪 𝙗𝙚𝙧𝙖𝙙𝙖 𝙙𝙞𝙗𝙖𝙬𝙖𝙝 𝙇𝙚𝙫𝙚𝙡 10, 𝘢𝘬𝘢𝘯 𝘮𝘦𝘮𝘱𝘦𝘳𝘭𝘢𝘮𝘣𝘢𝘵 𝘱𝘦𝘯𝘨𝘪𝘳𝘪𝘮𝘢𝘯 (𝘗𝘦𝘯𝘨𝘪𝘳𝘪𝘮𝘢𝘯 𝘴𝘦𝘤𝘢𝘳𝘢 𝘣𝘦𝘳𝘬𝘢𝘭𝘢 𝘴𝘦𝘴𝘶𝘢𝘪 𝘭𝘪𝘮𝘪𝘵 𝘬𝘢𝘭𝘪𝘢𝘯) 𝘢𝘵𝘢𝘶 𝘬𝘢𝘭𝘪𝘢𝘯 𝘮𝘦𝘯𝘢𝘪𝘬𝘢𝘯 𝘥𝘶𝘭𝘶 𝘓𝘦𝘷𝘦𝘭 𝘢𝘬𝘶𝘯 𝘖𝘸𝘰 𝘬𝘢𝘭𝘪𝘢𝘯 .
+
+┗ 𝘽𝙪𝙙𝙖𝙮𝙖𝙠𝙖𝙣 𝙈𝙚𝙢𝙗𝙖𝙘𝙖 / 𝘽𝙚𝙧𝙩𝙖𝙣𝙮𝙖 , 𝙈𝙚𝙢𝙗𝙚𝙡𝙞 𝙗𝙚𝙧𝙖𝙧𝙩𝙞 𝙢𝙚𝙣𝙜𝙚𝙧𝙩𝙞 & 𝙥𝙖𝙝𝙖𝙢.
+                </p>
+              </div>
+              <div className="p-6 pt-0">
+                <a target="__blank" href="https://discord.gg/GYNcxGSQ4B">
+                <button
+                  className="text-white align-middle select-none font-sans font-bold text-center uppercase transition-all disabled:opacity-50 disabled:shadow-none disabled:pointer-events-none text-xs py-3 px-6 rounded-lg shadow-gray-900/10 hover:shadow-gray-900/20 focus:opacity-[0.85] active:opacity-[0.85] active:shadow-none block w-full bg-gradient-to-r from-cyan-500 to-blue-500 hover:bg-gradient-to-bl focus:ring-4 focus:outline-none focus:ring-cyan-300 dark:focus:ring-cyan-800 text-blue-gray-900 shadow-none hover:scale-105 hover:shadow-none focus:scale-105 focus:shadow-none active:scale-100"
+                  type="button">
+                  Add to Cart
+                </button>
+                </a>
+              </div>
+            </div>
+             {/* Akhir DISCORD BOT OWO*/}
             </div>
             </div>
             <div className="py-20 mt-20">
