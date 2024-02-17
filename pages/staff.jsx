@@ -32,7 +32,7 @@ export default function Staff() {
                 <span className="inline-block w-3 h-1 mx-1 bg-blue-500 rounded-full"></span>
                 <span className="inline-block w-1 h-1 bg-blue-500 rounded-full"></span>
             </div>
-        <div class="grid grid-cols-1 gap-8 mt-8 xl:mt-16 md:grid-cols-2 xl:grid-cols-4">
+        <div class="grid grid-cols-1 gap-8 mt-8 xl:mt-16 md:grid-cols-2 xl:grid-cols-3">
             <div class="flex flex-col items-center p-8 transition-colors duration-300 transform border cursor-pointer rounded-xl hover:border-transparent group hover:bg-blue-600 dark:border-gray-700 dark:hover:border-transparent">
 			<img class="object-cover w-32 h-32 rounded-full ring-4 ring-gray-300" src="/img/merta.png" alt=""/>
 
