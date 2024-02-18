@@ -7,7 +7,7 @@ export default function Staff() {
   return (
     <>
     <div className="py-10"></div>
-            <h1 className="text-2xl font-semibold text-center text-gray-800 capitalize lg:text-3xl dark:text-white">Staff & Teams</h1>
+            <h1 className="text-2xl font-semibold text-center text-white capitalize lg:text-3xl dark:text-white">Staff & Teams</h1>
               <div className="flex justify-center mx-auto mt-6">
                 <span className="inline-block w-40 h-1 bg-blue-500 rounded-full"></span>
                 <span className="inline-block w-3 h-1 mx-1 bg-blue-500 rounded-full"></span>
@@ -20,7 +20,7 @@ export default function Staff() {
         <div style={{ zIndex: '-1' }} className="hidden xl:block undrag opacity-10 pointer-events-none -right-[15vw] absolute top-[13vw] h-[90vw] grayscale -rotate-9">
         <Image width="600" height="600" src="/img/crafty.png" className="rounded-full" />
         </div>
-<section class="bg-transparent dark:bg-gray-900 rounded-t-lg">
+<section class="bg-gray-900 dark:bg-gray-900 rounded-t-lg">
     <div class="container px-6 py-10 mx-auto">
         <h1 class="text-2xl font-semibold text-center text-gray-800 capitalize lg:text-3xl dark:text-white">Our Executive Developer</h1>
         <div className="flex justify-center mx-auto mt-6">
@@ -136,9 +136,9 @@ export default function Staff() {
         </div>
     </div>
 </section>
-<section className="bg-transparent dark:bg-gray-900 rounded-b-lg py-20">
+<section className="bg-gray-900 dark:bg-gray-900 rounded-b-lg py-20">
 	<div className="container px-6 py-10 mx-auto">
-	<h1 class="text-2xl font-semibold text-center text-gray-800 capitalize lg:text-3xl dark:text-white">Our Executive Staff</h1>
+	<h1 class="text-2xl font-semibold text-center text-white capitalize lg:text-3xl dark:text-white">Our Executive Staff</h1>
     <div className="flex justify-center mx-auto mt-6">
                 <span className="inline-block w-40 h-1 bg-blue-500 rounded-full"></span>
                 <span className="inline-block w-3 h-1 mx-1 bg-blue-500 rounded-full"></span>

@@ -11,7 +11,7 @@ export default function gallery() {
   return (
     <>
 <div className="py-10"></div>
-<h1 className="text-2xl font-semibold text-center text-gray-800 capitalize lg:text-3xl dark:text-white">Gallery</h1>
+<h1 className="text-2xl font-semibold text-center text-white capitalize lg:text-3xl dark:text-white">Gallery</h1>
 
 <div className="flex justify-center mx-auto mt-6">
     <span className="inline-block w-40 h-1 bg-blue-500 rounded-full"></span>
