@@ -212,16 +212,16 @@ export default function Index() {
             <p className="mt-4 mb-8 text-gray-400 dark:text-gray-400">FAQs Source Code</p>
             <div className="space-y-4">
               <details className="w-full border rounded-lg">
-                <summary className="px-4 py-6 focus:outline-none focus-visible:ri text-white">What is Source Code?</summary>
-                <p className="px-4 py-6 pt-0 ml-4 -mt-4 text-gray-400 dark:text-gray-400">Source Code is a pure code that has been made in such a way and its logic by the <a className="text-purple-600 hover:underline dark:text-purple-500">Premier Crafty</a> and <a className="text-purple-600 hover:underline dark:text-purple-500">Dev Raiden</a> team.</p>
+                <summary className="px-4 py-6 focus:outline-none focus-visible:ri text-white font-semibold">What is Source Code?</summary>
+                <p className="px-4 py-6 pt-0 ml-4 -mt-4 text-gray-400 dark:text-gray-400 font-semibold">Source Code is a pure code that has been made in such a way and its logic by the <a className="text-purple-600 hover:underline dark:text-purple-500">Premier Crafty</a> and <a className="text-purple-600 hover:underline dark:text-purple-500">Dev Raiden</a> team.</p>
               </details>
               <details className="w-full border rounded-lg">
-                <summary className="px-4 py-6 focus:outline-none focus-visible:ri text-white">Can I get a source code?</summary>
-                <p className="px-4 py-6 pt-0 ml-4 -mt-4 text-gray-400 dark:text-gray-400">Of course you can, you can request to get a source code if you buy a discord bot product that we sell. And also you must obey the applicable regulations if you want to get a source code.</p>
+                <summary className="px-4 py-6 focus:outline-none focus-visible:ri text-white font-semibold">Can I get a source code?</summary>
+                <p className="px-4 py-6 pt-0 ml-4 -mt-4 text-gray-400 dark:text-gray-400 font-semibold">Of course you can, you can request to get a source code if you buy a discord bot product that we sell. And also you must obey the applicable regulations if you want to get a source code.</p>
               </details>
               <details className="w-full border rounded-lg">
-                <summary className="px-4 py-6 focus:outline-none focus-visible:ri text-white">Are there additional costs if you take the source code?</summary>
-                <p className="px-4 py-6 pt-0 ml-4 -mt-4 text-gray-400 dark:text-gray-400">There, you can ask further questions on the ticket that you will make later.</p>
+                <summary className="px-4 py-6 focus:outline-none focus-visible:ri text-white font-semibold">Are there additional costs if you take the source code?</summary>
+                <p className="px-4 py-6 pt-0 ml-4 -mt-4 text-gray-400 dark:text-gray-400 font-semibold">There, you can ask further questions on the ticket that you will make later.</p>
               </details>
             </div>
           </div>
