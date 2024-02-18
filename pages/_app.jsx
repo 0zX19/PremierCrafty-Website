@@ -15,6 +15,26 @@ Router.onRouteChangeError = () => NProgress.done();
 import { ThemeProvider } from 'next-themes'
 
 export default function AwardApp({ Component, pageProps }) {
+
+      var toTopButton = document.getElementById("to-top-button");
+      if (toTopButton) {
+
+          window.onscroll = function() {
+              if (document.body.scrollTop > 500 || document.documentElement.scrollTop > 500) {
+                  toTopButton.classList.remove("hidden");
+              } else {
+                  toTopButton.classList.add("hidden");
+              }
+          };
+  
+          // Function to scroll to the top of the page smoothly
+          window.goToTop = function() {
+              window.scrollTo({
+                  top: 0,
+                  behavior: 'smooth'
+              });
+          };
+      }
  
   const NavItems = [
     {
