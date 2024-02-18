@@ -13,6 +13,9 @@ export default function Staff() {
                 <span className="inline-block w-3 h-1 mx-1 bg-blue-500 rounded-full"></span>
                 <span className="inline-block w-1 h-1 bg-blue-500 rounded-full"></span>
             </div>
+            <p class="max-w-2xl mx-auto mt-6 text-center text-white dark:text-gray-300">
+            These are our staff and developers who work hard in their respective fields
+            </p>
             <div className="py-20"/>
         <div style={{ zIndex: '-1' }} className="hidden xl:block undrag pointer-events-none opacity-10 -left-[10vw] absolute top-[8vw] h-[35vw] flex-shrink-0 grayscale rotate-[1deg]">
       <Image width="600" height="600" src="/img/crafty.png" className="rounded-full" />
@@ -22,7 +25,7 @@ export default function Staff() {
         </div>
 <section class="bg-gray-900 dark:bg-gray-900 rounded-t-lg">
     <div class="container px-6 py-10 mx-auto">
-        <h1 class="text-2xl font-semibold text-center text-gray-800 capitalize lg:text-3xl dark:text-white">Our Executive Developer</h1>
+        <h1 class="text-2xl font-semibold text-center text-white capitalize lg:text-3xl dark:text-white">Our Executive Developer</h1>
         <div className="flex justify-center mx-auto mt-6">
                 <span className="inline-block w-40 h-1 bg-blue-500 rounded-full"></span>
                 <span className="inline-block w-3 h-1 mx-1 bg-blue-500 rounded-full"></span>
