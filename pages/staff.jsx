@@ -23,7 +23,7 @@ export default function Staff() {
         <div style={{ zIndex: '-1' }} className="hidden xl:block undrag opacity-10 pointer-events-none -right-[15vw] absolute top-[13vw] h-[90vw] grayscale -rotate-9">
         <Image width="600" height="600" src="/img/crafty.png" className="rounded-full" />
         </div>
-<section class="bg-gray-900 dark:bg-gray-900 rounded-t-lg">
+<section class="bg-white dark:bg-gray-900 rounded-t-lg">
     <div class="container px-6 py-10 mx-auto">
         <h1 class="text-2xl font-semibold text-center text-white capitalize lg:text-3xl dark:text-white">Our Executive Developer</h1>
         <div className="flex justify-center mx-auto mt-6">
@@ -139,7 +139,7 @@ export default function Staff() {
         </div>
     </div>
 </section>
-<section className="bg-gray-900 dark:bg-gray-900 rounded-b-lg py-20">
+<section className="bg-white dark:bg-gray-900 rounded-b-lg py-20">
 	<div className="container px-6 py-10 mx-auto">
 	<h1 class="text-2xl font-semibold text-center text-white capitalize lg:text-3xl dark:text-white">Our Executive Staff</h1>
     <div className="flex justify-center mx-auto mt-6">
