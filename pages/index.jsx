@@ -32,7 +32,7 @@ export default function Index() {
         </div>
       </div>
       <div className="flex md:flex sm:flex w-full">
-        <div className="w-full h-full justify-between">
+        <div className="w-full justify-between">
           <span className="undrag pointer-events-none -top-[10vw] h-[29vw] items-center justify-between shadow-2xl">
             <img width="650" src="/img/banner2.jpg" className="rounded-lg drop-shadow-xl animate-fade-left animate-once animate-ease-in-out animate-alternate animate-fill-backwards"></img>
           </span>
