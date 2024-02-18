@@ -7,7 +7,6 @@ import Router, { useRouter } from "next/router";
 import Head from "next/head";
 import Header from "../components/Static/Header.jsx";
 import Footer from "../components/Static/Footer.jsx";
-import document from "next/document";
 
 Router.onRouteChangeStart = () => NProgress.start();
 Router.onRouteChangeComplete = () => NProgress.done();
@@ -17,25 +16,6 @@ import { ThemeProvider } from 'next-themes'
 
 export default function AwardApp({ Component, pageProps }) {
 
-      var toTopButton = document.getElementById("to-top-button");
-      if (toTopButton) {
-
-          window.onscroll = function() {
-              if (document.body.scrollTop > 500 || document.documentElement.scrollTop > 500) {
-                  toTopButton.classList.remove("hidden");
-              } else {
-                  toTopButton.classList.add("hidden");
-              }
-          };
-  
-          // Function to scroll to the top of the page smoothly
-          window.goToTop = function() {
-              window.scrollTo({
-                  top: 0,
-                  behavior: 'smooth'
-              });
-          };
-      }
  
   const NavItems = [
     {
@@ -87,13 +67,13 @@ export default function AwardApp({ Component, pageProps }) {
         <div className="block px-5 md:px-0">
           <Component {...pageProps} />
         </div>
-        <button id="to-top-button" onclick="goToTop()" title="Go To Top"
-          className="hidden fixed z-50 bottom-10 right-10 p-4 border-0 w-14 h-14 rounded-full shadow-md bg-purple-600 hover:bg-purple-700 text-white text-lg font-semibold transition-colors duration-300">
-          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" className="w-6 h-6">
-              <path d="M12 4l8 8h-6v8h-4v-8H4l8-8z" />
+        <div class="fixed bottom-0 right-0 p-4">
+        <button class="bg-gray-800 text-white rounded-full w-10 h-10 flex items-center justify-center" onclick="backToTop()">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 10l7-7m0 0l7 7m-7-7v18"></path>
           </svg>
-          <span className="sr-only">Go to top</span>
-      </button>
+        </button>
+      </div>
         <Footer />
       </main>
       <div>
