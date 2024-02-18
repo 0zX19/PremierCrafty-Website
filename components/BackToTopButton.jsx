@@ -30,7 +30,7 @@ const BackToTopButton = () => {
     <>
       {isVisible && (
         <button
-          className="fixed right-4 bottom-4 p-3 bg-[#353535] dark:bg-blue-500 dark: text-white rounded-full shadow-lg hover:bg-gray-600 transform"
+          className="fixed right-4 bottom-4 p-3 bg-blue-500 dark:bg-blue-500 dark: text-white rounded-full shadow-lg hover:bg-gray-600 transform"
           onClick={scrollToTop}
         >
           <FaArrowUp className="animate-bounce" size={20} />

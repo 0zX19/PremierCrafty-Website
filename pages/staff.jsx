@@ -25,7 +25,7 @@ export default function Staff() {
         </div>
 <section class="bg-white dark:bg-gray-900 rounded-t-lg">
     <div class="container px-6 py-10 mx-auto">
-        <h1 class="text-2xl font-semibold text-center text-white capitalize lg:text-3xl dark:text-white">Our Executive Developer</h1>
+        <h1 class="text-2xl font-semibold text-center text-white capitalize lg:text-3xl dark:text-gray-900">Our Executive Developer</h1>
         <div className="flex justify-center mx-auto mt-6">
                 <span className="inline-block w-40 h-1 bg-blue-500 rounded-full"></span>
                 <span className="inline-block w-3 h-1 mx-1 bg-blue-500 rounded-full"></span>
@@ -141,7 +141,7 @@ export default function Staff() {
 </section>
 <section className="bg-white dark:bg-gray-900 rounded-b-lg py-20">
 	<div className="container px-6 py-10 mx-auto">
-	<h1 class="text-2xl font-semibold text-center text-white capitalize lg:text-3xl dark:text-white">Our Executive Staff</h1>
+	<h1 class="text-2xl font-semibold text-center text-white capitalize lg:text-3xl dark:text-gray-900">Our Executive Staff</h1>
     <div className="flex justify-center mx-auto mt-6">
                 <span className="inline-block w-40 h-1 bg-blue-500 rounded-full"></span>
                 <span className="inline-block w-3 h-1 mx-1 bg-blue-500 rounded-full"></span>
