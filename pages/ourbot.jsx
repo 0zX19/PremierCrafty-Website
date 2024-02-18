@@ -6,14 +6,16 @@ export default function ourbot() {
     return (
         <>
         <div className="py-10"></div>
-<div className="py-4 mb-30 max-w-3xl mx-auto">
-        <div className="md:flex w-full justify-center">
-            <img width="600" height="100" src="/img/bot.png" />
-        </div>
-            <h1 className="py-7 animateHeader text-4xl font-extrabold text-center text-white">
-            Our Bots
-            </h1>
-        </div>
+        <h1 className="text-2xl font-semibold text-center text-gray-800 capitalize lg:text-3xl dark:text-white">Our Bots</h1>
+
+      <div className="flex justify-center mx-auto mt-6">
+          <span className="inline-block w-40 h-1 bg-blue-500 rounded-full"></span>
+          <span className="inline-block w-3 h-1 mx-1 bg-blue-500 rounded-full"></span>
+          <span className="inline-block w-1 h-1 bg-blue-500 rounded-full"></span>
+      </div>
+      <p class="max-w-2xl mx-auto mt-6 text-center text-gray-500 dark:text-gray-300">
+         this is our developer bot
+      </p>
         <div style={{ zIndex: '-1' }} className="hidden xl:block undrag pointer-events-none opacity-10 -left-[10vw] absolute top-[8vw] h-[35vw] flex-shrink-0 grayscale rotate-[1deg]">
       <Image width="600" height="600" src="/img/crafty.png" className="rounded-full" />
         </div>
