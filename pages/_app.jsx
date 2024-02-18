@@ -51,7 +51,7 @@ export default function AwardApp({ Component, pageProps }) {
 
   return (
     <ThemeProvider defaultTheme='blue'>
-    <div className="min-w-[85vh] max-w-screen-3xl lg:min-w-[85vh] min-h-[85vh] md:min-h-[85vh] sm:px-90 lg:px-90 mx-auto scroll-smooth w-full land z-50 sm:z-50 lg:z-50 md:z-50h-screen md:mind-h-screen sm:mind-h-screen lg:min-h-screen relative border-t-4 border-amber-600 border:animate-pulse border:animate-infinite">
+    <div className="min-w-[85vh] max-w-screen-3xl lg:min-w-[85vh] min-h-[85vh] md:min-h-[85vh] sm:px-90 lg:px-90 mx-auto scroll-smooth w-full land z-50 sm:z-50 lg:z-50 md:z-50h-screen md:mind-h-screen sm:mind-h-screen lg:min-h-screen relative border-t-4 border-amber-600">
       <div
         className="bg-gradient-to-b z-10 opacity-[25%] absolute top-0 w-full from-amber-600 to-transparent"
         style={{ height: "600px" }}
@@ -66,6 +66,13 @@ export default function AwardApp({ Component, pageProps }) {
         <div className="block px-5 md:px-0">
           <Component {...pageProps} />
         </div>
+        <button id="to-top-button" onclick="goToTop()" title="Go To Top"
+          className="hidden fixed z-50 bottom-10 right-10 p-4 border-0 w-14 h-14 rounded-full shadow-md bg-purple-600 hover:bg-purple-700 text-white text-lg font-semibold transition-colors duration-300">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" className="w-6 h-6">
+              <path d="M12 4l8 8h-6v8h-4v-8H4l8-8z" />
+          </svg>
+          <span className="sr-only">Go to top</span>
+      </button>
         <Footer />
       </main>
       <div>
