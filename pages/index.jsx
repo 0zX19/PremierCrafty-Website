@@ -9,13 +9,13 @@ export default function Index() {
     <>
     <>
     <div className="relative flex flex-col items-center max-w-screen-xl px-5 mx-auto md:flex-row sm:px-6 p-8">
-    <div className="flex flex-col justify-center items-start row-start-2 sm:row-start-1 mr-3 gap-x-8 animate-fade-right animate-once animate-ease-in-out animate-alternate animate-fill-backwards">
-        <div className="text-left text-white">
+    <div className="flex items-center py-5 md:w-1/2 md:pb-20 md:pt-10 md:pr-10 animate-fade-right animate-once animate-ease-in-out animate-alternate animate-fill-backwards">
+        <div className="flex flex-col justify-center items-start row-start-2 sm:row-start-1 mr-3 gap-x-8">
             <h3
                 className="text-4xl font-extrabold leading-10 tracking-tight text-white sm:text-5xl sm:leading-none md:text-6xl">
                 Premier <span className="font-bold text-blue-500">Crafty</span>
             </h3>
-            <p className="text-slate-700 hover:text-slate-700 bg-stone-50 dark:bg-stone-50 hover:dark:bg-stone-50 rounded-lg px-3 bg-cover text-md text-center font-semibold text-xl">Craft Your Creativity</p>
+                    <p className="text-slate-700 hover:text-slate-700 bg-stone-50 dark:bg-stone-50 hover:dark:bg-stone-50 rounded-lg px-3 bg-cover text-md text-center font-semibold text-xl">Craft Your Creativity</p>
             <p className="max-w-md mx-auto mt-3 text-base text-white sm:text-lg md:mt-5 md:text-xl md:max-w-3xl font-semibold ">
             Welcome to Premier Crafty, a place that provides <a className="font-semibold text-white">server building services</a>, <a className="font-semibold text-white">discord bots</a>, <a className="font-semibold text-white">design</a>, which of course can make your server look more attractive            </p>
             <div className="mt-5 sm:flex md:mt-8">
