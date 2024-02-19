@@ -8,13 +8,43 @@ export default function Index() {
   return (
     <>
     <>
-    <div className="relative flex flex-col items-center max-w-screen-xl px-5 mx-auto md:flex-row sm:px-6 p-8">
-    <div className="flex items-center py-5 md:w-1/2 md:pb-20 md:pt-10 md:pr-10 animate-fade-right animate-once animate-ease-in-out animate-alternate animate-fill-backwards">
-        <div className="text-left text-white">
-            <h2
+    <div className="hero min-h-screen bg-base-200">
+      <div className="hero-content flex-col lg:flex-row-reverse">
+        <img src="/img/banner2.jpg" className="max-w-sm rounded-lg shadow-2xl" />
+        <div>
+             <h3
                 className="text-4xl font-extrabold leading-10 tracking-tight text-white sm:text-5xl sm:leading-none md:text-6xl">
                 Premier <span className="font-bold text-blue-500">Crafty</span>
-            </h2>
+              </h3>          
+            <p className="text-white py-6"> Welcome to Premier Crafty, a place that provides <a className="font-semibold text-white">server building services</a>, <a className="font-semibold text-white">discord bots</a>, <a className="font-semibold text-white">design</a>, which of course can make your server look more attractive</p>
+          <div className="mt-5 sm:flex md:mt-8">
+                <div className="rounded-md shadow">
+                <a target="__blank" href="https://discord.gg/GYNcxGSQ4B">
+                  <button className="font-semibold mt-2 flex justify-between text-white bg-gradient-to-r from-cyan-500 to-blue-500 hover:bg-gradient-to-bl focus:ring-4 focus:outline-none focus:ring-cyan-300 dark:focus:ring-cyan-800 rounded-lg text-sm text-center py-3 lg:py-4 px-12 lg:px-13 items-center hover:bg-indigo-500 delay-150 drop-shadow-2xl">
+                  <i className={`cursor-pointer fa-brands fa-discord fa-sm text-white mr-2`}/>
+                  Join Our Server
+                  </button>
+                </a>
+                </div>
+                <div className="mt-3 rounded-md shadow sm:mt-0 sm:ml-3">
+                <a target="__blank" href="/FAQs">
+                  <button className="font-semibold mt-2 flex justify-between text-white bg-gradient-to-r from-cyan-500 to-blue-500 hover:bg-gradient-to-bl focus:ring-4 focus:outline-none focus:ring-cyan-300 dark:focus:ring-cyan-800 rounded-lg text-sm text-center py-3 lg:py-4 px-12 lg:px-13 items-center hover:bg-indigo-500 delay-150 drop-shadow-2xl">
+                  <i className={`cursor-pointer fa fa-question-circle fa-sm text-white mr-2`}/>
+                  FAQs
+                  </button>
+                </a>
+                </div>
+            </div>        
+          </div>
+      </div>
+    </div>
+    {/* <div className="relative flex flex-col items-center max-w-screen-xl px-5 mx-auto md:flex-row sm:px-6 p-8">
+    <div className="flex items-center py-5 md:w-1/2 md:pb-20 md:pt-10 md:pr-10 animate-fade-right animate-once animate-ease-in-out animate-alternate animate-fill-backwards">
+        <div className="text-left text-white">
+            <h3
+                className="text-4xl font-extrabold leading-10 tracking-tight text-white sm:text-5xl sm:leading-none md:text-6xl">
+                Premier <span className="font-bold text-blue-500">Crafty</span>
+            </h3>
             <p className="max-w-md mx-auto mt-3 text-base text-white sm:text-lg md:mt-5 md:text-xl md:max-w-3xl font-semibold ">
             Welcome to Premier Crafty, a place that provides <a className="font-semibold text-white">server building services</a>, <a className="font-semibold text-white">discord bots</a>, <a className="font-semibold text-white">design</a>, which of course can make your server look more attractive            </p>
             <div className="mt-5 sm:flex md:mt-8">
@@ -37,21 +67,14 @@ export default function Index() {
             </div>
         </div>
     </div>
-    <div className="flex md:flex sm:flex w-full">
-              <div className="w-full md:full">
-              <span className="undrag pointer-events-none -top-[10vw] h-[29vw] items-center justify-between shadow-2xl">
-                  <img src="/img/banner2.jpg" className="rounded-lg animate-fade-left animate-once animate-ease-in-out animate-alternate animate-fill-backwards"/>
-              </span>
-              </div>
-            </div>
-    {/* <div className="flex items-center py-5 md:w-1/2 md:pb-20 md:pt-10 md:pl-10">
+    <div className="flex items-center py-5 md:w-1/2 md:pb-20 md:pt-10 md:pl-10">
         <div className="relative w-full p-3 rounded  justify-between md:p-8">
          <span className="undrag pointer-events-none -top-[10vw] h-[29vw] items-center justify-between shadow-2xl">
          <img src="/img/banner2.jpg" className="rounded-lg animate-fade-left animate-once animate-ease-in-out animate-alternate animate-fill-backwards"/>
           </span>
         </div>
-    </div> */}
-</div>
+    </div>
+</div> */}
 <div className="py-20 h-full"/>
     <div style={{ zIndex: '-1' }} className="hidden xl:block undrag pointer-events-none opacity-10 -left-[10vw] absolute top-[8vw] h-[35vw] flex-shrink-0 grayscale rotate-[1deg]">
       <Image width="600" height="600" src="/img/crafty.png" className="rounded-full" />
