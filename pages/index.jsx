@@ -9,7 +9,7 @@ export default function Index() {
     <>
     <>
     <div className="relative flex flex-col items-center max-w-screen-xl px-4 mx-auto md:flex-row sm:px-6 p-8">
-    <div className="flex items-center py-5 md:w-1/2 md:pb-20 md:pt-10 md:pr-10">
+    <div className="flex items-center py-5 md:w-1/2 md:pb-20 md:pt-10 md:pr-10 animate-fade-right animate-once animate-ease-in-out animate-alternate animate-fill-backwards">
         <div className="text-left text-white">
             <h2
                 className="text-4xl font-extrabold leading-10 tracking-tight text-white sm:text-5xl sm:leading-none md:text-6xl">
@@ -37,13 +37,20 @@ export default function Index() {
             </div>
         </div>
     </div>
-    <div className="flex items-center py-5 md:w-1/2 md:pb-20 md:pt-10 md:pl-10">
+    <div className="flex md:flex sm:flex w-full">
+        <div className="w-full justify-between">
+          <span className="undrag pointer-events-none -top-[10vw] h-[29vw] items-center justify-between shadow-2xl">
+            <img width="650" src="/img/banner2.jpg" className="rounded-lg drop-shadow-xl animate-fade-left animate-once animate-ease-in-out animate-alternate animate-fill-backwards"></img>
+          </span>
+        </div>
+      </div>
+    {/* <div className="flex items-center py-5 md:w-1/2 md:pb-20 md:pt-10 md:pl-10">
         <div className="relative w-full p-3 rounded  md:p-8">
             <div className="rounded-lg bg-white text-black w-full">
-            <img src="/img/banner2.jpg"/>
+            <img src="/img/banner2.jpg" className="rounded-lg"/>
             </div>
         </div>
-    </div>
+    </div> */}
 </div>
 {/* <div className="mt-19 max-auto py-20">
     <div className="grid grid-flow-row sm:grid-flow-col grid-rows-2 md:grid-rows-1 sm:grid-cols-2 gap-x-8 py-6 sm:py-5">
