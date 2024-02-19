@@ -92,7 +92,7 @@ export default function Index() {
           <div className="py-20 mt-20">
 
         {/* Discord Bot */}
-        <div className="mt-18 max-auto py-10">
+
             <div className="grid grid-flow-row sm:grid-flow-col grid-rows-2 md:grid-rows-1 sm:grid-cols-2 gap-x-8 py-9 sm:py-5">
             <div className="flex md:flex sm:flex w-full">
               <div className="w-full md:full">
@@ -108,11 +108,9 @@ export default function Index() {
                 <p className="antialiased text-black-500 mt-4 mb-6 text-lg text-white font-semibold"> We serve custom discord bot with features choosen by customers.</p>
               </div>
             </div>
-        </div>
       {/* Akhir Discord Bot */}
       <div className="py-10"/>
               {/* Source code */}
-              <div className="mt-18 max-auto py-10">
             <div className="grid grid-flow-row sm:grid-flow-col grid-rows-2 md:grid-rows-1 sm:grid-cols-2 gap-x-8 py-9 sm:py-5">
               <div className="flex flex-col justify-center items-start row-start-2 sm:row-start-1 mr-9">
                 <h1 className="antialiased text-slate-700 hover:text-slate-700 bg-stone-50 dark:bg-stone-50 hover:dark:bg-stone-50 rounded-lg px-3 text-4xl font-semibold lg:text-4xl xl:text-5xl text-black-600 leading-relaxed">
@@ -128,11 +126,9 @@ export default function Index() {
               </div>
             </div>
             </div>
-        </div>
       {/* Akhir Source code */}
       <div className="py-10"/>
                     {/* Template code */}
-                    <div className="mt-18 max-auto py-10">
             <div className="grid grid-flow-row sm:grid-flow-col grid-rows-2 md:grid-rows-1 sm:grid-cols-2 gap-x-8 py-9 sm:py-5">
             <div className="flex md:flex sm:flex w-full">
               <div className="w-full md:full">
@@ -148,11 +144,9 @@ export default function Index() {
                 <p className="antialiased text-black-500 mt-4 mb-6 text-lg text-white font-semibold"> Template code mean ready to use to your discord bot, you can check from our official and particular bots.</p>
               </div>
             </div>
-        </div>
       {/* Akhir Template code */}
       <div className="py-10"/>
           {/* Server Builder */}
-          <div className="mt-18 max-auto py-10">
             <div className="grid grid-flow-row sm:grid-flow-col grid-rows-2 md:grid-rows-1 sm:grid-cols-2 gap-x-8 py-9 sm:py-5">
               <div className="flex flex-col justify-center items-start row-start-2 sm:row-start-1 mr-9">
                 <h1 className="antialiased text-slate-700 hover:text-slate-700 bg-stone-50 dark:bg-stone-50 hover:dark:bg-stone-50 rounded-lg px-3 text-4xl font-semibold lg:text-4xl xl:text-5xl text-black-600 leading-relaxed">
@@ -168,11 +162,9 @@ export default function Index() {
               </div>
             </div>
             </div>
-        </div>
       {/* Akhir Server Builder */}
       <div className="py-10"/>
                 {/* Apps Premium */}
-                <div className="mt-18 max-auto py-10">
             <div className="grid grid-flow-row sm:grid-flow-col grid-rows-2 md:grid-rows-1 sm:grid-cols-2 gap-x-8 py-9 sm:py-5">
             <div className="flex md:flex sm:flex w-full">
               <div className="w-full md:full">
@@ -188,11 +180,9 @@ export default function Index() {
                 <p className="antialiased text-black-500 mt-4 mb-6 text-lg text-white font-semibold">You're watching a video or listening to a song through the media application but bothered by the number of ads? we can provide a variety of premium applications to free you from the many ads.</p>
               </div>
             </div>
-        </div>
       {/* Akhir Apps Premium */}
       <div className="py-10"/>
                       {/* Graphic Design */}
-                      <div className="mt-18 max-auto py-10">
             <div className="grid grid-flow-row sm:grid-flow-col grid-rows-2 md:grid-rows-1 sm:grid-cols-2 gap-x-8 py-9 sm:py-5">
               <div className="flex flex-col justify-center items-start row-start-2 sm:row-start-1 mr-9">
                 <h1 className="antialiased text-slate-700 hover:text-slate-700 bg-stone-50 dark:bg-stone-50 hover:dark:bg-stone-50 rounded-lg px-3 text-4xl font-semibold lg:text-4xl xl:text-5xl text-black-600 leading-relaxed">
@@ -208,7 +198,6 @@ export default function Index() {
               </div>
             </div>
             </div>
-        </div>
       {/* Akhir Graphic Design */}
           </div>
           <section className="ring-2 ring-blue-500 bg-gradient-to-br from-neutral-900/90 to-neutral-900/50 rounded-lg">
