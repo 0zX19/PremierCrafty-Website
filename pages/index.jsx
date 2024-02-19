@@ -15,6 +15,7 @@ export default function Index() {
                 className="text-4xl font-extrabold leading-10 tracking-tight text-white sm:text-5xl sm:leading-none md:text-6xl">
                 Premier <span className="font-bold text-blue-500">Crafty</span>
             </h3>
+            <p className="text-slate-700 hover:text-slate-700 bg-stone-50 dark:bg-stone-50 hover:dark:bg-stone-50 rounded-lg px-3 bg-cover text-md text-center font-semibold text-xl">Craft Your Creativity</p>
             <p className="max-w-md mx-auto mt-3 text-base text-white sm:text-lg md:mt-5 md:text-xl md:max-w-3xl font-semibold ">
             Welcome to Premier Crafty, a place that provides <a className="font-semibold text-white">server building services</a>, <a className="font-semibold text-white">discord bots</a>, <a className="font-semibold text-white">design</a>, which of course can make your server look more attractive            </p>
             <div className="mt-5 sm:flex md:mt-8">
@@ -37,10 +38,10 @@ export default function Index() {
             </div>
         </div>
     </div>
-    <div className="flex items-center py-5 md:w-1/2 md:pb-20 md:pt-10 md:pl-10">
-        <div className="relative w-full p-3 rounded  justify-between md:p-8">
-         <span className="undrag pointer-events-none -top-[10vw] h-[29vw] items-center justify-between shadow-2xl">
-         <img src="/img/banner2.jpg" className="rounded-lg animate-fade-left animate-once animate-ease-in-out animate-alternate animate-fill-backwards"/>
+    <div className="flex md:flex sm:flex w-full">
+        <div className="w-full justify-between">
+          <span className="undrag pointer-events-none -top-[10vw] h-[29vw] items-center justify-between shadow-2xl">
+            <img width="650" src="/img/banner2.jpg" className="rounded-lg drop-shadow-xl animate-fade-left animate-once animate-ease-in-out animate-alternate animate-fill-backwards"></img>
           </span>
         </div>
     </div>
