@@ -37,13 +37,20 @@ export default function Index() {
             </div>
         </div>
     </div>
-    <div className="flex items-center py-5 md:w-1/2 md:pb-20 md:pt-10 md:pl-10">
+    <div className="flex md:flex sm:flex w-full">
+              <div className="w-full md:full">
+              <span className="undrag pointer-events-none -top-[10vw] h-[29vw] items-center justify-between shadow-2xl">
+                  <img src="/img/banner2.jpg" className="rounded-lg animate-fade-left animate-once animate-ease-in-out animate-alternate animate-fill-backwards"/>
+              </span>
+              </div>
+            </div>
+    {/* <div className="flex items-center py-5 md:w-1/2 md:pb-20 md:pt-10 md:pl-10">
         <div className="relative w-full p-3 rounded  justify-between md:p-8">
          <span className="undrag pointer-events-none -top-[10vw] h-[29vw] items-center justify-between shadow-2xl">
          <img src="/img/banner2.jpg" className="rounded-lg animate-fade-left animate-once animate-ease-in-out animate-alternate animate-fill-backwards"/>
           </span>
         </div>
-    </div>
+    </div> */}
 </div>
 <div className="py-20 h-full"/>
     <div style={{ zIndex: '-1' }} className="hidden xl:block undrag pointer-events-none opacity-10 -left-[10vw] absolute top-[8vw] h-[35vw] flex-shrink-0 grayscale rotate-[1deg]">
