@@ -8,7 +8,7 @@ export default function Index() {
   return (
     <>
     <>
-    <div className="relative flex flex-col items-center max-w-screen-xl px-5 mx-auto md:flex-row sm:px-6 p-8 gap-x-8 md:grid-rows-1 sm:grid-cols-2">
+    <div className="relative flex flex-col items-center max-w-screen-xl px-5 mx-auto md:flex-row sm:px-6 p-8 py-6 sm:py-5 md:grid-rows-1 sm:grid-cols-2 sm:grid-flow-col">
       <div className="flex flex-col justify-center items-start row-start-2 sm:row-start-1 mr-3 gap-x-8 animate-fade-right animate-once animate-ease-in-out animate-alternate animate-fill-backwards">
         <h2 className="antialiased text-white text-4xl font-bold lg:text-4xl xl:text-5xl text-black-600 leading-relaxed">
         Premier <span class="text-amber-400">Crafty</span>
