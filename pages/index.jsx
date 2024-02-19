@@ -18,16 +18,10 @@ export default function Index() {
         <p className="antialiased text-black-500 mt-4 mb-6 text-lg text-white font-semibold"> Welcome to Premier Crafty, a place that provides <a className="font-semibold text-white">server building services</a>, <a className="font-semibold text-white">discord bots</a>, <a className="font-semibold text-white">design</a>, which of course can make your server look more attractive</p>
         <div className="flex flex-col space-y-4 sm:items-center sm:justify-center sm:flex-row sm:space-y-0 sm:space-x-4 lg:justify-start">
         <a target="__blank" href="https://discord.gg/GYNcxGSQ4B">
-          {/* <button className="font-semibold mt-2 flex justify-between text-white bg-gradient-to-r from-cyan-500 to-blue-500 hover:bg-gradient-to-bl focus:ring-4 focus:outline-none focus:ring-cyan-300 dark:focus:ring-cyan-800 rounded-lg text-sm text-center py-3 lg:py-4 px-12 lg:px-13 items-center hover:bg-indigo-500 delay-150 drop-shadow-2xl">
+          <button className="font-semibold mt-2 flex justify-between text-white bg-gradient-to-r from-cyan-500 to-blue-500 hover:bg-gradient-to-bl focus:ring-4 focus:outline-none focus:ring-cyan-300 dark:focus:ring-cyan-800 rounded-lg text-sm text-center py-3 lg:py-4 px-12 lg:px-13 items-center hover:bg-indigo-500 delay-150 drop-shadow-2xl">
           <i className={`cursor-pointer fa-brands fa-discord fa-sm text-white mr-2`}/>
           Join Our Server
-          </button> */}
-          <div className="flex rounded-full mx-auto bg-gradient-to-tr from-violet-400 to-green-400 p-1 shadow-lg">
-            <button className="flex-1 font-bold md:text-xl bg-white px-6 py-3 rounded-full">
-            <i className={`cursor-pointer fa-brands fa-discord fa-sm text-white mr-2`}/>
-            Join Our Server
-            </button>
-        </div>
+          </button>
         </a>
         <a target="__blank" href="/FAQs">
           <button className="font-semibold mt-2 flex justify-between text-white bg-gradient-to-r from-cyan-500 to-blue-500 hover:bg-gradient-to-bl focus:ring-4 focus:outline-none focus:ring-cyan-300 dark:focus:ring-cyan-800 rounded-lg text-sm text-center py-3 lg:py-4 px-12 lg:px-13 items-center hover:bg-indigo-500 delay-150 drop-shadow-2xl">
