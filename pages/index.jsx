@@ -10,13 +10,12 @@ export default function Index() {
     <>
     <div className="relative flex flex-col items-center max-w-screen-xl px-4 mx-auto md:flex-row sm:px-6 p-8">
     <div className="flex items-center py-5 md:w-1/2 md:pb-20 md:pt-10 md:pr-10">
-        <div className="text-left">
+        <div className="text-left text-white">
             <h2
-                className="text-4xl font-extrabold leading-10 tracking-tight text-gray-800 sm:text-5xl sm:leading-none md:text-6xl">
-                Premier
-                <span className="font-bold text-blue-500">Crafty</span>
+                className="text-4xl font-extrabold leading-10 tracking-tight text-white sm:text-5xl sm:leading-none md:text-6xl">
+                Premier <span className="font-bold text-blue-500">Crafty</span>
             </h2>
-            <p className="max-w-md mx-auto mt-3 text-base text-gray-500 sm:text-lg md:mt-5 md:text-xl md:max-w-3xl">
+            <p className="max-w-md mx-auto mt-3 text-base text-white sm:text-lg md:mt-5 md:text-xl md:max-w-3xl font-semibold ">
             Welcome to Premier Crafty, a place that provides <a className="font-semibold text-white">server building services</a>, <a className="font-semibold text-white">discord bots</a>, <a className="font-semibold text-white">design</a>, which of course can make your server look more attractive            </p>
             <div className="mt-5 sm:flex md:mt-8">
                 <div className="rounded-md shadow">
