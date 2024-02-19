@@ -22,8 +22,7 @@ export default function Index() {
           <i className={`cursor-pointer fa-brands fa-discord fa-sm text-white mr-2`}/>
           Join Our Server
           </button> */}
-          <div style="max-width: 240px;"
-            className="flex rounded-full mx-auto bg-gradient-to-tr from-violet-400 to-green-400 p-1 shadow-lg">
+          <div className="flex rounded-full mx-auto bg-gradient-to-tr from-violet-400 to-green-400 p-1 shadow-lg">
             <button className="flex-1 font-bold md:text-xl bg-white px-6 py-3 rounded-full">
             <i className={`cursor-pointer fa-brands fa-discord fa-sm text-white mr-2`}/>
             Join Our Server
