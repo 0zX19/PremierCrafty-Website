@@ -40,7 +40,7 @@ export default function Index() {
     <div className="flex items-center py-5 md:w-1/2 md:pb-20 md:pt-10 md:pl-10">
         <div className="relative w-full p-3 rounded  justify-between md:p-8">
          <span className="undrag pointer-events-none -top-[10vw] h-[29vw] items-center justify-between shadow-2xl">
-         <img src="/img/banner2.jpg" className="rounded-lg"/>
+         <img src="/img/banner2.jpg" className="rounded-lg animate-fade-left animate-once animate-ease-in-out animate-alternate animate-fill-backwards"/>
           </span>
         </div>
     </div>
