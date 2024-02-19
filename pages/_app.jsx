@@ -55,7 +55,7 @@ export default function AwardApp({ Component, pageProps }) {
     <ThemeProvider defaultTheme='blue'>
     <div className="min-w-[85vh] max-w-screen-3xl lg:min-w-[85vh] min-h-[85vh] md:min-h-[85vh] sm:px-90 lg:px-90 mx-auto scroll-smooth w-full land z-50 sm:z-50 lg:z-50 md:z-50h-screen md:mind-h-screen sm:mind-h-screen lg:min-h-screen relative border-t-4 border-amber-600">
       <div
-        className="bg-gradient-to-b z-10 opacity-[25%] absolute top-0 w-full from-amber-600 to-transparent"
+        className="relative bg-gradient-to-b z-10 opacity-[25%] absolute top-0 w-full from-amber-600 to-transparent"
         style={{ height: "600px" }}
       />
       <Head>

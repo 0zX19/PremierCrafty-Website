@@ -8,7 +8,45 @@ export default function Index() {
   return (
     <>
     <>
-<div className="mt-19 max-auto py-20">
+    <div className="relative flex flex-col items-center max-w-screen-xl px-4 mx-auto md:flex-row sm:px-6 p-8">
+    <div className="flex items-center py-5 md:w-1/2 md:pb-20 md:pt-10 md:pr-10">
+        <div className="text-left">
+            <h2
+                className="text-4xl font-extrabold leading-10 tracking-tight text-gray-800 sm:text-5xl sm:leading-none md:text-6xl">
+                Premier
+                <span className="font-bold text-blue-500">Crafty</span>
+            </h2>
+            <p className="max-w-md mx-auto mt-3 text-base text-gray-500 sm:text-lg md:mt-5 md:text-xl md:max-w-3xl">
+            Welcome to Premier Crafty, a place that provides <a className="font-semibold text-white">server building services</a>, <a className="font-semibold text-white">discord bots</a>, <a className="font-semibold text-white">design</a>, which of course can make your server look more attractive            </p>
+            <div className="mt-5 sm:flex md:mt-8">
+                <div className="rounded-md shadow">
+                <a target="__blank" href="https://discord.gg/GYNcxGSQ4B" className="flex items-center justify-center w-full px-8 py-3 text-base font-medium leading-6 text-white transition duration-150 ease-in-out bg-blue-500 border border-transparent rounded-md hover:bg-blue-600 focus:outline-none focus:shadow-outline-blue md:py-4 md:text-lg md:px-10">
+                    <i className={`cursor-pointer fa-brands fa-discord fa-sm text-white mr-2`}/>
+                    Join Our Server
+                  </a>
+                  <a target="__blank" href="/FAQs" className="flex items-center justify-center w-full px-8 py-3 text-base font-medium leading-6 text-white transition duration-150 ease-in-out bg-blue-500 border border-transparent rounded-md hover:bg-blue-600 focus:outline-none focus:shadow-outline-blue md:py-4 md:text-lg md:px-10">
+                    <i className={`cursor-pointer fa fa-question-circle fa-sm text-white mr-2`}/>
+                    FAQs
+                  </a>
+                </div>
+                <div className="mt-3 rounded-md shadow sm:mt-0 sm:ml-3">
+                    <a href=""
+                        className="flex items-center justify-center w-full px-8 py-3 text-base font-medium leading-6 text-blue-500 transition duration-150 ease-in-out bg-white border border-transparent rounded-md hover:text-blue-600 focus:outline-none focus:shadow-outline-blue md:py-4 md:text-lg md:px-10">
+                        Contribute
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div className="flex items-center py-5 md:w-1/2 md:pb-20 md:pt-10 md:pl-10">
+        <div className="relative w-full p-3 rounded  md:p-8">
+            <div className="rounded-lg bg-white text-black w-full">
+            <img src="/img/banner2.jpg"/>
+            </div>
+        </div>
+    </div>
+</div>
+{/* <div className="mt-19 max-auto py-20">
     <div className="grid grid-flow-row sm:grid-flow-col grid-rows-2 md:grid-rows-1 sm:grid-cols-2 gap-x-8 py-6 sm:py-5">
       <div className="flex flex-col justify-center items-start row-start-2 sm:row-start-1 mr-3 gap-x-8 animate-fade-right animate-once animate-ease-in-out animate-alternate animate-fill-backwards">
         <h2 className="antialiased text-white text-4xl font-bold lg:text-4xl xl:text-5xl text-black-600 leading-relaxed">
@@ -39,7 +77,7 @@ export default function Index() {
         </div>
       </div>
     </div>
-</div>
+</div> */}
 <div className="py-20 h-full"/>
     <div style={{ zIndex: '-1' }} className="hidden xl:block undrag pointer-events-none opacity-10 -left-[10vw] absolute top-[8vw] h-[35vw] flex-shrink-0 grayscale rotate-[1deg]">
       <Image width="600" height="600" src="/img/crafty.png" className="rounded-full" />
