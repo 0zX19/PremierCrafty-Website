@@ -9,7 +9,6 @@ export default function Index() {
     <>
     <>
     <div className="py-20 mt-19 max-auto">
-
     <div className="relative flex flex-col items-center max-w-screen-xl px-5 mx-auto md:flex-row sm:px-6 p-8 py-6 sm:py-5 md:grid-rows-1 sm:grid-cols-2 sm:grid-flow-col grid grid-flow-row">
       <div className="flex flex-col justify-center items-start row-start-2 sm:row-start-1 mr-3 gap-x-8 animate-fade-right animate-once animate-ease-in-out animate-alternate animate-fill-backwards">
         <h2 className="antialiased text-white text-4xl font-bold lg:text-4xl xl:text-5xl text-black-600 leading-relaxed">
@@ -48,7 +47,45 @@ export default function Index() {
         <div style={{ zIndex: '-1' }} className="hidden xl:block undrag opacity-10 pointer-events-none -right-[15vw] absolute top-[13vw] h-[90vw] grayscale -rotate-9">
         <Image width="600" height="600" src="/img/crafty.png" className="rounded-full" />
         </div>
-        <div className="mt-19 max-auto py-20">
+        <div className="py-20 mt-19 max-auto">
+    <div className="relative flex flex-col items-center max-w-screen-xl px-5 mx-auto md:flex-row sm:px-6 p-8 py-6 sm:py-5 md:grid-rows-1 sm:grid-cols-2 sm:grid-flow-col grid grid-flow-row">
+      <div className="flex flex-col justify-center items-start row-start-2 sm:row-start-1 mr-3 gap-x-8 animate-fade-right animate-once animate-ease-in-out animate-alternate animate-fill-backwards">
+      <div class="ring-2 ring-blue-500 bg-gradient-to-br bg-neutral-800/10 hover:bg-neutral-800/20 p-5 shadow-lg hover:shadow-xl rounded-xl">
+                      <div class="md:flex">
+                          <div class="p-8">
+                          <h1 class="animateHeader text-lg font-semibold text-white/90 mt-2 text-left">Premier Crafty is a Market Server for your discord server and user needs, we also provide other services such as Top Up Diamond Mobile Legend and Premium App, please check the Product Category to see some of the services we provide. Some of the provisions that we apply include:</h1>
+                          <div className="flex justify-center mx-auto mt-6">
+                            <span className="inline-block w-40 h-1 bg-blue-500 rounded-full"></span>
+                            <span className="inline-block w-3 h-1 mx-1 bg-blue-500 rounded-full"></span>
+                            <span className="inline-block w-1 h-1 bg-blue-500 rounded-full"></span>
+                        </div>                   
+                <p class="mt-5 text-left list-inside text-white font-semibold">
+                          1. Shop Open Order from 9.00 AM - 22.00 PM
+                          <div className="py-2"></div>
+                          2. If the customer opens the ticket above our open order hours, it will be responded or worked on the next day
+                          <div className="py-2"></div>
+                          3. Especially for discord・bot we do not accept projects that harm other parties such as spamming, scamming, raids etc.
+                          <div className="py-2"></div>
+                          4. Please Open Ticket if you want to ask for more details or are ready to make an order transaction
+                          </p>
+                          </div>
+                      </div>
+                      </div>
+      </div>
+      <div className="flex md:flex sm:flex w-full">
+        <div className="w-full justify-between">
+          <span className="undrag pointer-events-none -top-[10vw] h-[29vw] items-center justify-between shadow-2xl">
+          <iframe src="https://discord.com/widget?id=921023335356313600&theme=dark" className="lg:hidden rounded-xl mb-5 max-w-md mx-auto bg-center bg-contain" width="400" height="500" allowtransparency="true" sandbox="allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts"></iframe>     
+                      <div className="md:flex">
+                          <div className="md:shrink-0">
+                          </div>
+                      </div>
+                      <iframe src="https://discord.com/widget?id=921023335356313600&theme=dark" className="hidden bg-no-repeat bg-center mb-5 mx-auto lg:block rounded-xl bg-contain" width="600" height="500" allowtransparency="true" sandbox="allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts"></iframe>               </span>
+        </div>
+      </div>
+    </div>
+    </div>
+        {/* <div className="mt-19 max-auto py-20">
           <div className="grid grid-flow-row sm:grid-flow-col grid-rows-2 md:grid-rows-1 sm:grid-cols-2 gap-x-8 py-9 sm:py-5">
             <div className="flex flex-col justify-center items-start row-start-2 sm:row-start-1 mr-5 gap-x-8 animate-fade-right animate-once animate-ease-in">
             <div class="ring-2 ring-blue-500 bg-gradient-to-br bg-neutral-800/10 hover:bg-neutral-800/20 p-5 shadow-lg hover:shadow-xl rounded-xl">
@@ -84,7 +121,7 @@ export default function Index() {
               </div>
             </div>
           </div>
-      </div>
+      </div> */}
           <div className="py-20 mt-20">
 
         {/* Discord Bot */}
