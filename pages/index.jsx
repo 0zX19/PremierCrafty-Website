@@ -20,20 +20,20 @@ export default function Index() {
             Welcome to Premier Crafty, a place that provides <a className="font-semibold text-white">server building services</a>, <a className="font-semibold text-white">discord bots</a>, <a className="font-semibold text-white">design</a>, which of course can make your server look more attractive            </p>
             <div className="mt-5 sm:flex md:mt-8">
                 <div className="rounded-md shadow">
-                <a target="__blank" href="https://discord.gg/GYNcxGSQ4B" className="flex items-center justify-center w-full px-8 py-3 text-base font-medium leading-6 text-white transition duration-150 ease-in-out bg-blue-500 border border-transparent rounded-md hover:bg-blue-600 focus:outline-none focus:shadow-outline-blue md:py-4 md:text-lg md:px-10">
-                    <i className={`cursor-pointer fa-brands fa-discord fa-sm text-white mr-2`}/>
-                    Join Our Server
-                  </a>
-                  <a target="__blank" href="/FAQs" className="flex items-center justify-center w-full px-8 py-3 text-base font-medium leading-6 text-white transition duration-150 ease-in-out bg-blue-500 border border-transparent rounded-md hover:bg-blue-600 focus:outline-none focus:shadow-outline-blue md:py-4 md:text-lg md:px-10">
-                    <i className={`cursor-pointer fa fa-question-circle fa-sm text-white mr-2`}/>
-                    FAQs
-                  </a>
+                <a target="__blank" href="https://discord.gg/GYNcxGSQ4B">
+                  <button className="font-semibold mt-2 flex justify-between text-white bg-gradient-to-r from-cyan-500 to-blue-500 hover:bg-gradient-to-bl focus:ring-4 focus:outline-none focus:ring-cyan-300 dark:focus:ring-cyan-800 rounded-lg text-sm text-center py-3 lg:py-4 px-12 lg:px-13 items-center hover:bg-indigo-500 delay-150 drop-shadow-2xl">
+                  <i className={`cursor-pointer fa-brands fa-discord fa-sm text-white mr-2`}/>
+                  Join Our Server
+                  </button>
+                </a>
                 </div>
                 <div className="mt-3 rounded-md shadow sm:mt-0 sm:ml-3">
-                    <a href=""
-                        className="flex items-center justify-center w-full px-8 py-3 text-base font-medium leading-6 text-blue-500 transition duration-150 ease-in-out bg-white border border-transparent rounded-md hover:text-blue-600 focus:outline-none focus:shadow-outline-blue md:py-4 md:text-lg md:px-10">
-                        Contribute
-                    </a>
+                <a target="__blank" href="/FAQs">
+                  <button className="font-semibold mt-2 flex justify-between text-white bg-gradient-to-r from-cyan-500 to-blue-500 hover:bg-gradient-to-bl focus:ring-4 focus:outline-none focus:ring-cyan-300 dark:focus:ring-cyan-800 rounded-lg text-sm text-center py-3 lg:py-4 px-12 lg:px-13 items-center hover:bg-indigo-500 delay-150 drop-shadow-2xl">
+                  <i className={`cursor-pointer fa fa-question-circle fa-sm text-white mr-2`}/>
+                  FAQs
+                  </button>
+                </a>
                 </div>
             </div>
         </div>
