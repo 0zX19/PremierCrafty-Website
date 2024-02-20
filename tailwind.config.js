@@ -21,7 +21,7 @@ module.exports = {
         'node_modules/flowbite-react/lib/esm/**/*.js',
         'node_modules/preline/dist/*.js',
     ],
-    darkMode: 'class',
+    darkMode: 'media',
     theme: {
         extend: {
          spacing: {
