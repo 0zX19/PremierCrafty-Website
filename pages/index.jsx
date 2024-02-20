@@ -41,12 +41,6 @@ export default function Index() {
     </div>
     </div>
 <div className="py-20 h-full"/>
-    <div style={{ zIndex: '-1' }} className="hidden xl:block undrag pointer-events-none opacity-10 -left-[10vw] absolute top-[8vw] h-[35vw] flex-shrink-0 grayscale rotate-[1deg]">
-      <Image width="600" height="600" src="/img/crafty.png" className="rounded-full" />
-        </div>
-        <div style={{ zIndex: '-1' }} className="hidden xl:block undrag opacity-10 pointer-events-none -right-[15vw] absolute top-[13vw] h-[90vw] grayscale -rotate-9">
-        <Image width="600" height="600" src="/img/crafty.png" className="rounded-full" />
-        </div>
         <div className="py-20 mt-19 max-auto">
     <div className="relative flex flex-col items-center max-w-screen-xl px-5 mx-auto md:flex-row sm:px-6 p-8 py-6 sm:py-5 md:grid-rows-1 grid-cols-1 sm:grid-cols-1 sm:grid-flow-col grid grid-flow-row">
       <div className="flex flex-col justify-center items-start row-start-2 sm:row-start-1 mr-3 gap-x-8 animate-fade-right animate-once animate-ease-in-out animate-alternate animate-fill-backwards">

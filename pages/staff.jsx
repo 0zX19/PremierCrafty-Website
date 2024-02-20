@@ -17,12 +17,6 @@ export default function Staff() {
             These are our staff and developers who work hard in their respective fields
             </p>
             <div className="py-20"/>
-        <div style={{ zIndex: '-1' }} className="hidden xl:block undrag pointer-events-none opacity-10 -left-[10vw] absolute top-[8vw] h-[35vw] flex-shrink-0 grayscale rotate-[1deg]">
-      <Image width="600" height="600" src="/img/crafty.png" className="rounded-full" />
-        </div>
-        <div style={{ zIndex: '-1' }} className="hidden xl:block undrag opacity-10 pointer-events-none -right-[15vw] absolute top-[13vw] h-[90vw] grayscale -rotate-9">
-        <Image width="600" height="600" src="/img/crafty.png" className="rounded-full" />
-        </div>
 <section class="bg-white dark:bg-gray-900 rounded-t-lg">
     <div class="container px-6 py-10 mx-auto">
         <h1 class="text-2xl font-semibold text-center text-gray-700 capitalize lg:text-3xl dark:text-white">Our Executive Developer</h1>

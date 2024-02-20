@@ -8,12 +8,6 @@ export default function Product() {
   return (
     <>
     <div className="py-20"/>
-      <div style={{ zIndex: '-1' }} className="hidden xl:block undrag pointer-events-none opacity-10 -left-[10vw] absolute top-[8vw] h-[35vw] flex-shrink-0 grayscale rotate-[1deg]">
-      <Image width="600" height="600" src="/img/crafty.png" className="rounded-full" />
-        </div>
-        <div style={{ zIndex: '-1' }} className="hidden xl:block undrag opacity-10 pointer-events-none -right-[15vw] absolute top-[13vw] h-[90vw] grayscale -rotate-9">
-        <Image width="600" height="600" src="/img/crafty.png" className="rounded-full" />
-        </div>
     <div>
     <h1 className="text-2xl font-semibold text-center text-white capitalize lg:text-3xl dark:text-white animate-flip-up animate-once animate-ease-in animate-normal">Our Products</h1>
 

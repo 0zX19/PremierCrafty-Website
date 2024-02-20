@@ -24,12 +24,6 @@ export default function gallery() {
         </p>
     </a>
       <div className="py-20"/>
-    <div style={{ zIndex: '-1' }} className="hidden xl:block undrag pointer-events-none opacity-10 -left-[10vw] absolute top-[8vw] h-[35vw] flex-shrink-0 grayscale rotate-[1deg]">
-      <Image width="600" height="600" src="/img/crafty.png" className="rounded-full" />
-        </div>
-        <div style={{ zIndex: '-1' }} className="hidden xl:block undrag opacity-10 pointer-events-none -right-[15vw] absolute top-[13vw] h-[90vw] grayscale -rotate-9">
-        <Image width="600" height="600" src="/img/crafty.png" className="rounded-full" />
-        </div>
         <button onClick={() => setToggler(!toggler)}>
         <div className="relative flex flex-col grid grid-cols-1 lg:grid-cols-4 xl:grid-cols-5 col-start-4 col-span-4 gap-x-8 gap-y-4">
             <div className="max-w-lg lg:mx-auto md:mx-auto mx-auto w-full overflow-hidden hover:scale-100">

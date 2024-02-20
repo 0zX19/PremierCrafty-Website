@@ -6,12 +6,6 @@ export default function Tos() {
             <div className="md:flex w-full justify-center">
       <img width="600" src="/img/Terms of Services.png" />
       </div>
-      <div style={{ zIndex: '-1' }} className="hidden xl:block undrag pointer-events-none opacity-10 -left-[10vw] absolute top-[8vw] h-[35vw] flex-shrink-0 grayscale rotate-[1deg]">
-      <Image width="600" height="600" src="/img/crafty.png" className="rounded-full" />
-        </div>
-        <div style={{ zIndex: '-1' }} className="hidden xl:block undrag opacity-10 pointer-events-none -right-[15vw] absolute top-[13vw] h-[90vw] grayscale -rotate-9">
-        <Image width="600" height="600" src="/img/crafty.png" className="rounded-full" />
-        </div>
             </div>
             <h1 className="animateHeader text-4xl font-extrabold text-center text-white">
               Terms of Services
