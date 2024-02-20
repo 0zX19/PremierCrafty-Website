@@ -83,7 +83,7 @@ export default function BotCathy() {
        Features
       </h2>
       </div>
-      <div className="grid grid-cols-1 lg:grid-cols-12 gap-y-12 lg:gap-y-0 lg:gap-x-12 py-4">
+      <div className="relative flex flex-col md:flex-row md:grid-rows-1 sm:grid-flow-col grid-flow-row grid grid-cols-1 lg:grid-cols-12 gap-y-12 lg:gap-y-0 lg:gap-x-12 py-4">
           <div className="col-span-4">
             <p className="text-white text-4xl font-bold text-center" dangerouslySetInnerHTML={{ __html:"Cathy" }} />
             <p className="mt-2 text-lefter text-white-500/150 list-inside text-slate-500 font-sans subpixel-antialiased font-semibold" dangerouslySetInnerHTML={{ __html: "A cool multipurpose discord bot which can server all your needs" }}/>
