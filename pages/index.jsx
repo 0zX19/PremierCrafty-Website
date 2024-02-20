@@ -10,7 +10,7 @@ export default function Index() {
     <>
     <div className="py-20 mt-19 max-auto">
     <div className="relative flex flex-col items-center max-w-screen-xl px-5 mx-auto md:flex-row sm:px-6 p-8 py-6 sm:py-5 md:grid-rows-1 sm:grid-cols-2 sm:grid-flow-col grid grid-flow-row">
-      <div className="flex flex-col justify-center items-start row-start-2 sm:row-start-1 mr-3 gap-x-8 animate-fade-right animate-once animate-ease-in-out animate-alternate animate-fill-backwards">
+      <div className="flex flex-col justify-center items-start row-start-2 sm:row-start-1 mr-3 gap-x-8 animation-timing-function animate-fade-right animate-once animate-ease-in-out animate-alternate animate-fill-backwards">
         <h2 className="antialiased text-white text-4xl font-bold lg:text-4xl xl:text-5xl text-black-600 leading-relaxed">
         Premier <span class="text-amber-400">Crafty</span>
         </h2>
@@ -34,7 +34,7 @@ export default function Index() {
       <div className="flex md:flex sm:flex w-full">
         <div className="w-full justify-between">
           <span className="undrag pointer-events-none -top-[10vw] h-[29vw] items-center justify-between shadow-2xl">
-            <img width="650" src="/img/banner2.jpg" className="rounded-lg drop-shadow-xl animate-fade-left animate-once animate-ease-in-out animate-alternate animate-fill-backwards"></img>
+            <img width="650" src="/img/banner2.jpg" className="rounded-lg drop-shadow-xl animation-timing-function animate-fade-left animate-once animate-ease-in-out animate-alternate animate-fill-backwards"></img>
           </span>
         </div>
       </div>
