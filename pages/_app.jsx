@@ -9,7 +9,7 @@ import Header from "../components/Static/Header.jsx";
 import Footer from "../components/Static/Footer.jsx";
 import Image from "next/image";
 import BacktoTop from "../components/BackToTopButton.jsx";
-import Preloader from "../components/loadingscreenn";
+import Preloader from "../components/loadingscreenn.jsx";
 import React, { useState, useEffect } from "react";
 
 Router.onRouteChangeStart = () => NProgress.start();
