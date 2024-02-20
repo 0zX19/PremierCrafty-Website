@@ -17,6 +17,7 @@
         "fslightbox-react": "1.7.6",
         "tailwindcss-animated": "1.0.1",
         "animate.css": "^4.1.1",
+        "typewriter-effect": "2.21.0 ",
         "preline": "2.0.3",
         "isomorphic-unfetch": "^3.1.0",
         "reactstrap": "^9.2.2",
