@@ -11,7 +11,7 @@ export default function gallery() {
   return (
     <>
 <div className="py-10"></div>
-<h1 className="text-2xl font-semibold text-center text-white capitalize lg:text-3xl dark:text-white">Gallery</h1>
+<h1 className="text-2xl font-semibold text-center text-white capitalize lg:text-3xl dark:text-white animate-flip-up animate-once animate-ease-in animate-normal">Gallery</h1>
 
 <div className="flex justify-center mx-auto mt-6">
     <span className="inline-block w-40 h-1 bg-blue-500 rounded-full"></span>
@@ -19,7 +19,7 @@ export default function gallery() {
     <span className="inline-block w-1 h-1 bg-blue-500 rounded-full"></span>
 </div>
     <a target="_blank" rel="norefferer" href="https://discord.com/users/955101736245264425">
-    <p class="max-w-2xl mx-auto mt-6 text-center text-gray-500 dark:text-gray-300">
+    <p class="max-w-2xl mx-auto mt-6 text-center text-gray-500 dark:text-gray-300 animate-flip-up animate-once animate-ease-in animate-normal">
         This is a work created by <span className="text-indigo-600">Almera</span>
         </p>
     </a>
