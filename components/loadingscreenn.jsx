@@ -1,6 +1,6 @@
 import React from "react";
 function loadingscreenn(props) {
-  return <div id={props.load ? "preloader" : "loadingscreennloader-none"}></div>;
+  return <div id={props.load ? "preloader" : "preloader-none"}></div>;
 }
 
 export default loadingscreenn;

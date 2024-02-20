@@ -562,7 +562,7 @@ code.embed-code {
   height: 100%;
   z-index: 999999;
   background-color: #ffffff;
-  background-image: url(https://icons8.com/icon/XRg684bsHSsT/loading-circle);
+  background-image: url(/public/img/pre.svg);
   background-repeat: no-repeat;
   background-position: center;
 }
