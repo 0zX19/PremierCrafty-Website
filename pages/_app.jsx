@@ -7,6 +7,7 @@ import Router, { useRouter } from "next/router";
 import Head from "next/head";
 import Header from "../components/Static/Header.jsx";
 import Footer from "../components/Static/Footer.jsx";
+import Image from "next/image";
 import BacktoTop from "../components/BackToTopButton.jsx";
 
 Router.onRouteChangeStart = () => NProgress.start();
