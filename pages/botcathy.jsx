@@ -94,7 +94,7 @@ export default function BotCathy() {
               <i className="fa fa-share-alt" /> Join Our Server
             </a>
           </div>
-          <div className="col-span-8 grid grid-cols-1 lg:grid-cols-2 gap-6">
+          <div className="relative flex flex-col md:flex-row md:grid-rows-1 sm:grid-flow-col grid-flow-row col-span-8 grid grid-cols-1 lg:grid-cols-2 gap-6">
           <div className="max-w-md w-full bg-gradient-to-br from-neutral-900/90 to-neutral-900/50 rounded-xl shadow-md overflow-hidden transform transition-all hover:scale-100 delay-300 duration-500">
                 <div className="md:flex">
                     <div className="md:shrink-0">
