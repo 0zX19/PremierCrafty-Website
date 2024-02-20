@@ -554,7 +554,7 @@ code.embed-code {
 }
 
 
-.preloader {
+#preloader {
   position: fixed;
   top: 0;
   left: 0;
@@ -567,11 +567,11 @@ code.embed-code {
   background-position: center;
 }
 
-.preloader-none {
+#preloader-none {
   opacity: 0;
 }
 
-.no-scroll {
+#no-scroll {
   overflow: hidden;
   height: 100vh;
 }
