@@ -72,7 +72,7 @@ export default function Index() {
 
         {/* Discord Bot */}
 
-            <div className="relative flex flex-col items-center max-w-screen-xl px-5 mx-auto md:flex-row sm:px-6 p-8 py-6 sm:py-5 md:grid-rows-1 grid-cols-2 sm:grid-cols-1 sm:grid-flow-col grid grid-flow-row">
+            <div className="relative flex flex-col items-center max-w-screen-xl px-5 mx-auto md:flex-row sm:px-6 p-8 py-6 sm:py-5 md:grid-rows-1 grid-cols-1 sm:grid-cols-2 sm:grid-flow-col grid grid-flow-row">
             <div className="flex md:flex sm:flex w-full">
               <div className="w-full md:full">
                 <span className="undrag pointer-events-none -top-[10vw] h-[34vw] items-center justify-items-end">
@@ -90,7 +90,7 @@ export default function Index() {
       {/* Akhir Discord Bot */}
       <div className="py-10"/>
               {/* Source code */}
-            <div className="relative flex flex-col items-center max-w-screen-xl px-5 mx-auto md:flex-row sm:px-6 p-8 py-6 sm:py-5 md:grid-rows-1 grid-cols-2 sm:grid-cols-1 sm:grid-flow-col grid grid-flow-row">
+            <div className="relative flex flex-col items-center max-w-screen-xl px-5 mx-auto md:flex-row sm:px-6 p-8 py-6 sm:py-5 md:grid-rows-1 grid-cols-1 sm:grid-cols-2 sm:grid-flow-col grid grid-flow-row">
               <div className="flex flex-col justify-center items-start row-start-2 sm:row-start-1 mr-9">
                 <h1 className="antialiased text-slate-700 hover:text-slate-700 bg-stone-50 dark:bg-stone-50 hover:dark:bg-stone-50 rounded-lg px-3 text-4xl font-semibold lg:text-4xl xl:text-5xl text-black-600 leading-relaxed">
                 Source code
@@ -108,7 +108,7 @@ export default function Index() {
       {/* Akhir Source code */}
       <div className="py-10"/>
                     {/* Template code */}
-            <div className="relative flex flex-col items-center max-w-screen-xl px-5 mx-auto md:flex-row sm:px-6 p-8 py-6 sm:py-5 md:grid-rows-1 grid-cols-2 sm:grid-cols-1 sm:grid-flow-col grid grid-flow-row">
+            <div className="relative flex flex-col items-center max-w-screen-xl px-5 mx-auto md:flex-row sm:px-6 p-8 py-6 sm:py-5 md:grid-rows-1 grid-cols-1 sm:grid-cols-2 sm:grid-flow-col grid grid-flow-row">
             <div className="flex md:flex sm:flex w-full">
               <div className="w-full md:full">
                 <span className="undrag pointer-events-none -top-[10vw] h-[34vw] items-center justify-items-end">
@@ -126,7 +126,7 @@ export default function Index() {
       {/* Akhir Template code */}
       <div className="py-10"/>
           {/* Server Builder */}
-            <div className="relative flex flex-col items-center max-w-screen-xl px-5 mx-auto md:flex-row sm:px-6 p-8 py-6 sm:py-5 md:grid-rows-1 grid-cols-2 sm:grid-cols-1 sm:grid-flow-col grid grid-flow-row">
+            <div className="relative flex flex-col items-center max-w-screen-xl px-5 mx-auto md:flex-row sm:px-6 p-8 py-6 sm:py-5 md:grid-rows-1 grid-cols-1 sm:grid-cols-2 sm:grid-flow-col grid grid-flow-row">
               <div className="flex flex-col justify-center items-start row-start-2 sm:row-start-1 mr-9">
                 <h1 className="antialiased text-slate-700 hover:text-slate-700 bg-stone-50 dark:bg-stone-50 hover:dark:bg-stone-50 rounded-lg px-3 text-4xl font-semibold lg:text-4xl xl:text-5xl text-black-600 leading-relaxed">
                 Server Builder
@@ -144,7 +144,7 @@ export default function Index() {
       {/* Akhir Server Builder */}
       <div className="py-10"/>
                 {/* Apps Premium */}
-            <div className="relative flex flex-col items-center max-w-screen-xl px-5 mx-auto md:flex-row sm:px-6 p-8 py-6 sm:py-5 md:grid-rows-1 grid-cols-2 sm:grid-cols-1 sm:grid-flow-col grid grid-flow-row">
+            <div className="relative flex flex-col items-center max-w-screen-xl px-5 mx-auto md:flex-row sm:px-6 p-8 py-6 sm:py-5 md:grid-rows-1 grid-cols-1 sm:grid-cols-2 sm:grid-flow-col grid grid-flow-row">
             <div className="flex md:flex sm:flex w-full">
               <div className="w-full md:full">
                 <span className="undrag pointer-events-none -top-[10vw] h-[34vw] items-center justify-items-end">
@@ -162,7 +162,7 @@ export default function Index() {
       {/* Akhir Apps Premium */}
       <div className="py-10"/>
                       {/* Graphic Design */}
-            <div className="relative flex flex-col items-center max-w-screen-xl px-5 mx-auto md:flex-row sm:px-6 p-8 py-6 sm:py-5 md:grid-rows-1 grid-cols-2 sm:grid-cols-1 sm:grid-flow-col grid grid-flow-row">
+            <div className="relative flex flex-col items-center max-w-screen-xl px-5 mx-auto md:flex-row sm:px-6 p-8 py-6 sm:py-5 md:grid-rows-1 grid-cols-1 sm:grid-cols-2 sm:grid-flow-col grid grid-flow-row">
               <div className="flex flex-col justify-center items-start row-start-2 sm:row-start-1 mr-9">
                 <h1 className="antialiased text-slate-700 hover:text-slate-700 bg-stone-50 dark:bg-stone-50 hover:dark:bg-stone-50 rounded-lg px-3 text-4xl font-semibold lg:text-4xl xl:text-5xl text-black-600 leading-relaxed">
                 Graphic Design
