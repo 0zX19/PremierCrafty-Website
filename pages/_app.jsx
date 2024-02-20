@@ -66,7 +66,7 @@ export default function AwardApp({ Component, pageProps }) {
       </Head>
       <main className="md:mind-h-screen sm:mind-h-screen lg:min-h-screen xl:min-h-screen transition-all duration-200 z-10 absolute inset-0 px-5 min-w-[85vh] max-w-screen-3xl xl:min-w-[85vh] lg:min-w-[85vh] min-h-[85vh] md:min-h-[85vh] sm:px-90 lg:px-90 w-full mx-auto scroll-smooth">
         <Header NavItems={NavItems} />
-        <div className="block px-5 md:px-0">
+        <div className="block px-10 md:px-0">
         <div style={{ zIndex: '-1' }} className="hidden xl:block undrag pointer-events-none opacity-10 -left-[10vw] absolute top-[8vw] h-[35vw] flex-shrink-0 grayscale rotate-[1deg]">
       <Image width="600" height="600" src="/img/crafty.png" className="rounded-full" />
         </div>
