@@ -1,6 +1,6 @@
 import React from "react";
 function Pre(props) {
-  return <div id={props.load ? "preloader" : "preloader-none"}></div>;
+  return <div id={props.load ? "border-gray-300 h-20 w-20 animate-spin rounded-full border-8 border-t-blue-600" : "preloader-none"}></div>;
 }
 
 export default Pre;
