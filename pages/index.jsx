@@ -48,7 +48,7 @@ export default function Index() {
         <Image width="600" height="600" src="/img/crafty.png" className="rounded-full" />
         </div>
         <div className="py-20 mt-19 max-auto">
-    <div className="relative flex flex-col items-center max-w-screen-xl px-5 mx-auto md:flex-row sm:px-6 p-8 py-6 sm:py-5 md:grid-rows-1 grid-cols-1 sm:grid-cols-1 sm:grid-flow-col grid grid-flow-row">
+    <div className="relative flex flex-col items-center max-w-screen-xl px-5 mx-auto md:flex-row sm:px-6 p-8 py-6 sm:py-5 md:grid-rows-1 grid-cols-1 sm:grid-cols-1 sm:grid-flow-col grid grid-flow-row animation-timing-function animate-fade-down animate-ease-in-out animate-fill-forwards">
       <div className="flex flex-col justify-center items-start row-start-2 sm:row-start-1 mr-3 gap-x-8 animate-fade-right animate-once animate-ease-in-out animate-alternate animate-fill-backwards">
       <div class="ring-2 ring-blue-500 bg-gradient-to-br bg-neutral-800/10 hover:bg-neutral-800/20 p-5 shadow-lg hover:shadow-xl rounded-xl">
                       <div class="md:flex">
