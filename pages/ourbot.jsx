@@ -13,7 +13,7 @@ export default function ourbot() {
           <span className="inline-block w-3 h-1 mx-1 bg-blue-500 rounded-full"></span>
           <span className="inline-block w-1 h-1 bg-blue-500 rounded-full"></span>
       </div>
-      <p class="max-w-2xl mx-auto mt-6 text-center text-gray-500 dark:text-gray-300 animate-flip-up animate-once animate-ease-in animate-normal">
+      <p class="font-semibold max-w-2xl mx-auto mt-6 text-center text-gray-500 dark:text-gray-300 animate-flip-up animate-once animate-ease-in animate-normal">
          this is our developer bot
       </p>
 <div className="py-4 place-content-center">

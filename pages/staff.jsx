@@ -13,7 +13,7 @@ export default function Staff() {
                 <span className="inline-block w-3 h-1 mx-1 bg-blue-500 rounded-full"></span>
                 <span className="inline-block w-1 h-1 bg-blue-500 rounded-full"></span>
             </div>
-            <p class="max-w-2xl mx-auto mt-6 text-center text-white dark:text-gray-300 animate-flip-up animate-once animate-ease-in animate-normal">
+            <p class="font-semibold max-w-2xl mx-auto mt-6 text-center text-white dark:text-gray-300 animate-flip-up animate-once animate-ease-in animate-normal">
             These are our staff and developers who work hard in their respective fields
             </p>
             <div className="py-20"/>
