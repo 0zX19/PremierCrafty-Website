@@ -2,7 +2,7 @@ import { Menu, Transition } from "@headlessui/react";
 import Link from "next/link";
 import Image from "next/image";
 
-export default function Contact() {
+export default function contactusnew() {
   return (
     <>
 <div className="flex items-center min-h-screen bg-gray-50 dark:bg-gray-900">
