@@ -22,7 +22,15 @@ Fill up the form below to send us a message.
         <div className="m-7">
         <div className="bg-white p-8 rounded-lg shadow-lg max-w-md w-full">
         <form action="https://api.web3forms.com/submit" method="POST">
-                <input type="hidden" name="access_key" value="6932e95c-5cfa-4216-9f7a-2f1b9e96171b" />
+        <input type="hidden" name="access_key" value="6932e95c-5cfa-4216-9f7a-2f1b9e96171b"/>
+
+        <input type="text" name="name" required/>
+        <input type="email" name="email" required/>
+        <textarea name="message" required></textarea>
+        <div className="h-captcha" data-captcha="true"></div>
+        <button type="submit">Submit Form</button>
+
+                {/* <input type="hidden" name="access_key" value="6932e95c-5cfa-4216-9f7a-2f1b9e96171b" />
                 <input type="hidden" name="subject" value="New Submission from your Website" />
             <div className="mb-4">
                 <label for="name" className="block text-sm font-medium text-gray-700">Name</label>
@@ -42,7 +50,7 @@ Fill up the form below to send us a message.
             </div>
             <div class="h-captcha" data-captcha="true"></div>
             <button type="submit" className="bg-indigo-500 text-white p-2 rounded-lg font-semibold w-full hover:bg-indigo-600 focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:ring-offset-2 focus:ring-offset-gray-100">Send</button>
-            <p class="text-base text-center text-gray-500" id="result"></p>
+            <p class="text-base text-center text-gray-500" id="result"></p> */}
         </form>
         <script src="https://web3forms.com/client/script.js" async defer></script>
     </div>
