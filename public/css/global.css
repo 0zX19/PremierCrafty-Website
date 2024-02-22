@@ -575,3 +575,7 @@ code.embed-code {
   overflow: hidden;
   height: 100vh;
 }
+
+#i {
+  display: inline;
+}
