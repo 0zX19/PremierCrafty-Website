@@ -22,8 +22,7 @@ Fill up the form below to send us a message.
       <div className="m-7">
         <form action="https://api.web3forms.com/submit" method="POST" id="form">
           <input type="hidden" name="access_key" value="6932e95c-5cfa-4216-9f7a-2f1b9e96171b" />
-          <input type="checkbox" name="botcheck" id="" />
-
+          <input type="hidden" name="subject" value="Haloo Ada Orderan masuk"/>
           <div className="flex mb-6 space-x-4">
             <div className="w-full md:w-1/2">
               <label for="fname" className="block text-sm mb-2 text-black dark:text-black">First Name</label>
