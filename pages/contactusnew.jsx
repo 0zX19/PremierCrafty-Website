@@ -52,12 +52,12 @@ Fill up the form below to send us a message.
             <textarea rows="5" name="message" id="message" placeholder="Your Message" className="w-full px-3 py-2 border-2 border-gray-300 p-2 rounded-lg focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-transparent" required></textarea>
           </div>
           <div className="mb-6">
-          <div className="h-captcha" data-error-callback="onError" data-captcha="true"></div>
-          </div>
-          <div className="mb-6">
             <button type="submit" className="w-full px-3 py-4 text-white bg-indigo-500 rounded-md focus:bg-indigo-600 focus:outline-none">
             <i className={`cursor-pointer fa-paper-plane fa-sm text-white mr-2`}/> Send Message
             </button>
+          </div>
+          <div className="mb-6">
+          <div className="h-captcha" data-error-callback="onError" data-captcha="true"></div>
           </div>
           <p className="text-base text-center text-gray-400" id="result"></p>
         </form>
