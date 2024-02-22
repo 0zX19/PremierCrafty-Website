@@ -21,7 +21,7 @@ Fill up the form below to send us a message.
   <div className="container mx-auto">
     <div className="max-w-xl mx-auto my-10 bg-white p-5 rounded-md shadow-sm">
       <div className="m-7">
-        <form action="https://api.web3forms.com/submit" method="POST" id="form">
+        <form action="https://api.web3forms.com/submit" method="POST">
           <input type="hidden" name="access_key" value="6932e95c-5cfa-4216-9f7a-2f1b9e96171b" />
           <input type="hidden" name="subject" value="Haloo Ada Orderan masuk"/>
           <input type="hidden" name="from_name" value="premier-crafty.my.id"/>
@@ -60,7 +60,6 @@ Fill up the form below to send us a message.
           <div className="mb-6">
           <div className="h-captcha" data-captcha="true"></div>
           </div>
-          <p className="text-base text-center text-gray-400" id="result"></p>
         </form>
         <script src="https://web3forms.com/client/script.js" async defer></script>
         <script src="https://js.hcaptcha.com/1/api.js?hl=en" async defer></script>
