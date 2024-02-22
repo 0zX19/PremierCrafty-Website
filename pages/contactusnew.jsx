@@ -24,7 +24,7 @@ Fill up the form below to send us a message.
         <form action="https://api.web3forms.com/submit" method="POST" id="form">
                 <input type="hidden" name="access_key" value="YOUR_ACCESS_KEY_HERE" />
                 <input type="hidden" name="subject" value="New Submission from your Website" />
-                <input type="checkbox" name="botcheck" id=""/>
+                <input type="checkbox" name="botcheck" id="" style="display: none;" />
             <div className="mb-4">
                 <label for="name" className="block text-sm font-medium text-gray-700">Name</label>
                 <input type="text" id="name" name="name" className="border-2 border-gray-300 p-2 rounded-lg w-full focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-transparent" placeholder="John Doe" required/>
@@ -35,7 +35,7 @@ Fill up the form below to send us a message.
             </div>
             <div className="mb-4">
                 <label for="phone" className="block text-sm font-medium text-gray-700">Phone</label>
-                <input type="text" id="phone" name="phone" className="border-2 border-gray-300 p-2 rounded-lg w-full focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-transparent" placeholder="johndoe@example.com" required/>
+                <input type="text" id="phone" name="phone" className="border-2 border-gray-300 p-2 rounded-lg w-full focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-transparent" placeholder="+62 (896) 1234-567" required/>
             </div>
             <div className="mb-4">
                 <label for="message" className="block text-sm font-medium text-gray-700">Message</label>
