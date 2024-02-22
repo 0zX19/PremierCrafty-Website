@@ -61,6 +61,8 @@ Fill up the form below to send us a message.
           </div>
           <p className="text-base text-center text-gray-400" id="result"></p>
         </form>
+        <script src="https://web3forms.com/client/script.js" async defer></script>
+        <script src="https://js.hcaptcha.com/1/api.js?hl=en" async defer></script>
       </div>
     </div>
   </div>
