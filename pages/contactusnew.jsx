@@ -1,6 +1,7 @@
 import { Menu, Transition } from "@headlessui/react";
 import Link from "next/link";
 import Image from "next/image";
+import { IoSend } from "react-icons/io5";
 
 export default function contactusnew() {
   return (
@@ -23,6 +24,7 @@ Fill up the form below to send us a message.
         <form action="https://api.web3forms.com/submit" method="POST" id="form">
           <input type="hidden" name="access_key" value="6932e95c-5cfa-4216-9f7a-2f1b9e96171b" />
           <input type="hidden" name="subject" value="Haloo Ada Orderan masuk"/>
+          <input type="hidden" name="from_name" value="Your Website Name"/>
           <div className="flex mb-6 space-x-4">
             <div className="w-full md:w-1/2">
               <label for="fname" className="block text-sm mb-2 text-black dark:text-black">First Name</label>
@@ -52,7 +54,7 @@ Fill up the form below to send us a message.
           </div>
           <div className="mb-6">
             <button type="submit" className="w-full px-3 py-4 text-white bg-indigo-500 rounded-md focus:bg-indigo-600 focus:outline-none">
-            <i className={`cursor-pointer fa-paper-plane fa-sm text-white mr-2`}/> Send Message
+            <IoSend className="mr-2 text-white"/> Send Message
             </button>
           </div>
           <div className="mb-6">
