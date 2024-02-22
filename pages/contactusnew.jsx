@@ -26,18 +26,18 @@ Fill up the form below to send us a message.
 
           <div className="flex mb-6 space-x-4">
             <div className="w-full md:w-1/2">
-              <label for="fname" className="block mb-2 text-sm text-gray-600 dark:text-gray-400">First Name</label>
+              <label for="fname" className="border-2 border-gray-300 p-2 rounded-lg w-full focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-transparent">First Name</label>
               <input type="text" name="name" id="first_name" placeholder="John" required className="w-full px-3 py-2 placeholder-gray-300 border border-gray-300 rounded-md focus:outline-none focus:ring focus:ring-indigo-100 focus:border-indigo-300 dark:bg-gray-700 dark:text-white dark:placeholder-gray-500 dark:border-gray-600 dark:focus:ring-gray-900 dark:focus:border-gray-500" />
             </div>
             <div className="w-full md:w-1/2">
-              <label for="lname" className="block mb-2 text-sm text-gray-600 dark:text-gray-400">Last Name</label>
+              <label for="lname" className="border-2 border-gray-300 p-2 rounded-lg w-full focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-transparent">Last Name</label>
               <input type="text" name="last_name" id="lname" placeholder="Doe" required className="w-full px-3 py-2 placeholder-gray-300 border border-gray-300 rounded-md focus:outline-none focus:ring focus:ring-indigo-100 focus:border-indigo-300 dark:bg-gray-700 dark:text-white dark:placeholder-gray-500 dark:border-gray-600 dark:focus:ring-gray-900 dark:focus:border-gray-500" />
             </div>
           </div>
 
           <div className="flex mb-6 space-x-4">
             <div className="w-full md:w-1/2">
-              <label for="email" className="block mb-2 text-sm text-gray-600 dark:text-gray-400">Email Address</label>
+              <label for="email" className="border-2 border-gray-300 p-2 rounded-lg w-full focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-transparent">Email Address</label>
               <input type="email" name="email" id="email" placeholder="you@company.com" required className="w-full px-3 py-2 placeholder-gray-300 border border-gray-300 rounded-md focus:outline-none focus:ring focus:ring-indigo-100 focus:border-indigo-300 dark:bg-gray-700 dark:text-white dark:placeholder-gray-500 dark:border-gray-600 dark:focus:ring-gray-900 dark:focus:border-gray-500" />
             </div>
 
@@ -47,7 +47,7 @@ Fill up the form below to send us a message.
             </div>
           </div>
           <div className="mb-6">
-            <label for="message" className="block mb-2 text-sm text-gray-600 dark:text-gray-400">Your Message</label>
+            <label for="message" className="border-2 border-gray-300 p-2 rounded-lg w-full focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-transparent">Your Message</label>
 
             <textarea rows="5" name="message" id="message" placeholder="Your Message" className="w-full px-3 py-2 placeholder-gray-300 border border-gray-300 rounded-md focus:outline-none focus:ring focus:ring-indigo-100 focus:border-indigo-300 dark:bg-gray-700 dark:text-white dark:placeholder-gray-500 dark:border-gray-600 dark:focus:ring-gray-900 dark:focus:border-gray-500" required></textarea>
           </div>
