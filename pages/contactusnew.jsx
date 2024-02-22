@@ -38,15 +38,15 @@ Fill up the form below to send us a message.
                 <input type="text" id="phone" name="phone" className="border-2 border-gray-300 p-2 rounded-lg w-full focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-transparent" placeholder="+62 (896) 1234-567" required/>
             </div>
         <div className="mb-4">
-                <label for="phone" className="block text-sm font-medium text-gray-700">Phone</label>
-                <input type="text" id="phone" name="phone" className="border-2 border-gray-300 p-2 rounded-lg w-full focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-transparent" placeholder="+62 (896) 1234-567" required/>
+                <label for="product" className="block text-sm font-medium text-gray-700">The product you choose</label>
+                <input type="text" id="product" name="product" className="border-2 border-gray-300 p-2 rounded-lg w-full focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-transparent" placeholder="Server Builder" required/>
         </div>    
         <input type="hidden" name="redirect" value="https://web3forms.com/success"/>
         <div className="mb-4">
                 <label for="message" className="block text-sm font-medium text-gray-700">Message</label>
                 <textarea id="message" name="message" className="border-2 border-gray-300 p-2 rounded-lg w-full h-32 resize-none focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-transparent" placeholder="Your message" required></textarea>
             </div>        
-        <button type="submit" className="bg-indigo-500 text-white p-2 rounded-lg font-semibold w-full hover:bg-indigo-600 focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:ring-offset-2 focus:ring-offset-gray-100">Send</button>
+        <button type="submit" className="bg-indigo-500 text-white p-2 rounded-lg font-semibold w-full hover:bg-indigo-600 focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:ring-offset-2 focus:ring-offset-gray-100"><i className={`cursor-pointer fa-paper-plane fa-sm text-white mr-2`}/>Send</button>
         <div className="h-captcha" data-error-callback="onError" data-theme="dark" data-captcha="true"></div>
         </form>
         <div class="mt-4 text-sm text-gray-600">
