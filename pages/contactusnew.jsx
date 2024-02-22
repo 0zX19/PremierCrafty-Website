@@ -24,8 +24,14 @@ Fill up the form below to send us a message.
         <form action="https://api.web3forms.com/submit" method="POST">
         <input type="hidden" name="access_key" value="6932e95c-5cfa-4216-9f7a-2f1b9e96171b"/>
 
-        <input type="text" name="name" required/>
-        <input type="email" name="email" required/>
+        <div className="mb-4">
+                <label for="name" className="block text-sm font-medium text-gray-700">Name</label>
+                <input type="text" id="name" name="name" className="border-2 border-gray-300 p-2 rounded-lg w-full focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-transparent" placeholder="John Doe" required/>
+            </div>
+        <div className="mb-4">
+                <label for="email" className="block text-sm font-medium text-gray-700">Email</label>
+                <input type="email" id="email" name="email" className="border-2 border-gray-300 p-2 rounded-lg w-full focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-transparent" placeholder="johndoe@example.com" required/>
+            </div>        
         <input type="hidden" name="redirect" value="https://web3forms.com/success"/>
         <div className="mb-4">
                 <label for="message" className="block text-sm font-medium text-gray-700">Message</label>
