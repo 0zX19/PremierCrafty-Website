@@ -36,41 +36,24 @@ Fill up the form below to send us a message.
         <div className="mb-4">
                 <label for="phone" className="block text-sm font-medium text-gray-700">Phone</label>
                 <input type="text" id="phone" name="phone" className="border-2 border-gray-300 p-2 rounded-lg w-full focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-transparent" placeholder="+62 (896) 1234-567" required/>
-            </div>    
+            </div>
+        <div className="mb-4">
+                <label for="phone" className="block text-sm font-medium text-gray-700">Phone</label>
+                <input type="text" id="phone" name="phone" className="border-2 border-gray-300 p-2 rounded-lg w-full focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-transparent" placeholder="+62 (896) 1234-567" required/>
+        </div>    
         <input type="hidden" name="redirect" value="https://web3forms.com/success"/>
         <div className="mb-4">
                 <label for="message" className="block text-sm font-medium text-gray-700">Message</label>
                 <textarea id="message" name="message" className="border-2 border-gray-300 p-2 rounded-lg w-full h-32 resize-none focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-transparent" placeholder="Your message" required></textarea>
             </div>        
-        <div className="h-captcha" data-captcha="true"></div>
         <button type="submit" className="bg-indigo-500 text-white p-2 rounded-lg font-semibold w-full hover:bg-indigo-600 focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:ring-offset-2 focus:ring-offset-gray-100">Send</button>
-
-                {/* <input type="hidden" name="access_key" value="6932e95c-5cfa-4216-9f7a-2f1b9e96171b" />
-                <input type="hidden" name="subject" value="New Submission from your Website" />
-            <div className="mb-4">
-                <label for="name" className="block text-sm font-medium text-gray-700">Name</label>
-                <input type="text" id="name" name="name" className="border-2 border-gray-300 p-2 rounded-lg w-full focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-transparent" placeholder="John Doe" required/>
-            </div>
-            <div className="mb-4">
-                <label for="email" className="block text-sm font-medium text-gray-700">Email</label>
-                <input type="email" id="email" name="email" className="border-2 border-gray-300 p-2 rounded-lg w-full focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-transparent" placeholder="johndoe@example.com" required/>
-            </div>
-            <div className="mb-4">
-                <label for="phone" className="block text-sm font-medium text-gray-700">Phone</label>
-                <input type="text" id="phone" name="phone" className="border-2 border-gray-300 p-2 rounded-lg w-full focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-transparent" placeholder="+62 (896) 1234-567" required/>
-            </div>
-            <div className="mb-4">
-                <label for="message" className="block text-sm font-medium text-gray-700">Message</label>
-                <textarea id="message" name="message" className="border-2 border-gray-300 p-2 rounded-lg w-full h-32 resize-none focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-transparent" placeholder="Your message" required></textarea>
-            </div>
-            <div class="h-captcha" data-captcha="true"></div>
-            <button type="submit" className="bg-indigo-500 text-white p-2 rounded-lg font-semibold w-full hover:bg-indigo-600 focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:ring-offset-2 focus:ring-offset-gray-100">Send</button>
-            <p class="text-base text-center text-gray-500" id="result"></p> */}
+        <div className="h-captcha" data-error-callback="onError" data-theme="dark" data-captcha="true"></div>
         </form>
         <div class="mt-4 text-sm text-gray-600">
-        Powered by <a href="https://web3forms.com/" class="underline" target="_blank">Web3Forms</a>.
+        Powered by <a href="https://web3forms.com/" className="text-center underline" target="_blank">Web3Forms</a>.
         </div>
         <script src="https://web3forms.com/client/script.js" async defer></script>
+        <script src="https://js.hcaptcha.com/1/api.js?hl=fr" async defer></script>
     </div>
         </div>
     </div>
