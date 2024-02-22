@@ -23,7 +23,7 @@ Fill up the form below to send us a message.
         <div className="bg-white p-8 rounded-lg shadow-lg max-w-md w-full">
         <form action="https://api.web3forms.com/submit" method="POST">
         <input type="hidden" name="access_key" value="6932e95c-5cfa-4216-9f7a-2f1b9e96171b"/>
-
+        <input type="checkbox" name="botcheck" class="hidden"/>
         <div className="mb-4">
                 <label for="name" className="block text-sm font-medium text-gray-700">Name</label>
                 <input type="text" id="name" name="name" className="border-2 border-gray-300 p-2 rounded-lg w-full focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-transparent" placeholder="John Doe" required/>
@@ -62,6 +62,9 @@ Fill up the form below to send us a message.
             <button type="submit" className="bg-indigo-500 text-white p-2 rounded-lg font-semibold w-full hover:bg-indigo-600 focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:ring-offset-2 focus:ring-offset-gray-100">Send</button>
             <p class="text-base text-center text-gray-500" id="result"></p> */}
         </form>
+        <div class="mt-4 text-sm text-gray-600">
+        Powered by <a href="https://web3forms.com/" class="underline" target="_blank">Web3Forms</a>.
+        </div>
         <script src="https://web3forms.com/client/script.js" async defer></script>
     </div>
         </div>
