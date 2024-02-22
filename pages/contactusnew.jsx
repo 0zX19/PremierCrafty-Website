@@ -48,8 +48,8 @@ Fill up the form below to send us a message.
           </div>
           <div className="flex mb-6 space-x-4">
           <div className="w-full md:w-1/2">
-          <label for="discordid" className="block text-sm mb-2 text-black dark:text-black">Discord ID</label>
-          <input type="text" name="discordid" id="discordid" placeholder="<@......>" required className="w-full px-3 py-2 border-2 border-gray-300 p-2 rounded-lg focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-transparent" />
+          <label for="discord ID" className="block text-sm mb-2 text-black dark:text-black">Discord ID</label>
+          <input type="text" name="discordid" id="discordid" placeholder="795708124442918913" required className="w-full px-3 py-2 border-2 border-gray-300 p-2 rounded-lg focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-transparent" />
           </div>
           </div>
           <div className="mb-6">
