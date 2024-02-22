@@ -58,7 +58,7 @@ Fill up the form below to send us a message.
             </button>
           </div>
           <div className="mb-6">
-          <div className="h-captcha" data-error-callback="onError" data-captcha="true"></div>
+          <div className="h-captcha" data-captcha="true"></div>
           </div>
           <p className="text-base text-center text-gray-400" id="result"></p>
         </form>
