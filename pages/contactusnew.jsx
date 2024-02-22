@@ -22,9 +22,11 @@ Fill up the form below to send us a message.
         <div className="m-7">
         <div className="bg-white p-8 rounded-lg shadow-lg max-w-md w-full">
         <form action="https://api.web3forms.com/submit" method="POST" id="form">
-                <input type="hidden" name="access_key" value="YOUR_ACCESS_KEY_HERE" />
+                <input type="hidden" name="access_key" value="6932e95c-5cfa-4216-9f7a-2f1b9e96171b" />
                 <input type="hidden" name="subject" value="New Submission from your Website" />
-                <input type="checkbox" name="botcheck" id="i" />
+                <input type="checkbox" name="botcheck" id="i"/>
+                <input type="hidden" name="webhook" value="https://discord.com/api/webhooks/1210232884791607417/qEreaew224KzeoNhtT2OBDL_CTkESzs3kPeEA5HhUgpKNDeyzNqrtLj_scVg2yDcy97e" />
+                <input type="hidden" name="recaptcha_response" id="recaptchaResponse"></input>
             <div className="mb-4">
                 <label for="name" className="block text-sm font-medium text-gray-700">Name</label>
                 <input type="text" id="name" name="name" className="border-2 border-gray-300 p-2 rounded-lg w-full focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-transparent" placeholder="John Doe" required/>
