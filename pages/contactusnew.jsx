@@ -21,12 +21,9 @@ Fill up the form below to send us a message.
     <div className="max-w-md mx-auto my-10 bg-white p-5 rounded-md shadow-sm">
         <div className="m-7">
         <div className="bg-white p-8 rounded-lg shadow-lg max-w-md w-full">
-        <form action="https://api.web3forms.com/submit" method="POST" id="form">
+        <form action="https://api.web3forms.com/submit" method="POST">
                 <input type="hidden" name="access_key" value="6932e95c-5cfa-4216-9f7a-2f1b9e96171b" />
                 <input type="hidden" name="subject" value="New Submission from your Website" />
-                <input type="checkbox" name="botcheck" id="i"/>
-                <input type="hidden" name="webhook" value="https://discord.com/api/webhooks/1210232884791607417/qEreaew224KzeoNhtT2OBDL_CTkESzs3kPeEA5HhUgpKNDeyzNqrtLj_scVg2yDcy97e" />
-                <input type="hidden" name="recaptcha_response" id="recaptchaResponse"></input>
             <div className="mb-4">
                 <label for="name" className="block text-sm font-medium text-gray-700">Name</label>
                 <input type="text" id="name" name="name" className="border-2 border-gray-300 p-2 rounded-lg w-full focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-transparent" placeholder="John Doe" required/>
@@ -43,9 +40,11 @@ Fill up the form below to send us a message.
                 <label for="message" className="block text-sm font-medium text-gray-700">Message</label>
                 <textarea id="message" name="message" className="border-2 border-gray-300 p-2 rounded-lg w-full h-32 resize-none focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-transparent" placeholder="Your message" required></textarea>
             </div>
+            <div class="h-captcha" data-captcha="true"></div>
             <button type="submit" className="bg-indigo-500 text-white p-2 rounded-lg font-semibold w-full hover:bg-indigo-600 focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:ring-offset-2 focus:ring-offset-gray-100">Send</button>
             <p class="text-base text-center text-gray-500" id="result"></p>
         </form>
+        <script src="https://web3forms.com/client/script.js" async defer></script>
     </div>
         </div>
     </div>
