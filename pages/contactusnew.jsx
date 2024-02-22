@@ -54,7 +54,7 @@ Fill up the form below to send us a message.
           </div>
           <div className="mb-6">
             <button type="submit" className="w-full px-3 py-4 text-white bg-indigo-500 rounded-md focus:bg-indigo-600 focus:outline-none">
-            <IoSend className="mr-2 text-white"/> Send Message
+            <IoSend className="mr-2 text-white item-center justify-center"/> Send Message
             </button>
           </div>
           <div className="mb-6">
