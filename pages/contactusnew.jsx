@@ -26,9 +26,13 @@ Fill up the form below to send us a message.
 
         <input type="text" name="name" required/>
         <input type="email" name="email" required/>
-        <textarea name="message" required></textarea>
+        <input type="hidden" name="redirect" value="https://web3forms.com/success"/>
+        <div className="mb-4">
+                <label for="message" className="block text-sm font-medium text-gray-700">Message</label>
+                <textarea id="message" name="message" className="border-2 border-gray-300 p-2 rounded-lg w-full h-32 resize-none focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-transparent" placeholder="Your message" required></textarea>
+            </div>        
         <div className="h-captcha" data-captcha="true"></div>
-        <button type="submit">Submit Form</button>
+        <button type="submit" className="bg-indigo-500 text-white p-2 rounded-lg font-semibold w-full hover:bg-indigo-600 focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:ring-offset-2 focus:ring-offset-gray-100">Send</button>
 
                 {/* <input type="hidden" name="access_key" value="6932e95c-5cfa-4216-9f7a-2f1b9e96171b" />
                 <input type="hidden" name="subject" value="New Submission from your Website" />
