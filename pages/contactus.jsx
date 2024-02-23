@@ -76,7 +76,7 @@ Fill up the form below to send us a message.
             </button>
           </div>
           <HCaptcha
-            sitekey="50b2fe65-b00b-4b9e-ad62-3ba471098be2"
+            sitekey="cbeff04b-27c6-4a72-8fb5-185e1aff1e7f"
             onVerify={onHCaptchaChange} 
           /> 
           {/* <div className="mb-6">
