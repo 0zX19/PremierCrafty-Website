@@ -38,7 +38,7 @@ export default function ourbot() {
                 
                 {/*  Haruka Music */}
                 <a href="https://discord.com/api/oauth2/authorize?client_id=944291538542940203&permissions=2196884800&scope=bot%20applications.commands" target="_blank" rel="noreferrer" className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-evenly place-content-center">
-                  <img alt="Haruka Music" src="https://cdn.discordapp.com/attachments/892640940286681088/892641374447468604/0d9c648b23dc8ba34d076d6ac43d8045.png" width="1024" className="rounded-lg" height="512" />
+                  <img alt="Haruka Music" src="/img/haruka.png" width="1024" className="rounded-lg" height="512" />
                   <div className="uppercase tracking-wide text-sm text-indigo-500 font-semibold mt-5">Haruka Music</div>
                   <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>Haruka Music A Best Quality Music Bot with Best Music Features for Greater Experience</p>
                   <a target="_blank" rel="norefferer" href="https://discord.com/api/oauth2/authorize?client_id=944291538542940203&permissions=2196884800&scope=bot%20applications.commands">
@@ -53,7 +53,7 @@ export default function ourbot() {
 
                 {/*  Haruka */}
                 <a href="https://discord.com/api/oauth2/authorize?client_id=797688230869991456&permissions=1101725223184&scope=bot%20applications.commands" target="_blank" rel="noreferrer" className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-evenly place-content-center">
-                  <img alt="Haruka" src="https://cdn.discordapp.com/attachments/892640940286681088/892641374447468604/0d9c648b23dc8ba34d076d6ac43d8045.png" width="1024" className="rounded-lg" height="512" />
+                  <img alt="Haruka" src="/img/haruka.png" width="1024" className="rounded-lg" height="512" />
                   <div className="uppercase tracking-wide text-sm text-indigo-500 font-semibold mt-5">Haruka</div>
                   <p className="text-md font-normal text-white/90 h-24 overflow-small" style={{ "overflow": 'auto' }}>Haruka Multipurpose bot with 91 commands that can use for Music, Giveaways and Moderation, ETC.</p>
                   <a target="_blank" rel="norefferer" href="https://discord.com/api/oauth2/authorize?client_id=797688230869991456&permissions=1101725223184&scope=bot%20applications.commands">
