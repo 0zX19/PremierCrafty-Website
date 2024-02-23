@@ -39,7 +39,7 @@ Fill up the form below to send us a message.
   <div className="container mx-auto">
     <div className="max-w-xl mx-auto my-10 bg-white p-5 rounded-md shadow-sm">
       <div className="m-7">
-        <form  onSubmit={handleSubmit(onSubmit)}>
+        <form onSubmit={handleSubmit(onSubmit)} action="https://api.web3forms.com/submit" method="POST">
           <input type="hidden" name="access_key" value="6932e95c-5cfa-4216-9f7a-2f1b9e96171b" />
           <input type="hidden" name="subject" value="Halo ada pesan masuk"/>
           {/* <input type="hidden" name="redirect" value="https://web3forms.com/success?title=Thank%20you%20for%20ordering&desc=Your%20order%20will%20be%20processed" /> */}
