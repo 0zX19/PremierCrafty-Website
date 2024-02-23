@@ -1,13 +1,7 @@
-import { useForm } from "react-hook-form";
-import HCaptcha from '@hcaptcha/react-hcaptcha';
+
 
 export default function contactus() {
-  const { register, handleSubmit, setValue } = useForm();
-  
-  const onHCaptchaChange = (token) => {
-    setValue("h-captcha-response", token);
-  };
-  
+
   return (
     <>
 <div className="py-20">
@@ -55,12 +49,6 @@ Fill up the form below to send us a message.
             <label for="message" className="block text-sm mb-2 text-black dark:text-black">Your Message</label>
 
             <textarea rows="5" name="message" id="message" placeholder="Your Message" className="w-full px-3 py-2 border-2 border-gray-300 p-2 rounded-lg focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-transparent" required></textarea>
-          </div>
-          <div className="mb-6">
-            <HCaptcha
-          sitekey="cbeff04b-27c6-4a72-8fb5-185e1aff1e7f"
-          onVerify={onHCaptchaChange} 
-        /> 
           </div>
           <div className="mb-6">
             <button type="submit" className="w-full px-3 py-4 text-white bg-indigo-500 rounded-md focus:bg-indigo-600 focus:outline-none">
