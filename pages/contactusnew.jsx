@@ -24,7 +24,7 @@ Fill up the form below to send us a message.
         <form action="https://api.web3forms.com/submit" method="POST">
           <input type="hidden" name="access_key" value="6932e95c-5cfa-4216-9f7a-2f1b9e96171b" />
           <input type="hidden" name="subject" value="🔖 Haloo Ada Orderan masuk"/>
-          <input type="hidden" name="redirect" value="https://web3forms.com/success?title=Thank%20you%20for%20ordering&desc=Your%20order%20will%20be%20processed" />
+          {/* <input type="hidden" name="redirect" value="https://web3forms.com/success?title=Thank%20you%20for%20ordering&desc=Your%20order%20will%20be%20processed" /> */}
           <div className="flex mb-6 space-x-4">
             <div className="w-full md:w-1/2">
               <label for="fname" className="block text-sm mb-2 text-black dark:text-black">First Name</label>
@@ -43,15 +43,9 @@ Fill up the form below to send us a message.
             </div>
 
             <div className="w-full md:w-1/2">
-              <label for="product" className="block text-sm mb-2 text-black dark:text-black">Product Choose</label>
-              <input type="text" name="product" id="product" placeholder="Server Builder" required className="w-full px-3 py-2 border-2 border-gray-300 p-2 rounded-lg focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-transparent" />
+            <label for="discord ID" className="block text-sm mb-2 text-black dark:text-black">Discord ID</label>
+            <input type="text" name="Discord ID" id="discordid" placeholder="795708124442918913" required className="w-full px-3 py-2 border-2 border-gray-300 p-2 rounded-lg focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-transparent" />
             </div>
-          </div>
-          <div className="flex mb-6 space-x-4">
-          <div className="w-full md:w-1/2">
-          <label for="discord ID" className="block text-sm mb-2 text-black dark:text-black">Discord ID</label>
-          <input type="text" name="Discord ID" id="discordid" placeholder="795708124442918913" required className="w-full px-3 py-2 border-2 border-gray-300 p-2 rounded-lg focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-transparent" />
-          </div>
           </div>
           <div className="mb-6">
             <label for="message" className="block text-sm mb-2 text-black dark:text-black">Your Message</label>
@@ -59,12 +53,12 @@ Fill up the form below to send us a message.
             <textarea rows="5" name="message" id="message" placeholder="Your Message" className="w-full px-3 py-2 border-2 border-gray-300 p-2 rounded-lg focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-transparent" required></textarea>
           </div>
           <div className="mb-6">
+          <div class="h-captcha" data-captcha="true"></div>
+          </div>
+          <div className="mb-6">
             <button type="submit" className="w-full px-3 py-4 text-white bg-indigo-500 rounded-md focus:bg-indigo-600 focus:outline-none">
             Send Message
             </button>
-          </div>
-          <div className="mb-6">
-          <div class="h-captcha" data-captcha="true"></div>
           </div>
         </form>
         <script src="https://web3forms.com/client/script.js" async defer></script>
