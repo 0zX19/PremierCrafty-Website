@@ -2,8 +2,26 @@ import { Menu, Transition } from "@headlessui/react";
 import Link from "next/link";
 import Image from "next/image";
 import { IoSend } from "react-icons/io5";
+import { useForm } from "react-hook-form";
+import HCaptcha from '@hcaptcha/react-hcaptcha';
 
 export default function contactus() {
+  const { register, handleSubmit, setValue } = useForm();
+  
+  const onHCaptchaChange = (token) => {
+    setValue("h-captcha-response", token);
+  };
+  
+  const onSubmit = async (data) => {
+    console.log(data);
+    
+    await fetch("https://api.web3forms.com/submit", {
+      method: "POST",
+      body: data
+    }).then((res) => res.json());
+  }
+
+
   return (
     <>
 <div className="py-20">
@@ -21,7 +39,7 @@ Fill up the form below to send us a message.
   <div className="container mx-auto">
     <div className="max-w-xl mx-auto my-10 bg-white p-5 rounded-md shadow-sm">
       <div className="m-7">
-        <form action="https://api.web3forms.com/submit" method="POST">
+        <form  onSubmit={handleSubmit(onSubmit)} action="https://api.web3forms.com/submit" method="POST">
           <input type="hidden" name="access_key" value="6932e95c-5cfa-4216-9f7a-2f1b9e96171b" />
           <input type="hidden" name="subject" value="Halo ada pesan masuk"/>
           {/* <input type="hidden" name="redirect" value="https://web3forms.com/success?title=Thank%20you%20for%20ordering&desc=Your%20order%20will%20be%20processed" /> */}
@@ -57,9 +75,13 @@ Fill up the form below to send us a message.
             Send Message
             </button>
           </div>
-          <div className="mb-6">
+          <HCaptcha
+            sitekey="50b2fe65-b00b-4b9e-ad62-3ba471098be2"
+            onVerify={onHCaptchaChange} 
+          /> 
+          {/* <div className="mb-6">
           <div className="h-captcha" data-captcha="true"/>
-          </div>
+          </div> */}
         </form>
         <script src="https://web3forms.com/client/script.js" async defer></script>
       </div>
