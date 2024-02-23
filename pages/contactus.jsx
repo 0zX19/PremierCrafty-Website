@@ -53,13 +53,11 @@ Fill up the form below to send us a message.
             <textarea rows="5" name="message" id="message" placeholder="Your Message" className="w-full px-3 py-2 border-2 border-gray-300 p-2 rounded-lg focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-transparent" required></textarea>
           </div>
           <div className="mb-6">
-          <div class="h-captcha" data-captcha="true"></div>
-          </div>
-          <div className="mb-6">
             <button type="submit" className="w-full px-3 py-4 text-white bg-indigo-500 rounded-md focus:bg-indigo-600 focus:outline-none">
             Send Message
             </button>
           </div>
+          <div class="h-captcha" data-captcha="true"></div>
         </form>
         <script src="https://web3forms.com/client/script.js" async defer></script>
       </div>
