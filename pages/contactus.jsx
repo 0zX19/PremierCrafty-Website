@@ -57,7 +57,9 @@ Fill up the form below to send us a message.
             Send Message
             </button>
           </div>
-          <div class="h-captcha" data-captcha="true"></div>
+          <div className="mb-6">
+          <div className="h-captcha" data-captcha="true"/>
+          </div>
         </form>
         <script src="https://web3forms.com/client/script.js" async defer></script>
       </div>
