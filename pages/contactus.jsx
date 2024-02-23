@@ -3,23 +3,23 @@ import Link from "next/link";
 import Image from "next/image";
 import { IoSend } from "react-icons/io5";
 import { useForm } from "react-hook-form";
-// import HCaptcha from '@hcaptcha/react-hcaptcha';
+import { useEffect, useRef, useState } from "react";
+import HCaptcha from "@hcaptcha/react-hcaptcha";
 
 export default function contactus() {
-  // const { register, handleSubmit, setValue } = useForm();
-  
-  // const onHCaptchaChange = (token) => {
-  //   setValue("h-captcha-response", token);
-  // };
-  
-  // const onSubmit = async (data) => {
-  //   console.log(data);
-    
-  //   await fetch("https://api.web3forms.com/submit", {
-  //     method: "POST",
-  //     body: data
-  //   }).then((res) => res.json());
-  // }
+  const [token, setToken] = useState(null);
+  const captchaRef = useRef(null);
+
+  const onLoad = () => {
+    captchaRef.current.execute();
+  };
+
+  useEffect(() => {
+
+    if (token)
+      console.log(`hCaptcha Token: ${token}`);
+
+  }, [token]);
 
 
   return (
@@ -75,13 +75,12 @@ Fill up the form below to send us a message.
             Send Message
             </button>
           </div>
-          <div className="mb-6">
-                <div
-          class="h-captcha"
-          data-sitekey="cbeff04b-27c6-4a72-8fb5-185e1aff1e7f"
-          data-error-callback="onError"
-        ></div>
-          </div>
+          <HCaptcha
+            sitekey="cbeff04b-27c6-4a72-8fb5-185e1aff1e7f"
+            onLoad={onLoad}
+            onVerify={setToken}
+            ref={captchaRef}
+          />
         </form>
         <script src="https://web3forms.com/client/script.js" async defer></script>
         <script
