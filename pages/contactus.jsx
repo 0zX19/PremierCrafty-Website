@@ -2,18 +2,6 @@ import { useForm } from "react-hook-form";
 import HCaptcha from '@hcaptcha/react-hcaptcha';
 
 export default function contactus() {
-  const form = document.getElementById('form');
-
-  form.addEventListener('submit', function(e) {
-  
-      const hCaptcha = form.querySelector('textarea[name=h-captcha-response]').value;
-  
-      if (!hCaptcha) {
-          e.preventDefault();
-          alert("Please fill out captcha field")
-          return
-      }
-  });
   const { register, handleSubmit, setValue } = useForm();
   
   const onHCaptchaChange = (token) => {
@@ -52,29 +40,29 @@ Fill up the form below to send us a message.
           <div className="flex mb-6 space-x-4">
             <div className="w-full md:w-1/2">
               <label for="fname" className="block text-sm mb-2 text-black dark:text-black">First Name</label>
-              <input type="text" name="name" id="first_name" placeholder="Andri" required className="w-full px-3 py-2 border-2 border-gray-300 p-2 rounded-lg focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-transparent" />
+              <input type="text" name="name" id="first_name" placeholder="Andri" required="true" className="w-full px-3 py-2 border-2 border-gray-300 p-2 rounded-lg focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-transparent" />
             </div>
             <div className="w-full md:w-1/2">
               <label for="lname" className="block text-sm mb-2 text-black dark:text-black">Last Name</label>
-              <input type="text" name="last_name" id="lname" placeholder="Hermawan" required className="w-full px-3 py-2 border-2 border-gray-300 p-2 rounded-lg focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-transparent" />
+              <input type="text" name="last_name" id="lname" placeholder="Hermawan" required="true" className="w-full px-3 py-2 border-2 border-gray-300 p-2 rounded-lg focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-transparent" />
             </div>
           </div>
 
           <div className="flex mb-6 space-x-4">
             <div className="w-full md:w-1/2">
               <label for="email" className="block text-sm mb-2 text-black dark:text-black">Email Address</label>
-              <input type="email" name="email" id="email" placeholder="chevlax.ab@gmail" required className="w-full px-3 py-2 border-2 border-gray-300 p-2 rounded-lg focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-transparent" />
+              <input type="email" name="email" id="email" placeholder="chevlax.ab@gmail" required="true" className="w-full px-3 py-2 border-2 border-gray-300 p-2 rounded-lg focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-transparent" />
             </div>
 
             <div className="w-full md:w-1/2">
             <label for="Discord Username" className="block text-sm mb-2 text-black dark:text-black">Discord Username</label>
-            <input type="text" name="Discord Username" id="discordusername" placeholder="username" required className="w-full px-3 py-2 border-2 border-gray-300 p-2 rounded-lg focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-transparent" />
+            <input type="text" name="Discord Username" id="discordusername" placeholder="username" required="true" className="w-full px-3 py-2 border-2 border-gray-300 p-2 rounded-lg focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-transparent" />
             </div>
           </div>
           <div className="mb-6">
             <label for="message" className="block text-sm mb-2 text-black dark:text-black">Your Message</label>
 
-            <textarea rows="5" name="message" id="message" placeholder="Your Message" className="w-full px-3 py-2 border-2 border-gray-300 p-2 rounded-lg focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-transparent" required></textarea>
+            <textarea rows="5" name="message" id="message" placeholder="Your Message" className="w-full px-3 py-2 border-2 border-gray-300 p-2 rounded-lg focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-transparent" required="true"></textarea>
           </div>
           <div className="mb-6">
           <HCaptcha
