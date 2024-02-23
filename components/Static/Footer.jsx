@@ -111,7 +111,7 @@ export default function Footer() {
                         <div className="col-span-1">
                             <p className="bg-gradient-to-r from-teal-500 via-purple-500 to-orange-500 bg-clip-text text-transparent mb-4 font-bold text-lg mt-3 sm:mt-0 sm:mb-3">Help And Support</p>
                             <div>
-                            <Link href="/contact">
+                            <Link href="/contactus">
                                 <a className="text-white text-lg font-medium">Contact Us</a>
                             </Link>
                             </div>

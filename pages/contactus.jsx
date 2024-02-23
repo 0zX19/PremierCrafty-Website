@@ -3,7 +3,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { IoSend } from "react-icons/io5";
 
-export default function contactusnew() {
+export default function contactus() {
   return (
     <>
 <div className="py-20">
@@ -23,7 +23,7 @@ Fill up the form below to send us a message.
       <div className="m-7">
         <form action="https://api.web3forms.com/submit" method="POST">
           <input type="hidden" name="access_key" value="6932e95c-5cfa-4216-9f7a-2f1b9e96171b" />
-          <input type="hidden" name="subject" value="🔖 Haloo Ada Orderan masuk"/>
+          <input type="hidden" name="subject" value="Halo ada pesan masuk"/>
           {/* <input type="hidden" name="redirect" value="https://web3forms.com/success?title=Thank%20you%20for%20ordering&desc=Your%20order%20will%20be%20processed" /> */}
           <div className="flex mb-6 space-x-4">
             <div className="w-full md:w-1/2">
