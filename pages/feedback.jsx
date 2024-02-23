@@ -209,6 +209,16 @@ export default function feedback() {
                   </div>
                 </a>
                 {/* -- End kaurama -- */}
+
+                 {/* -- Start Lupacaramain -- */}
+                 <a target="_blank" rel="noreferrer" className="bg-neutral-800/10 p-4 hover:bg-neutral-800/20 shadow-lg hover:shadow-xl transition-all duration-200  rounded-lg w-full justify-evenly place-content-center">
+                  <img alt="Lupacaramain" src="/img/Lupacaramain.png" width="1024" className="rounded-lg transition duration-700 ease-in-out" height="512" />
+                  <div className="p-8">
+                  <h2 className="mt-1 text-2xl font-semibold text-indigo-500 hover:underline text-center">Lupacaramain</h2>
+                  <p className="text-md font-normal text-white/90 h-24 overflow-small text-center" style={{ "overflow": 'auto' }}>Rate 10/10, good service, fast work nice</p>
+                  </div>
+                </a>
+                {/* -- End Lupacaramain -- */}
     </div>
     </section>
     <div className="py-10"></div>
