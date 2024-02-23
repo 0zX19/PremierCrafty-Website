@@ -3,28 +3,14 @@ import Link from "next/link";
 import Image from "next/image";
 import { IoSend } from "react-icons/io5";
 import { useForm } from "react-hook-form";
-import { useEffect, useRef, useState } from "react";
-import HCaptcha from "@hcaptcha/react-hcaptcha";
+import HCaptcha from '@hcaptcha/react-hcaptcha';
 
 export default function contactus() {
-  const [token ] = useState(null);
-  const captchaRef = useRef(null);
-
-  const onLoad = () => {
-    captchaRef.current.execute();
-  };
-
+  const { setValue } = useForm();
+  
   const onHCaptchaChange = (token) => {
     setValue("h-captcha-response", token);
   };
-
-  useEffect(() => {
-
-    if (token)
-      console.log(`hCaptcha Token: ${token}`);
-
-  }, [token]);
-
 
   return (
     <>
@@ -81,9 +67,7 @@ Fill up the form below to send us a message.
           </div>
           <HCaptcha
             sitekey="cbeff04b-27c6-4a72-8fb5-185e1aff1e7f"
-            onLoad={onLoad}
             onVerify={onHCaptchaChange}
-            ref={captchaRef}
           />
         </form>
         <script src="https://web3forms.com/client/script.js" async defer></script>
