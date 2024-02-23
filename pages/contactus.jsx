@@ -1,17 +1,21 @@
-import { Menu, Transition } from "@headlessui/react";
-import Link from "next/link";
-import Image from "next/image";
-import { IoSend } from "react-icons/io5";
 import { useForm } from "react-hook-form";
 import HCaptcha from '@hcaptcha/react-hcaptcha';
 
 export default function contactus() {
-  const { setValue } = useForm();
+  const { register, handleSubmit, setValue } = useForm();
   
   const onHCaptchaChange = (token) => {
     setValue("h-captcha-response", token);
   };
-
+  
+  const onSubmit = async (data) => {
+    console.log(data);
+    
+    await fetch("https://api.web3forms.com/submit", {
+      method: "POST",
+      body: data
+    }).then((res) => res.json());
+  }
   return (
     <>
 <div className="py-20">
@@ -65,11 +69,13 @@ Fill up the form below to send us a message.
             Send Message
             </button>
           </div>
-          <HCaptcha
-            sitekey="cbeff04b-27c6-4a72-8fb5-185e1aff1e7f"
-            onVerify={onHCaptchaChange}
-          />
-        </form>
+          <form onSubmit={handleSubmit(onSubmit)}>
+      <HCaptcha
+         sitekey="cbeff04b-27c6-4a72-8fb5-185e1aff1e7f"
+         onVerify={onHCaptchaChange} 
+      /> 
+  </form>      
+      </form>
         <script src="https://web3forms.com/client/script.js" async defer></script>
       </div>
     </div>
