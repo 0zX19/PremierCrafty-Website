@@ -14,7 +14,7 @@ export default function contactusnew() {
     <span className="inline-block w-3 h-1 mx-1 bg-blue-500 rounded-full"></span>
     <span className="inline-block w-1 h-1 bg-blue-500 rounded-full"></span>
 </div>
-<p class="font-semibold max-w-2xl mx-auto mt-6 text-center text-gray-500 dark:text-gray-300 animate-flip-up animate-once animate-ease-in animate-normal">
+<p class="font-semibold max-w-2xl mx-auto mt-6 text-center text-white dark:text-white animate-flip-up animate-once animate-ease-in animate-normal font-semibold">
 Fill up the form below to send us a message.
         </p>
 <div className="flex items-center min-h-screen">
@@ -24,6 +24,7 @@ Fill up the form below to send us a message.
         <form action="https://api.web3forms.com/submit" method="POST">
           <input type="hidden" name="access_key" value="6932e95c-5cfa-4216-9f7a-2f1b9e96171b" />
           <input type="hidden" name="subject" value="🔖 Haloo Ada Orderan masuk"/>
+          <input type="hidden" name="redirect" value="https://web3forms.com/success?title=Thank%20you%20for%20ordering&desc=Your%20order%20will%20be%20processed" />
           <div className="flex mb-6 space-x-4">
             <div className="w-full md:w-1/2">
               <label for="fname" className="block text-sm mb-2 text-black dark:text-black">First Name</label>
@@ -63,6 +64,7 @@ Fill up the form below to send us a message.
             </button>
           </div>
           <div className="mb-6">
+          <div class="h-captcha" data-captcha="true"></div>
           </div>
         </form>
         <script src="https://web3forms.com/client/script.js" async defer></script>
