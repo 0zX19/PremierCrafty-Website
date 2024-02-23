@@ -83,11 +83,6 @@ Fill up the form below to send us a message.
           />
         </form>
         <script src="https://web3forms.com/client/script.js" async defer></script>
-        <script
-        src="https://js.hcaptcha.com/1/api.js?hl=es&onload=myFunction&render=explicit"
-        async
-        defer
-      ></script>
       </div>
     </div>
   </div>
