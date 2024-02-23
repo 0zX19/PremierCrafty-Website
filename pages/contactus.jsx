@@ -3,23 +3,23 @@ import Link from "next/link";
 import Image from "next/image";
 import { IoSend } from "react-icons/io5";
 import { useForm } from "react-hook-form";
-import HCaptcha from '@hcaptcha/react-hcaptcha';
+// import HCaptcha from '@hcaptcha/react-hcaptcha';
 
 export default function contactus() {
-  const { register, handleSubmit, setValue } = useForm();
+  // const { register, handleSubmit, setValue } = useForm();
   
-  const onHCaptchaChange = (token) => {
-    setValue("h-captcha-response", token);
-  };
+  // const onHCaptchaChange = (token) => {
+  //   setValue("h-captcha-response", token);
+  // };
   
-  const onSubmit = async (data) => {
-    console.log(data);
+  // const onSubmit = async (data) => {
+  //   console.log(data);
     
-    await fetch("https://api.web3forms.com/submit", {
-      method: "POST",
-      body: data
-    }).then((res) => res.json());
-  }
+  //   await fetch("https://api.web3forms.com/submit", {
+  //     method: "POST",
+  //     body: data
+  //   }).then((res) => res.json());
+  // }
 
 
   return (
@@ -39,7 +39,7 @@ Fill up the form below to send us a message.
   <div className="container mx-auto">
     <div className="max-w-xl mx-auto my-10 bg-white p-5 rounded-md shadow-sm">
       <div className="m-7">
-        <form onSubmit={handleSubmit(onSubmit)} action="https://api.web3forms.com/submit" method="POST">
+        <form action="https://api.web3forms.com/submit" method="POST">
           <input type="hidden" name="access_key" value="6932e95c-5cfa-4216-9f7a-2f1b9e96171b" />
           <input type="hidden" name="subject" value="Halo ada pesan masuk"/>
           {/* <input type="hidden" name="redirect" value="https://web3forms.com/success?title=Thank%20you%20for%20ordering&desc=Your%20order%20will%20be%20processed" /> */}
@@ -62,7 +62,7 @@ Fill up the form below to send us a message.
 
             <div className="w-full md:w-1/2">
             <label for="Discord Username" className="block text-sm mb-2 text-black dark:text-black">Discord Username</label>
-            <input type="text" name="Discord Username" id="discordusername" placeholder="@" required className="w-full px-3 py-2 border-2 border-gray-300 p-2 rounded-lg focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-transparent" />
+            <input type="text" name="Discord Username" id="discordusername" placeholder="username" required className="w-full px-3 py-2 border-2 border-gray-300 p-2 rounded-lg focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-transparent" />
             </div>
           </div>
           <div className="mb-6">
@@ -75,13 +75,13 @@ Fill up the form below to send us a message.
             Send Message
             </button>
           </div>
-          <HCaptcha
-            sitekey="cbeff04b-27c6-4a72-8fb5-185e1aff1e7f"
-            onVerify={onHCaptchaChange} 
-          /> 
-          {/* <div className="mb-6">
-          <div className="h-captcha" data-captcha="true"/>
-          </div> */}
+          <div className="mb-6">
+                <div
+          class="h-captcha"
+          data-sitekey="cbeff04b-27c6-4a72-8fb5-185e1aff1e7f"
+          data-error-callback="onError"
+        ></div>
+          </div>
         </form>
         <script src="https://web3forms.com/client/script.js" async defer></script>
       </div>
