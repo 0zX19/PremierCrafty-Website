@@ -11,6 +11,7 @@
 //         disable: process.env.NODE_ENV == "development"
 //     }
 // });
+
 const runtimeCaching = require("next-pwa/cache");
 const withPWA = require("next-pwa")({
   dest: "public",
@@ -25,8 +26,8 @@ const nextConfig = withPWA({
   reactStrictMode: true,
   swcMinify: true,
   images: {
-        domains: [ "cdn.discordapp.com", "media.discordapp.net", "imgur.com" ]
-    },
+    domains: ["cdn.discordapp.com", "media.discordapp.net", "imgur.com"],
+  },
   i18n: {
     locales: ["fr"],
     defaultLocale: "fr",
