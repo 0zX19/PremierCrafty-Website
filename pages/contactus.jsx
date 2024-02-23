@@ -71,7 +71,7 @@ Fill up the form below to send us a message.
           /> 
           </div>
           <div className="mb-6">
-            <button type="submit" className="w-full px-3 py-4 text-white bg-indigo-500 rounded-md focus:bg-indigo-600 focus:outline-none">
+            <button type="submit" required="true" className="w-full px-3 py-4 text-white bg-indigo-500 rounded-md focus:bg-indigo-600 focus:outline-none">
             Send Message
             </button>
           </div>
