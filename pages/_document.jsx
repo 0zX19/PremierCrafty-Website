@@ -1,14 +1,16 @@
 import Document, { Html, Head, Main, NextScript } from "next/document";
 
 class MyDocument extends Document {
-
   render() {
     return (
       <Html>
         <Head>
-        <meta itemprop="name" content="Premier Crafty"/>
-        <meta itemprop="description" content="Indonesian Market and Developers Team. Serving everything you need for your discord server. Starting Discord Bot Commissions, Server Builder, etc."/>
-        <meta itemprop="image" content="/img/crafty.png"/>
+          <meta itemprop="name" content="Premier Crafty" />
+          <meta
+            itemprop="description"
+            content="Indonesian Market and Developers Team. Serving everything you need for your discord server. Starting Discord Bot Commissions, Server Builder, etc."
+          />
+          <meta itemprop="image" content="/img/crafty.png" />
           <link rel="apple-touch-icon" src="/img/crafty.png" />
           <meta name="robots" content="index,follow" />
           <meta name="googlebot" content="index,follow" />
@@ -22,17 +24,13 @@ class MyDocument extends Document {
           <meta property="og:url" content="https://www.premier-crafty.my.id/" />
           <meta property="og:type" content="website" />
           <meta property="og:title" content="Premier Crafty" />
-          <link
-            rel="icon"
-            href="/img/crafty.png"
-            type="image/x-icon"
-          />
+          <link rel="icon" href="/img/crafty.png" type="image/x-icon" />
           <meta
             property="og:description"
             content="Indonesian Market and Developers Team. Serving everything you need for your discord server. Starting Discord Bot Commissions, Server Builder, etc."
           />
           <meta property="og:image" content="/img/crafty.png" />
-          <meta property="og:thumbnail" content="/img/crafty.png"/>
+          <meta property="og:thumbnail" content="/img/crafty.png" />
           <meta property="og:image:alt" content="Premier Crafty" />
           <meta property="og:locale" content="en_GB" />
           <meta
@@ -50,11 +48,20 @@ class MyDocument extends Document {
             rel="stylesheet"
           />
           <link rel="stylesheet" href="/css/nprogress.css" />
-    
         </Head>
         <body>
           <Main />
-          <NextScript />
+          <NextScript
+            children={
+              <>
+                <script src="https://unpkg.com/@lottiefiles/lottie-player@latest/dist/lottie-player.js" />
+                <script src="https://unpkg.com/tippy.js@4" />
+                <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js" />
+                <script src="/js/main.js?i=2" />
+                <script src="./node_modules/preline/dist/preline.js" />
+              </>
+            }
+          />
         </body>
       </Html>
     );
