@@ -5,12 +5,12 @@ class MyDocument extends Document {
     return (
       <Html>
         <Head>
-          <meta itemprop="name" content="Premier Crafty" />
+          <meta itemProp="name" content="Premier Crafty" />
           <meta
-            itemprop="description"
+            itemProp="description"
             content="Indonesian Market and Developers Team. Serving everything you need for your discord server. Starting Discord Bot Commissions, Server Builder, etc."
           />
-          <meta itemprop="image" content="/img/crafty.png" />
+          <meta itemProp="image" content="/img/crafty.png" />
           <link rel="apple-touch-icon" src="/img/crafty.png" />
           <meta name="robots" content="index,follow" />
           <meta name="googlebot" content="index,follow" />
@@ -18,6 +18,7 @@ class MyDocument extends Document {
             name="description"
             content="Indonesian Market and Developers Team. Serving everything you need for your discord server. Starting Discord Bot Commissions, Server Builder, etc."
           />
+          <title>Premier Crafty - Development</title>
           <meta name="twitter:card" content="summary" />
           <meta name="twitter:site" content="@PremierCrafty" />
           <meta name="twitter:creator" content="@PremierCrafty" />

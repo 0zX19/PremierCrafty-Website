@@ -61,7 +61,7 @@ module.exports = {
     require("@tailwindcss/line-clamp"),
     require("flowbite/plugin"),
     require("preline/plugin"),
-    require("tailwindcss-animated"),
+    require("tailwindcss-animate"),
     require("daisyui"),
   ],
 };
