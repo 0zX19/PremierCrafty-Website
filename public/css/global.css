@@ -562,9 +562,10 @@ code.embed-code {
   height: 100%;
   z-index: 999999;
   background-color: #2d2d30;
-  background-image: url(/img/pre.svg);
+  background-image: url(/img/loading.svg);
   background-repeat: no-repeat;
   background-position: center;
+  backdrop-filter: blur(8px);
 }
 
 #preloader-none {
