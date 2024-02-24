@@ -63,40 +63,39 @@ export default function AwardApp({ Component, pageProps }) {
 
   return (
     <ThemeProvider defaultTheme="blue">
-      <Preloader load={load} />
-      <div className="sm:px-90 lg:px-90 mx-auto scroll-smooth w-full land z-50 sm:z-50 lg:z-50 md:z-50 relative border-t-4 border-amber-600">
+      {/* <Preloader load={load} /> */}
+      <div className="mx-auto scroll-smooth w-full land z-50 sm:z-50 lg:z-50 md:z-50 relative border-t-4 border-amber-600">
         <div
           className="bg-gradient-to-b opacity-[25%] -z-10 absolute top-0 w-full from-amber-600 to-transparent"
           style={{ height: "600px" }}
         />
 
         <Header NavItems={NavItems} />
-        <main className="transition-all duration-200 z-20 px-5 sm:px-90 lg:px-90 w-full mx-auto scroll-smooth">
-          <div className=" px-5 md:px-0">
-            <div
-              style={{ zIndex: "-1" }}
-              className="hidden xl:block undrag pointer-events-none opacity-10 -left-[10vw] absolute top-[8vw] h-[35vw] flex-shrink-0 grayscale rotate-[1deg]"
-            >
-              <Image
-                width="600"
-                height="600"
-                src="/img/crafty.png"
-                className="rounded-full"
-              />
-            </div>
-            <div
-              style={{ zIndex: "-1" }}
-              className="hidden xl:block undrag opacity-10 pointer-events-none -right-[15vw] absolute top-[13vw] h-[90vw] grayscale -rotate-9"
-            >
-              <Image
-                width="600"
-                height="600"
-                src="/img/crafty.png"
-                className="rounded-full"
-              />
-            </div>
-            <Component {...pageProps} />
+        <main className="transition-all duration-200 z-20 px-5 w-full mx-auto scroll-smooth">
+          <div
+            style={{ zIndex: "-1" }}
+            className="hidden xl:block undrag pointer-events-none opacity-10 -left-[10vw] absolute top-[8vw] h-[35vw] flex-shrink-0 grayscale rotate-[1deg]"
+          >
+            <Image
+              width="600"
+              height="600"
+              src="/img/crafty.png"
+              className="rounded-full"
+            />
           </div>
+          <div
+            style={{ zIndex: "-1" }}
+            className="hidden xl:block undrag opacity-10 pointer-events-none -right-[15vw] absolute top-[13vw] h-[90vw] grayscale -rotate-9"
+          >
+            <Image
+              width="600"
+              height="600"
+              src="/img/crafty.png"
+              className="rounded-full"
+            />
+          </div>
+          <Component {...pageProps} />
+
           <BacktoTop />
           <Footer />
         </main>
