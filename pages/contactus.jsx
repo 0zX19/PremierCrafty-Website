@@ -134,7 +134,6 @@ export default function contactus() {
                         name="last_name"
                         id="lname"
                         placeholder="Hermawan"
-                        defaultValue="Hermawan"
                         className="w-full px-3 py-2 border-2 border-gray-300 p-2 rounded-lg focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-transparent"
                         {...register("last_name")}
                       />
