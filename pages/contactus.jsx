@@ -5,7 +5,7 @@ import Modal from "../components/Modal";
 import { documentById } from "../lib/listFunc";
 import { X } from "../components/Icon";
 export default function contactus() {
-  const { register: reg, getValues } = useForm();
+  const { register, getValues } = useForm();
   const [hasToken, setHasToken] = useState(false);
   const [message, setMessage] = useState({
     title: "",
@@ -18,7 +18,6 @@ export default function contactus() {
    */
   const onSubmit = async (event) => {
     event.preventDefault();
-
     if (!hasToken) {
       setMessage({
         title: "❌ Please complete the captcha",
@@ -26,7 +25,6 @@ export default function contactus() {
       });
       return documentById("modal").showModal();
     }
-
     try {
       await fetch("https://api.web3forms.com/submit", {
         method: "POST",
@@ -51,24 +49,19 @@ export default function contactus() {
       return documentById("modal").showModal();
     }
   };
-
-  // Buat register input
-  const register = (name) => ({
-    ...reg(name, { required: true }),
-  });
-
-  // Buat check apakah sudah ada token
-  const onHCaptchaChange = () => {
-    setHasToken(true);
-  };
-
   return (
     <>
       <Modal id="modal">
         <div className="bg-white rounded p-8 w-5/6 lg:w-2/4">
-          <button type="button" onClick={() => documentById("modal").close()}>
-            <X className="text-red-500 w-8 h-8" />
-          </button>
+          <div className="w-full flex justify-end">
+            <button
+              type="button"
+              className="w-fit"
+              onClick={() => documentById("modal").close()}
+            >
+              <X className="text-red-500 w-8 h-8" />
+            </button>
+          </div>
           <p className="text-black font-semibold text-md">{message.title}</p>
           <hr className="my-2" />
           <p className="text-black">{message.message}</p>
@@ -138,11 +131,13 @@ export default function contactus() {
                       </label>
                       <input
                         type="text"
+                        required
+                        autoComplete="off"
                         name="name"
                         id="first_name"
                         placeholder="Andri"
                         className="w-full px-3 py-2 border-2 border-gray-300 p-2 rounded-lg focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-transparent"
-                        {...register("first_name")}
+                        {...register("first_name", { required: true })}
                       />
                     </div>
                     <div className="w-full md:w-1/2">
@@ -154,11 +149,13 @@ export default function contactus() {
                       </label>
                       <input
                         type="text"
+                        required
+                        autoComplete="off"
                         name="last_name"
                         id="lname"
                         placeholder="Hermawan"
                         className="w-full px-3 py-2 border-2 border-gray-300 p-2 rounded-lg focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-transparent"
-                        {...register("last_name")}
+                        {...register("last_name", { required: true })}
                       />
                     </div>
                   </div>
@@ -173,11 +170,12 @@ export default function contactus() {
                       </label>
                       <input
                         type="email"
+                        required
                         name="email"
                         id="email"
                         placeholder="chevlax.ab@gmail"
                         className="w-full px-3 py-2 border-2 border-gray-300 p-2 rounded-lg focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-transparent"
-                        {...register("email")}
+                        {...register("email", { required: true })}
                       />
                     </div>
 
@@ -190,11 +188,13 @@ export default function contactus() {
                       </label>
                       <input
                         type="text"
+                        required
+                        autoComplete="off"
                         name="Discord Username"
                         id="discordusername"
                         placeholder="username"
                         className="w-full px-3 py-2 border-2 border-gray-300 p-2 rounded-lg focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-transparent"
-                        {...register("Discord Username")}
+                        {...register("Discord Username", { required: true })}
                       />
                     </div>
                   </div>
@@ -229,7 +229,7 @@ export default function contactus() {
                       size="compact"
                       loadAsync
                       sitekey="cbeff04b-27c6-4a72-8fb5-185e1aff1e7f"
-                      onVerify={onHCaptchaChange}
+                      onVerify={() => setHasToken(true)}
                       cleanup={hasToken}
                       onChalExpired={() => setHasToken(false)}
                       onExpire={() => setHasToken(false)}
