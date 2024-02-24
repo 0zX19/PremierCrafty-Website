@@ -199,22 +199,6 @@ export default function contactus() {
                     </div>
                   </div>
                   <div className="mb-6">
-                  <label
-                        htmlFor="Discord ID"
-                        className="block text-sm mb-2 text-black dark:text-black"
-                      >
-                        Discord ID
-                      </label>
-                      <input
-                        type="text"
-                        name="Discord ID"
-                        id="discordid"
-                        placeholder="ID"
-                        className="w-full px-3 py-2 border-2 border-gray-300 p-2 rounded-lg focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-transparent"
-                        {...register("Discord ID")}
-                      />
-                  </div>
-                  <div className="mb-6">
                     <label
                       htmlFor="message"
                       className="block text-sm mb-2 text-black dark:text-black"
