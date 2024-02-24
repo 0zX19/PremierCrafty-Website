@@ -1,10 +1,16 @@
 import { useForm } from "react-hook-form";
 import HCaptcha from "@hcaptcha/react-hcaptcha";
 import { useState } from "react";
-
+import Modal from "../components/Modal";
+import { documentById } from "../lib/listFunc";
+import { X } from "../components/Icon";
 export default function contactus() {
   const { register: reg, getValues } = useForm();
   const [hasToken, setHasToken] = useState(false);
+  const [message, setMessage] = useState({
+    title: "",
+    message: "",
+  });
 
   /**
    * @param {Event} event
@@ -14,12 +20,15 @@ export default function contactus() {
     event.preventDefault();
 
     if (!hasToken) {
-      alert("Please complete the captcha");
-      return;
+      setMessage({
+        title: "Please complete the captcha",
+        message: `"Complete the Captcha" ensures online security by prompting users to prove they're human with simple tasks, safeguarding against bot attacks and preserving user privacy`,
+      });
+      return documentById("modal").showModal();
     }
 
     try {
-      const response = await fetch("https://api.web3forms.com/submit", {
+      await fetch("https://api.web3forms.com/submit", {
         method: "POST",
         body: JSON.stringify(getValues()),
         headers: {
@@ -27,16 +36,19 @@ export default function contactus() {
         },
       });
 
-      if (response.status === 200) {
-        alert("Your message has been sent!");
-        // https://web3forms.com/success
-      } else {
-        alert(
-          "There was an error while submitting the form. Please try again later."
-        );
-      }
+      setMessage({
+        title: "Your message has been sent!",
+        message: "Confirmation that your message has been successfully sent",
+      });
+      return documentById("modal").showModal();
     } catch (error) {
       console.error(error);
+      setMessage({
+        title: "Form Submission Error",
+        message:
+          "This message indicates that there was an issue encountered while attempting to submit the form. Please try again later",
+      });
+      return documentById("modal").showModal();
     }
   };
 
@@ -52,6 +64,16 @@ export default function contactus() {
 
   return (
     <>
+      <Modal id="modal">
+        <div className="bg-white rounded p-8 w-5/6 lg:w-2/4">
+          <button type="button" onClick={() => documentById("modal").close()}>
+            <X className="text-red-500 w-8 h-8" />
+          </button>
+          <p className="text-black font-semibold text-md">{message.title}</p>
+          <hr className="my-2" />
+          <p className="text-black">{message.message}</p>
+        </div>
+      </Modal>
       <div className="py-20">
         <h1 className="text-2xl font-semibold text-center text-white capitalize lg:text-3xl dark:text-white animate-flip-up animate-once animate-ease-in animate-normal">
           Contact Us
@@ -62,9 +84,10 @@ export default function contactus() {
           <span className="inline-block w-3 h-1 mx-1 bg-blue-500 rounded-full"></span>
           <span className="inline-block w-1 h-1 bg-blue-500 rounded-full"></span>
         </div>
-        <p className="font-semibold max-w-2xl mx-auto mt-6 text-center text-white dark:text-white animate-flip-up animate-once animate-ease-in animate-normal font-semibold">
+        <p className="font-semibold max-w-2xl mx-auto mt-6 text-center text-white dark:text-white animate-flip-up animate-once animate-ease-in animate-normal">
           Fill up the form below to send us a message.
         </p>
+
         <div className="flex items-center min-h-screen">
           <div className="container mx-auto">
             <div className="max-w-xl mx-auto my-10 bg-white p-5 rounded-md shadow-sm">
@@ -146,7 +169,7 @@ export default function contactus() {
                         htmlFor="email"
                         className="block text-sm mb-2 text-black dark:text-black"
                       >
-                        Email Address
+                        Email
                       </label>
                       <input
                         type="email"
@@ -163,7 +186,7 @@ export default function contactus() {
                         htmlFor="Discord Username"
                         className="block text-sm mb-2 text-black dark:text-black"
                       >
-                        Discord Username
+                        Discord User
                       </label>
                       <input
                         type="text"
@@ -190,10 +213,21 @@ export default function contactus() {
                       placeholder="Your Message"
                       className="w-full px-3 py-2 border-2 border-gray-300 p-2 rounded-lg focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-transparent"
                       {...register("message")}
-                    ></textarea>
+                    />
                   </div>
-                  <div className={"mb-6"}>
+                  <div className={"mb-6 relative"}>
                     <HCaptcha
+                      onError={() => {
+                        setMessage({
+                          title: "Captcha Error",
+                          message:
+                            "There something went wrong with our captcha service",
+                        });
+                        return documentById("modal").showModal();
+                      }}
+                      custom
+                      size="compact"
+                      loadAsync
                       sitekey="cbeff04b-27c6-4a72-8fb5-185e1aff1e7f"
                       onVerify={onHCaptchaChange}
                       cleanup={hasToken}
