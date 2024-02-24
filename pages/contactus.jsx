@@ -226,7 +226,7 @@ export default function contactus() {
                         return documentById("modal").showModal();
                       }}
                       custom
-                      size="compact"
+                      size="normal"
                       loadAsync
                       sitekey="cbeff04b-27c6-4a72-8fb5-185e1aff1e7f"
                       onVerify={() => setHasToken(true)}

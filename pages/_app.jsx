@@ -59,6 +59,11 @@ export default function AwardApp({ Component, pageProps }) {
       name: "Gallery",
       href: "/gallery",
     },
+    {
+      link: true,
+      name: "Contact Us",
+      href: "/contactus",
+    },
   ];
 
   return (
