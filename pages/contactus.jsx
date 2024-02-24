@@ -199,14 +199,7 @@ export default function contactus() {
                       cleanup={hasToken}
                       onChalExpired={() => setHasToken(false)}
                       onExpire={() => setHasToken(false)}
-                      // onOpen={() => console.log("hCaptcha opened")}
-                      // onClose={() => console.log("hCaptcha closed")}
-                      // onError={(err) => console.error(err)}
-                      // onLoad={() => console.log("hCaptcha loaded")}
                     />
-                    {/* <div className={`${hasToken ? "hidden" : ""} text-red-600`}>
-                      <strong>Please isi token nya</strong>
-                    </div> */}
                   </div>
                   <div className="mb-6">
                     <button
