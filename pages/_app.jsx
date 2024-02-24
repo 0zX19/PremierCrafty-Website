@@ -70,8 +70,8 @@ export default function AwardApp({ Component, pageProps }) {
           style={{ height: "600px" }}
         />
 
+        <Header NavItems={NavItems} />
         <main className="transition-all duration-200 z-20 px-5 sm:px-90 lg:px-90 w-full mx-auto scroll-smooth">
-          <Header NavItems={NavItems} />
           <div className=" px-5 md:px-0">
             <div
               style={{ zIndex: "-1" }}
