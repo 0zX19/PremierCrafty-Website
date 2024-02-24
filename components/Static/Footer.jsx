@@ -158,8 +158,8 @@ export default function Footer() {
                 Accepted Payment Method
               </p>
               <div>
-                <div className="grid-cols-6 flex-row md:flex justify-center items-center flex w-full h-full mt-2 mb-4 -mx-2">
-                  <div className="basis-1/4 md:basis-1/3 bg-blue-100 hover:bg-blue-100 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 mx-2 rounded-lg items-center justify-center flex p-2 shadow-md">
+                <div className="grid-cols-3 sm:grid-cols-6 grid justify-center items-center w-full h-full gap-2">
+                  <div className=" bg-blue-100 aspect-video hover:bg-blue-100 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 rounded-lg items-center justify-center flex p-2 shadow-md">
                     <Tippy
                       content={`083 114 398 015`}
                       animation="shift-away"
@@ -174,7 +174,7 @@ export default function Footer() {
                       </a>
                     </Tippy>
                   </div>
-                  <div className="basis-1/4 md:basis-1/3 bg-blue-100 hover:bg-blue-100 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 mx-2 rounded-lg items-center justify-center flex p-2 shadow-md">
+                  <div className=" bg-blue-100 aspect-video hover:bg-blue-100 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 rounded-lg items-center justify-center flex p-2 shadow-md">
                     <Tippy
                       content={`083 114 398 015`}
                       animation="shift-away"
@@ -189,7 +189,7 @@ export default function Footer() {
                       </a>
                     </Tippy>
                   </div>
-                  <div className="basis-1/4 md:basis-1/3 bg-blue-100 hover:bg-blue-100 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 mx-2 rounded-lg items-center justify-center flex p-2 shadow-md">
+                  <div className=" bg-blue-100 aspect-video hover:bg-blue-100 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 rounded-lg items-center justify-center flex p-2 shadow-md">
                     <Tippy
                       content={`9000044146521 a/n Putu Merta Perdana`}
                       animation="shift-away"
@@ -204,7 +204,7 @@ export default function Footer() {
                       </a>
                     </Tippy>
                   </div>
-                  <div className="basis-1/4 md:basis-1/3 bg-blue-100 hover:bg-blue-100 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 mx-2 rounded-lg items-center justify-center flex p-2 shadow-md">
+                  <div className=" bg-blue-100 aspect-video hover:bg-blue-100 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 rounded-lg items-center justify-center flex p-2 shadow-md">
                     <Tippy
                       content={`andrih1997`}
                       animation="shift-away"
@@ -222,7 +222,7 @@ export default function Footer() {
                       </a>
                     </Tippy>
                   </div>
-                  <div className="basis-1/4 md:basis-1/3 bg-blue-100 hover:bg-blue-100 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 mx-2 rounded-lg items-center justify-center flex p-2 shadow-md">
+                  <div className=" bg-blue-100 aspect-video hover:bg-blue-100 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 rounded-lg items-center justify-center flex p-2 shadow-md">
                     <Tippy
                       content={`08886934142`}
                       animation="shift-away"
@@ -237,7 +237,7 @@ export default function Footer() {
                       </a>
                     </Tippy>
                   </div>
-                  <div className="basis-1/4 bg-blue-100 hover:bg-blue-100 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 mx-2 rounded-lg items-center justify-center flex p-2 shadow-md">
+                  <div className="bg-blue-100 aspect-video hover:bg-blue-100 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 rounded-lg items-center justify-center flex p-2 shadow-md">
                     <Tippy
                       content={`8550418127 a/n Indri Cahyani`}
                       animation="shift-away"

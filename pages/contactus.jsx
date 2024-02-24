@@ -83,8 +83,8 @@ export default function contactus() {
 
         <div className="flex items-center min-h-screen">
           <div className="container mx-auto">
-            <div className="max-w-xl mx-auto my-10 bg-white p-5 rounded-md shadow-sm">
-              <div className="m-7">
+            <div className="max-w-xl mx-auto my-10 bg-white py-4 rounded-md shadow-sm">
+              <div className="m-4 lg:m-7">
                 <form id="form" onSubmit={onSubmit}>
                   <input
                     type="hidden"
