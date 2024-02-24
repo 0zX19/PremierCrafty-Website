@@ -10,7 +10,7 @@ export default function Index() {
       <div className="pt-20" />
       <div className="relative flex-col items-center max-w-screen-xl md:px-5 mx-auto md:flex-row py-6 sm:py-5 md:grid-rows-1 grid-cols-1 sm:grid-cols-1 sm:grid-flow-col grid grid-flow-row">
         <div className="relative gap-4 items-center md:px-5 py-6 sm:py-5 grid-cols-1 lg:grid-cols-2 grid">
-          <div className="flex flex-col justify-center items-start row-start-2 sm:row-start-1 gap-x-8">
+          <div className="flex flex-col justify-center items-start row-start-2 sm:row-start-1 gap-x-8 animation-timing-function animate-fade-right animate-once animate-ease-in-out animate-alternate animate-fill-backwards">
             <h2 className="antialiased text-white text-4xl font-bold lg:text-4xl  text-black-600 leading-relaxed">
               Premier <span class="text-amber-400">Crafty</span>
             </h2>
