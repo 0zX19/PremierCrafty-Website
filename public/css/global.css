@@ -579,14 +579,3 @@ code.embed-code {
 #i {
   display: inline;
 }
-
-.embla {
-  overflow: hidden;
-}
-.embla__container {
-  display: relative;
-}
-.embla__slide {
-  flex: 0 0 60%;
-  min-width: 0;
-}
