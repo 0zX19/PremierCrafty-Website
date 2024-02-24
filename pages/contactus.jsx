@@ -21,7 +21,7 @@ export default function contactus() {
 
     if (!hasToken) {
       setMessage({
-        title: "Please complete the captcha",
+        title: "❌ Please complete the captcha",
         message: `"Complete the Captcha" ensures online security by prompting users to prove they're human with simple tasks, safeguarding against bot attacks and preserving user privacy`,
       });
       return documentById("modal").showModal();
@@ -37,7 +37,7 @@ export default function contactus() {
       });
 
       setMessage({
-        title: "Your message has been sent!",
+        title: "📨 Your message has been sent!",
         message: "Confirmation that your message has been successfully sent",
       });
       return documentById("modal").showModal();
