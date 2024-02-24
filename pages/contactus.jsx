@@ -127,7 +127,7 @@ export default function contactus() {
                         htmlFor="fname"
                         className="block text-sm mb-2 text-black dark:text-black"
                       >
-                        First Name
+                        First Name<span className="text-amber-400">*</span>
                       </label>
                       <input
                         type="text"
@@ -135,7 +135,7 @@ export default function contactus() {
                         autoComplete="off"
                         name="name"
                         id="first_name"
-                        placeholder="Andri"
+                        placeholder="e.g.,Andri"
                         className="w-full px-3 py-2 border-2 border-gray-300 p-2 rounded-lg focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-transparent"
                         {...register("first_name", { required: true })}
                       />
@@ -145,7 +145,7 @@ export default function contactus() {
                         htmlFor="lname"
                         className="block text-sm mb-2 text-black dark:text-black"
                       >
-                        Last Name
+                        Last Name<span className="text-amber-400">*</span>
                       </label>
                       <input
                         type="text"
@@ -166,14 +166,14 @@ export default function contactus() {
                         htmlFor="email"
                         className="block text-sm mb-2 text-black dark:text-black"
                       >
-                        Email
+                        Email<span className="text-amber-400">*</span>
                       </label>
                       <input
                         type="email"
                         required
                         name="email"
                         id="email"
-                        placeholder="chevlax.ab@gmail"
+                        placeholder="Email"
                         className="w-full px-3 py-2 border-2 border-gray-300 p-2 rounded-lg focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-transparent"
                         {...register("email", { required: true })}
                       />
@@ -184,7 +184,7 @@ export default function contactus() {
                         htmlFor="Discord Username"
                         className="block text-sm mb-2 text-black dark:text-black"
                       >
-                        Discord User
+                        Discord User<span className="text-amber-400">*</span>
                       </label>
                       <input
                         type="text"
@@ -192,7 +192,7 @@ export default function contactus() {
                         autoComplete="off"
                         name="Discord Username"
                         id="discordusername"
-                        placeholder="username"
+                        placeholder="Username"
                         className="w-full px-3 py-2 border-2 border-gray-300 p-2 rounded-lg focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-transparent"
                         {...register("Discord Username", { required: true })}
                       />
@@ -203,14 +203,14 @@ export default function contactus() {
                       htmlFor="message"
                       className="block text-sm mb-2 text-black dark:text-black"
                     >
-                      Your Message
+                      Message<span className="text-amber-400">*</span>
                     </label>
 
                     <textarea
                       rows="5"
                       name="message"
                       id="message"
-                      placeholder="Your Message"
+                      placeholder="Type here..."
                       className="w-full px-3 py-2 border-2 border-gray-300 p-2 rounded-lg focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-transparent"
                       {...register("message")}
                     />
