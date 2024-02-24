@@ -59,7 +59,7 @@ export default function contactus() {
               className="w-fit"
               onClick={() => documentById("modal").close()}
             >
-              <X className="text-red-500 w-8 h-8" />
+              <X className="text-red-500" />
             </button>
           </div>
           <p className="text-black font-semibold text-md">{message.title}</p>
