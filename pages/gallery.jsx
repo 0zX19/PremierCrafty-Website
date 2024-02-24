@@ -1,7 +1,6 @@
 import Image from "next/image";
-import React, { useState } from "react";
+import React, { useState, useEffect } from "react";
 import FsLightbox from "fslightbox-react";
-import React, { useEffect } from 'react'
 import useEmblaCarousel from 'embla-carousel-react'
 import Autoplay from 'embla-carousel-autoplay'
 // import 'lightbox.js-react/dist/index.css'
