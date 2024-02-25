@@ -561,11 +561,11 @@ code.embed-code {
   width: 100%;
   height: 100%;
   z-index: 999999;
-  background-color: #2d2d30;
-  background-image: url(/img/loading2.svg);
+  background-color: #0d0d11;
+  background-image: url(/img/crafty.png);
   background-repeat: no-repeat;
   background-position: center;
-  background-size: 10%;
+  background-size: 15%;
   backdrop-filter: blur(8px);
 }
 

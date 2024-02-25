@@ -23,7 +23,7 @@ export default function AwardApp({ Component, pageProps }) {
   useEffect(() => {
     const timer = setTimeout(() => {
       upadateLoad(false);
-    }, 3500);
+    }, 4000);
 
     return () => clearTimeout(timer);
   }, []);

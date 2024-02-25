@@ -361,7 +361,6 @@ export default function Product() {
               <a>
                 <img
                   width="100"
-                  className="rounded-lg h-8"
                   src="/img/logo dana.png"
                 />
               </a>
@@ -376,7 +375,6 @@ export default function Product() {
               <a>
                 <img
                   width="100"
-                  className="rounded-lg h-8"
                   src="/img/logo gopay.png"
                 />
               </a>
@@ -391,7 +389,6 @@ export default function Product() {
               <a>
                 <img
                   width="100"
-                  className="rounded-lg h-8"
                   src="/img/logomandi.png"
                 />
               </a>
@@ -405,7 +402,6 @@ export default function Product() {
               >
                 <img
                   width="100"
-                  className="rounded-lg h-8"
                   src="/img/paypal.png"
                 />
               </a>
@@ -416,7 +412,6 @@ export default function Product() {
               <a>
                 <img
                   width="100"
-                  className="rounded-lg h-8"
                   src="/img/logo ovo.png"
                 />
               </a>
@@ -431,7 +426,6 @@ export default function Product() {
               <a>
                 <img
                   width="100"
-                  className="rounded-lg h-8"
                   src="/img/bca.png"
                 />
               </a>
