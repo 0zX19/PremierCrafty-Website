@@ -24,14 +24,14 @@ const MobileNavbar = ({ open, setOpen, NavItems }) => {
             <div className="flex items-center">
               <img
                 href="/"
-                width="32"
-                className="rounded-full icon-glow"
+                width="33"
+                className="rounded-full icon-glow mr-2"
                 src="/img/crafty.png"
               />
-              <p className=" font-extrabold ml-1 text-2xl">Premier Crafty</p>
+              <p className="font-extrabold ml-1 text-2xl">Premier Crafty</p>
             </div>
             <button onClick={() => setOpen(!open)}>
-              <i className="cursor-pointer fa fa-times text-xl mr-2" />
+              <i className="cursor-pointer fa fa-times text-xl text-red-500 mr-2" />
             </button>
           </div>
           {NavItems.filter((a) => a.link).map((item, itemIndex) => (
@@ -40,7 +40,7 @@ const MobileNavbar = ({ open, setOpen, NavItems }) => {
                 key={itemIndex}
                 className={`${
                   router.asPath === item.href ? "bg-white bg-opacity-5" : ""
-                } my-2 cursor-pointer p-4 z-50 opacity-75 hover:opacity-100 hover:underline transition-all duration-150 block`}
+                } my-2 cursor-pointer p-4 z-50 opacity-75 hover:opacity-100 text-semibold transition-all duration-150 block`}
               >
                 <i
                   className={`${
@@ -55,7 +55,7 @@ const MobileNavbar = ({ open, setOpen, NavItems }) => {
             <a href={item.href} key={itemIndex}>
               <div
                 key={itemIndex}
-                className={`my-2 cursor-pointer p-4 opacity-75 hover:opacity-100 hover:underline transition-all duration-150 block`}
+                className={`my-2 cursor-pointer p-4 opacity-75 hover:opacity-100 text-semibold transition-all duration-150 block`}
               >
                 <i
                   className={`${
@@ -125,7 +125,7 @@ const Header = ({ $, NavItems }) => {
                 </a>
               </p>
             </div>
-            <ul className="hidden lg:flex items-center space-x-4">
+            <ul className="hidden lg:flex items-center space-x-4 text-semibold">
               {NavItems.filter((a) => a.link).map((item, itemIndex) => (
                 <li key={itemIndex}>
                   <Link href={item.href}>
@@ -255,7 +255,7 @@ const Header = ({ $, NavItems }) => {
                                 theme === th.id
                                   ? "border-white dark:border-black"
                                   : "border-black/0"
-                              } border-2 rounded-full fad fa-circle text-500-${String(
+                              } rounded-full fad fa-circle text-500-${String(
                                 th.color
                               )} mr-1`}
                             />

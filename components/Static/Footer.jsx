@@ -285,7 +285,7 @@ export default function Footer() {
                         />
                       </a>
                     </Link>
-                    <Link target="_blank" href="mailto:chevlax.ab@gmail.com">
+                    <Link target="_blank" href="mailto:premiercrafty95@gmail.com">
                       <a className="ps-8 text-lg font-medium">
                         <img
                           src="/img/gmail.png"
