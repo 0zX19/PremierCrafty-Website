@@ -17,7 +17,7 @@ export default function Staff() {
             These are our staff and developers who work hard in their respective fields
             </p>
             <div className="py-20"/>
-<section class="bg-white dark:bg-gray-900 rounded-t-lg">
+<section class="bg-gray-500 dark:bg-gray-900 rounded-t-lg">
     <div class="container px-6 py-10 mx-auto">
         <h1 class="text-2xl font-semibold text-center text-gray-700 capitalize lg:text-3xl dark:text-white">Our Executive Developer</h1>
         <div className="flex justify-center mx-auto mt-6">

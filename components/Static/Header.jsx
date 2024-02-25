@@ -110,7 +110,7 @@ const Header = ({ $, NavItems }) => {
       <header className="sticky top-0 z-50 backdrop-blur-xl bg-black/10 shadow-sm">
         <div className="max-w-7xl px-5 mx-auto py-4 flex items-center justify-between">
           <div className="flex items-center space-x-6">
-            <div className="flex items-center space-x-3">
+            <div className="flex items-center space-x-2">
               <img
                 src="/img/crafty.png"
                 className={`
