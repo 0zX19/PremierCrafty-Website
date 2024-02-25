@@ -59,7 +59,7 @@ export default function contactus() {
               className="w-fit"
               onClick={() => documentById("modal").close()}
             >
-              <X className="text-red-500" />
+              <X className="text-red-500 w-8 h-8" />
             </button>
           </div>
           <p className="text-black font-semibold text-md">{message.title}</p>
@@ -96,7 +96,7 @@ export default function contactus() {
                   <input
                     type="hidden"
                     name="subject"
-                    value="New Submission from Web3Forms"
+                    value="Hey ada pesan masuk."
                     {...register("subject")}
                   />
 
