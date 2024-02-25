@@ -5,30 +5,31 @@ import { BsBoxArrowRight } from "react-icons/bs";
 import Type from "./Type.jsx";
 
 export default function Index() {
+
   return (
     <>
       <div className="pt-20" />
       <div className="relative flex-col items-center max-w-screen-xl md:px-5 mx-auto md:flex-row py-6 sm:py-5 md:grid-rows-1 grid-cols-1 sm:grid-cols-1 sm:grid-flow-col grid grid-flow-row">
         <div className="relative gap-4 items-center md:px-5 py-6 sm:py-5 grid-cols-1 lg:grid-cols-2 grid">
           <div className="flex flex-col justify-center items-start row-start-2 sm:row-start-1 gap-x-8 animation-timing-function animate-fade-right animate-once animate-ease-in-out animate-alternate animate-fill-backwards">
-            <h2 className="antialiased text-white text-4xl font-bold lg:text-4xl  text-black-600 leading-relaxed">
-              Premier <span class="text-amber-400">Crafty</span>
-            </h2>
-            <p className="text-slate-700 hover:text-slate-700 bg-stone-50 dark:bg-stone-50 hover:dark:bg-stone-50 rounded-lg px-3 bg-cover text-md text-center font-semibold text-xl my-4">
+            <h1 className="text-5xl md:text-6xl font-extrabold leading-tighter tracking-tighter mb-4">
+              Premier <span className="bg-clip-text text-transparent bg-gradient-to-r from-blue-500 to-teal-400">Crafty</span>
+            </h1>
+            <p className="text-blue-500 hover:text-blue-500 bg-stone-50 dark:bg-stone-50 hover:dark:bg-stone-50 rounded-lg px-3 bg-cover text-3xl md:text-4xl font-extrabold leading-tighter tracking-tighter mb-2">
               <Type />
             </p>
-            <p className="antialiased mt-4 mb-6 text-lg text-white font-semibold">
-              <a className="font-semibold text-white">
+            <p className="antialiased mt-4 mb-4 text-lg text-gray-300 leading-tighter tracking-tighter font-semibold">
+              <a className="font-semibold text-gray-300">
                 Welcome to Premier Crafty, a place that provides server building
                 services
               </a>
-              , <a className="font-semibold text-white">discord bots</a>,{" "}
-              <a className="font-semibold text-white">
+              , <a className="font-semibold text-gray-300">discord bots</a>,{" "}
+              <a className="font-semibold text-gray-300">
                 design, which of course can make your server look more
                 attractive
               </a>
             </p>
-            <div className="flex flex-col space-y-4 sm:items-center sm:justify-center sm:flex-row sm:space-y-0 sm:space-x-4 lg:justify-start">
+            <div className="flex flex-col space-y-5 sm:items-center sm:justify-center sm:flex-row sm:space-y-0 sm:space-x-4 lg:justify-start">
               <a target="__blank" href="https://discord.gg/GYNcxGSQ4B">
                 <button className="font-semibold mt-2 flex justify-between text-white bg-gradient-to-r from-cyan-500 to-blue-500 hover:bg-gradient-to-bl focus:ring-4 focus:outline-none focus:ring-cyan-300 dark:focus:ring-cyan-800 rounded-lg text-sm text-center py-3 lg:py-4 px-12 lg:px-13 items-center hover:bg-indigo-500 delay-150 drop-shadow-2xl">
                   <i
@@ -64,9 +65,9 @@ export default function Index() {
 
       <div className="relative flex-col items-center max-w-screen-xl md:px-5 mx-auto md:flex-row py-6 sm:py-5 md:grid-rows-1 grid-cols-1 sm:grid-cols-1 sm:grid-flow-col grid grid-flow-row">
         <div className="flex flex-col justify-center items-center">
-          <div class="ring-2 ring-blue-500 bg-gradient-to-br bg-neutral-800/10 hover:bg-neutral-800/20 p-5 shadow-lg hover:shadow-xl rounded-xl">
-            <div class="">
-              <h1 class="animateHeader text-lg font-semibold text-white/90 mt-2 text-left">
+          <div className="ring-2 ring-blue-500 bg-gradient-to-br bg-neutral-800/10 hover:bg-neutral-800/20 p-5 shadow-lg hover:shadow-xl rounded-xl">
+            <div className="">
+              <h1 className="animateHeader text-lg font-semibold text-white/90 mt-2 text-left">
                 Premier Crafty is a Market Server for your discord server and
                 user needs, we also provide other services such as Top Up
                 Diamond Mobile Legend and Premium App, please check the Product
@@ -78,7 +79,7 @@ export default function Index() {
                 <span className="inline-block w-3 h-1 mx-1 bg-blue-500 rounded-full"></span>
                 <span className="inline-block w-1 h-1 bg-blue-500 rounded-full"></span>
               </div>
-              <p class="mt-5 text-left list-inside text-white font-semibold">
+              <p className="mt-5 text-left list-inside text-white font-semibold">
                 1. Shop Open Order from 9.00 AM - 22.00 PM
                 <div className="py-2"></div>
                 2. If the customer opens the ticket above our open order hours,

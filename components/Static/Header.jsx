@@ -111,19 +111,22 @@ const Header = ({ $, NavItems }) => {
         <div className="max-w-7xl px-5 mx-auto py-4 flex items-center justify-between">
           <div className="flex items-center space-x-6">
             <div className="flex items-center space-x-2">
-              <img
+            <a href="/">
+            <img
                 src="/img/crafty.png"
                 className={`
-                                    rounded-full 
-                                `}
+                rounded-full 
+                `}
                 width="50"
                 height="50"
+                href="/"
               />
-              <p className="invisible md:visible text-xl text-white font-semibold">
+                </a>
+              {/* <p className="invisible md:visible text-xl text-white font-semibold">
                 <a href="/">
                   <span className="text-amber-400">Premier Crafty</span>
                 </a>
-              </p>
+              </p> */}
             </div>
             <ul className="hidden lg:flex items-center space-x-4 text-semibold">
               {NavItems.filter((a) => a.link).map((item, itemIndex) => (

@@ -84,7 +84,7 @@ export default function contactus() {
         <div className="flex items-center min-h-screen">
           <div className="container mx-auto">
             <div className="max-w-xl mx-auto my-10 bg-white py-4 rounded-md shadow-sm">
-              <div className="m-4 lg:m-7">
+              <div className="m-5 lg:m-7">
                 <form id="form" onSubmit={onSubmit}>
                   <input
                     type="hidden"
@@ -236,12 +236,13 @@ export default function contactus() {
                     />
                   </div>
                   <div className="mb-6">
+                    <div>
                     <button
                       type="submit"
-                      className="w-full px-3 py-4 text-white bg-indigo-500 rounded-md focus:bg-indigo-600 focus:outline-none"
-                    >
+                      className="font-semibold mt-2 w-full justify-between text-white bg-gradient-to-r from-cyan-500 to-blue-500 hover:bg-gradient-to-bl focus:ring-4 focus:outline-none focus:ring-cyan-300 dark:focus:ring-cyan-800 rounded-lg text-sm text-center py-3 lg:py-4 px-12 lg:px-13 items-center hover:bg-indigo-500 delay-150 drop-shadow-2xl">
                       Send Message
                     </button>
+                    </div>
                   </div>
                 </form>
                 <script

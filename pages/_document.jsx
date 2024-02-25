@@ -60,7 +60,8 @@ class MyDocument extends Document {
                 <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js" />
                 <script src="/js/main.js?i=2" />
                 <script src="./node_modules/preline/dist/preline.js" />
-                <script src="https://cdn.tailwindcss.com"></script>
+                <script src="https://cdn.tailwindcss.com"/>
+                <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"/>
               </>
             }
           />

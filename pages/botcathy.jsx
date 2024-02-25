@@ -10,25 +10,25 @@ export default function BotCathy() {
           <div className="relative flex-col items-center max-w-screen-xl md:px-5 mx-auto md:flex-row py-6 sm:py-5 md:grid-rows-1 grid-cols-1 sm:grid-cols-1 sm:grid-flow-col grid grid-flow-row">
         <div className="relative gap-4 items-center md:px-5 py-6 sm:py-5 grid-cols-1 lg:grid-cols-2 grid">
           <div className="flex flex-col justify-center items-start row-start-2 sm:row-start-1 gap-x-8 animation-timing-function animate-fade-right animate-once animate-ease-in-out animate-alternate animate-fill-backwards">
-          <h1 className="antialiased text-white text-3xl font-bold lg:text-4xl  text-black-600 leading-relaxed">
+          <h1 className="text-5xl md:text-6xl font-extrabold leading-tighter tracking-tighter mb-4">
           Time to add Cathy to <span class="text-indigo-600">your server</span>.
             </h1>
-            <p className="antialiased mt-4 mb-6 text-lg text-white font-semibold">
-              <a className="font-semibold text-white">
+            <p className="antialiased mt-4 mb-4 text-lg text-gray-300 leading-tighter tracking-tighter font-semibold">
+              <a className="font-semibold text-gray-300">
               Multipurpose discord bot using english language, helpfull for your server events and daily activity
               </a>
             </p>
             <div className="flex flex-col space-y-4 sm:items-center sm:justify-center sm:flex-row sm:space-y-0 sm:space-x-4 lg:justify-start">
               <a target="__blank" href="https://discord.com/api/oauth2/authorize?client_id=909383364555988993&permissions=1618568661073&scope=bot">
                 <button className="font-semibold mt-2 flex justify-between text-white bg-gradient-to-r from-cyan-500 to-blue-500 hover:bg-gradient-to-bl focus:ring-4 focus:outline-none focus:ring-cyan-300 dark:focus:ring-cyan-800 rounded-lg text-sm text-center py-3 lg:py-4 px-12 lg:px-13 items-center hover:bg-indigo-500 delay-150 drop-shadow-2xl">
-                <BsRobot  className="text-xl font-medium text-white mr-3" alt="Instagram" width="100" />
-                  Add to Discord
+                <i class="fa-brands fa-discord mr-2 fa-sm"/>                
+                Add to Discord
                 </button>
               </a>
               <a target="__blank" href="https://discord.gg/CV5WQuWf9G">
                 <button className="font-semibold mt-2 flex justify-between text-white bg-gradient-to-r from-cyan-500 to-blue-500 hover:bg-gradient-to-bl focus:ring-4 focus:outline-none focus:ring-cyan-300 dark:focus:ring-cyan-800 rounded-lg text-sm text-center py-3 lg:py-4 px-12 lg:px-13 items-center hover:bg-indigo-500 delay-150 drop-shadow-2xl">
-                <BsShareFill  className="text-xl font-medium text-white mr-3" alt="Discord" width="100" />
-                  Support Discord
+                <i className="fa-regular fa-share-from-square mr-2 fa-sm"/>                
+                Support Discord
                 </button>
               </a>
             </div>
@@ -46,70 +46,6 @@ export default function BotCathy() {
           </div>
         </div>
       </div>
-      {/* <div className="w-full my-10">
-        <div className="md:flex w-full justify-center">
-      <img width="600" className="rounded-lg" src="/img/cathy.png" />
-      </div>
-      <p className="mt-6 animateHeader text-4xl font-extrabold text-center text-white">
-        Time to add Cathy to <span class="text-indigo-600">your server</span>.
-        </p>
-        <p className="animateHeader text-white text-opacity-50 text-center mt-5 text-xl font-semibold">
-        Multipurpose discord bot using english language, helpfull for your server events and daily activity
-	      </p>
-        <div className="animateHeader mt-10 flex flex-wrap items-center justify-center gap-x-5 gap-y-5" width="16">
-        <div className="flex items-center max-w-3xl mx-auto">
-      <div className="bg-gradient-to-br from-neutral-900/90 to-neutral-900/50 shadow-lg shadow-blue-500 rounded-lg w-full h-auto mt-6" height="300">
-                                <div className="relative">
-                                    <div className="flex flex-col lg:flex-row justify-between w-full p-6 px-8 items-center h-full">
-                                    <div className="flex flex-col lg:justify-start justify-center items-center lg:items-start mt-5 lg:mt-0 w-full">
-                                        <div className="flex items-center">
-                                        <p className="flex items-center text-white text-4xl font-semibold">
-                                        Cathy
-                                        </p>
-                                        </div>
-                                        <div className="py-2 right-5"/>
-                                        <div className="text-center gap-5">
-                                          <Tippy content={`Add to Discord`} animation="shift-away" arrow={false}>
-                                        <button className="relative middle none font-sans font-medium text-center uppercase transition-all disabled:opacity-50 disabled:shadow-none disabled:pointer-events-none w-10 max-w-[40px] h-10 max-h-[40px] rounded-lg text-xs text-light-blue-500 hover:bg-light-blue-500/10 active:bg-light-blue-500/30">
-                                            <span className="absolute top-1/2 left-1/2 transform -translate-y-1/2 -translate-x-1/2">
-                                            <Link
-                                                href="https://discord.com/api/oauth2/authorize?client_id=909383364555988993&permissions=1618568661073&scope=bot"
-                                              >
-                                            <BsRobot  className="text-xl font-medium transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 text-white" alt="Instagram" width="150" />
-                                              </Link>
-                                            </span>
-                                        </button>
-                                          </Tippy>
-                                        <Tippy content={`Support Server`} animation="shift-away" arrow={false}>
-                                        <button className="relative middle none font-sans font-medium text-center uppercase transition-all disabled:opacity-50 disabled:shadow-none disabled:pointer-events-none w-10 max-w-[40px] h-10 max-h-[40px] rounded-lg text-xs text-light-blue-500 hover:bg-light-blue-500/10 active:bg-light-blue-500/30">
-                                            <span className="absolute top-1/2 left-1/2 transform -translate-y-1/2 -translate-x-1/2">
-                                            <Link
-                                                href="https://discord.gg/CV5WQuWf9G"
-                                              >
-                                            <BsShareFill  className="text-xl font-medium transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 text-white" alt="Discord" width="150" />
-                                              </Link>
-                                            </span>
-                                        </button>
-                                        </Tippy>
-                                  </div>
-                                        <p className="text-white/50 text-md mt-3">
-                                        <a className="text-white font-sans subpixel-antialiased text-center font-semibold">A cool multipurpose discord bot which can server all your needs</a>
-                                        </p>
-                                    </div>
-                                    <div className={`order-first lg:order-last flex-shrink-0 relative w-[160px] h-[160px] rounded-full pulse-avatar-online `}>
-                                    <img alt="cathy" src={`/img/cathy.png`} width="160" height="160" className={`bg-neutral-700 w-[160px] h-[160px] rounded-full`} />
-                                        <div className={`bg-[#46f154] rounded-full px-[4px] py-[1px] flex items-center absolute bottom-0 right-4`}>
-                                        <Tippy content="Online" animation="shift-away" arrow={false}>
-                                            <i className={`fad fa-circle text-2xl text-online`} />
-                                        </Tippy>
-                                        </div>
-                                    </div>
-                                    </div>
-                                </div>
-                            </div>
-      </div>
-        </div>
-      </div> */}
       <div className="py-10"></div>
       <section className="py-12 sm:py-12 lg:py-16">
     <div className="px-4 mx-auto max-w-7xl sm:px-6 lg:px-8">
