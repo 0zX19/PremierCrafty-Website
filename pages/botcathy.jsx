@@ -7,7 +7,46 @@ export default function BotCathy() {
 	
   return (
     <>
-      <div className="w-full my-10">
+          <div className="relative flex-col items-center max-w-screen-xl md:px-5 mx-auto md:flex-row py-6 sm:py-5 md:grid-rows-1 grid-cols-1 sm:grid-cols-1 sm:grid-flow-col grid grid-flow-row">
+        <div className="relative gap-4 items-center md:px-5 py-6 sm:py-5 grid-cols-1 lg:grid-cols-2 grid">
+          <div className="flex flex-col justify-center items-start row-start-2 sm:row-start-1 gap-x-8 animation-timing-function animate-fade-right animate-once animate-ease-in-out animate-alternate animate-fill-backwards">
+          <h1 className="antialiased text-white text-3xl font-bold lg:text-4xl  text-black-600 leading-relaxed">
+          Time to add Cathy to <span class="text-indigo-600">your server</span>.
+            </h1>
+            <p className="antialiased mt-4 mb-6 text-lg text-white font-semibold">
+              <a className="font-semibold text-white">
+              Multipurpose discord bot using english language, helpfull for your server events and daily activity
+              </a>
+            </p>
+            <div className="flex flex-col space-y-4 sm:items-center sm:justify-center sm:flex-row sm:space-y-0 sm:space-x-4 lg:justify-start">
+              <a target="__blank" href="https://discord.com/api/oauth2/authorize?client_id=909383364555988993&permissions=1618568661073&scope=bot">
+                <button className="font-semibold mt-2 flex justify-between text-white bg-gradient-to-r from-cyan-500 to-blue-500 hover:bg-gradient-to-bl focus:ring-4 focus:outline-none focus:ring-cyan-300 dark:focus:ring-cyan-800 rounded-lg text-sm text-center py-3 lg:py-4 px-12 lg:px-13 items-center hover:bg-indigo-500 delay-150 drop-shadow-2xl">
+                <BsRobot  className="text-xl font-medium text-white mr-3" alt="Instagram" width="100" />
+                  Add to Discord
+                </button>
+              </a>
+              <a target="__blank" href="https://discord.gg/CV5WQuWf9G">
+                <button className="font-semibold mt-2 flex justify-between text-white bg-gradient-to-r from-cyan-500 to-blue-500 hover:bg-gradient-to-bl focus:ring-4 focus:outline-none focus:ring-cyan-300 dark:focus:ring-cyan-800 rounded-lg text-sm text-center py-3 lg:py-4 px-12 lg:px-13 items-center hover:bg-indigo-500 delay-150 drop-shadow-2xl">
+                <BsShareFill  className="text-xl font-medium text-white mr-3" alt="Discord" width="100" />
+                  Support Discord
+                </button>
+              </a>
+            </div>
+          </div>
+          <div className="flex md:flex sm:flex w-full justify-center">
+            <div className="w-full justify-between">
+              <span className="undrag pointer-events-none -top-[10vw] h-[29vw] items-center justify-between shadow-2xl">
+                <img
+                  width="650"
+                  src="/img/cathy.png"
+                  className="rounded-lg w-full drop-shadow-xl animation-timing-function animate-fade-left animate-once animate-ease-in-out animate-alternate animate-fill-backwards"
+                />
+              </span>
+            </div>
+          </div>
+        </div>
+      </div>
+      {/* <div className="w-full my-10">
         <div className="md:flex w-full justify-center">
       <img width="600" className="rounded-lg" src="/img/cathy.png" />
       </div>
@@ -70,7 +109,7 @@ export default function BotCathy() {
                             </div>
       </div>
         </div>
-      </div>
+      </div> */}
       <div className="py-10"></div>
       <section className="py-12 sm:py-12 lg:py-16">
     <div className="px-4 mx-auto max-w-7xl sm:px-6 lg:px-8">
