@@ -116,8 +116,8 @@ const Header = ({ $, NavItems }) => {
                 className={`
                                     rounded-full 
                                 `}
-                width="48"
-                height="48"
+                width="50"
+                height="50"
               />
               <p className="invisible md:visible text-xl text-white font-semibold">
                 <a href="/">

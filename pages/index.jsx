@@ -94,7 +94,8 @@ export default function Index() {
           </div>
         </div>
       </div>
-      <div className="py-14">
+      <div className="py-14" />
+      <div className="py-20">
         <div className="relative   flex-col items-center max-w-screen-xl px-5 mx-auto md:flex-row sm:px-6 p-8 py-6 sm:py-5 md:grid-rows-1 grid-cols-1 sm:grid-cols-2 sm:grid-flow-col grid grid-flow-row">
           <div className="flex md:flex sm:flex w-full">
             <div className="w-full md:full">
@@ -138,7 +139,7 @@ export default function Index() {
         {/* Akhir Source code */}
         <div className="py-10" />
         {/* Template code */}
-        <div className="relative   flex-col items-center max-w-screen-xl px-5 mx-auto md:flex-row sm:px-6 p-8 py-6 sm:py-5 md:grid-rows-1 grid-cols-1 sm:grid-cols-2 sm:grid-flow-col grid grid-flow-row">
+        <div className="relative  flex-col items-center max-w-screen-xl px-5 mx-auto md:flex-row sm:px-6 p-8 py-6 sm:py-5 md:grid-rows-1 grid-cols-1 sm:grid-cols-2 sm:grid-flow-col grid grid-flow-row">
           <div className="flex md:flex sm:flex w-full">
             <div className="w-full md:full">
               <span className="undrag pointer-events-none -top-[10vw] h-[34vw] items-center justify-items-end">
@@ -147,7 +148,7 @@ export default function Index() {
             </div>
           </div>
           <div className="flex flex-col justify-center items-start row-start-2 sm:row-start-1 mr-9 py-6 sm:py-5">
-            <h1 className="antialiased text-slate-700 hover:text-slate-700 bg-stone-50 dark:bg-stone-50 hover:dark:bg-stone-50 rounded-lg px-3 text-2xl font-semibold lg:text-4xl  text-black-600 leading-relaxed">
+            <h1 className="antialiased text-slate-700 hover:text-slate-700 bg-stone-50 dark:bg-stone-50 hover:dark:bg-stone-50 rounded-lg px-4 text-2xl font-semibold lg:text-4xl  text-black-600 leading-relaxed">
               Template code
             </h1>
             <p className="antialiased text-black-500 mt-4 mb-6 text-lg text-white font-semibold">

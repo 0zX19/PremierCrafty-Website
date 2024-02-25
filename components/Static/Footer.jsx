@@ -4,13 +4,13 @@ import Tippy from "@tippyjs/react";
 export default function Footer() {
   return (
     <>
-      <footer className="mx-auto py-10 pt-10 lg:pt-10 sm:pt-10 md:pt-10 pb-15 lg:pb-15 sm:pb-15 md:pb-10">
+      <footer className="w-full mx-auto py-10 pt-10 lg:pt-10 sm:pt-10 md:pt-10 pb-15 lg:pb-15 sm:pb-15 md:pb-10">
         <div className="pt-10 mx-auto md:mx-auto">
           <div className="mx-auto md:mx-auto grid grid-cols-2 gap-x-11 gap-y-11 md:grid-cols-5 lg:grid-cols-4">
             <div className="col-span-2">
-              <div className="flex items-center space-x-6">
+              <div className="flex items-center space-x-5">
                 <img src="/img/crafty.png" className="rounded-full w-12" />
-                <p className="font-bold text-lg text-white">Premier Crafty</p>
+                <p className="font-bold text-xl text-white">Premier Crafty</p>
               </div>
             </div>
             <div className="col-span-1">
@@ -159,7 +159,7 @@ export default function Footer() {
               </p>
               <div>
                 <div className="grid-cols-3 sm:grid-cols-6 grid justify-center items-center w-full h-full gap-2">
-                  <div className=" bg-blue-100 aspect-video hover:bg-blue-100 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 rounded-lg items-center justify-center flex p-2 shadow-md">
+                  <div className=" bg-blue-100 aspect-video hover:bg-blue-100 rounded-lg items-center justify-center flex p-2">
                     <Tippy
                       content={`083 114 398 015`}
                       animation="shift-away"
@@ -168,13 +168,12 @@ export default function Footer() {
                       <a>
                         <img
                           width="95"
-                          className="rounded-lg"
                           src="/img/logo dana.png"
                         />
                       </a>
                     </Tippy>
                   </div>
-                  <div className=" bg-blue-100 aspect-video hover:bg-blue-100 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 rounded-lg items-center justify-center flex p-2 shadow-md">
+                  <div className=" bg-blue-100 aspect-video hover:bg-blue-100 rounded-lg items-center justify-center flex p-2">
                     <Tippy
                       content={`083 114 398 015`}
                       animation="shift-away"
@@ -183,13 +182,12 @@ export default function Footer() {
                       <a>
                         <img
                           width="95"
-                          className="rounded-lg"
                           src="/img/logo gopay.png"
                         />
                       </a>
                     </Tippy>
                   </div>
-                  <div className=" bg-blue-100 aspect-video hover:bg-blue-100 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 rounded-lg items-center justify-center flex p-2 shadow-md">
+                  <div className=" bg-blue-100 aspect-video hover:bg-blue-100 rounded-lg items-center justify-center flex p-2">
                     <Tippy
                       content={`9000044146521 a/n Putu Merta Perdana`}
                       animation="shift-away"
@@ -198,13 +196,12 @@ export default function Footer() {
                       <a>
                         <img
                           width="95"
-                          className="rounded-lg"
                           src="/img/logomandi.png"
                         />
                       </a>
                     </Tippy>
                   </div>
-                  <div className=" bg-blue-100 aspect-video hover:bg-blue-100 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 rounded-lg items-center justify-center flex p-2 shadow-md">
+                  <div className=" bg-blue-100 aspect-video hover:bg-blue-100 rounded-lg items-center justify-center flex p-2">
                     <Tippy
                       content={`andrih1997`}
                       animation="shift-away"
@@ -216,13 +213,12 @@ export default function Footer() {
                       >
                         <img
                           width="95"
-                          className="rounded-lg"
                           src="/img/paypal.png"
                         />
                       </a>
                     </Tippy>
                   </div>
-                  <div className=" bg-blue-100 aspect-video hover:bg-blue-100 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 rounded-lg items-center justify-center flex p-2 shadow-md">
+                  <div className=" bg-blue-100 aspect-video hover:bg-blue-100 rounded-lg items-center justify-center flex p-2">
                     <Tippy
                       content={`08886934142`}
                       animation="shift-away"
@@ -231,13 +227,12 @@ export default function Footer() {
                       <a>
                         <img
                           width="95"
-                          className="rounded-lg"
                           src="/img/logo ovo.png"
                         />
                       </a>
                     </Tippy>
                   </div>
-                  <div className="bg-blue-100 aspect-video hover:bg-blue-100 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 rounded-lg items-center justify-center flex p-2 shadow-md">
+                  <div className="bg-blue-100 aspect-video hover:bg-blue-100 rounded-lg items-center justify-center flex p-2">
                     <Tippy
                       content={`8550418127 a/n Indri Cahyani`}
                       animation="shift-away"
@@ -246,7 +241,6 @@ export default function Footer() {
                       <a>
                         <img
                           width="95"
-                          className="rounded-lg"
                           src="/img/bca.png"
                         />
                       </a>
