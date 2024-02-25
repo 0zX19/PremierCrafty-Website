@@ -5,7 +5,7 @@ const Modal = (props) => {
     <dialog id={props?.id} className="modal outline-none">
       <form
         method="dialog"
-        className="absolute w-full h-full modal-backdrop outline-none"
+        className="absolute w-full h-full modal-backdrop outline-none drop-shadow-lg"
       >
         <button>close</button>
       </form>
