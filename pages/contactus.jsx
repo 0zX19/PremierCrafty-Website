@@ -4,6 +4,7 @@ import { useState } from "react";
 import Modal from "../components/Modal";
 import { documentById } from "../lib/listFunc";
 import { X } from "../components/Icon";
+import Link from "next/link"; 
 export default function contactus() {
   const { register, getValues } = useForm();
   const [hasToken, setHasToken] = useState(false);
@@ -245,6 +246,55 @@ export default function contactus() {
                     </div>
                   </div>
                 </form>
+                <div className="mb-6">
+
+                <div className="w-full flex items-center justify-center mt-6 mx-1">
+              <div>
+                <ul class="text-gray-600 dark:text-gray-400">
+                  <li>
+                    <Link
+                      target="_blank"
+                      href="https://instagram.com/premiercrafty/"
+                    >
+                      <a className="text-lg font-medium">
+                        <img
+                          src="/img/instagram.png"
+                          className={`w-6 h-6 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 fa-brands fa-instagram fa-lg text-white`}
+                        />
+                      </a>
+                    </Link>
+                    <Link target="_blank" href="https://discord.gg/CV5WQuWf9G">
+                      <a className="ps-7 text-lg font-medium">
+                        <img
+                          src="/img/discord.png"
+                          className={`w-6 h-6 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 fa-brands fa-instagram fa-lg text-white`}
+                        />
+                      </a>
+                    </Link>
+                    <Link target="_blank" href="mailto:premiercrafty95@gmail.com">
+                      <a className="ps-7 text-lg font-medium">
+                        <img
+                          src="/img/gmail.png"
+                          className={`w-6 h-6 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 fa-brands fa-instagram fa-lg text-white`}
+                        />
+                      </a>
+                    </Link>
+                    <Link
+                      target="_blank"
+                      href="https://www.paypal.com/paypalme/andrih1997"
+                    >
+                      <a className="ps-7 text-lg font-medium">
+                        <img
+                          src="/img/paypalnew.png"
+                          className={`w-6 h-6 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 fa-brands fa-instagram fa-lg text-white`}
+                        />
+                      </a>
+                    </Link>
+                  </li>
+                </ul>
+              </div>
+            </div>
+                </div>
                 <script
                   src="https://web3forms.com/client/script.js"
                   async

@@ -38,7 +38,7 @@ export default function Index() {
                   Join Our Server
                 </button>
               </a>
-              <a target="__blank" href="/FAQs">
+              <a href="/FAQs">
                 <button className="font-semibold mt-2 flex justify-between text-white bg-gradient-to-r from-cyan-500 to-blue-500 hover:bg-gradient-to-bl focus:ring-4 focus:outline-none focus:ring-cyan-300 dark:focus:ring-cyan-800 rounded-lg text-sm text-center py-3 lg:py-4 px-12 lg:px-13 items-center hover:bg-indigo-500 delay-150 drop-shadow-2xl">
                   <i
                     className={`cursor-pointer fa fa-question-circle fa-sm text-white mr-2`}
@@ -106,8 +106,8 @@ export default function Index() {
             </div>
           </div>
           <div className="flex flex-col justify-center items-start row-start-2 sm:row-start-1 mr-9 py-6 sm:py-5">
-            <h1 className="antialiased text-2xl font-semibold lg:text-4xl text-black-600 leading-relaxed text-slate-700 hover:text-slate-700 bg-stone-50 dark:bg-stone-50 hover:dark:bg-stone-50 rounded-lg px-3">
-              Discord bot
+            <h1 className="text-4xl md:text-5xl font-extrabold leading-tighter tracking-tighter">
+              <span className="bg-clip-text text-transparent bg-gradient-to-r from-blue-500 to-teal-400">Discord bot</span>
             </h1>
             <p className="antialiased text-black-500 mt-4 mb-6 text-lg text-white font-semibold">
               {" "}
@@ -120,8 +120,8 @@ export default function Index() {
 
         <div className="relative  flex-col items-center max-w-screen-xl px-5 mx-auto md:flex-row sm:px-6 p-8 py-6 sm:py-5 md:grid-rows-1 grid-cols-1 sm:grid-cols-2 sm:grid-flow-col grid grid-flow-row">
           <div className="flex flex-col justify-center items-start row-start-2 sm:row-start-1 mr-9 py-6 sm:py-5">
-            <h1 className="antialiased text-slate-700 hover:text-slate-700 bg-stone-50 dark:bg-stone-50 hover:dark:bg-stone-50 rounded-lg px-3 text-2xl font-semibold lg:text-4xl  text-black-600 leading-relaxed">
-              Source code
+            <h1 className="text-4xl md:text-5xl font-extrabold leading-tighter tracking-tighter">
+              <span className="bg-clip-text text-transparent bg-gradient-to-r from-blue-500 to-teal-400">Source code</span>
             </h1>
             <p className="antialiased text-black-500 mt-4 mb-6 text-lg text-white font-semibold">
               {" "}
@@ -149,8 +149,8 @@ export default function Index() {
             </div>
           </div>
           <div className="flex flex-col justify-center items-start row-start-2 sm:row-start-1 mr-9 py-6 sm:py-5">
-            <h1 className="antialiased text-slate-700 hover:text-slate-700 bg-stone-50 dark:bg-stone-50 hover:dark:bg-stone-50 rounded-lg px-4 text-2xl font-semibold lg:text-4xl  text-black-600 leading-relaxed">
-              Template code
+            <h1 className="text-4xl md:text-5xl font-extrabold leading-tighter tracking-tighter">
+              <span className="bg-clip-text text-transparent bg-gradient-to-r from-blue-500 to-teal-400">Template code</span>
             </h1>
             <p className="antialiased text-black-500 mt-4 mb-6 text-lg text-white font-semibold">
               {" "}
@@ -164,8 +164,8 @@ export default function Index() {
         {/* Server Builder */}
         <div className="relative   flex-col items-center max-w-screen-xl px-5 mx-auto md:flex-row sm:px-6 p-8 py-6 sm:py-5 md:grid-rows-1 grid-cols-1 sm:grid-cols-2 sm:grid-flow-col grid grid-flow-row">
           <div className="flex flex-col justify-center items-start row-start-2 sm:row-start-1 mr-9 py-6 sm:py-5">
-            <h1 className="antialiased text-slate-700 hover:text-slate-700 bg-stone-50 dark:bg-stone-50 hover:dark:bg-stone-50 rounded-lg px-3 text-2xl font-semibold lg:text-4xl  text-black-600 leading-relaxed">
-              Server Builder
+            <h1 className="text-4xl md:text-5xl font-extrabold leading-tighter tracking-tighter">
+              <span className="bg-clip-text text-transparent bg-gradient-to-r from-blue-500 to-teal-400">Server Builder</span>
             </h1>
             <p className="antialiased text-black-500 mt-4 mb-6 text-lg text-white font-semibold">
               {" "}
@@ -193,8 +193,8 @@ export default function Index() {
             </div>
           </div>
           <div className="flex flex-col justify-center items-start row-start-2 sm:row-start-1 mr-9 py-6 sm:py-5">
-            <h1 className="antialiased text-slate-700 hover:text-slate-700 bg-stone-50 dark:bg-stone-50 hover:dark:bg-stone-50 rounded-lg px-3 text-2xl font-semibold lg:text-4xl  text-black-600 leading-relaxed">
-              Apps Premium
+            <h1 className="text-4xl md:text-5xl font-extrabold leading-tighter tracking-tighter">
+              <span className="bg-clip-text text-transparent bg-gradient-to-r from-blue-500 to-teal-400">Apps Premium</span>
             </h1>
             <p className="antialiased text-black-500 mt-4 mb-6 text-lg text-white font-semibold">
               You're watching a video or listening to a song through the media
@@ -208,8 +208,8 @@ export default function Index() {
         {/* Graphic Design */}
         <div className="relative   flex-col items-center max-w-screen-xl px-5 mx-auto md:flex-row sm:px-6 p-8 py-6 sm:py-5 md:grid-rows-1 grid-cols-1 sm:grid-cols-2 sm:grid-flow-col grid grid-flow-row">
           <div className="flex flex-col justify-center items-start row-start-2 sm:row-start-1 mr-9 py-6 sm:py-5">
-            <h1 className="antialiased text-slate-700 hover:text-slate-700 bg-stone-50 dark:bg-stone-50 hover:dark:bg-stone-50 rounded-lg px-3 text-2xl font-semibold lg:text-4xl  text-black-600 leading-relaxed">
-              Graphic Design
+            <h1 className="text-4xl md:text-5xl font-extrabold leading-tighter tracking-tighter">
+              <span className="bg-clip-text text-transparent bg-gradient-to-r from-blue-500 to-teal-400">Graphic Design</span>
             </h1>
             <p className="antialiased text-black-500 mt-4 mb-6 text-lg text-white font-semibold">
               If you need some graphic design for your discord server or any
@@ -235,7 +235,7 @@ export default function Index() {
         <section className="ring-2 ring-blue-500 bg-gradient-to-br from-neutral-900/90 to-neutral-900/50 rounded-lg">
           <div className="container flex flex-col justify-center px-4 py-8 mx-auto md:p-8">
             <h2 className="text-2xl font-semibold sm:text-4xl text-white">
-              Frequently Asked <span class="text-indigo-600">Questions</span>
+              Frequently Asked <span class="bg-clip-text text-transparent bg-gradient-to-r from-blue-500 to-teal-400">Questions</span>
             </h2>
             <p className="mt-4 mb-8 text-gray-400 dark:text-gray-400">
               FAQs Source Code

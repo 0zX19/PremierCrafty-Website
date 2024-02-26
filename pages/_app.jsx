@@ -71,10 +71,9 @@ export default function AwardApp({ Component, pageProps }) {
       <Preloader load={load} />
       <div className="mx-auto scroll-smooth w-full land z-50 sm:z-50 lg:z-50 md:z-50 relative border-t-4 border-amber-600">
         <div
-          className="bg-gradient-to-b opacity-[25%] -z-10 absolute top-0 w-full from-amber-600 to-transparent"
+          className="bg-gradient-to-b opacity-[25%] -z-10 absolute top-0 w-full from-amber-500 to-transparent"
           style={{ height: "600px" }}
         />
-
         <Header NavItems={NavItems} />
         <main className="transition-all duration-200 z-20 px-5 w-full mx-auto scroll-smooth">
           <div
@@ -100,7 +99,6 @@ export default function AwardApp({ Component, pageProps }) {
             />
           </div>
           <Component {...pageProps} />
-
           <BacktoTop />
           <Footer />
         </main>

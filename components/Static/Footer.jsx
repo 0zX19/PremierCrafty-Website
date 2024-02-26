@@ -10,7 +10,7 @@ export default function Footer() {
             <div className="col-span-2">
               <div className="flex items-center space-x-5">
                 <img src="/img/crafty.png" className="rounded-full w-12" />
-                <p className="font-bold text-xl text-white">Premier Crafty</p>
+                <p className="font-bold text-xl text-white">Premier <span className="bg-clip-text text-transparent bg-gradient-to-r from-blue-500 to-teal-400">Crafty</span></p>
               </div>
             </div>
             <div className="col-span-1">
