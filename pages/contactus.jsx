@@ -4,7 +4,7 @@ import { useState } from "react";
 import Modal from "../components/Modal";
 import { documentById } from "../lib/listFunc";
 import { X } from "../components/Icon";
-import Link from "next/link"; 
+import Link from "next/link";
 export default function contactus() {
   const { register, getValues } = useForm();
   const [hasToken, setHasToken] = useState(false);
@@ -53,14 +53,14 @@ export default function contactus() {
   return (
     <>
       <Modal id="modal">
-        <div className="bg-white rounded p-8 w-5/6 lg:w-2/4">
+        <div className="bg-white rounded-lg p-8 w-5/6 lg:w-2/4">
           <div className="w-full flex justify-end">
-            <button
+          <button
               type="button"
               className="w-fit"
               onClick={() => documentById("modal").close()}
             >
-              <X className="text-red-500 w-8 h-8" />
+              <X className="text-red-500 w-7 h-7" />
             </button>
           </div>
           <p className="text-black font-semibold text-md">{message.title}</p>

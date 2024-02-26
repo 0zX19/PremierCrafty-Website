@@ -18,7 +18,7 @@ body {
 }
 
 .windui-window-header {
-    height: 1.7rem !important;
+    height: 1.6rem !important;
 }
 
 .z-1 {
@@ -31,13 +31,13 @@ body {
   z-index: 60;
 }
 .custom-scroll::-webkit-scrollbar {
-  width: 6px;
+  width: 5px;
 }
 .custom-scroll::-webkit-scrollbar-track {
   background: rgb(0, 0, 0);
   border-top-right-radius: 0.375rem !important;
   border-bottom-right-radius: 0.375rem !important;
-  margin-right: 6px !important;
+  margin-right: 5px !important;
 }
 .custom-scroll::-webkit-scrollbar-thumb {
   background: var(--500);
@@ -47,7 +47,6 @@ body {
 .dropdown::-webkit-scrollbar {
   width: 5px;
 }
-
 .dropdown::-webkit-scrollbar-track {
   background: rgb(0, 0, 0);
   border-top-right-radius: 0.375rem !important;
@@ -60,7 +59,7 @@ body {
   border-radius: 0.375rem;
 }
 
-/* .keyboard-key.light {
+.keyboard-key.light {
   margin: 0 1px;
   font-size: 10px;
   color: #969faf;
@@ -105,7 +104,7 @@ body {
   padding: 0 0.275rem;
   border-radius: 0.1875rem;
   margin-left: 0.25rem;
-} */
+}
 .separator {
   position: absolute;
   opacity: 0;
@@ -329,6 +328,7 @@ code.embed-code {
   stroke-linecap: round;
   animation: dash 1.5s ease-in-out infinite;
 }
+
 @keyframes rotate {
   100% {
     transform: rotate(360deg);
@@ -366,6 +366,7 @@ code.embed-code {
       opacity: 0;
   }
 }
+
 
 .modal-fade-in { animation: modalFadeIn 0.3s ease-out; }
 .modal-fade-out { animation: modalFadeOut 0.3s ease-out; }
@@ -409,6 +410,7 @@ code.embed-code {
 	background-color: var(--600);
 }
 
+
 .partner-container {
   background-size: cover;
   background: linear-gradient(25deg, rgba(23, 23, 24), rgba(23, 23, 24, .95), rgba(23, 23, 24, .8)), var(--partner-banner);
@@ -431,12 +433,12 @@ code.embed-code {
 }
 
 .undrag {
-    user-drag: none;
-    -webkit-user-drag: none;
-    user-select: none;
-    -moz-user-select: none;
-    -webkit-user-select: none;
-    -ms-user-select: none;
+  user-drag: none;
+  -webkit-user-drag: none;
+  user-select: none;
+  -moz-user-select: none;
+  -webkit-user-select: none;
+  -ms-user-select: none;
 }
 
 /* PULSE AVATAR */
@@ -561,11 +563,12 @@ code.embed-code {
   width: 100%;
   height: 100%;
   z-index: 999999;
-  background-color: #0d0d11;
+  background-color: #000000;
   background-image: url(/img/crafty.png);
   background-repeat: no-repeat;
   background-position: center;
-  background-size: 30%;
+  background-attachment: fixed;
+  background-size: 33%;
   backdrop-filter: blur(8px);
 }
 
