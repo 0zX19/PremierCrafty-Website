@@ -10,7 +10,7 @@ export default function BotCathy() {
           <div className="relative flex-col items-center max-w-screen-xl md:px-5 mx-auto md:flex-row py-6 sm:py-5 md:grid-rows-1 grid-cols-1 sm:grid-cols-1 sm:grid-flow-col grid grid-flow-row">
         <div className="relative gap-4 items-center md:px-5 py-6 sm:py-5 grid-cols-1 lg:grid-cols-2 grid">
           <div className="flex flex-col justify-center items-start row-start-2 sm:row-start-1 gap-x-8 animation-timing-function animate-fade-right animate-once animate-ease-in-out animate-alternate animate-fill-backwards">
-          <h1 className="text-5xl md:text-6xl font-extrabold leading-tighter tracking-tighter mb-4">
+          <h1 className="text-white text-3xl md:text-4xl font-extrabold leading-tighter tracking-tighter">
           Time to add Cathy to <span class="text-indigo-600">your server</span>.
             </h1>
             <p className="antialiased mt-4 mb-4 text-lg text-gray-300 leading-tighter tracking-tighter font-semibold">
@@ -34,12 +34,12 @@ export default function BotCathy() {
             </div>
           </div>
           <div className="flex md:flex sm:flex w-full justify-center">
-            <div className="w-full justify-between">
+            <div className="justify-between">
               <span className="undrag pointer-events-none -top-[10vw] h-[29vw] items-center justify-between shadow-2xl">
                 <img
-                  width="650"
+                  width="290"
                   src="/img/cathy.png"
-                  className="rounded-lg w-full drop-shadow-xl animation-timing-function animate-fade-left animate-once animate-ease-in-out animate-alternate animate-fill-backwards"
+                  className="rounded-lg drop-shadow-xl animation-timing-function animate-fade-left animate-once animate-ease-in-out animate-alternate animate-fill-backwards"
                 />
               </span>
             </div>
@@ -104,40 +104,14 @@ export default function BotCathy() {
     </div>
 </section>
       <div className="py-10"></div>
-              <div className="mt-19 max-auto py-20">
-          <div className="col-span-8 grid grid-cols-1 lg:grid-cols-2 gap-6">
-            <div className="flex flex-col justify-center items-start row-start-2 sm:row-start-1 mr-5 gap-x-8">
-            <div className="bg-gradient-to-br from-neutral-900/90 to-neutral-900/50 drop-shadow-lg max-w-md mx-auto w-full rounded-xl overflow-hidden transform transition-all hover:scale-100 delay-300 duration-500">
-            <img src="/img/help2.png" width="1024" className="hidden bg-no-repeat bg-center mb-5 mx-auto lg:block rounded-x bg-contain" />
-            <img src="/img/help2.png" width="540" height="400" className="lg:hidden rounded-xl mb-5 max-w-md mx-auto bg-center bg-contain" />  
-                <div className="md:flex">
-                    <div className="md:shrink-0">
-                    </div>
-                    <div className="p-8">
-                    <h2 className="mt-1 leading-tight text-2xl font-semibold text-white text-center">Cathy</h2>
-                    <p className="mt-2 text-center text-white-500/150 list-inside text-slate-500">Multipurpose discord bot using english language, helpfull for your server events and daily activity</p>
-                    </div>
-                </div>
-                </div>
-            </div>
-            <div className="flex md:flex sm:flex xs:flex w-full">
-              <div className="w-full justify-center">
-              <iframe src="https://discord.com/widget?id=921023335356313600&theme=dark" className="lg:hidden rounded-xl mb-5 max-w-md mx-auto bg-center bg-contain" width="400" height="500" allowtransparency="true" sandbox="allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts"></iframe>     
-                      <div className="md:flex">
-                          <div className="md:shrink-0">
-                          </div>
-                      </div>
-                      <iframe src="https://discord.com/widget?id=921023335356313600&theme=dark" className="hidden bg-no-repeat bg-center mb-5 mx-auto lg:block rounded-xl bg-contain" width="600" height="500" allowtransparency="true" sandbox="allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts"></iframe>     
-              </div>
-            </div>
-          </div>
-      </div>
-      {/* <div className="mt-19 max-auto py-20">
-        <div className="col-span-8 grid grid-cols-1 lg:grid-cols-2 gap-6">
-          <div className="flex flex-col justify-center items-start row-start-2 sm:row-start-1 mr-5 gap-x-8 ">
+      <div className="relative flex-col items-center max-w-screen-xl px-5 mx-auto md:flex-row sm:px-6 p-8 py-6 sm:py-5 md:grid-rows-1 grid-cols-1 sm:grid-cols-2 sm:grid-flow-col grid grid-flow-row">
+          <div className="flex md:flex sm:flex w-full">
           <div className="bg-gradient-to-br from-neutral-900/90 to-neutral-900/50 drop-shadow-lg max-w-md mx-auto w-full rounded-xl overflow-hidden transform transition-all hover:scale-100 delay-300 duration-500">
-            <img src="/img/help2.png" width="1024" className="hidden bg-no-repeat bg-center mb-5 mx-auto lg:block rounded-x bg-contain" />
-            <img src="/img/help2.png" width="550" height="400" className="lg:hidden rounded-xl mb-5 max-w-md mx-auto bg-center bg-contain" />  
+          <img
+                  width="650"
+                  src="/img/help2.png"
+                  className="rounded-lg w-full drop-shadow-xl animation-timing-function animate-fade-left animate-once animate-ease-in-out animate-alternate animate-fill-backwards"
+                />
                 <div className="md:flex">
                     <div className="md:shrink-0">
                     </div>
@@ -148,40 +122,11 @@ export default function BotCathy() {
                 </div>
                 </div>
           </div>
-          <div className="flex md:flex sm:flex xs:flex w-full">
-            <div className="w-full justify-between">
-            <iframe src="https://discord.com/widget?id=921023335356313600&theme=dark" className="lg:hidden rounded-xl mb-5 max-w-md mx-auto bg-center bg-contain" width="430" height="600" allowtransparency="true" sandbox="allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts"></iframe>     
-                    <div className="md:flex">
-                        <div className="md:shrink-0">
-                        </div>
-                    </div>
-                    <iframe src="https://discord.com/widget?id=921023335356313600&theme=dark" className="hidden bg-no-repeat bg-center mb-5 mx-auto lg:block rounded-xl bg-contain" width="550" height="600" allowtransparency="true" sandbox="allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts"></iframe>     
-            </div>
+          <div className="flex flex-col justify-center items-start row-start-2 sm:row-start-1 mr-9 py-6 sm:py-5">
+          <iframe src="https://discord.com/widget?id=921023335356313600&theme=dark" className="lg:hidden rounded-xl mb-5 max-w-md mx-auto bg-center bg-contain" width="280" height="500" allowtransparency="true" sandbox="allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts"></iframe>
+          <iframe src="https://discord.com/widget?id=921023335356313600&theme=dark" className="hidden bg-no-repeat bg-center mb-5 mx-auto lg:block rounded-xl bg-contain" width="620" height="500" allowtransparency="true" sandbox="allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts"></iframe>     
           </div>
         </div>
-    </div> */}
-          {/* <div className="grid grid-cols-1 lg:grid-cols-2 col-start-2 col-span-8 gap-x-8 gap-y-4">
-            <div className="bg-gradient-to-br from-neutral-900/90 to-neutral-900/50 drop-shadow-lg max-w-md mx-auto w-full rounded-xl overflow-hidden transform transition-all hover:scale-100 delay-300 duration-500">
-            <img src="/img/help2.png" width="1024" className="hidden bg-no-repeat bg-center mb-5 mx-auto lg:block rounded-x bg-contain" />
-            <img src="/img/help2.png" width="550" height="400" className="lg:hidden rounded-xl mb-5 max-w-md mx-auto bg-center bg-contain" />  
-                <div className="md:flex">
-                    <div className="md:shrink-0">
-                    </div>
-                    <div className="p-8">
-                    <h2 className="mt-1 leading-tight text-2xl font-semibold text-white text-center">Cathy</h2>
-                    <p className="mt-2 text-center text-white-500/150 list-inside text-slate-500">Multipurpose discord bot using english language, helpfull for your server events and daily activity</p>
-                    </div>
-                </div>
-                </div>
-            <div className="max-w-md mx-auto w-full rounded-xl overflow-hidden transform transition-all hover:scale-100 delay-300 duration-500">
-                <iframe src="https://discord.com/widget?id=921023335356313600&theme=dark" className="lg:hidden rounded-xl mb-5 max-w-md mx-auto bg-center bg-contain" width="330" height="500" allowtransparency="true" sandbox="allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts"></iframe>     
-                <div className="md:flex">
-                    <div className="md:shrink-0">
-                    </div>
-                </div>
-                <iframe src="https://discord.com/widget?id=921023335356313600&theme=dark" className="hidden bg-no-repeat bg-center mb-5 mx-auto lg:block rounded-xl bg-contain" width="550" height="600" allowtransparency="true" sandbox="allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts"></iframe>     
-                </div>
-            </div> */}
             <div className="py-10"></div>
       </>
   )

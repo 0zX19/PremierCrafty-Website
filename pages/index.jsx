@@ -12,10 +12,10 @@ export default function Index() {
       <div className="relative flex-col items-center max-w-screen-xl md:px-5 mx-auto md:flex-row py-6 sm:py-5 md:grid-rows-1 grid-cols-1 sm:grid-cols-1 sm:grid-flow-col grid grid-flow-row">
         <div className="relative gap-4 items-center md:px-5 py-6 sm:py-5 grid-cols-1 lg:grid-cols-2 grid">
           <div className="flex flex-col justify-center items-start row-start-2 sm:row-start-1 gap-x-8 animation-timing-function animate-fade-right animate-once animate-ease-in-out animate-alternate animate-fill-backwards">
-            <h1 className="text-5xl md:text-6xl font-extrabold leading-tighter tracking-tighter mb-4">
+            <h1 className="text-white text-4xl md:text-5xl font-extrabold leading-tighter tracking-tighter mb-4">
               Premier <span className="bg-clip-text text-transparent bg-gradient-to-r from-blue-500 to-teal-400">Crafty</span>
             </h1>
-            <p className="text-blue-500 hover:text-blue-500 bg-stone-50 dark:bg-stone-50 hover:dark:bg-stone-50 rounded-lg px-3 bg-cover text-3xl md:text-4xl font-extrabold leading-tighter tracking-tighter mb-2">
+            <p className="text-blue-500 hover:text-blue-500 bg-stone-50 dark:bg-stone-50 hover:dark:bg-stone-50 rounded-lg px-3 bg-cover text-2xl md:text-4xl font-extrabold leading-tighter tracking-tighter mb-2">
               <Type />
             </p>
             <p className="antialiased mt-4 mb-4 text-lg text-gray-300 leading-tighter tracking-tighter font-semibold">

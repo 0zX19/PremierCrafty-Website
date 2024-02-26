@@ -17,7 +17,7 @@ export default function Staff() {
             These are our staff and developers who work hard in their respective fields
             </p>
             <div className="py-20"/>
-<section class="bg-gray-500 dark:bg-gray-900 rounded-t-lg">
+<section class="bg-gray-600 dark:bg-gray-600 rounded-t-lg py-20">
     <div class="container px-6 py-10 mx-auto">
         <h1 class="text-2xl font-semibold text-center text-gray-700 capitalize lg:text-3xl dark:text-white">Our Executive Developer</h1>
         <div className="flex justify-center mx-auto mt-6">
@@ -129,17 +129,18 @@ export default function Staff() {
 
                 <div class="flex items-center justify-center p-3 space-x-3">
                 <a target="_blank" rel="norefferer" href=" https://twitter.com/ibalkocak_" className="text-gray-400 hover:text-gray-900 dark:hover:text-white shadow-lg transition-all ease-out duration-300">
-                    <img src="/img/x new.png" className={`w-6 h-6 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 text-white`} />
+                    <img src="/img/twitter item.png" className={`w-6 h-6 bg-no-repeat transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 text-white`} />
                 </a>
                 <a target="_blank" rel="norefferer" href="https://github.com/MomoPi-Dark" className="text-gray-400 hover:text-gray-900 dark:hover:text-white shadow-lg transition-all ease-out duration-300">
                     <img src="/img/github@512px.png" className={`w-6 h-6 transition ease-in-out delay-150 hover:-translate-y-1 hover:scale-110 duration-300 text-white`} />
+                    
                 </a>
                 </div>
             </div>
         </div>
     </div>
 </section>
-<section className="bg-white dark:bg-gray-900 rounded-b-lg py-20">
+<section className="bg-gray-600 dark:bg-gray-600 rounded-b-lg py-20">
 	<div className="container px-6 py-10 mx-auto">
 	<h1 class="text-2xl font-semibold text-center text-gray-700 capitalize lg:text-3xl dark:text-white">Our Executive Staff</h1>
     <div className="flex justify-center mx-auto mt-6">
