@@ -8,16 +8,15 @@ import { X } from "./Icon";
  */
 
 const Modal = (props) => {
-  const { onClose, open, dialogClassName, mainClassName, buttonClassName } =
-    props;
+  const { onClose, dialogClassName, mainClassName, buttonClassName } = props;
 
   const selfRef = useRef(null);
-
-  const [isOpen, setIsOpen] = useState(open);
+  const opens = typeof open === "boolean" ? open : false;
+  const [isOpen, setIsOpen] = useState(opens);
 
   useEffect(() => {
-    setIsOpen(open);
-  }, [open]);
+    setIsOpen(opens);
+  }, [opens]);
 
   /**
    *
