@@ -20,12 +20,11 @@ const Modal = (props) => {
   }, [opens]);
 
   /**
-   *
    * @param {Event | undefined} e
    */
   const handleClose = (e) => {
     setIsOpen(false);
-    onClose && onClose(e);
+    onClose && e ? onClose(e) : onClose();
   };
 
   /**
