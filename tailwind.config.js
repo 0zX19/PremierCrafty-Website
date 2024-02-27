@@ -18,8 +18,8 @@ module.exports = {
   content: [
     "./pages/**/*.{js,ts,jsx,tsx}",
     "./components/**/*.{js,ts,jsx,tsx}",
-    "node_modules/flowbite-react/lib/esm/**/*.js",
-    "node_modules/preline/dist/*.js",
+    // "node_modules/flowbite-react/lib/esm/**/*.js",
+    // "node_modules/preline/dist/*.js",
   ],
   darkMode: "media",
   theme: {
@@ -42,25 +42,17 @@ module.exports = {
           50: "var(--50)",
         },
       },
-      animation: {
-        "spin-slow": "spin 3s linear infinite",
-        goyang: "goyang 1s ease-in-out infinite",
-      },
-      keyframes: {
-        goyang: {
-          "0%, 100%": { transform: "rotate(-3deg)" },
-          "50%": { transform: "rotate(3deg)" },
-        },
-      },
     },
   },
-  variants: {
-    extend: {},
-  },
+  // variants: {
+  //   extend: {},
+  // },
   plugins: [
     require("@tailwindcss/line-clamp"),
     require("flowbite/plugin"),
+    require("preline/plugin"),
     require("tailwindcss-animate"),
+    require('tailwindcss-animated'),
     require("daisyui"),
   ],
 };
