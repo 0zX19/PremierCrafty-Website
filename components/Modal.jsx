@@ -48,7 +48,7 @@ const Modal = (props) => {
     >
       <form
         method="dialog"
-        className={`modal-backdrop absolute h-full w-full outline-none drop-shadow-lg backdrop-blur-sm ${mainClassName || ""}`}
+        className={`modal-backdrop absolute h-full w-full outline-none ${mainClassName || ""}`}
         ref={selfRef}
       />
 
