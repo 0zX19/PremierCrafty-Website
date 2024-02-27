@@ -25,7 +25,7 @@ export default function ourbot() {
             href="https://discord.com/api/oauth2/authorize?client_id=833621782115778601&permissions=2184306689&scope=bot"
             target="_blank"
             rel="noreferrer"
-            className="w-full place-content-center justify-evenly rounded-lg bg-neutral-800/10 p-4 shadow-lg  transition-all duration-200 hover:bg-neutral-800/20 hover:shadow-xl"
+            className="w-full place-content-center justify-evenly rounded-lg bg-neutral-800/10 p-4 shadow-lg transition-all duration-200 hover:bg-neutral-800/20 hover:shadow-xl"
           >
             <img
               alt="Amberna"

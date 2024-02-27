@@ -1,26 +1,27 @@
-import Head from "next/head";
+import React from "react";
 import Image from "next/image";
-import swr from "../lib/swr";
+import Link from "next/link";
 import Tippy from "@tippyjs/react";
+import { BsDiscord } from "react-icons/bs";
 
 export default function Staff() {
   return (
     <>
       <div className="py-10"></div>
       <h1 className="animate-flip-up text-center text-2xl font-semibold capitalize text-white animate-normal animate-once animate-ease-in lg:text-3xl dark:text-white">
-        Staff & Teams
+      Staff & Teams
       </h1>
+
       <div className="mx-auto mt-6 flex justify-center">
         <span className="inline-block h-1 w-40 rounded-full bg-blue-500"></span>
         <span className="mx-1 inline-block h-1 w-3 rounded-full bg-blue-500"></span>
         <span className="inline-block h-1 w-1 rounded-full bg-blue-500"></span>
       </div>
-      <p className="mx-auto mt-6 max-w-2xl animate-flip-up text-center font-semibold text-white animate-normal animate-once animate-ease-in dark:text-gray-300">
-        These are our staff and developers who work hard in their respective
-        fields
+      <p className="mx-auto mt-6 max-w-2xl animate-flip-up text-center font-semibold text-gray-500 animate-normal animate-once animate-ease-in dark:text-gray-300">
+      These are our staff and developers who work hard in their respective fields
       </p>
-      <div className="py-20" />
-      <section className="rounded-t-lg bg-gray-600 py-20 dark:bg-gray-600">
+      <div className="py-20"></div>
+      <section className="rounded-t-lg bg-gray-600 dark:bg-gray-600">
         <div className="container mx-auto px-6 py-10">
           <h1 className="text-center text-2xl font-semibold capitalize text-gray-700 lg:text-3xl dark:text-white">
             Our Executive Developer
@@ -31,9 +32,9 @@ export default function Staff() {
             <span className="inline-block h-1 w-1 rounded-full bg-blue-500"></span>
           </div>
           <div className="mt-8 grid grid-cols-1 gap-8 md:grid-cols-2 xl:mt-16 xl:grid-cols-3">
-            <div className="group flex transform cursor-pointer flex-col items-center rounded-xl border p-8 transition-colors duration-300 hover:border-transparent hover:bg-blue-600 dark:border-gray-700 dark:hover:border-transparent">
+            <div className="group bg-gradient-to-r from-neutral-800 to-neutral-800 transition-all duration-200 hover:shadow-xl backdrop-blur-sm shadow-lg flex cursor-pointer flex-col items-center rounded-xl p-8">
               <img
-                className="h-32 w-32 rounded-full object-cover ring-4 ring-gray-300"
+                className="h-40 w-40 rounded-full object-cover ring-4 ring-gray-300"
                 src="/img/merta.png"
                 alt=""
               />
@@ -42,11 +43,11 @@ export default function Staff() {
                 ! ☠ | mer.
               </h1>
 
-              <p className="mt-2 capitalize text-gray-500 group-hover:text-gray-300 dark:text-gray-300">
+              <p className="mt-2 capitalize text-yellow-300">
                 IT Support
               </p>
 
-              <div className="flex items-center justify-center space-x-3 p-3">
+              <div className="mt-3 flex gap-4">
                 <a
                   target="_blank"
                   rel="norefferer"
@@ -72,9 +73,9 @@ export default function Staff() {
               </div>
             </div>
 
-            <div className="group flex transform cursor-pointer flex-col items-center rounded-xl border p-8 transition-colors duration-300 hover:border-transparent hover:bg-blue-600 dark:border-gray-700 dark:hover:border-transparent">
+            <div className="group bg-gradient-to-r from-neutral-800 to-neutral-800 transition-all duration-200 hover:shadow-xl backdrop-blur-sm shadow-lg flex cursor-pointer flex-col items-center rounded-xl p-8">
               <img
-                className="h-32 w-32 rounded-full object-cover ring-4 ring-gray-300"
+                className="h-40 w-40 rounded-full object-cover ring-4 ring-gray-300"
                 src="/img/lintang.png"
                 alt=""
               />
@@ -83,11 +84,11 @@ export default function Staff() {
                 1intan99
               </h1>
 
-              <p className="mt-2 capitalize text-gray-500 group-hover:text-gray-300 dark:text-gray-300">
+              <p className="mt-2 capitalize text-yellow-300">
                 Back-End Developer
               </p>
 
-              <div className="flex items-center justify-center space-x-3 p-3">
+              <div className="mt-3 flex gap-4">
                 <a
                   target="_blank"
                   rel="norefferer"
@@ -113,9 +114,9 @@ export default function Staff() {
               </div>
             </div>
 
-            <div className="group flex transform cursor-pointer flex-col items-center rounded-xl border p-8 transition-colors duration-300 hover:border-transparent hover:bg-blue-600 dark:border-gray-700 dark:hover:border-transparent">
+            <div className="group bg-gradient-to-r from-neutral-800 to-neutral-800 transition-all duration-200 hover:shadow-xl backdrop-blur-sm shadow-lg flex cursor-pointer flex-col items-center rounded-xl p-8">
               <img
-                className="h-32 w-32 rounded-full object-cover ring-4 ring-gray-300"
+                className="h-40 w-40 rounded-full object-cover ring-4 ring-gray-300"
                 src="/img/andri.png"
                 alt=""
               />
@@ -124,11 +125,11 @@ export default function Staff() {
                 Λndri Hermawan
               </h1>
 
-              <p className="mt-2 capitalize text-gray-500 group-hover:text-gray-300 dark:text-gray-300">
+              <p className="mt-2 capitalize text-yellow-300">
                 Front-End Developer
               </p>
 
-              <div className="flex items-center justify-center space-x-3 p-3">
+              <div className="mt-3 flex gap-4">
                 <a
                   target="_blank"
                   rel="norefferer"
@@ -162,12 +163,23 @@ export default function Staff() {
                     className={`h-6 w-6 text-white transition delay-150 duration-300 ease-in-out hover:-translate-y-1 hover:scale-110`}
                   />
                 </a>
+                <a
+                  target="_blank"
+                  rel="norefferer"
+                  href="https://twitter.com/0zX19_19"
+                  className="text-gray-400 shadow-lg transition-all duration-300 ease-out hover:text-gray-900 dark:hover:text-white"
+                >
+                  <img
+                    src="/img/twitter putih.png"
+                    className={`h-6 w-6 text-white transition delay-150 duration-300 ease-in-out hover:-translate-y-1 hover:scale-110`}
+                  />
+                </a>
               </div>
             </div>
 
-            <div className="group flex transform cursor-pointer flex-col items-center rounded-xl border p-8 transition-colors duration-300 hover:border-transparent hover:bg-blue-600 dark:border-gray-700 dark:hover:border-transparent">
+            <div className="group bg-gradient-to-r from-neutral-800 to-neutral-800 transition-all duration-200 hover:shadow-xl backdrop-blur-sm shadow-lg flex cursor-pointer flex-col items-center rounded-xl p-8">
               <img
-                className="h-32 w-32 rounded-full object-cover ring-4 ring-gray-300"
+                className="h-40 w-40 rounded-full object-cover ring-4 ring-gray-300"
                 src="/img/key.png"
                 alt=""
               />
@@ -176,11 +188,11 @@ export default function Staff() {
                 ninjaswf
               </h1>
 
-              <p className="mt-2 capitalize text-gray-500 group-hover:text-gray-300 dark:text-gray-300">
+              <p className="mt-2 capitalize text-yellow-300">
                 Back-End Developer
               </p>
 
-              <div className="flex items-center justify-center space-x-3 p-3">
+              <div className="mt-3 flex gap-4">
                 <a
                   target="_blank"
                   rel="norefferer"
@@ -238,9 +250,9 @@ export default function Staff() {
                 </a>
               </div>
             </div>
-            <div className="group flex transform cursor-pointer flex-col items-center rounded-xl border p-8 transition-colors duration-300 hover:border-transparent hover:bg-blue-600 dark:border-gray-700 dark:hover:border-transparent">
+            <div className="group bg-gradient-to-r from-neutral-800 to-neutral-800 transition-all duration-200 hover:shadow-xl backdrop-blur-sm shadow-lg flex cursor-pointer flex-col items-center rounded-xl p-8">
               <img
-                className="h-32 w-32 rounded-full object-cover ring-4 ring-gray-300"
+                className="h-40 w-40 rounded-full object-cover ring-4 ring-gray-300"
                 src="/img/el.png"
                 alt=""
               />
@@ -249,11 +261,11 @@ export default function Staff() {
                 ElZestia
               </h1>
 
-              <p className="mt-2 capitalize text-gray-500 group-hover:text-gray-300 dark:text-gray-300">
+              <p className="mt-2 capitalize text-yellow-300">
                 Back-End Developer
               </p>
 
-              <div className="flex items-center justify-center space-x-3 p-3">
+              <div className="mt-3 flex gap-4">
                 <a
                   target="_blank"
                   rel="norefferer"
@@ -268,9 +280,9 @@ export default function Staff() {
               </div>
             </div>
 
-            <div className="group flex transform cursor-pointer flex-col items-center rounded-xl border p-8 transition-colors duration-300 hover:border-transparent hover:bg-blue-600 dark:border-gray-700 dark:hover:border-transparent">
+            <div className="group bg-gradient-to-r from-neutral-800 to-neutral-800 transition-all duration-200 hover:shadow-xl backdrop-blur-sm shadow-lg flex cursor-pointer flex-col items-center rounded-xl p-8">
               <img
-                className="h-32 w-32 rounded-full object-cover ring-4 ring-gray-300"
+                className="h-40 w-40 rounded-full object-cover ring-4 ring-gray-300"
                 src="/img/bukanpausorca.png"
                 alt=""
               />
@@ -279,11 +291,11 @@ export default function Staff() {
                 bukanpausorca
               </h1>
 
-              <p className="mt-2 capitalize text-gray-500 group-hover:text-gray-300 dark:text-gray-300">
+              <p className="mt-2 capitalize text-yellow-300">
                 Back-End Developer
               </p>
 
-              <div className="flex items-center justify-center space-x-3 p-3">
+              <div className="mt-3 flex gap-4">
                 <a
                   target="_blank"
                   rel="norefferer"
@@ -291,7 +303,7 @@ export default function Staff() {
                   className="text-gray-400 shadow-lg transition-all duration-300 ease-out hover:text-gray-900 dark:hover:text-white"
                 >
                   <img
-                    src="/img/twitter item.png"
+                    src="/img/twitter putih.png"
                     className={`h-6 w-6 bg-no-repeat text-white transition delay-150 duration-300 ease-in-out hover:-translate-y-1 hover:scale-110`}
                   />
                 </a>
@@ -311,7 +323,7 @@ export default function Staff() {
           </div>
         </div>
       </section>
-      <section className="rounded-b-lg bg-gray-600 py-20 dark:bg-gray-600">
+      <section className="rounded-b-lg bg-gray-600 dark:bg-gray-600">
         <div className="container mx-auto px-6 py-10">
           <h1 className="text-center text-2xl font-semibold capitalize text-gray-700 lg:text-3xl dark:text-white">
             Our Executive Staff
@@ -321,11 +333,11 @@ export default function Staff() {
             <span className="mx-1 inline-block h-1 w-3 rounded-full bg-blue-500"></span>
             <span className="inline-block h-1 w-1 rounded-full bg-blue-500"></span>
           </div>
-          <div className="mt-8 grid grid-cols-1 gap-8 md:grid-cols-2 xl:mt-16 xl:grid-cols-4">
+          <div className="mt-8 grid grid-cols-1 gap-8 md:grid-cols-1 xl:mt-16 xl:grid-cols-2">
             {/* Almera */}
-            <div className="group flex transform cursor-pointer flex-col items-center rounded-xl border p-8 transition-colors duration-300 hover:border-transparent hover:bg-blue-600 dark:border-gray-700 dark:hover:border-transparent">
+            <div className="group bg-gradient-to-r from-neutral-800 to-neutral-800 transition-all duration-200 hover:shadow-xl backdrop-blur-sm shadow-lg flex cursor-pointer flex-col items-center rounded-xl p-8">
               <img
-                className="h-32 w-32 rounded-full object-cover ring-4 ring-gray-300"
+                className="h-40 w-40 rounded-full object-cover ring-4 ring-gray-300"
                 src="/img/almera.png"
                 alt=""
               />
@@ -334,11 +346,11 @@ export default function Staff() {
                 Almera
               </h1>
 
-              <p className="mt-2 capitalize text-gray-500 group-hover:text-gray-300 dark:text-gray-300">
+              <p className="mt-2 capitalize text-yellow-300">
                 Designer
               </p>
 
-              <div className="flex items-center justify-center space-x-3 p-3">
+              <div className="mt-3 flex gap-4">
                 <a
                   target="_blank"
                   rel="norefferer"
@@ -386,9 +398,9 @@ export default function Staff() {
               </div>
             </div>
             {/* Claraaa */}
-            <div className="group flex transform cursor-pointer flex-col items-center rounded-xl border p-8 transition-colors duration-300 hover:border-transparent hover:bg-blue-600 dark:border-gray-700 dark:hover:border-transparent">
+            <div className="group bg-gradient-to-r from-neutral-800 to-neutral-800 transition-all duration-200 hover:shadow-xl backdrop-blur-sm shadow-lg flex cursor-pointer flex-col items-center rounded-xl p-8">
               <img
-                className="h-32 w-32 rounded-full object-cover ring-4 ring-gray-300"
+                className="h-40 w-40 rounded-full object-cover ring-4 ring-gray-300"
                 src="/img/clara.jpg"
                 alt=""
               />
@@ -397,11 +409,11 @@ export default function Staff() {
                 Claraaa
               </h1>
 
-              <p className="mt-2 capitalize text-gray-500 group-hover:text-gray-300 dark:text-gray-300">
+              <p className="mt-2 capitalize text-yellow-300">
                 Marketing
               </p>
 
-              <div className="flex items-center justify-center space-x-3 p-3">
+              <div className="mt-3 flex gap-4">
                 <a
                   target="_blank"
                   rel="norefferer"
