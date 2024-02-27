@@ -81,7 +81,7 @@ body {
   border-radius: 3px;
   box-shadow: inset 0 -2px 0 0 #3f3f46, inset 0 0 1px 3px #18181b,
     0 1px 2px 1px rgba(30, 35, 90, 0.4);
-} */
+}
 
  .discord-bot {
   background: hsl(235, calc(var(--saturation-factor, 1) * 85.6%), 64.7%);
