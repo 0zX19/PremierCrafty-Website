@@ -83,7 +83,7 @@ body {
     0 1px 2px 1px rgba(30, 35, 90, 0.4);
 } */
 
-/* .discord-bot {
+ .discord-bot {
   background: hsl(235, calc(var(--saturation-factor, 1) * 85.6%), 64.7%);
   color: #fff;
   font-size: 0.625rem;
