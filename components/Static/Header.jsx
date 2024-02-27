@@ -1,8 +1,8 @@
-import Link from "next/link";
-import { useEffect, useState, Fragment, useRef } from "react";
-import { useRouter } from "next/router";
 import { Menu, Transition } from "@headlessui/react";
 import { useTheme } from "next-themes";
+import Link from "next/link";
+import { useRouter } from "next/router";
+import { Fragment, useEffect, useState } from "react";
 
 const MobileNavbar = ({ open, setOpen, NavItems }) => {
   const router = useRouter();
@@ -12,26 +12,26 @@ const MobileNavbar = ({ open, setOpen, NavItems }) => {
         onClick={() => setOpen(false)}
         className={`${
           open ? "" : "hidden"
-        } w-full h-full z-50 fixed overflow-none top-0 backdrop-blur-sm lg:hidden`}
+        } overflow-none fixed top-0 z-50 h-full w-full backdrop-blur-sm lg:hidden`}
       />
       <div
         className={`transform ${
           open ? "" : "translate-x-full"
-        } transition-all duration-300 bg-black bg-opacity-90 text-white w-80 fixed rounded-l-xl z-60 right-0 top-0 h-full lg:translate-x-full`}
+        } z-60 fixed right-0 top-0 h-full w-80 rounded-l-xl bg-black bg-opacity-90 text-white transition-all duration-300 lg:translate-x-full`}
       >
-        <div className="relative w-full h-full">
-          <div className="flex justify-between border-b-4 border-white/20 items-center px-5 py-4 justify-content-center">
+        <div className="relative h-full w-full">
+          <div className="justify-content-center flex items-center justify-between border-b-4 border-white/20 px-5 py-4">
             <div className="flex items-center">
               <img
                 href="/"
                 width="33"
-                className="rounded-full icon-glow mr-2"
+                className="icon-glow mr-2 rounded-full"
                 src="/img/crafty.png"
               />
-              <p className="font-extrabold ml-1 text-2xl">Premier Crafty</p>
+              <p className="ml-1 text-2xl font-extrabold">Premier Crafty</p>
             </div>
             <button onClick={() => setOpen(!open)}>
-              <i className="cursor-pointer fa fa-times text-xl text-red-500 mr-2" />
+              <i className="fa fa-times mr-2 cursor-pointer text-xl text-red-500" />
             </button>
           </div>
           {NavItems.filter((a) => a.link).map((item, itemIndex) => (
@@ -40,7 +40,7 @@ const MobileNavbar = ({ open, setOpen, NavItems }) => {
                 key={itemIndex}
                 className={`${
                   router.asPath === item.href ? "bg-white bg-opacity-5" : ""
-                } my-2 cursor-pointer p-4 z-50 opacity-75 hover:opacity-100 text-semibold transition-all duration-150 block`}
+                } text-semibold z-50 my-2 block cursor-pointer p-4 opacity-75 transition-all duration-150 hover:opacity-100`}
               >
                 <i
                   className={`${
@@ -55,7 +55,7 @@ const MobileNavbar = ({ open, setOpen, NavItems }) => {
             <a href={item.href} key={itemIndex}>
               <div
                 key={itemIndex}
-                className={`my-2 cursor-pointer p-4 opacity-75 hover:opacity-100 text-semibold transition-all duration-150 block`}
+                className={`text-semibold my-2 block cursor-pointer p-4 opacity-75 transition-all duration-150 hover:opacity-100`}
               >
                 <i
                   className={`${
@@ -107,23 +107,23 @@ const Header = ({ $, NavItems }) => {
 
   return (
     <>
-      <header className="sticky top-0 z-50 backdrop-blur-xl bg-black/10 shadow-sm">
-        <div className="max-w-7xl px-5 mx-auto py-4 flex items-center justify-between">
+      <header className="sticky top-0 z-50 bg-black/10 shadow-sm backdrop-blur-xl">
+        <div className="mx-auto flex max-w-7xl items-center justify-between px-5 py-4">
           <div className="flex items-center space-x-6">
             <div className="flex items-center space-x-2">
-            <a href="/">
-            <img
-                src="/img/crafty.png"
-                className={`
+              <a href="/">
+                <img
+                  src="/img/crafty.png"
+                  className={`
                 rounded-full 
                 `}
-                width="50"
-                height="50"
-                href="/"
-              />
-                </a>
+                  width="50"
+                  height="50"
+                  href="/"
+                />
+              </a>
             </div>
-            <ul className="hidden lg:flex items-center space-x-4 text-semibold">
+            <ul className="text-semibold hidden items-center space-x-4 lg:flex">
               {NavItems.filter((a) => a.link).map((item, itemIndex) => (
                 <li key={itemIndex}>
                   <Link href={item.href}>
@@ -132,7 +132,7 @@ const Header = ({ $, NavItems }) => {
                         router.asPath === item.href
                           ? "text-white/75 hover:text-amber-500"
                           : "border-black/0 text-white/75 hover:text-amber-500"
-                      } link link-underline outline-none no-underline link-underline-black transition-all duration-200 font-medium pb-3`}
+                      } link-underline link-underline-black link pb-3 font-medium no-underline outline-none transition-all duration-200`}
                     >
                       <i
                         className={`${
@@ -154,7 +154,7 @@ const Header = ({ $, NavItems }) => {
                         router.asPath === item.href
                           ? "text-white/75 hover:text-amber-500"
                           : "border-black/0 text-white/75 hover:text-amber-500"
-                      } link link-underline outline-none no-underline link-underline-black transition-all duration-200 font-medium`}
+                      } link-underline link-underline-black link font-medium no-underline outline-none transition-all duration-200`}
                     >
                       <i
                         className={`${
@@ -170,35 +170,35 @@ const Header = ({ $, NavItems }) => {
               ))}
             </ul>
           </div>
-          <div className="flex items-center space-x-1 relative">
+          <div className="relative flex items-center space-x-1">
             <button
               onClick={() => setOpen(!open)}
               className="
-                                bg-transparent
-                                py-2
-                                px-2
-                                text-white
                                 rounded-md
+                                bg-transparent
+                                px-2
+                                py-2
                                 text-center
-                                lg:hidden
-                                hover:bg-amber-400 hover:bg-opacity-20
+                                text-white
+                                hover:bg-amber-400
+                                hover:bg-opacity-20 lg:hidden
                         "
             >
               <i className={`fa ${open ? "fa-times" : "fa-bars"} text-lg`} />
             </button>
 
             <Link href="https://discord.gg/jTCTEWncAD">
-              <a className="drop-shadow-md w-8 h-8 md:w-11 md:h-11 flex items-center justify-center shadow-lg gap-x-2 shadow-amber-600/20 rounded-xl py-2.5 font-medium bg-gradient-to-tl from-amber-500 to-amber-700 text-white hover:opacity-80 transition-all duration-200 relative">
+              <a className="relative flex h-8 w-8 items-center justify-center gap-x-2 rounded-xl bg-gradient-to-tl from-amber-500 to-amber-700 py-2.5 font-medium text-white shadow-lg shadow-amber-600/20 drop-shadow-md transition-all duration-200 hover:opacity-80 md:h-11 md:w-11">
                 <i className="fa-brands fa-discord text-zin-900" />
               </a>
             </Link>
             <Link href="https://www.paypal.com/paypalme/andrih1997">
-              <a className="drop-shadow-md w-8 h-8 md:w-11 md:h-11 flex items-center justify-center shadow-lg gap-x-2 shadow-amber-600/20 rounded-xl py-2.5 font-medium bg-gradient-to-tl from-amber-500 to-amber-700 text-white hover:opacity-80 transition-all duration-200 relative">
+              <a className="relative flex h-8 w-8 items-center justify-center gap-x-2 rounded-xl bg-gradient-to-tl from-amber-500 to-amber-700 py-2.5 font-medium text-white shadow-lg shadow-amber-600/20 drop-shadow-md transition-all duration-200 hover:opacity-80 md:h-11 md:w-11">
                 <i className="fa-brands fa-paypal text-zin-900" />
               </a>
             </Link>
             <Link href="/FAQs">
-              <a className="drop-shadow-md w-8 h-8 md:w-11 md:h-11 flex items-center justify-center shadow-lg gap-x-2 shadow-amber-600/20 rounded-xl py-2.5 font-medium bg-gradient-to-tl from-amber-500 to-amber-700 text-white hover:opacity-80 transition-all duration-200 relative">
+              <a className="relative flex h-8 w-8 items-center justify-center gap-x-2 rounded-xl bg-gradient-to-tl from-amber-500 to-amber-700 py-2.5 font-medium text-white shadow-lg shadow-amber-600/20 drop-shadow-md transition-all duration-200 hover:opacity-80 md:h-11 md:w-11">
                 <i className="fa fa-question-circle text-zin-900" />
               </a>
             </Link>
@@ -207,14 +207,14 @@ const Header = ({ $, NavItems }) => {
                 <Menu.Button>
                   <div
                     onClick={() => setColors(!colors)}
-                    className="bg-gradient-to-tl from-amber-500 to-amber-700 text-white w-8 h-8 md:w-11 md:h-11 flex-none rounded-xl hover:opacity-80 transition-all duration-200 relative"
+                    className="relative h-8 w-8 flex-none rounded-xl bg-gradient-to-tl from-amber-500 to-amber-700 text-white transition-all duration-200 hover:opacity-80 md:h-11 md:w-11"
                   >
-                    <div className="flex w-full h-full items-center justify-center">
+                    <div className="flex h-full w-full items-center justify-center">
                       <i className="far fa-swatchbook text-zin-900" />
                       {!isDiscovered && (
                         <>
-                          <div className="absolute animate-ping -top-0.5 -right-0.5 w-3 h-3 bg-gradient-to-br from-red-600 to-red-700 rounded-full" />
-                          <div className="absolute -top-0.5 -right-0.5 w-3 h-3 bg-gradient-to-br from-red-600 to-red-700 rounded-full" />
+                          <div className="absolute -right-0.5 -top-0.5 h-3 w-3 animate-ping rounded-full bg-gradient-to-br from-red-600 to-red-700" />
+                          <div className="absolute -right-0.5 -top-0.5 h-3 w-3 rounded-full bg-gradient-to-br from-red-600 to-red-700" />
                         </>
                       )}
                     </div>
@@ -232,29 +232,29 @@ const Header = ({ $, NavItems }) => {
                 leaveTo="transform opacity-0 scale-95"
               >
                 <Menu.Items
-                  className="absolute z-50 text-base right-0 p-1 w-56 mt-2 origin-top-right border bg-white border-black/10 dark:border-white/10 dark:bg-black rounded-md shadow-lg ring-1 ring-black ring-opacity-5 focus:outline-none"
+                  className="absolute right-0 z-50 mt-2 w-56 origin-top-right rounded-md border border-black/10 bg-white p-1 text-base shadow-lg ring-1 ring-black ring-opacity-5 focus:outline-none dark:border-white/10 dark:bg-black"
                   static
                 >
-                  <div className="px-1 py-2 space-y-1">
+                  <div className="space-y-1 px-1 py-2">
                     {colorsThemes.map((th, thIdx) => (
                       <Menu.Item key={thIdx}>
                         <button
                           onClick={() => ChangeColor(th.id)}
-                          className={`group flex rounded-md items-center w-full px-3 py-2 transition-all duration-150 ${
+                          className={`group flex w-full items-center rounded-md px-3 py-2 transition-all duration-150 ${
                             theme === th.id
-                              ? `text-white bg-500 shadow-md shadow-violet-500/10`
-                              : "text-black/75 dark:text-white/75 hover:text-black/100 dark:hover:text-white/100 hover:bg-gray-100/50 dark:hover:bg-gray-800/20"
+                              ? `bg-500 text-white shadow-md shadow-violet-500/10`
+                              : "text-black/75 hover:bg-gray-100/50 hover:text-black/100 dark:text-white/75 dark:hover:bg-gray-800/20 dark:hover:text-white/100"
                           } `}
                         >
-                          <div className="w-full flex items-center justify-between">
+                          <div className="flex w-full items-center justify-between">
                             <span>{th.label} </span>
                             <i
                               className={`${
                                 theme === th.id
                                   ? "border-white dark:border-black"
                                   : "border-black/0"
-                              } rounded-full fad fa-circle text-500-${String(
-                                th.color
+                              } fad fa-circle rounded-full text-500-${String(
+                                th.color,
                               )} mr-1`}
                             />
                           </div>

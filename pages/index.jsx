@@ -5,20 +5,22 @@ import { BsBoxArrowRight } from "react-icons/bs";
 import Type from "./Type.jsx";
 
 export default function Index() {
-
   return (
     <>
       <div className="pt-20" />
-      <div className="relative flex-col items-center max-w-screen-xl md:px-5 mx-auto md:flex-row py-6 sm:py-5 md:grid-rows-1 grid-cols-1 sm:grid-cols-1 sm:grid-flow-col grid grid-flow-row">
-        <div className="relative gap-4 items-center md:px-5 py-6 sm:py-5 grid-cols-1 lg:grid-cols-2 grid">
-          <div className="flex flex-col justify-center items-start row-start-2 sm:row-start-1 gap-x-8 animation-timing-function animate-fade-right animate-once animate-ease-in-out animate-alternate animate-fill-backwards">
-            <h1 className="text-white text-4xl md:text-5xl font-extrabold leading-tighter tracking-tighter mb-4">
-              Premier <span className="bg-clip-text text-transparent bg-gradient-to-r from-blue-500 to-teal-400">Crafty</span>
+      <div className="relative mx-auto grid max-w-screen-xl grid-flow-row grid-cols-1 flex-col items-center py-6 sm:grid-flow-col sm:grid-cols-1 sm:py-5 md:grid-rows-1 md:flex-row md:px-5">
+        <div className="relative grid grid-cols-1 items-center gap-4 py-6 sm:py-5 md:px-5 lg:grid-cols-2">
+          <div className="animation-timing-function row-start-2 flex animate-fade-right flex-col items-start justify-center gap-x-8 animate-alternate animate-fill-backwards animate-once animate-ease-in-out sm:row-start-1">
+            <h1 className="leading-tighter mb-4 text-4xl font-extrabold tracking-tighter text-white md:text-5xl">
+              Premier{" "}
+              <span className="bg-gradient-to-r from-blue-500 to-teal-400 bg-clip-text text-transparent">
+                Crafty
+              </span>
             </h1>
-            <p className="text-blue-500 hover:text-blue-500 bg-stone-50 dark:bg-stone-50 hover:dark:bg-stone-50 rounded-lg px-3 bg-cover text-2xl md:text-4xl font-extrabold leading-tighter tracking-tighter mb-2">
+            <p className="leading-tighter mb-2 rounded-lg bg-stone-50 bg-cover px-3 text-2xl font-extrabold tracking-tighter text-blue-500 hover:text-blue-500 md:text-4xl dark:bg-stone-50 hover:dark:bg-stone-50">
               <Type />
             </p>
-            <p className="antialiased mt-4 mb-4 text-lg text-gray-300 leading-tighter tracking-tighter font-semibold">
+            <p className="leading-tighter mb-4 mt-4 text-lg font-semibold tracking-tighter text-gray-300 antialiased">
               <a className="font-semibold text-gray-300">
                 Welcome to Premier Crafty, a place that provides server building
                 services
@@ -29,32 +31,32 @@ export default function Index() {
                 attractive
               </a>
             </p>
-            <div className="flex flex-col space-y-5 sm:items-center sm:justify-center sm:flex-row sm:space-y-0 sm:space-x-4 lg:justify-start">
+            <div className="flex flex-col space-y-5 sm:flex-row sm:items-center sm:justify-center sm:space-x-4 sm:space-y-0 lg:justify-start">
               <a target="__blank" href="https://discord.gg/GYNcxGSQ4B">
-                <button className="font-semibold mt-2 flex justify-between text-white bg-gradient-to-r from-cyan-500 to-blue-500 hover:bg-gradient-to-bl focus:ring-4 focus:outline-none focus:ring-cyan-300 dark:focus:ring-cyan-800 rounded-lg text-sm text-center py-3 lg:py-4 px-12 lg:px-13 items-center hover:bg-indigo-500 delay-150 drop-shadow-2xl">
+                <button className="lg:px-13 mt-2 flex items-center justify-between rounded-lg bg-gradient-to-r from-cyan-500 to-blue-500 px-12 py-3 text-center text-sm font-semibold text-white drop-shadow-2xl delay-150 hover:bg-indigo-500 hover:bg-gradient-to-bl focus:outline-none focus:ring-4 focus:ring-cyan-300 lg:py-4 dark:focus:ring-cyan-800">
                   <i
-                    className={`cursor-pointer fa-brands fa-discord fa-sm text-white mr-2`}
+                    className={`fa-brands fa-discord fa-sm mr-2 cursor-pointer text-white`}
                   />
                   Join Our Server
                 </button>
               </a>
               <a href="/FAQs">
-                <button className="font-semibold mt-2 flex justify-between text-white bg-gradient-to-r from-cyan-500 to-blue-500 hover:bg-gradient-to-bl focus:ring-4 focus:outline-none focus:ring-cyan-300 dark:focus:ring-cyan-800 rounded-lg text-sm text-center py-3 lg:py-4 px-12 lg:px-13 items-center hover:bg-indigo-500 delay-150 drop-shadow-2xl">
+                <button className="lg:px-13 mt-2 flex items-center justify-between rounded-lg bg-gradient-to-r from-cyan-500 to-blue-500 px-12 py-3 text-center text-sm font-semibold text-white drop-shadow-2xl delay-150 hover:bg-indigo-500 hover:bg-gradient-to-bl focus:outline-none focus:ring-4 focus:ring-cyan-300 lg:py-4 dark:focus:ring-cyan-800">
                   <i
-                    className={`cursor-pointer fa fa-question-circle fa-sm text-white mr-2`}
+                    className={`fa fa-question-circle fa-sm mr-2 cursor-pointer text-white`}
                   />
                   FAQs
                 </button>
               </a>
             </div>
           </div>
-          <div className="flex md:flex sm:flex w-full justify-center">
+          <div className="flex w-full justify-center sm:flex md:flex">
             <div className="w-full justify-between">
               <span className="undrag pointer-events-none -top-[10vw] h-[29vw] items-center justify-between shadow-2xl">
                 <img
                   width="650"
                   src="/img/banner2.jpg"
-                  className="rounded-lg w-full drop-shadow-xl animation-timing-function animate-fade-left animate-once animate-ease-in-out animate-alternate animate-fill-backwards"
+                  className="animation-timing-function w-full animate-fade-left rounded-lg drop-shadow-xl animate-alternate animate-fill-backwards animate-once animate-ease-in-out"
                 />
               </span>
             </div>
@@ -63,23 +65,23 @@ export default function Index() {
       </div>
       <div className="py-14" />
 
-      <div className="relative flex-col items-center max-w-screen-xl md:px-5 mx-auto md:flex-row py-6 sm:py-5 md:grid-rows-1 grid-cols-1 sm:grid-cols-1 sm:grid-flow-col grid grid-flow-row">
-        <div className="flex flex-col justify-center items-center">
-          <div className="ring-2 ring-blue-500 bg-gradient-to-br bg-neutral-800/10 hover:bg-neutral-800/20 p-5 shadow-lg hover:shadow-xl rounded-xl">
+      <div className="relative mx-auto grid max-w-screen-xl grid-flow-row grid-cols-1 flex-col items-center py-6 sm:grid-flow-col sm:grid-cols-1 sm:py-5 md:grid-rows-1 md:flex-row md:px-5">
+        <div className="flex flex-col items-center justify-center">
+          <div className="rounded-xl bg-neutral-800/10 bg-gradient-to-br p-5 shadow-lg ring-2 ring-blue-500 hover:bg-neutral-800/20 hover:shadow-xl">
             <div className="">
-              <h1 className="animateHeader text-lg font-semibold text-white/90 mt-2 text-left">
+              <h1 className="animateHeader mt-2 text-left text-lg font-semibold text-white/90">
                 Premier Crafty is a Market Server for your discord server and
                 user needs, we also provide other services such as Top Up
                 Diamond Mobile Legend and Premium App, please check the Product
                 Category to see some of the services we provide. Some of the
                 provisions that we apply include:
               </h1>
-              <div className="flex justify-center mx-auto mt-6">
-                <span className="inline-block w-40 h-1 bg-blue-500 rounded-full"></span>
-                <span className="inline-block w-3 h-1 mx-1 bg-blue-500 rounded-full"></span>
-                <span className="inline-block w-1 h-1 bg-blue-500 rounded-full"></span>
+              <div className="mx-auto mt-6 flex justify-center">
+                <span className="inline-block h-1 w-40 rounded-full bg-blue-500"></span>
+                <span className="mx-1 inline-block h-1 w-3 rounded-full bg-blue-500"></span>
+                <span className="inline-block h-1 w-1 rounded-full bg-blue-500"></span>
               </div>
-              <p className="mt-5 text-left list-inside text-white font-semibold">
+              <p className="mt-5 list-inside text-left font-semibold text-white">
                 1. Shop Open Order from 9.00 AM - 22.00 PM
                 <div className="py-2"></div>
                 2. If the customer opens the ticket above our open order hours,
@@ -97,19 +99,21 @@ export default function Index() {
       </div>
       <div className="py-14" />
       <div className="py-20">
-        <div className="relative   flex-col items-center max-w-screen-xl px-5 mx-auto md:flex-row sm:px-6 p-8 py-6 sm:py-5 md:grid-rows-1 grid-cols-1 sm:grid-cols-2 sm:grid-flow-col grid grid-flow-row">
-          <div className="flex md:flex sm:flex w-full">
-            <div className="w-full md:full">
+        <div className="relative   mx-auto grid max-w-screen-xl grid-flow-row grid-cols-1 flex-col items-center p-8 px-5 py-6 sm:grid-flow-col sm:grid-cols-2 sm:px-6 sm:py-5 md:grid-rows-1 md:flex-row">
+          <div className="flex w-full sm:flex md:flex">
+            <div className="md:full w-full">
               <span className="undrag pointer-events-none -top-[10vw] h-[34vw] items-center justify-items-end">
                 <img width="600" src="/img/discordbot.png"></img>
               </span>
             </div>
           </div>
-          <div className="flex flex-col justify-center items-start row-start-2 sm:row-start-1 mr-9 py-6 sm:py-5">
-            <h1 className="text-4xl md:text-5xl font-extrabold leading-tighter tracking-tighter">
-              <span className="bg-clip-text text-transparent bg-gradient-to-r from-blue-500 to-teal-400">Discord bot</span>
+          <div className="row-start-2 mr-9 flex flex-col items-start justify-center py-6 sm:row-start-1 sm:py-5">
+            <h1 className="leading-tighter text-4xl font-extrabold tracking-tighter md:text-5xl">
+              <span className="bg-gradient-to-r from-blue-500 to-teal-400 bg-clip-text text-transparent">
+                Discord bot
+              </span>
             </h1>
-            <p className="antialiased text-black-500 mt-4 mb-6 text-lg text-white font-semibold">
+            <p className="text-black-500 mb-6 mt-4 text-lg font-semibold text-white antialiased">
               {" "}
               We serve custom discord bot with features choosen by customers.
             </p>
@@ -118,19 +122,21 @@ export default function Index() {
 
         <div className="py-10" />
 
-        <div className="relative  flex-col items-center max-w-screen-xl px-5 mx-auto md:flex-row sm:px-6 p-8 py-6 sm:py-5 md:grid-rows-1 grid-cols-1 sm:grid-cols-2 sm:grid-flow-col grid grid-flow-row">
-          <div className="flex flex-col justify-center items-start row-start-2 sm:row-start-1 mr-9 py-6 sm:py-5">
-            <h1 className="text-4xl md:text-5xl font-extrabold leading-tighter tracking-tighter">
-              <span className="bg-clip-text text-transparent bg-gradient-to-r from-blue-500 to-teal-400">Source code</span>
+        <div className="relative  mx-auto grid max-w-screen-xl grid-flow-row grid-cols-1 flex-col items-center p-8 px-5 py-6 sm:grid-flow-col sm:grid-cols-2 sm:px-6 sm:py-5 md:grid-rows-1 md:flex-row">
+          <div className="row-start-2 mr-9 flex flex-col items-start justify-center py-6 sm:row-start-1 sm:py-5">
+            <h1 className="leading-tighter text-4xl font-extrabold tracking-tighter md:text-5xl">
+              <span className="bg-gradient-to-r from-blue-500 to-teal-400 bg-clip-text text-transparent">
+                Source code
+              </span>
             </h1>
-            <p className="antialiased text-black-500 mt-4 mb-6 text-lg text-white font-semibold">
+            <p className="text-black-500 mb-6 mt-4 text-lg font-semibold text-white antialiased">
               {" "}
               We also serve discord bot source code with features choosen by
               customers. Completely made by us with our licence.
             </p>
           </div>
-          <div className="flex md:flex sm:flex w-full">
-            <div className="w-full md:full">
+          <div className="flex w-full sm:flex md:flex">
+            <div className="md:full w-full">
               <span className="undrag pointer-events-none -top-[10vw] h-[34vw] items-center justify-items-end">
                 <img width="600" height="512" src="/img/dev.png"></img>
               </span>
@@ -140,19 +146,21 @@ export default function Index() {
         {/* Akhir Source code */}
         <div className="py-10" />
         {/* Template code */}
-        <div className="relative  flex-col items-center max-w-screen-xl px-5 mx-auto md:flex-row sm:px-6 p-8 py-6 sm:py-5 md:grid-rows-1 grid-cols-1 sm:grid-cols-2 sm:grid-flow-col grid grid-flow-row">
-          <div className="flex md:flex sm:flex w-full">
-            <div className="w-full md:full">
+        <div className="relative  mx-auto grid max-w-screen-xl grid-flow-row grid-cols-1 flex-col items-center p-8 px-5 py-6 sm:grid-flow-col sm:grid-cols-2 sm:px-6 sm:py-5 md:grid-rows-1 md:flex-row">
+          <div className="flex w-full sm:flex md:flex">
+            <div className="md:full w-full">
               <span className="undrag pointer-events-none -top-[10vw] h-[34vw] items-center justify-items-end">
                 <img width="600" height="512" src="/img/templatecode.png"></img>
               </span>
             </div>
           </div>
-          <div className="flex flex-col justify-center items-start row-start-2 sm:row-start-1 mr-9 py-6 sm:py-5">
-            <h1 className="text-4xl md:text-5xl font-extrabold leading-tighter tracking-tighter">
-              <span className="bg-clip-text text-transparent bg-gradient-to-r from-blue-500 to-teal-400">Template code</span>
+          <div className="row-start-2 mr-9 flex flex-col items-start justify-center py-6 sm:row-start-1 sm:py-5">
+            <h1 className="leading-tighter text-4xl font-extrabold tracking-tighter md:text-5xl">
+              <span className="bg-gradient-to-r from-blue-500 to-teal-400 bg-clip-text text-transparent">
+                Template code
+              </span>
             </h1>
-            <p className="antialiased text-black-500 mt-4 mb-6 text-lg text-white font-semibold">
+            <p className="text-black-500 mb-6 mt-4 text-lg font-semibold text-white antialiased">
               {" "}
               Template code mean ready to use to your discord bot, you can check
               from our official and particular bots.
@@ -162,19 +170,21 @@ export default function Index() {
         {/* Akhir Template code */}
         <div className="py-10" />
         {/* Server Builder */}
-        <div className="relative   flex-col items-center max-w-screen-xl px-5 mx-auto md:flex-row sm:px-6 p-8 py-6 sm:py-5 md:grid-rows-1 grid-cols-1 sm:grid-cols-2 sm:grid-flow-col grid grid-flow-row">
-          <div className="flex flex-col justify-center items-start row-start-2 sm:row-start-1 mr-9 py-6 sm:py-5">
-            <h1 className="text-4xl md:text-5xl font-extrabold leading-tighter tracking-tighter">
-              <span className="bg-clip-text text-transparent bg-gradient-to-r from-blue-500 to-teal-400">Server Builder</span>
+        <div className="relative   mx-auto grid max-w-screen-xl grid-flow-row grid-cols-1 flex-col items-center p-8 px-5 py-6 sm:grid-flow-col sm:grid-cols-2 sm:px-6 sm:py-5 md:grid-rows-1 md:flex-row">
+          <div className="row-start-2 mr-9 flex flex-col items-start justify-center py-6 sm:row-start-1 sm:py-5">
+            <h1 className="leading-tighter text-4xl font-extrabold tracking-tighter md:text-5xl">
+              <span className="bg-gradient-to-r from-blue-500 to-teal-400 bg-clip-text text-transparent">
+                Server Builder
+              </span>
             </h1>
-            <p className="antialiased text-black-500 mt-4 mb-6 text-lg text-white font-semibold">
+            <p className="text-black-500 mb-6 mt-4 text-lg font-semibold text-white antialiased">
               {" "}
               You want to build a discord server but dont know how to setup? We
               can help you with experienced staff.
             </p>
           </div>
-          <div className="flex md:flex sm:flex w-full">
-            <div className="w-full md:full">
+          <div className="flex w-full sm:flex md:flex">
+            <div className="md:full w-full">
               <span className="undrag pointer-events-none -top-[10vw] h-[34vw] items-center justify-items-end">
                 <img width="600" height="512" src="/img/discordbot.png"></img>
               </span>
@@ -184,19 +194,21 @@ export default function Index() {
         {/* Akhir Server Builder */}
         <div className="py-10" />
         {/* Apps Premium */}
-        <div className="relative   flex-col items-center max-w-screen-xl px-5 mx-auto md:flex-row sm:px-6 p-8 py-6 sm:py-5 md:grid-rows-1 grid-cols-1 sm:grid-cols-2 sm:grid-flow-col grid grid-flow-row">
-          <div className="flex md:flex sm:flex w-full">
-            <div className="w-full md:full">
+        <div className="relative   mx-auto grid max-w-screen-xl grid-flow-row grid-cols-1 flex-col items-center p-8 px-5 py-6 sm:grid-flow-col sm:grid-cols-2 sm:px-6 sm:py-5 md:grid-rows-1 md:flex-row">
+          <div className="flex w-full sm:flex md:flex">
+            <div className="md:full w-full">
               <span className="undrag pointer-events-none -top-[10vw] h-[34vw] items-center justify-items-end">
                 <img width="600" height="512" src="/img/premiumapp.png"></img>
               </span>
             </div>
           </div>
-          <div className="flex flex-col justify-center items-start row-start-2 sm:row-start-1 mr-9 py-6 sm:py-5">
-            <h1 className="text-4xl md:text-5xl font-extrabold leading-tighter tracking-tighter">
-              <span className="bg-clip-text text-transparent bg-gradient-to-r from-blue-500 to-teal-400">Apps Premium</span>
+          <div className="row-start-2 mr-9 flex flex-col items-start justify-center py-6 sm:row-start-1 sm:py-5">
+            <h1 className="leading-tighter text-4xl font-extrabold tracking-tighter md:text-5xl">
+              <span className="bg-gradient-to-r from-blue-500 to-teal-400 bg-clip-text text-transparent">
+                Apps Premium
+              </span>
             </h1>
-            <p className="antialiased text-black-500 mt-4 mb-6 text-lg text-white font-semibold">
+            <p className="text-black-500 mb-6 mt-4 text-lg font-semibold text-white antialiased">
               You're watching a video or listening to a song through the media
               application but bothered by the number of ads? we can provide a
               variety of premium applications to free you from the many ads.
@@ -206,18 +218,20 @@ export default function Index() {
         {/* Akhir Apps Premium */}
         <div className="py-10" />
         {/* Graphic Design */}
-        <div className="relative   flex-col items-center max-w-screen-xl px-5 mx-auto md:flex-row sm:px-6 p-8 py-6 sm:py-5 md:grid-rows-1 grid-cols-1 sm:grid-cols-2 sm:grid-flow-col grid grid-flow-row">
-          <div className="flex flex-col justify-center items-start row-start-2 sm:row-start-1 mr-9 py-6 sm:py-5">
-            <h1 className="text-4xl md:text-5xl font-extrabold leading-tighter tracking-tighter">
-              <span className="bg-clip-text text-transparent bg-gradient-to-r from-blue-500 to-teal-400">Graphic Design</span>
+        <div className="relative   mx-auto grid max-w-screen-xl grid-flow-row grid-cols-1 flex-col items-center p-8 px-5 py-6 sm:grid-flow-col sm:grid-cols-2 sm:px-6 sm:py-5 md:grid-rows-1 md:flex-row">
+          <div className="row-start-2 mr-9 flex flex-col items-start justify-center py-6 sm:row-start-1 sm:py-5">
+            <h1 className="leading-tighter text-4xl font-extrabold tracking-tighter md:text-5xl">
+              <span className="bg-gradient-to-r from-blue-500 to-teal-400 bg-clip-text text-transparent">
+                Graphic Design
+              </span>
             </h1>
-            <p className="antialiased text-black-500 mt-4 mb-6 text-lg text-white font-semibold">
+            <p className="text-black-500 mb-6 mt-4 text-lg font-semibold text-white antialiased">
               If you need some graphic design for your discord server or any
               productions, we serve any design you need.
             </p>
           </div>
-          <div className="flex md:flex sm:flex w-full">
-            <div className="w-full md:full">
+          <div className="flex w-full sm:flex md:flex">
+            <div className="md:full w-full">
               <span className="undrag pointer-events-none -top-[10vw] h-[34vw] items-center justify-items-end">
                 <img
                   width="600"
@@ -231,21 +245,24 @@ export default function Index() {
         {/* Akhir Graphic Design */}
       </div>
 
-      <div className="relative flex-col items-center max-w-screen-xl md:px-5 mx-auto md:flex-row py-6 sm:py-5 md:grid-rows-1 grid-cols-1 sm:grid-cols-1 sm:grid-flow-col grid grid-flow-row">
-        <section className="ring-2 ring-blue-500 bg-gradient-to-br from-neutral-900/90 to-neutral-900/50 rounded-lg">
-          <div className="container flex flex-col justify-center px-4 py-8 mx-auto md:p-8">
-            <h2 className="text-2xl font-semibold sm:text-4xl text-white">
-              Frequently Asked <span class="bg-clip-text text-transparent bg-gradient-to-r from-blue-500 to-teal-400">Questions</span>
+      <div className="relative mx-auto grid max-w-screen-xl grid-flow-row grid-cols-1 flex-col items-center py-6 sm:grid-flow-col sm:grid-cols-1 sm:py-5 md:grid-rows-1 md:flex-row md:px-5">
+        <section className="rounded-lg bg-gradient-to-br from-neutral-900/90 to-neutral-900/50 ring-2 ring-blue-500">
+          <div className="container mx-auto flex flex-col justify-center px-4 py-8 md:p-8">
+            <h2 className="text-2xl font-semibold text-white sm:text-4xl">
+              Frequently Asked{" "}
+              <span className="bg-gradient-to-r from-blue-500 to-teal-400 bg-clip-text text-transparent">
+                Questions
+              </span>
             </h2>
-            <p className="mt-4 mb-8 text-gray-400 dark:text-gray-400">
+            <p className="mb-8 mt-4 text-gray-400 dark:text-gray-400">
               FAQs Source Code
             </p>
             <div className="space-y-4">
-              <details className="w-full border rounded-lg">
-                <summary className="px-4 py-6 focus:outline-none focus-visible:ri text-white font-semibold">
+              <details className="w-full rounded-lg border">
+                <summary className="focus-visible:ri px-4 py-6 font-semibold text-white focus:outline-none">
                   What is Source Code?
                 </summary>
-                <p className="px-4 py-6 pt-0 ml-4 -mt-4 text-gray-400 dark:text-gray-400 font-semibold">
+                <p className="-mt-4 ml-4 px-4 py-6 pt-0 font-semibold text-gray-400 dark:text-gray-400">
                   Source Code is a pure code that has been made in such a way
                   and its logic by the{" "}
                   <a className="text-purple-600 hover:underline dark:text-purple-500">
@@ -258,21 +275,21 @@ export default function Index() {
                   team.
                 </p>
               </details>
-              <details className="w-full border rounded-lg">
-                <summary className="px-4 py-6 focus:outline-none focus-visible:ri text-white font-semibold">
+              <details className="w-full rounded-lg border">
+                <summary className="focus-visible:ri px-4 py-6 font-semibold text-white focus:outline-none">
                   Can I get a source code?
                 </summary>
-                <p className="px-4 py-6 pt-0 ml-4 -mt-4 text-gray-400 dark:text-gray-400 font-semibold">
+                <p className="-mt-4 ml-4 px-4 py-6 pt-0 font-semibold text-gray-400 dark:text-gray-400">
                   Of course you can, you can request to get a source code if you
                   buy a discord bot product that we sell. And also you must obey
                   the applicable regulations if you want to get a source code.
                 </p>
               </details>
-              <details className="w-full border rounded-lg">
-                <summary className="px-4 py-6 focus:outline-none focus-visible:ri text-white font-semibold">
+              <details className="w-full rounded-lg border">
+                <summary className="focus-visible:ri px-4 py-6 font-semibold text-white focus:outline-none">
                   Are there additional costs if you take the source code?
                 </summary>
-                <p className="px-4 py-6 pt-0 ml-4 -mt-4 text-gray-400 dark:text-gray-400 font-semibold">
+                <p className="-mt-4 ml-4 px-4 py-6 pt-0 font-semibold text-gray-400 dark:text-gray-400">
                   There, you can ask further questions on the ticket that you
                   will make later.
                 </p>

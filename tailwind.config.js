@@ -62,7 +62,7 @@ module.exports = {
     require("flowbite/plugin"),
     require("preline/plugin"),
     require("tailwindcss-animate"),
-    require('tailwindcss-animated'),
+    require("tailwindcss-animated"),
     require("daisyui"),
   ],
 };

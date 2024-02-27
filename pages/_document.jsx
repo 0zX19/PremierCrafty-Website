@@ -5,6 +5,8 @@ class MyDocument extends Document {
     return (
       <Html>
         <Head>
+          <title>Premier Crafty - Development</title>
+
           <meta itemProp="name" content="Premier Crafty" />
           <meta
             itemProp="description"
@@ -18,7 +20,6 @@ class MyDocument extends Document {
             name="description"
             content="Indonesian Market and Developers Team. Serving everything you need for your discord server. Starting Discord Bot Commissions, Server Builder, etc."
           />
-          <title>Premier Crafty - Development</title>
           <meta name="twitter:card" content="summary" />
           <meta name="twitter:site" content="@PremierCrafty" />
           <meta name="twitter:creator" content="@PremierCrafty" />
@@ -50,6 +51,7 @@ class MyDocument extends Document {
           />
           <link rel="stylesheet" href="/css/nprogress.css" />
         </Head>
+
         <body>
           <Main />
           <NextScript
@@ -60,8 +62,8 @@ class MyDocument extends Document {
                 <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js" />
                 <script src="/js/main.js?i=2" />
                 <script src="./node_modules/preline/dist/preline.js" />
-                <script src="https://cdn.tailwindcss.com"/>
-                <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"/>
+                <script src="https://cdn.tailwindcss.com" />
+                <script src="https://unpkg.com/aos@2.3.1/dist/aos.js" />
               </>
             }
           />

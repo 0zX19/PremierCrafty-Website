@@ -1,5 +1,5 @@
-import React, { useState } from "react";
 import FsLightbox from "fslightbox-react";
+import React, { useState } from "react";
 
 export default function gallery() {
   const [toggler, setToggler] = useState(false);
@@ -7,56 +7,56 @@ export default function gallery() {
   return (
     <>
       <div className="py-10"></div>
-      <h1 className="text-2xl font-semibold text-center text-white capitalize lg:text-3xl dark:text-white animate-flip-up animate-once animate-ease-in animate-normal">
+      <h1 className="animate-flip-up text-center text-2xl font-semibold capitalize text-white animate-normal animate-once animate-ease-in lg:text-3xl dark:text-white">
         Gallery
       </h1>
 
-      <div className="flex justify-center mx-auto mt-6">
-        <span className="inline-block w-40 h-1 bg-blue-500 rounded-full"></span>
-        <span className="inline-block w-3 h-1 mx-1 bg-blue-500 rounded-full"></span>
-        <span className="inline-block w-1 h-1 bg-blue-500 rounded-full"></span>
+      <div className="mx-auto mt-6 flex justify-center">
+        <span className="inline-block h-1 w-40 rounded-full bg-blue-500"></span>
+        <span className="mx-1 inline-block h-1 w-3 rounded-full bg-blue-500"></span>
+        <span className="inline-block h-1 w-1 rounded-full bg-blue-500"></span>
       </div>
       <a
         target="_blank"
         rel="norefferer"
         href="https://discord.com/users/955101736245264425"
       >
-        <p className="font-semibold max-w-2xl mx-auto mt-6 text-center text-gray-500 dark:text-gray-300 animate-flip-up animate-once animate-ease-in animate-normal">
+        <p className="mx-auto mt-6 max-w-2xl animate-flip-up text-center font-semibold text-gray-500 animate-normal animate-once animate-ease-in dark:text-gray-300">
           This is a work created by{" "}
           <span className="text-indigo-600">Almera</span>
         </p>
       </a>
       <div className="py-20" />
       <button onClick={() => setToggler(!toggler)}>
-        <div className="relative h-full flex-col grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 xl:grid-cols-5 gap-1">
-          <div className="aspect-square max-w-lg rounded lg:mx-auto md:mx-auto mx-auto w-full overflow-hidden hover:scale-100">
+        <div className="relative grid h-full grid-cols-2 flex-col gap-1 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 xl:grid-cols-5">
+          <div className="mx-auto aspect-square w-full max-w-lg overflow-hidden rounded hover:scale-100 md:mx-auto lg:mx-auto">
             <img src="/img/takberjudul.png" width="445" height="400" />
           </div>
-          <div className="aspect-square max-w-lg rounded lg:mx-auto md:mx-auto mx-auto w-full overflow-hidden hover:scale-100">
+          <div className="mx-auto aspect-square w-full max-w-lg overflow-hidden rounded hover:scale-100 md:mx-auto lg:mx-auto">
             <img src="/img/The Pier.png" width="445" height="400" />
           </div>
-          <div className="aspect-square max-w-lg rounded lg:mx-auto md:mx-auto mx-auto w-full overflow-hidden hover:scale-100">
+          <div className="mx-auto aspect-square w-full max-w-lg overflow-hidden rounded hover:scale-100 md:mx-auto lg:mx-auto">
             <img src="/img/2.png" width="445" height="400" />
           </div>
-          <div className="aspect-square max-w-lg rounded lg:mx-auto md:mx-auto mx-auto w-full overflow-hidden hover:scale-100">
+          <div className="mx-auto aspect-square w-full max-w-lg overflow-hidden rounded hover:scale-100 md:mx-auto lg:mx-auto">
             <img src="/img/koper.png" width="445" height="400" />
           </div>
-          <div className="aspect-square max-w-lg rounded lg:mx-auto md:mx-auto mx-auto w-full overflow-hidden hover:scale-100">
+          <div className="mx-auto aspect-square w-full max-w-lg overflow-hidden rounded hover:scale-100 md:mx-auto lg:mx-auto">
             <img src="/img/waifumoe.jpeg" width="445" height="400" />
           </div>
-          <div className="aspect-square max-w-lg rounded lg:mx-auto md:mx-auto mx-auto w-full overflow-hidden hover:scale-100">
+          <div className="mx-auto aspect-square w-full max-w-lg overflow-hidden rounded hover:scale-100 md:mx-auto lg:mx-auto">
             <img src="/img/mystic_bubbletea.png" width="445" height="400" />
           </div>
-          <div className="aspect-square max-w-lg rounded lg:mx-auto md:mx-auto mx-auto w-full overflow-hidden hover:scale-100">
+          <div className="mx-auto aspect-square w-full max-w-lg overflow-hidden rounded hover:scale-100 md:mx-auto lg:mx-auto">
             <img src="/img/kaijufrenz.png" width="445" height="400" />
           </div>
-          <div className="aspect-square max-w-lg rounded lg:mx-auto md:mx-auto mx-auto w-full overflow-hidden hover:scale-100">
+          <div className="mx-auto aspect-square w-full max-w-lg overflow-hidden rounded hover:scale-100 md:mx-auto lg:mx-auto">
             <img src="/img/cookie.png" width="445" height="400" />
           </div>
-          <div className="aspect-square max-w-lg rounded lg:mx-auto md:mx-auto mx-auto w-full overflow-hidden hover:scale-100">
+          <div className="mx-auto aspect-square w-full max-w-lg overflow-hidden rounded hover:scale-100 md:mx-auto lg:mx-auto">
             <img src="/img/Coffee and cookie.png" width="445" height="400" />
           </div>
-          <div className="aspect-square max-w-lg rounded lg:mx-auto md:mx-auto mx-auto w-full overflow-hidden hover:scale-100">
+          <div className="mx-auto aspect-square w-full max-w-lg overflow-hidden rounded hover:scale-100 md:mx-auto lg:mx-auto">
             <img src="/img/coffee.png" width="445" height="400" />
           </div>
         </div>

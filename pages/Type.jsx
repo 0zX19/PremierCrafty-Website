@@ -5,12 +5,7 @@ function Type() {
   return (
     <Typewriter
       options={{
-        strings: [
-          "Craft Your Creativity",
-          "Cheap",
-          "Choosen",
-          "Accurately",
-        ],
+        strings: ["Craft Your Creativity", "Cheap", "Choosen", "Accurately"],
         autoStart: true,
         loop: true,
         deleteSpeed: 50,

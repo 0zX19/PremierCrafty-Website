@@ -1,14 +1,66 @@
-import React from "react";
+import { useEffect, useRef, useState } from "react";
+import { X } from "./Icon";
+
+/**
+ *
+ * @param {React.DetailedHTMLProps<React.DialogHTMLAttributes<HTMLDialogElement>, HTMLDialogElement> & { onClose?: () => void, open?: boolean, dialogClassName?: string, mainClassName?: string, buttonClassName?: string }} props
+ * @returns
+ */
 
 const Modal = (props) => {
+  const { onClose, open, dialogClassName, mainClassName, buttonClassName } =
+    props;
+
+  const selfRef = useRef(null);
+
+  const [isOpen, setIsOpen] = useState(open);
+
+  useEffect(() => {
+    setIsOpen(open);
+  }, [open]);
+
+  /**
+   *
+   * @param {Event | undefined} e
+   */
+  const handleClose = (e) => {
+    setIsOpen(false);
+    onClose && onClose(e);
+  };
+
+  /**
+   * @param {Event} e
+   */
+  const handleIsClose = (e) => {
+    e.preventDefault();
+    if (e.target === selfRef.current) {
+      handleClose(e);
+    }
+  };
+
   return (
-    <dialog id={props?.id} className="modal outline-none">
+    <dialog
+      {...props}
+      id="modal"
+      className={`modal outline-none ${dialogClassName || ""}`}
+      onClose={handleIsClose}
+      open={isOpen}
+      onMouseDown={handleIsClose}
+    >
       <form
         method="dialog"
-        className="absolute w-full h-full modal-backdrop backdrop-blur-sm outline-none drop-shadow-lg"
-      >
-      </form>
-      {props?.children}
+        className={`modal-backdrop absolute h-full w-full outline-none drop-shadow-lg backdrop-blur-sm ${mainClassName || ""}`}
+        ref={selfRef}
+      />
+
+      <div className={`rounded-lg bg-white p-8 lg:w-2/4 ${buttonClassName}`}>
+        <div className="flex w-full justify-end">
+          <button type="button" className="w-fit" onClick={handleClose}>
+            <X className="h-7 w-7 text-red-500" />
+          </button>
+        </div>
+        {props.children}
+      </div>
     </dialog>
   );
 };

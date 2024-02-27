@@ -1,15 +1,17 @@
+import "tailwindcss/tailwind.css";
+
+import Image from "next/image";
+import Router from "next/router";
+import NProgress from "nprogress";
+import React, { useEffect, useState } from "react";
+import BacktoTop from "../components/BackToTopButton.jsx";
+import Footer from "../components/Static/Footer.jsx";
+import Header from "../components/Static/Header.jsx";
+import Preloader from "../components/loadingscreenn.jsx";
+import NavItems from "../lib/list_menu.js";
+import "../public/css/customColors.css";
 import "../public/css/global.css";
 import "../public/css/tippy.css";
-import "../public/css/customColors.css";
-import "tailwindcss/tailwind.css";
-import NProgress from "nprogress";
-import Router from "next/router";
-import Header from "../components/Static/Header.jsx";
-import Footer from "../components/Static/Footer.jsx";
-import Image from "next/image";
-import BacktoTop from "../components/BackToTopButton.jsx";
-import Preloader from "../components/loadingscreenn.jsx";
-import React, { useState, useEffect } from "react";
 
 Router.onRouteChangeStart = () => NProgress.start();
 Router.onRouteChangeComplete = () => NProgress.done();
@@ -18,7 +20,7 @@ Router.onRouteChangeError = () => NProgress.done();
 import { ThemeProvider } from "next-themes";
 
 export default function AwardApp({ Component, pageProps }) {
-  const [load, upadateLoad] = useState(true);
+  const [load, upadateLoad] = useState(false);
 
   useEffect(() => {
     const timer = setTimeout(() => {
@@ -28,81 +30,45 @@ export default function AwardApp({ Component, pageProps }) {
     return () => clearTimeout(timer);
   }, []);
 
-  const NavItems = [
-    {
-      link: true,
-      name: "Home",
-      href: "/",
-    },
-    {
-      link: true,
-      name: "Bot Cathy",
-      href: "/botcathy",
-    },
-    {
-      link: true,
-      name: "Our bots",
-      href: "/ourbot",
-    },
-    {
-      link: true,
-      name: "Staff & Teams",
-      href: "/staff",
-    },
-    {
-      link: true,
-      name: "Product",
-      href: "/product",
-    },
-    {
-      link: true,
-      name: "Gallery",
-      href: "/gallery",
-    },
-    {
-      link: true,
-      name: "Contact Us",
-      href: "/contactus",
-    },
-  ];
-
   return (
-    <ThemeProvider defaultTheme="blue">
-      <Preloader load={load} />
-      <div className="mx-auto scroll-smooth w-full land z-50 sm:z-50 lg:z-50 md:z-50 relative border-t-4 border-amber-600">
-        <div
-          className="bg-gradient-to-b opacity-[25%] -z-10 absolute top-0 w-full from-amber-500 to-transparent"
-          style={{ height: "600px" }}
-        />
-        <Header NavItems={NavItems} />
-        <main className="transition-all duration-200 z-20 px-5 w-full mx-auto scroll-smooth">
+    <>
+      <ThemeProvider defaultTheme="blue">
+        <Preloader load={load} />
+        <div className="land relative z-50 mx-auto w-full scroll-smooth border-t-4 border-amber-600 sm:z-50 md:z-50 lg:z-50">
           <div
-            style={{ zIndex: "-1" }}
-            className="hidden xl:block undrag pointer-events-none opacity-10 -left-[10vw] absolute top-[8vw] h-[35vw] flex-shrink-0 grayscale rotate-[1deg]"
-          >
-            <Image
-              width="600"
-              height="600"
-              src="/img/crafty.png"
-              className="rounded-full"
-            />
-          </div>
-          <div
-            style={{ zIndex: "-1" }}
-            className="hidden xl:block undrag opacity-10 pointer-events-none -right-[15vw] absolute top-[13vw] h-[90vw] grayscale -rotate-9"
-          >
-            <Image
-              width="600"
-              height="600"
-              src="/img/crafty.png"
-              className="rounded-full"
-            />
-          </div>
-          <Component {...pageProps} />
-          <BacktoTop />
-          <Footer />
-        </main>
-      </div>
-    </ThemeProvider>
+            className="absolute top-0 -z-10 w-full bg-gradient-to-b from-amber-500 to-transparent opacity-[25%]"
+            style={{ height: "600px" }}
+          />
+          <Header NavItems={NavItems} />
+          <main className="z-20 mx-auto w-full scroll-smooth px-5 transition-all duration-200">
+            <div
+              style={{ zIndex: "-1" }}
+              className="undrag pointer-events-none absolute -left-[10vw] top-[8vw] hidden h-[35vw] flex-shrink-0 rotate-[1deg] opacity-10 grayscale xl:block"
+            >
+              <Image
+                width="600"
+                height="600"
+                src="/img/crafty.png"
+                className="rounded-full"
+              />
+            </div>
+            <div
+              style={{ zIndex: "-1" }}
+              className="undrag -rotate-9 pointer-events-none absolute -right-[15vw] top-[13vw] hidden h-[90vw] opacity-10 grayscale xl:block"
+            >
+              <Image
+                width="600"
+                height="600"
+                src="/img/crafty.png"
+                className="rounded-full"
+              />
+            </div>
+            <Component {...pageProps} />
+            <BacktoTop />
+            <Footer />
+          </main>
+        </div>
+      </ThemeProvider>
+    </>
   );
 }

@@ -1,5 +1,5 @@
-import { useEffect, useState } from 'react';
-import { FaArrowUp } from 'react-icons/fa';
+import { useEffect, useState } from "react";
+import { FaArrowUp } from "react-icons/fa";
 
 const BackToTopButton = () => {
   const [isVisible, setIsVisible] = useState(false);
@@ -15,14 +15,14 @@ const BackToTopButton = () => {
   const scrollToTop = () => {
     window.scrollTo({
       top: 0,
-      behavior: 'smooth'
+      behavior: "smooth",
     });
   };
 
   useEffect(() => {
-    window.addEventListener('scroll', toggleVisibility);
+    window.addEventListener("scroll", toggleVisibility);
     return () => {
-      window.removeEventListener('scroll', toggleVisibility);
+      window.removeEventListener("scroll", toggleVisibility);
     };
   }, []);
 
@@ -30,7 +30,7 @@ const BackToTopButton = () => {
     <>
       {isVisible && (
         <button
-          className="fixed right-4 bottom-4 p-3 bg-blue-500 dark:bg-blue-500 dark: text-white rounded-full shadow-blue-500 shadow-md hover:bg-blue-600 transform"
+          className="dark: fixed bottom-4 right-4 transform rounded-full bg-blue-500 p-3 text-white shadow-md shadow-blue-500 hover:bg-blue-600 dark:bg-blue-500"
           onClick={scrollToTop}
         >
           <FaArrowUp className="animate-bounce" size={20} />
