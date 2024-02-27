@@ -122,11 +122,6 @@ const Header = ({ $, NavItems }) => {
                 href="/"
               />
                 </a>
-              {/* <p className="invisible md:visible text-xl text-white font-semibold">
-                <a href="/">
-                  <span className="text-amber-400">Premier Crafty</span>
-                </a>
-              </p> */}
             </div>
             <ul className="hidden lg:flex items-center space-x-4 text-semibold">
               {NavItems.filter((a) => a.link).map((item, itemIndex) => (
