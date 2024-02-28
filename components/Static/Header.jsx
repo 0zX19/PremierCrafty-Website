@@ -4,8 +4,6 @@ import Link from "next/link";
 import { useRouter } from "next/router";
 import { Fragment, useEffect, useState } from "react";
 
-const LinkInfo = {};
-
 const MobileNavbar = ({ open, setOpen, NavItems }) => {
   const router = useRouter();
   return (
