@@ -185,20 +185,29 @@ const Header = ({ $, NavItems }) => {
                 href="https://discord.gg/jTCTEWncAD"
                 className="relative flex h-8 w-8 items-center justify-center gap-x-2 rounded-xl bg-gradient-to-tl from-amber-500 to-amber-700 py-2.5 font-medium text-white shadow-lg shadow-amber-600/20 drop-shadow-md transition-all duration-200 hover:opacity-80 md:h-11 md:w-11"
               >
-                <img src="/img/discord.png" className={`h-6 w-6 cursor-pointer `} />
+                <img
+                  src="/img/discord.png"
+                  className={`h-6 w-6 cursor-pointer `}
+                />
               </Link>
 
               <Link
                 href="https://www.paypal.com/paypalme/andrih1997"
                 className="relative flex h-8 w-8 items-center justify-center gap-x-2 rounded-xl bg-gradient-to-tl from-amber-500 to-amber-700 py-2.5 font-medium text-white shadow-lg shadow-amber-600/20 drop-shadow-md transition-all duration-200 hover:opacity-80 md:h-11 md:w-11"
               >
-                <img src="/img/paypalnew.png" className={`h-6 w-6 cursor-pointer `} />
+                <img
+                  src="/img/paypalnew.png"
+                  className={`h-6 w-6 cursor-pointer `}
+                />
               </Link>
               <Link
                 href="/FAQs"
                 className="relative flex h-8 w-8 items-center justify-center gap-x-2 rounded-xl bg-gradient-to-tl from-amber-500 to-amber-700 py-2.5 font-medium text-white shadow-lg shadow-amber-600/20 drop-shadow-md transition-all duration-200 hover:opacity-80 md:h-11 md:w-11"
               >
-                <img src="/img/question.png" className={`h-6 w-6 cursor-pointer `} />
+                <img
+                  src="/img/question.png"
+                  className={`h-6 w-6 cursor-pointer `}
+                />
               </Link>
             </div>
 

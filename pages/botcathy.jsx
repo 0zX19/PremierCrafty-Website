@@ -5,7 +5,7 @@ export default function BotCathy() {
         <div className="relative grid grid-cols-1 items-center gap-4 py-6 sm:py-5 md:px-5 lg:grid-cols-2">
           <div className="animation-timing-function row-start-2 flex animate-fade-right flex-col items-start justify-center gap-x-8 animate-alternate animate-fill-backwards animate-once animate-ease-in-out sm:row-start-1">
             <h1 className="leading-tighter text-3xl font-extrabold tracking-tighter text-white md:text-4xl">
-              Time to add Cathy to 
+              Time to add Cathy to
               <span className="text-indigo-600"> your server</span>.
             </h1>
             <p className="leading-tighter mb-4 mt-4 text-lg font-semibold tracking-tighter text-gray-300 antialiased">

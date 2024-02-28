@@ -3,8 +3,25 @@ import Image from "next/image";
 import Tippy from "@tippyjs/react";
 import { BsBoxArrowRight } from "react-icons/bs";
 import Type from "./Type.jsx";
+import { useInView, animated } from "@react-spring/web";
 
 export default function Index() {
+  const [ref, springs] = useInView(
+    () => ({
+      from: {
+        opacity: 0,
+        y: 100,
+      },
+      to: {
+        opacity: 1,
+        y: 0,
+      },
+      delay: 300,
+    }),
+    {
+      rootMargin: "-40% 0%",
+    },
+  );
   return (
     <>
       <div className="pt-20" />
@@ -17,7 +34,7 @@ export default function Index() {
                 Crafty
               </span>
             </h1>
-            <p className="leading-tighter mb-2 rounded-lg bg-stone-50 bg-cover px-3 text-2xl font-extrabold tracking-tighter text-blue-500 hover:text-blue-500 md:text-4xl dark:bg-stone-50 hover:dark:bg-stone-50">
+            <p className="leading-tighter mb-1 rounded-lg bg-white bg-gradient-to-r from-blue-500 to-teal-400 bg-cover px-3 text-2xl font-extrabold tracking-tighter text-white shadow-lg drop-shadow-lg hover:text-white md:text-4xl dark:bg-white">
               <Type />
             </p>
             <p className="leading-tighter mb-4 mt-4 text-lg font-semibold tracking-tighter text-gray-300 antialiased">
@@ -54,7 +71,7 @@ export default function Index() {
             <div className="w-full justify-between">
               <span className="undrag pointer-events-none -top-[10vw] h-[29vw] items-center justify-between shadow-2xl">
                 <img
-                  width="650"
+                  width="600"
                   src="/img/banner2.jpg"
                   className="animation-timing-function w-full animate-fade-left rounded-lg drop-shadow-xl animate-alternate animate-fill-backwards animate-once animate-ease-in-out"
                 />
@@ -64,46 +81,47 @@ export default function Index() {
         </div>
       </div>
       <div className="py-14" />
-
-      <div className="relative mx-auto grid max-w-screen-xl grid-flow-row grid-cols-1 flex-col items-center py-6 sm:grid-flow-col sm:grid-cols-1 sm:py-5 md:grid-rows-1 md:flex-row md:px-5">
-        <div className="flex flex-col items-center justify-center">
-          <div className="rounded-xl bg-neutral-800/10 bg-gradient-to-br p-5 shadow-lg ring-2 ring-blue-500 hover:bg-neutral-800/20 hover:shadow-xl">
-            <div className="">
-              <h1 className="animateHeader mt-2 text-left text-lg font-semibold text-white/90">
-                Premier Crafty is a Market Server for your discord server and
-                user needs, we also provide other services such as Top Up
-                Diamond Mobile Legend and Premium App, please check the Product
-                Category to see some of the services we provide. Some of the
-                provisions that we apply include:
-              </h1>
-              <div className="mx-auto mt-6 flex justify-center">
-                <span className="inline-block h-1 w-40 rounded-full bg-blue-500"></span>
-                <span className="mx-1 inline-block h-1 w-3 rounded-full bg-blue-500"></span>
-                <span className="inline-block h-1 w-1 rounded-full bg-blue-500"></span>
+      <animated.div ref={ref} style={springs}>
+        <div className="relative mx-auto grid max-w-screen-xl grid-flow-row grid-cols-1 flex-col items-center py-6 sm:grid-flow-col sm:grid-cols-1 sm:py-5 md:grid-rows-1 md:flex-row md:px-5">
+          <div className="flex flex-col items-center justify-center">
+            <div className="rounded-xl bg-neutral-800 bg-gradient-to-br p-5 shadow-lg ring-2 ring-blue-500 hover:bg-neutral-800 hover:shadow-xl">
+              <div className="">
+                <h1 className="animateHeader mt-2 text-left text-lg font-semibold text-white/90">
+                  Premier Crafty is a Market Server for your discord server and
+                  user needs, we also provide other services such as Top Up
+                  Diamond Mobile Legend and Premium App, please check the
+                  Product Category to see some of the services we provide. Some
+                  of the provisions that we apply include:
+                </h1>
+                <div className="mx-auto mt-6 flex justify-center">
+                  <span className="inline-block h-1 w-40 rounded-full bg-blue-500"></span>
+                  <span className="mx-1 inline-block h-1 w-3 rounded-full bg-blue-500"></span>
+                  <span className="inline-block h-1 w-1 rounded-full bg-blue-500"></span>
+                </div>
+                <p className="mt-5 list-inside text-left font-semibold text-white">
+                  1. Shop Open Order from 9.00 AM - 22.00 PM
+                  <div className="py-2"></div>
+                  2. If the customer opens the ticket above our open order
+                  hours, it will be responded or worked on the next day
+                  <div className="py-2"></div>
+                  3. Especially for discord・bot we do not accept projects that
+                  harm other parties such as spamming, scamming, raids etc.
+                  <div className="py-2"></div>
+                  4. Please Open Ticket if you want to ask for more details or
+                  are ready to make an order transaction
+                </p>
               </div>
-              <p className="mt-5 list-inside text-left font-semibold text-white">
-                1. Shop Open Order from 9.00 AM - 22.00 PM
-                <div className="py-2"></div>
-                2. If the customer opens the ticket above our open order hours,
-                it will be responded or worked on the next day
-                <div className="py-2"></div>
-                3. Especially for discord・bot we do not accept projects that
-                harm other parties such as spamming, scamming, raids etc.
-                <div className="py-2"></div>
-                4. Please Open Ticket if you want to ask for more details or are
-                ready to make an order transaction
-              </p>
             </div>
           </div>
         </div>
-      </div>
+      </animated.div>
       <div className="py-14" />
       <div className="py-20">
-        <div className="relative   mx-auto grid max-w-screen-xl grid-flow-row grid-cols-1 flex-col items-center p-8 px-5 py-6 sm:grid-flow-col sm:grid-cols-2 sm:px-6 sm:py-5 md:grid-rows-1 md:flex-row">
+        <div className="relative mx-auto grid max-w-screen-xl grid-flow-row grid-cols-1 flex-col items-center p-8 px-5 py-6 sm:grid-flow-col sm:grid-cols-2 sm:px-6 sm:py-5 md:grid-rows-1 md:flex-row">
           <div className="flex w-full sm:flex md:flex">
             <div className="md:full w-full">
               <span className="undrag pointer-events-none -top-[10vw] h-[34vw] items-center justify-items-end">
-                <img width="600" src="/img/discordbot.png"></img>
+                <img width="500" src="/img/discordbot.png"></img>
               </span>
             </div>
           </div>
@@ -138,7 +156,7 @@ export default function Index() {
           <div className="flex w-full sm:flex md:flex">
             <div className="md:full w-full">
               <span className="undrag pointer-events-none -top-[10vw] h-[34vw] items-center justify-items-end">
-                <img width="600" height="512" src="/img/dev.png"></img>
+                <img width="500" height="512" src="/img/dev.png"></img>
               </span>
             </div>
           </div>
@@ -150,7 +168,7 @@ export default function Index() {
           <div className="flex w-full sm:flex md:flex">
             <div className="md:full w-full">
               <span className="undrag pointer-events-none -top-[10vw] h-[34vw] items-center justify-items-end">
-                <img width="600" height="512" src="/img/templatecode.png"></img>
+                <img width="500" height="512" src="/img/templatecode.png"></img>
               </span>
             </div>
           </div>
@@ -186,7 +204,7 @@ export default function Index() {
           <div className="flex w-full sm:flex md:flex">
             <div className="md:full w-full">
               <span className="undrag pointer-events-none -top-[10vw] h-[34vw] items-center justify-items-end">
-                <img width="600" height="512" src="/img/discordbot.png"></img>
+                <img width="500" height="512" src="/img/discordbot.png"></img>
               </span>
             </div>
           </div>
@@ -198,7 +216,7 @@ export default function Index() {
           <div className="flex w-full sm:flex md:flex">
             <div className="md:full w-full">
               <span className="undrag pointer-events-none -top-[10vw] h-[34vw] items-center justify-items-end">
-                <img width="600" height="512" src="/img/premiumapp.png"></img>
+                <img width="500" height="512" src="/img/premiumapp.png"></img>
               </span>
             </div>
           </div>
@@ -234,7 +252,7 @@ export default function Index() {
             <div className="md:full w-full">
               <span className="undrag pointer-events-none -top-[10vw] h-[34vw] items-center justify-items-end">
                 <img
-                  width="600"
+                  width="500"
                   height="512"
                   src="/img/graphicdesign.png"
                 ></img>

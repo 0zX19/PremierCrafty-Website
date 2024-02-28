@@ -9,6 +9,7 @@ import Footer from "../components/Static/Footer.jsx";
 import Header from "../components/Static/Header.jsx";
 import Preloader from "../components/loadingscreenn.jsx";
 import NavItems from "../lib/list_menu.js";
+import { Analytics } from "@vercel/analytics/react";
 import "../public/css/customColors.css";
 import "../public/css/global.css";
 import "../public/css/tippy.css";
@@ -65,6 +66,7 @@ export default function AwardApp({ Component, pageProps }) {
             </div>
             <Component {...pageProps} />
             <BacktoTop />
+            <Analytics />
             <Footer />
           </main>
         </div>
