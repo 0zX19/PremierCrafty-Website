@@ -180,27 +180,22 @@ const Header = ({ $, NavItems }) => {
               <i className={`fa ${open ? "fa-times" : "fa-bars"} text-lg`} />
             </button>
 
-            <div className="px-5">
-              <Link
-                href="https://discord.gg/jTCTEWncAD"
-                className="relative flex h-8 w-8 items-center justify-center gap-x-2 rounded-xl bg-gradient-to-tl from-amber-500 to-amber-700 py-2.5 font-medium text-white shadow-lg shadow-amber-600/20 drop-shadow-md transition-all duration-200 hover:opacity-80 md:h-11 md:w-11"
-              >
-                <i className="fa-brands fa-discord text-zin-900 cursor-pointer px-2" />
-              </Link>
 
-              <Link
-                href="https://www.paypal.com/paypalme/andrih1997"
-                className="relative flex h-8 w-8 items-center justify-center gap-x-2 rounded-xl bg-gradient-to-tl from-amber-500 to-amber-700 py-2.5 font-medium text-white shadow-lg shadow-amber-600/20 drop-shadow-md transition-all duration-200 hover:opacity-80 md:h-11 md:w-11"
-              >
-                <i className="fa-brands fa-paypal text-zin-900 cursor-pointer px-2" />
-              </Link>
-              <Link
-                href="/FAQs"
-                className="relative flex h-8 w-8 items-center justify-center gap-x-2 rounded-xl bg-gradient-to-tl from-amber-500 to-amber-700 py-2.5 font-medium text-white shadow-lg shadow-amber-600/20 drop-shadow-md transition-all duration-200 hover:opacity-80 md:h-11 md:w-11"
-              >
-                <i className="fa fa-question-circle text-zin-900 cursor-pointer px-2" />
-              </Link>
-            </div>
+            <Link href="https://discord.gg/jTCTEWncAD">
+              <a className="relative flex h-8 w-8 items-center justify-center gap-x-2 rounded-xl bg-gradient-to-tl from-amber-500 to-amber-700 py-2.5 font-medium text-white shadow-lg shadow-amber-600/20 drop-shadow-md transition-all duration-200 hover:opacity-80 md:h-11 md:w-11">
+                <i className="fa-brands fa-discord text-zin-900" />
+              </a>
+            </Link>
+            <Link href="https://www.paypal.com/paypalme/andrih1997">
+              <a className="relative flex h-8 w-8 items-center justify-center gap-x-2 rounded-xl bg-gradient-to-tl from-amber-500 to-amber-700 py-2.5 font-medium text-white shadow-lg shadow-amber-600/20 drop-shadow-md transition-all duration-200 hover:opacity-80 md:h-11 md:w-11">
+                <i className="fa-brands fa-paypal text-zin-900" />
+              </a>
+            </Link>
+            <Link href="/FAQs">
+              <a className="relative flex h-8 w-8 items-center justify-center gap-x-2 rounded-xl bg-gradient-to-tl from-amber-500 to-amber-700 py-2.5 font-medium text-white shadow-lg shadow-amber-600/20 drop-shadow-md transition-all duration-200 hover:opacity-80 md:h-11 md:w-11">
+                <i className="fa fa-question-circle text-zin-900" />
+              </a>
+            </Link>
 
             <Menu as="div" className="relative text-left">
               <Menu.Button>
