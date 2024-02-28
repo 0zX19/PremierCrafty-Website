@@ -79,9 +79,9 @@ export default function Product() {
                     xmlns="http://www.w3.org/2000/svg"
                   >
                     <path
-                      fill-rule="evenodd"
+                      fillRule="evenodd"
                       d="M10.293 3.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z"
-                      clip-rule="evenodd"
+                      clipRule="evenodd"
                     ></path>
                   </svg>
                 </div>
@@ -131,9 +131,9 @@ export default function Product() {
                     xmlns="http://www.w3.org/2000/svg"
                   >
                     <path
-                      fill-rule="evenodd"
+                      fillRule="evenodd"
                       d="M10.293 3.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z"
-                      clip-rule="evenodd"
+                      clipRule="evenodd"
                     ></path>
                   </svg>
                 </div>
@@ -183,7 +183,7 @@ export default function Product() {
               </div>
             </div>
             <div className="p-6 pt-0">
-              <a target="__blank" href="https://discord.gg/GYNcxGSQ4B">
+              <a target="_blank" href="https://discord.gg/GYNcxGSQ4B">
                 <button
                   className="text-blue-gray-900 block w-full select-none rounded-lg bg-gradient-to-r from-cyan-500 to-blue-500 px-6 py-3 text-center align-middle font-sans text-xs font-bold uppercase text-white shadow-none shadow-gray-900/10 transition-all hover:scale-105 hover:bg-gradient-to-bl hover:shadow-none hover:shadow-gray-900/20 focus:scale-105 focus:opacity-[0.85] focus:shadow-none focus:outline-none focus:ring-4 focus:ring-cyan-300 active:scale-100 active:opacity-[0.85] active:shadow-none disabled:pointer-events-none disabled:opacity-50 disabled:shadow-none dark:focus:ring-cyan-800"
                   type="button"
@@ -213,7 +213,7 @@ export default function Product() {
               </div>
             </div>
             <div className="p-6 pt-0">
-              <a target="__blank" href="https://discord.gg/GYNcxGSQ4B">
+              <a target="_blank" href="https://discord.gg/GYNcxGSQ4B">
                 <button
                   className="text-blue-gray-900 block w-full select-none rounded-lg bg-gradient-to-r from-cyan-500 to-blue-500 px-6 py-3 text-center align-middle font-sans text-xs font-bold uppercase text-white shadow-none shadow-gray-900/10 transition-all hover:scale-105 hover:bg-gradient-to-bl hover:shadow-none hover:shadow-gray-900/20 focus:scale-105 focus:opacity-[0.85] focus:shadow-none focus:outline-none focus:ring-4 focus:ring-cyan-300 active:scale-100 active:opacity-[0.85] active:shadow-none disabled:pointer-events-none disabled:opacity-50 disabled:shadow-none dark:focus:ring-cyan-800"
                   type="button"
@@ -243,7 +243,7 @@ export default function Product() {
               </div>
             </div>
             <div className="p-6 pt-0">
-              <a target="__blank" href="https://discord.gg/GYNcxGSQ4B">
+              <a target="_blank" href="https://discord.gg/GYNcxGSQ4B">
                 <button
                   className="text-blue-gray-900 block w-full select-none rounded-lg bg-gradient-to-r from-cyan-500 to-blue-500 px-6 py-3 text-center align-middle font-sans text-xs font-bold uppercase text-white shadow-none shadow-gray-900/10 transition-all hover:scale-105 hover:bg-gradient-to-bl hover:shadow-none hover:shadow-gray-900/20 focus:scale-105 focus:opacity-[0.85] focus:shadow-none focus:outline-none focus:ring-4 focus:ring-cyan-300 active:scale-100 active:opacity-[0.85] active:shadow-none disabled:pointer-events-none disabled:opacity-50 disabled:shadow-none dark:focus:ring-cyan-800"
                   type="button"
@@ -270,7 +270,7 @@ export default function Product() {
               </div>
             </div>
             <div className="p-6 pt-0">
-              <a target="__blank" href="https://discord.gg/GYNcxGSQ4B">
+              <a target="_blank" href="https://discord.gg/GYNcxGSQ4B">
                 <button
                   className="text-blue-gray-900 block w-full select-none rounded-lg bg-gradient-to-r from-cyan-500 to-blue-500 px-6 py-3 text-center align-middle font-sans text-xs font-bold uppercase text-white shadow-none shadow-gray-900/10 transition-all hover:scale-105 hover:bg-gradient-to-bl hover:shadow-none hover:shadow-gray-900/20 focus:scale-105 focus:opacity-[0.85] focus:shadow-none focus:outline-none focus:ring-4 focus:ring-cyan-300 active:scale-100 active:opacity-[0.85] active:shadow-none disabled:pointer-events-none disabled:opacity-50 disabled:shadow-none dark:focus:ring-cyan-800"
                   type="button"
@@ -297,7 +297,7 @@ export default function Product() {
               </div>
             </div>
             <div className="p-6 pt-0">
-              <a target="__blank" href="https://discord.gg/GYNcxGSQ4B">
+              <a target="_blank" href="https://discord.gg/GYNcxGSQ4B">
                 <button
                   className="text-blue-gray-900 block w-full select-none rounded-lg bg-gradient-to-r from-cyan-500 to-blue-500 px-6 py-3 text-center align-middle font-sans text-xs font-bold uppercase text-white shadow-none shadow-gray-900/10 transition-all hover:scale-105 hover:bg-gradient-to-bl hover:shadow-none hover:shadow-gray-900/20 focus:scale-105 focus:opacity-[0.85] focus:shadow-none focus:outline-none focus:ring-4 focus:ring-cyan-300 active:scale-100 active:opacity-[0.85] active:shadow-none disabled:pointer-events-none disabled:opacity-50 disabled:shadow-none dark:focus:ring-cyan-800"
                   type="button"
@@ -327,7 +327,7 @@ export default function Product() {
               </div>
             </div>
             <div className="p-6 pt-0">
-              <a target="__blank" href="https://discord.gg/GYNcxGSQ4B">
+              <a target="_blank" href="https://discord.gg/GYNcxGSQ4B">
                 <button
                   className="text-blue-gray-900 block w-full select-none rounded-lg bg-gradient-to-r from-cyan-500 to-blue-500 px-6 py-3 text-center align-middle font-sans text-xs font-bold uppercase text-white shadow-none shadow-gray-900/10 transition-all hover:scale-105 hover:bg-gradient-to-bl hover:shadow-none hover:shadow-gray-900/20 focus:scale-105 focus:opacity-[0.85] focus:shadow-none focus:outline-none focus:ring-4 focus:ring-cyan-300 active:scale-100 active:opacity-[0.85] active:shadow-none disabled:pointer-events-none disabled:opacity-50 disabled:shadow-none dark:focus:ring-cyan-800"
                   type="button"

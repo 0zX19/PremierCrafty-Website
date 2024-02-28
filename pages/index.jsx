@@ -32,7 +32,7 @@ export default function Index() {
               </a>
             </p>
             <div className="flex flex-col space-y-5 sm:flex-row sm:items-center sm:justify-center sm:space-x-4 sm:space-y-0 lg:justify-start">
-              <a target="__blank" href="https://discord.gg/GYNcxGSQ4B">
+              <a target="_blank" href="https://discord.gg/GYNcxGSQ4B">
                 <button className="lg:px-13 mt-2 flex items-center justify-between rounded-lg bg-gradient-to-r from-cyan-500 to-blue-500 px-12 py-3 text-center text-sm font-semibold text-white drop-shadow-2xl delay-150 hover:bg-indigo-500 hover:bg-gradient-to-bl focus:outline-none focus:ring-4 focus:ring-cyan-300 lg:py-4 dark:focus:ring-cyan-800">
                   <i
                     className={`fa-brands fa-discord fa-sm mr-2 cursor-pointer text-white`}

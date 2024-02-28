@@ -4,9 +4,7 @@ import { X } from "./Icon";
 /**
  *
  * @param {React.DetailedHTMLProps<React.DialogHTMLAttributes<HTMLDialogElement>, HTMLDialogElement> & { onClose?: () => void, open: boolean, dialogClassName?: string, mainClassName?: string, buttonClassName?: string }} props
- * @returns
  */
-
 const Modal = (props) => {
   const { onClose, dialogClassName, mainClassName, buttonClassName, open } =
     props;
@@ -48,7 +46,7 @@ const Modal = (props) => {
     >
       <form
         method="dialog"
-        className={`modal-backdrop absolute h-full w-full outline-none ${mainClassName || ""}`}
+        className={`modal-backdrop absolute h-full w-full outline-none ${mainClassName}`}
         ref={selfRef}
       />
 

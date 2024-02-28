@@ -4,7 +4,8 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
-    "start": "next start"
+    "start": "next start",
+    "lint": "npx prettier --write ."
   },
   "dependencies": {
     "@hcaptcha/react-hcaptcha": "1.10.1",
@@ -57,6 +58,7 @@
   "devDependencies": {
     "@tailwindcss/line-clamp": "^0.4.4",
     "prettier": "^3.2.5",
+    "prettier-eslint": "^16.3.0",
     "prettier-plugin-tailwindcss": "^0.5.11"
   }
 }

@@ -4,6 +4,8 @@ import Link from "next/link";
 import { useRouter } from "next/router";
 import { Fragment, useEffect, useState } from "react";
 
+const LinkInfo = {};
+
 const MobileNavbar = ({ open, setOpen, NavItems }) => {
   const router = useRouter();
   return (
@@ -71,6 +73,7 @@ const MobileNavbar = ({ open, setOpen, NavItems }) => {
     </>
   );
 };
+
 const Header = ({ $, NavItems }) => {
   const [open, setOpen] = useState(false);
   const [colors, setColors] = useState(false);
@@ -93,6 +96,7 @@ const Header = ({ $, NavItems }) => {
 
   const [hue, setHue] = useState("");
   const [banner, setBanner] = useState(false);
+
   useEffect(() => {
     if (typeof localStorage == "undefined") return;
     const banner = localStorage.getItem("$Award_close_banner");
@@ -173,54 +177,50 @@ const Header = ({ $, NavItems }) => {
           <div className="relative flex items-center space-x-1">
             <button
               onClick={() => setOpen(!open)}
-              className="
-                                rounded-md
-                                bg-transparent
-                                px-2
-                                py-2
-                                text-center
-                                text-white
-                                hover:bg-amber-400
-                                hover:bg-opacity-20 lg:hidden
-                        "
+              className=" rounded-md bg-transparent  px-2 py-2 text-center text-white  hover:bg-amber-400 hover:bg-opacity-20 lg:hidden"
             >
               <i className={`fa ${open ? "fa-times" : "fa-bars"} text-lg`} />
             </button>
 
-            <Link href="https://discord.gg/jTCTEWncAD">
-              <a className="relative flex h-8 w-8 items-center justify-center gap-x-2 rounded-xl bg-gradient-to-tl from-amber-500 to-amber-700 py-2.5 font-medium text-white shadow-lg shadow-amber-600/20 drop-shadow-md transition-all duration-200 hover:opacity-80 md:h-11 md:w-11">
-                <i className="fa-brands fa-discord text-zin-900" />
-              </a>
-            </Link>
-            <Link href="https://www.paypal.com/paypalme/andrih1997">
-              <a className="relative flex h-8 w-8 items-center justify-center gap-x-2 rounded-xl bg-gradient-to-tl from-amber-500 to-amber-700 py-2.5 font-medium text-white shadow-lg shadow-amber-600/20 drop-shadow-md transition-all duration-200 hover:opacity-80 md:h-11 md:w-11">
-                <i className="fa-brands fa-paypal text-zin-900" />
-              </a>
-            </Link>
-            <Link href="/FAQs">
-              <a className="relative flex h-8 w-8 items-center justify-center gap-x-2 rounded-xl bg-gradient-to-tl from-amber-500 to-amber-700 py-2.5 font-medium text-white shadow-lg shadow-amber-600/20 drop-shadow-md transition-all duration-200 hover:opacity-80 md:h-11 md:w-11">
-                <i className="fa fa-question-circle text-zin-900" />
-              </a>
-            </Link>
+            <div className="px-5">
+              <Link
+                href="https://discord.gg/jTCTEWncAD"
+                className="relative flex h-8 w-8 items-center justify-center gap-x-2 rounded-xl bg-gradient-to-tl from-amber-500 to-amber-700 py-2.5 font-medium text-white shadow-lg shadow-amber-600/20 drop-shadow-md transition-all duration-200 hover:opacity-80 md:h-11 md:w-11"
+              >
+                <i className="fa-brands fa-discord text-zin-900 cursor-pointer px-2" />
+              </Link>
+
+              <Link
+                href="https://www.paypal.com/paypalme/andrih1997"
+                className="relative flex h-8 w-8 items-center justify-center gap-x-2 rounded-xl bg-gradient-to-tl from-amber-500 to-amber-700 py-2.5 font-medium text-white shadow-lg shadow-amber-600/20 drop-shadow-md transition-all duration-200 hover:opacity-80 md:h-11 md:w-11"
+              >
+                <i className="fa-brands fa-paypal text-zin-900 cursor-pointer px-2" />
+              </Link>
+              <Link
+                href="/FAQs"
+                className="relative flex h-8 w-8 items-center justify-center gap-x-2 rounded-xl bg-gradient-to-tl from-amber-500 to-amber-700 py-2.5 font-medium text-white shadow-lg shadow-amber-600/20 drop-shadow-md transition-all duration-200 hover:opacity-80 md:h-11 md:w-11"
+              >
+                <i className="fa fa-question-circle text-zin-900 cursor-pointer px-2" />
+              </Link>
+            </div>
+
             <Menu as="div" className="relative text-left">
-              <div>
-                <Menu.Button>
-                  <div
-                    onClick={() => setColors(!colors)}
-                    className="relative h-8 w-8 flex-none rounded-xl bg-gradient-to-tl from-amber-500 to-amber-700 text-white transition-all duration-200 hover:opacity-80 md:h-11 md:w-11"
-                  >
-                    <div className="flex h-full w-full items-center justify-center">
-                      <i className="far fa-swatchbook text-zin-900" />
-                      {!isDiscovered && (
-                        <>
-                          <div className="absolute -right-0.5 -top-0.5 h-3 w-3 animate-ping rounded-full bg-gradient-to-br from-red-600 to-red-700" />
-                          <div className="absolute -right-0.5 -top-0.5 h-3 w-3 rounded-full bg-gradient-to-br from-red-600 to-red-700" />
-                        </>
-                      )}
-                    </div>
+              <Menu.Button>
+                <div
+                  onClick={() => setColors(!colors)}
+                  className="relative h-8 w-8 flex-none rounded-xl bg-gradient-to-tl from-amber-500 to-amber-700 text-white transition-all duration-200 hover:opacity-80 md:h-11 md:w-11"
+                >
+                  <div className="flex h-full w-full items-center justify-center">
+                    <i className="far fa-swatchbook text-zin-900" />
+                    {!isDiscovered && (
+                      <>
+                        <div className="absolute -right-0.5 -top-0.5 h-3 w-3 animate-ping rounded-full bg-gradient-to-br from-red-600 to-red-700" />
+                        <div className="absolute -right-0.5 -top-0.5 h-3 w-3 rounded-full bg-gradient-to-br from-red-600 to-red-700" />
+                      </>
+                    )}
                   </div>
-                </Menu.Button>
-              </div>
+                </div>
+              </Menu.Button>
               <Transition
                 show={colors}
                 as={Fragment}
@@ -268,7 +268,6 @@ const Header = ({ $, NavItems }) => {
           </div>
         </div>
       </header>
-
       <MobileNavbar
         open={open}
         setOpen={setOpen}
