@@ -1,8 +1,3 @@
-import Link from "next/link";
-import Image from "next/image";
-import Tippy from "@tippyjs/react";
-import { BsRobot, BsShareFill } from "react-icons/bs";
-
 export default function BotCathy() {
   return (
     <>
@@ -10,7 +5,7 @@ export default function BotCathy() {
         <div className="relative grid grid-cols-1 items-center gap-4 py-6 sm:py-5 md:px-5 lg:grid-cols-2">
           <div className="animation-timing-function row-start-2 flex animate-fade-right flex-col items-start justify-center gap-x-8 animate-alternate animate-fill-backwards animate-once animate-ease-in-out sm:row-start-1">
             <h1 className="leading-tighter text-3xl font-extrabold tracking-tighter text-white md:text-4xl">
-              Time to add Cathy to{" "}
+              Time to add Cathy to
               <span className="text-indigo-600">your server</span>.
             </h1>
             <p className="leading-tighter mb-4 mt-4 text-lg font-semibold tracking-tighter text-gray-300 antialiased">
@@ -21,7 +16,7 @@ export default function BotCathy() {
             </p>
             <div className="flex flex-col space-y-4 sm:flex-row sm:items-center sm:justify-center sm:space-x-4 sm:space-y-0 lg:justify-start">
               <a
-                target="__blank"
+                target="_blank"
                 href="https://discord.com/api/oauth2/authorize?client_id=909383364555988993&permissions=1618568661073&scope=bot"
               >
                 <button className="lg:px-13 mt-2 flex items-center justify-between rounded-lg bg-gradient-to-r from-cyan-500 to-blue-500 px-12 py-3 text-center text-sm font-semibold text-white drop-shadow-2xl delay-150 hover:bg-indigo-500 hover:bg-gradient-to-bl focus:outline-none focus:ring-4 focus:ring-cyan-300 lg:py-4 dark:focus:ring-cyan-800">
@@ -29,7 +24,7 @@ export default function BotCathy() {
                   Add to Discord
                 </button>
               </a>
-              <a target="__blank" href="https://discord.gg/CV5WQuWf9G">
+              <a target="_blank" href="https://discord.gg/CV5WQuWf9G">
                 <button className="lg:px-13 mt-2 flex items-center justify-between rounded-lg bg-gradient-to-r from-cyan-500 to-blue-500 px-12 py-3 text-center text-sm font-semibold text-white drop-shadow-2xl delay-150 hover:bg-indigo-500 hover:bg-gradient-to-bl focus:outline-none focus:ring-4 focus:ring-cyan-300 lg:py-4 dark:focus:ring-cyan-800">
                   <i className="fa-regular fa-share-from-square fa-sm mr-2" />
                   Support Discord

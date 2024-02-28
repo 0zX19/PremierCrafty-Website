@@ -5,8 +5,6 @@ class MyDocument extends Document {
     return (
       <Html>
         <Head>
-          <title>Premier Crafty - Development</title>
-
           <meta itemProp="name" content="Premier Crafty" />
           <meta
             itemProp="description"
@@ -50,23 +48,22 @@ class MyDocument extends Document {
             rel="stylesheet"
           />
           <link rel="stylesheet" href="/css/nprogress.css" />
+          <title>Premier Crafty - Development</title>
         </Head>
 
         <body>
           <Main />
-          <NextScript
-            children={
-              <>
-                <script src="https://unpkg.com/@lottiefiles/lottie-player@latest/dist/lottie-player.js" />
-                <script src="https://unpkg.com/tippy.js@4" />
-                <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js" />
-                <script src="/js/main.js?i=2" />
-                <script src="./node_modules/preline/dist/preline.js" />
-                <script src="https://cdn.tailwindcss.com" />
-                <script src="https://unpkg.com/aos@2.3.1/dist/aos.js" />
-              </>
-            }
-          />
+          <NextScript>
+            <>
+              <script src="https://unpkg.com/@lottiefiles/lottie-player@latest/dist/lottie-player.js" />
+              <script src="https://unpkg.com/tippy.js@4" />
+              <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js" />
+              <script src="/js/main.js?i=2" />
+              <script src="./node_modules/preline/dist/preline.js" />
+              <script src="https://cdn.tailwindcss.com" />
+              <script src="https://unpkg.com/aos@2.3.1/dist/aos.js" />
+            </>
+          </NextScript>
         </body>
       </Html>
     );

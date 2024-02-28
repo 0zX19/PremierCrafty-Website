@@ -1,5 +1,6 @@
 import Link from "next/link";
 import Tippy from "@tippyjs/react";
+import Bots from "../../lib/list_ourbot";
 
 export default function Footer() {
   return (
@@ -78,57 +79,17 @@ export default function Footer() {
               <p className="mb-4 mt-3 bg-gradient-to-r from-teal-500 via-purple-500 to-orange-500 bg-clip-text text-lg font-bold text-transparent sm:mb-3 sm:mt-0">
                 Our Bots
               </p>
-              <div>
-                <Link href="https://discord.com/api/oauth2/authorize?client_id=909383364555988993&permissions=1618568661073&scope=bot">
-                  <a className="text-lg font-medium text-white">Cathy</a>
-                </Link>
-              </div>
-              <div>
-                <Link href="https://discord.com/api/oauth2/authorize?client_id=797688230869991456&permissions=1101725223184&scope=bot%20applications.commands">
-                  <a className="text-lg font-medium text-white">Haruka</a>
-                </Link>
-              </div>
-              <div>
-                <Link href="https://discord.com/api/oauth2/authorize?client_id=944291538542940203&permissions=2196884800&scope=bot%20applications.commands">
-                  <a className="text-lg font-medium text-white">Haruka Music</a>
-                </Link>
-              </div>
-              <div>
-                <Link href="https://discord.com/api/oauth2/authorize?client_id=1048836503054327848&permissions=3524608&scope=bot">
-                  <a className="text-lg font-medium text-white">
-                    Music Station 🎧
-                  </a>
-                </Link>
-              </div>
-              <div>
-                <Link href="https://discord.com/api/oauth2/authorize?client_id=1043097465236238377&permissions=36964352&scope=bot">
-                  <a className="text-lg font-medium text-white">
-                    Music Station 1
-                  </a>
-                </Link>
-              </div>
-              <div>
-                <Link href="https://discord.com/api/oauth2/authorize?client_id=1043099317801603112&permissions=37079040&scope=bot">
-                  <a className="text-lg font-medium text-white">
-                    Music Station 2
-                  </a>
-                </Link>
-              </div>
-              <div>
-                <Link href="https://discord.com/api/oauth2/authorize?client_id=1019882909634666516&permissions=1515015630199&scope=applications.commands%20bot">
-                  <a className="text-lg font-medium text-white">Callista</a>
-                </Link>
-              </div>
-              <div>
-                <Link href="https://discord.com/api/oauth2/authorize?client_id=833621782115778601&permissions=2184306689&scope=bot">
-                  <a className="text-lg font-medium text-white">Amber Na</a>
-                </Link>
-              </div>
-              <div>
-                <Link href="https://discord.com/api/oauth2/authorize?client_id=1092311221476266004&permissions=2147483656&scope=bot">
-                  <a className="text-lg font-medium text-white">Erina</a>
-                </Link>
-              </div>
+              {Bots.map((bot, index) => {
+                return (
+                  <div key={index}>
+                    <Link href={bot.invite}>
+                      <a className="text-lg font-medium text-white">
+                        {bot.name}
+                      </a>
+                    </Link>
+                  </div>
+                );
+              })}
             </div>
             <div className="col-span-1">
               <p className="mb-4 mt-3 bg-gradient-to-r from-teal-500 via-purple-500 to-orange-500 bg-clip-text text-lg font-bold text-transparent sm:mb-3 sm:mt-0">
@@ -241,7 +202,7 @@ export default function Footer() {
             <p className="text-center text-white sm:text-left">
               Copyright &copy; {new Date().getFullYear()}{" "}
               <a
-                target="__blank"
+                target="_blank"
                 href="https://discord.gg/CV5WQuWf9G"
                 className="text-indigo-600 dark:text-indigo-600"
               >
@@ -309,7 +270,7 @@ export default function Footer() {
             <p className="text-center text-white sm:text-right">
               Created by:{" "}
               <a
-                target="__blank"
+                target="_blank"
                 href="https://github.com/0zX19"
                 className="text-indigo-600 dark:text-indigo-600"
               >

@@ -4,7 +4,7 @@ import React from "react";
 export default function AboutCrafty() {
   return (
     <>
-      <div className="py-10"></div>
+      <div className="py-10" />
       <div className="grid grid-cols-1 gap-y-12 py-24 lg:grid-cols-12 lg:gap-x-12 lg:gap-y-0">
         <div className="col-span-4">
           <div className="flex w-full justify-center">
