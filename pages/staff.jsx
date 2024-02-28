@@ -10,7 +10,6 @@ export default function Staff() {
       <div className="mt-5 py-20"></div>
       <h1 className="animate-flip-up text-center text-2xl font-semibold capitalize text-white animate-normal animate-once animate-ease-in lg:text-3xl dark:text-white">
         Staff & Teams
-        Staff & Teams
       </h1>
 
       <div className="mx-auto mt-6 flex justify-center">
@@ -18,9 +17,6 @@ export default function Staff() {
         <span className="mx-1 inline-block h-1 w-3 rounded-full bg-blue-500"></span>
         <span className="inline-block h-1 w-1 rounded-full bg-blue-500"></span>
       </div>
-      <p className="mx-auto mt-6 max-w-2xl animate-flip-up text-center font-semibold text-gray-500 animate-normal animate-once animate-ease-in dark:text-gray-300">
-        These are our staff and developers who work hard in their respective
-        fields
       <p className="mx-auto mt-6 max-w-2xl animate-flip-up text-center font-semibold text-white animate-normal animate-once animate-ease-in dark:text-white">
         These are our staff and developers who work hard in their respective
         fields
@@ -39,7 +35,6 @@ export default function Staff() {
             </div>
           </div>
           <div className="mt-8 grid grid-cols-1 gap-8 md:grid-cols-2 xl:mt-16 xl:grid-cols-3">
-            <div className="group flex cursor-pointer flex-col items-center rounded-xl bg-gradient-to-r from-neutral-800 to-neutral-800 p-8 shadow-lg backdrop-blur-sm transition-all duration-200 hover:shadow-xl">
             <div className="group flex flex-col items-center rounded-xl bg-gradient-to-r from-neutral-800 to-neutral-800 p-8 shadow-lg hover:shadow-xl">
               <img
                 className="h-40 w-40 rounded-full object-cover ring-4 ring-blue-500"
@@ -51,7 +46,6 @@ export default function Staff() {
                 ! ☠ | mer.
               </h1>
 
-              <p className="mt-2 capitalize text-yellow-300">IT Support</p>
               <p className="mt-2 capitalize text-yellow-300">IT Support</p>
 
               <div className="mx-auto mt-3 flex justify-center">
@@ -86,7 +80,6 @@ export default function Staff() {
               </div>
             </div>
 
-            <div className="group flex cursor-pointer flex-col items-center rounded-xl bg-gradient-to-r from-neutral-800 to-neutral-800 p-8 shadow-lg backdrop-blur-sm transition-all duration-200 hover:shadow-xl">
             <div className="group flex flex-col items-center rounded-xl bg-gradient-to-r from-neutral-800 to-neutral-800 p-8 shadow-lg hover:shadow-xl">
               <img
                 className="h-40 w-40 rounded-full object-cover shadow-md ring-4 ring-blue-500 drop-shadow-md"
@@ -131,7 +124,6 @@ export default function Staff() {
               </div>
             </div>
 
-            <div className="group flex cursor-pointer flex-col items-center rounded-xl bg-gradient-to-r from-neutral-800 to-neutral-800 p-8 shadow-lg backdrop-blur-sm transition-all duration-200 hover:shadow-xl">
             <div className="group flex flex-col items-center rounded-xl bg-gradient-to-r from-neutral-800 to-neutral-800 p-8 shadow-lg hover:shadow-xl">
               <img
                 className="h-40 w-40 rounded-full object-cover shadow-md ring-4 ring-blue-500 drop-shadow-md"
@@ -198,7 +190,6 @@ export default function Staff() {
               </div>
             </div>
 
-            <div className="group flex cursor-pointer flex-col items-center rounded-xl bg-gradient-to-r from-neutral-800 to-neutral-800 p-8 shadow-lg backdrop-blur-sm transition-all duration-200 hover:shadow-xl">
             <div className="group flex flex-col items-center rounded-xl bg-gradient-to-r from-neutral-800 to-neutral-800 p-8 shadow-lg hover:shadow-xl">
               <img
                 className="h-40 w-40 rounded-full object-cover shadow-md ring-4 ring-blue-500 drop-shadow-md"
@@ -272,7 +263,6 @@ export default function Staff() {
                 </a>
               </div>
             </div>
-            <div className="group flex cursor-pointer flex-col items-center rounded-xl bg-gradient-to-r from-neutral-800 to-neutral-800 p-8 shadow-lg backdrop-blur-sm transition-all duration-200 hover:shadow-xl">
             <div className="group flex flex-col items-center rounded-xl bg-gradient-to-r from-neutral-800 to-neutral-800 p-8 shadow-lg hover:shadow-xl">
               <img
                 className="h-40 w-40 rounded-full object-cover shadow-md ring-4 ring-blue-500 drop-shadow-md"
@@ -306,7 +296,6 @@ export default function Staff() {
               </div>
             </div>
 
-            <div className="group flex cursor-pointer flex-col items-center rounded-xl bg-gradient-to-r from-neutral-800 to-neutral-800 p-8 shadow-lg backdrop-blur-sm transition-all duration-200 hover:shadow-xl">
             <div className="group flex flex-col items-center rounded-xl bg-gradient-to-r from-neutral-800 to-neutral-800 p-8 shadow-lg hover:shadow-xl">
               <img
                 className="h-40 w-40 rounded-full object-cover shadow-md ring-4 ring-blue-500 drop-shadow-md"
@@ -367,7 +356,6 @@ export default function Staff() {
           </div>
           <div className="mt-8 grid grid-cols-1 gap-8 md:grid-cols-1 xl:mt-16 xl:grid-cols-2">
             {/* Almera */}
-            <div className="group flex cursor-pointer flex-col items-center rounded-xl bg-gradient-to-r from-neutral-800 to-neutral-800 p-8 shadow-lg backdrop-blur-sm transition-all duration-200 hover:shadow-xl">
             <div className="group flex flex-col items-center rounded-xl bg-gradient-to-r from-neutral-800 to-neutral-800 p-8 shadow-lg hover:shadow-xl">
               <img
                 className="h-40 w-40 rounded-full object-cover shadow-md ring-4 ring-blue-500 drop-shadow-md"
@@ -379,7 +367,6 @@ export default function Staff() {
                 Almera
               </h1>
 
-              <p className="mt-2 capitalize text-yellow-300">Designer</p>
               <p className="mt-2 capitalize text-yellow-300">Designer</p>
 
               <div className="mx-auto mt-3 flex justify-center">
@@ -430,7 +417,6 @@ export default function Staff() {
               </div>
             </div>
             {/* Claraaa */}
-            <div className="group flex cursor-pointer flex-col items-center rounded-xl bg-gradient-to-r from-neutral-800 to-neutral-800 p-8 shadow-lg backdrop-blur-sm transition-all duration-200 hover:shadow-xl">
             <div className="group flex flex-col items-center rounded-xl bg-gradient-to-r from-neutral-800 to-neutral-800 p-8 shadow-lg hover:shadow-xl">
               <img
                 className="h-40 w-40 rounded-full object-cover shadow-md ring-4 ring-blue-500 drop-shadow-md"
@@ -442,7 +428,6 @@ export default function Staff() {
                 Claraaa
               </h1>
 
-              <p className="mt-2 capitalize text-yellow-300">Marketing</p>
               <p className="mt-2 capitalize text-yellow-300">Marketing</p>
 
               <div className="mx-auto mt-3 flex justify-center">
