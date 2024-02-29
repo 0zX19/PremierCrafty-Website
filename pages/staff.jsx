@@ -354,7 +354,7 @@ export default function Staff() {
               <span className="inline-block h-1 w-1 rounded-full bg-blue-500"></span>
             </div>
           </div>
-          <div className="mt-8 grid grid-cols-1 gap-8 md:grid-cols-1 xl:mt-16 xl:grid-cols-2">
+          <div className="mt-8 grid grid-cols-1 gap-8 md:grid-cols-2 xl:mt-16 xl:grid-cols-3">
             {/* Almera */}
             <div className="group flex flex-col items-center rounded-xl bg-gradient-to-r from-neutral-800 to-neutral-800 p-8 shadow-lg hover:shadow-xl">
               <img

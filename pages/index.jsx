@@ -50,18 +50,14 @@ export default function Index() {
             </p>
             <div className="flex flex-col space-y-5 sm:flex-row sm:items-center sm:justify-center sm:space-x-4 sm:space-y-0 lg:justify-start">
               <a target="_blank" href="https://discord.gg/GYNcxGSQ4B">
-                <button className="lg:px-13 mt-2 flex items-center justify-between rounded-lg bg-gradient-to-r from-cyan-500 to-blue-500 px-12 py-3 text-center text-sm font-semibold text-white drop-shadow-2xl delay-150 hover:bg-indigo-500 hover:bg-gradient-to-bl focus:outline-none focus:ring-4 focus:ring-cyan-300 lg:py-4 dark:focus:ring-cyan-800">
-                  <i
-                    className={`fa-brands fa-discord fa-sm mr-2 cursor-pointer text-white`}
-                  />
+                <button className="lg:px-13 mt-2 flex items-center justify-between rounded-lg bg-gradient-to-r from-cyan-500 to-blue-500 px-12 py-3 text-center text-sm font-semibold text-white shadow-md shadow-sky-400 drop-shadow-md delay-150 hover:bg-indigo-500 hover:bg-gradient-to-bl focus:outline-none focus:ring-4 focus:ring-cyan-300 lg:py-4 dark:focus:ring-cyan-300">
+                  <img src="/img/discord.png" className="mr-2 h-5 w-5" />
                   Join Our Server
                 </button>
               </a>
               <a href="/FAQs">
-                <button className="lg:px-13 mt-2 flex items-center justify-between rounded-lg bg-gradient-to-r from-cyan-500 to-blue-500 px-12 py-3 text-center text-sm font-semibold text-white drop-shadow-2xl delay-150 hover:bg-indigo-500 hover:bg-gradient-to-bl focus:outline-none focus:ring-4 focus:ring-cyan-300 lg:py-4 dark:focus:ring-cyan-800">
-                  <i
-                    className={`fa fa-question-circle fa-sm mr-2 cursor-pointer text-white`}
-                  />
+                <button className="lg:px-13 mt-2 flex items-center justify-between rounded-lg bg-gradient-to-r from-cyan-500 to-blue-500 px-12 py-3 text-center text-sm font-semibold text-white shadow-md shadow-sky-400 drop-shadow-md delay-150 hover:bg-indigo-500 hover:bg-gradient-to-bl focus:outline-none focus:ring-4 focus:ring-cyan-300 lg:py-4 dark:focus:ring-cyan-300">
+                  <img src="/img/question.png" className="mr-2 h-5 w-5" />
                   FAQs
                 </button>
               </a>

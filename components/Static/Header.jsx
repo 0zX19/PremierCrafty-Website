@@ -28,7 +28,12 @@ const MobileNavbar = ({ open, setOpen, NavItems }) => {
                 className="icon-glow mr-2 rounded-full"
                 src="/img/crafty.png"
               />
-              <p className="ml-1 text-2xl font-extrabold">Premier Crafty</p>
+              <p className="ml-1 text-2xl font-extrabold">
+                Premier{" "}
+                <span className="bg-gradient-to-r from-blue-500 to-teal-400 bg-clip-text text-transparent">
+                  Crafty
+                </span>
+              </p>
             </div>
             <button onClick={() => setOpen(!open)}>
               <i className="fa fa-times mr-2 cursor-pointer text-xl text-red-500" />
@@ -39,8 +44,8 @@ const MobileNavbar = ({ open, setOpen, NavItems }) => {
               <div
                 key={itemIndex}
                 className={`${
-                  router.asPath === item.href ? "bg-white bg-opacity-5" : ""
-                } text-semibold z-50 my-2 block cursor-pointer p-4 opacity-75 transition-all duration-150 hover:opacity-100`}
+                  router.asPath === item.href ? "bg-teal-400 bg-opacity-5" : ""
+                } z-50 my-2 block cursor-pointer p-4 font-semibold opacity-75 transition-all duration-150 hover:opacity-100`}
               >
                 <i
                   className={`${
@@ -180,36 +185,34 @@ const Header = ({ $, NavItems }) => {
               <i className={`fa ${open ? "fa-times" : "fa-bars"} text-lg`} />
             </button>
 
-            <div className="relative flex items-center space-x-5 px-2">
-              <Link
-                href="https://discord.gg/jTCTEWncAD"
-                className="relative flex h-8 w-8 items-center justify-center gap-x-2 rounded-xl bg-gradient-to-tl from-amber-500 to-amber-700 py-2.5 font-medium text-white shadow-lg shadow-amber-600/20 drop-shadow-md transition-all duration-200 hover:opacity-80 md:h-11 md:w-11"
-              >
-                <img
-                  src="/img/discord.png"
-                  className={`h-6 w-6 cursor-pointer `}
-                />
-              </Link>
+            <ul className="relative flex flex-row items-center gap-1 space-x-3 pr-3">
+              <div className="relative flex h-7 w-7 cursor-pointer items-center justify-center gap-x-2 rounded-xl bg-gradient-to-tl from-amber-500 to-amber-700 py-2.5 font-medium text-white shadow-lg shadow-amber-600/20 drop-shadow-md transition-all duration-200 hover:opacity-80 md:h-11 md:w-11">
+                <Link href="https://discord.gg/jTCTEWncAD">
+                  <img
+                    src="/img/discord.png"
+                    className={`h-6 w-6 cursor-pointer `}
+                  />
+                </Link>
+              </div>
 
-              <Link
-                href="https://www.paypal.com/paypalme/andrih1997"
-                className="relative flex h-8 w-8 items-center justify-center gap-x-2 rounded-xl bg-gradient-to-tl from-amber-500 to-amber-700 py-2.5 font-medium text-white shadow-lg shadow-amber-600/20 drop-shadow-md transition-all duration-200 hover:opacity-80 md:h-11 md:w-11"
-              >
-                <img
-                  src="/img/paypalnew.png"
-                  className={`h-6 w-6 cursor-pointer `}
-                />
-              </Link>
-              <Link
-                href="/FAQs"
-                className="relative flex h-8 w-8 items-center justify-center gap-x-2 rounded-xl bg-gradient-to-tl from-amber-500 to-amber-700 py-2.5 font-medium text-white shadow-lg shadow-amber-600/20 drop-shadow-md transition-all duration-200 hover:opacity-80 md:h-11 md:w-11"
-              >
-                <img
-                  src="/img/question.png"
-                  className={`h-6 w-6 cursor-pointer `}
-                />
-              </Link>
-            </div>
+              <div className="relative flex h-7 w-7 cursor-pointer items-center justify-center gap-x-2 rounded-xl bg-gradient-to-tl from-amber-500 to-amber-700 py-2.5 font-medium text-white shadow-lg shadow-amber-600/20 drop-shadow-md transition-all duration-200 hover:opacity-80 md:h-11 md:w-11">
+                <Link href="https://www.paypal.com/paypalme/andrih1997">
+                  <img
+                    src="/img/paypalnew.png"
+                    className={`h-6 w-6 cursor-pointer `}
+                  />
+                </Link>
+              </div>
+
+              <div className="relative flex h-7 w-7 cursor-pointer items-center justify-center gap-x-2 rounded-xl bg-gradient-to-tl from-amber-500 to-amber-700 py-2.5 font-medium text-white shadow-lg shadow-amber-600/20 drop-shadow-md transition-all duration-200 hover:opacity-80 md:h-11 md:w-11">
+                <Link href="/FAQs">
+                  <img
+                    src="/img/question.png"
+                    className={`h-6 w-6 cursor-pointer `}
+                  />
+                </Link>
+              </div>
+            </ul>
 
             <Menu as="div" className="relative text-left">
               <Menu.Button>
@@ -218,7 +221,11 @@ const Header = ({ $, NavItems }) => {
                   className="relative h-8 w-8 flex-none rounded-xl bg-gradient-to-tl from-amber-500 to-amber-700 text-white transition-all duration-200 hover:opacity-80 md:h-11 md:w-11"
                 >
                   <div className="flex h-full w-full items-center justify-center">
-                    <i className="far fa-swatchbook text-zin-900" />
+                    {/* <i className="far fa-swatchbook text-zin-900" /> */}
+                    <img
+                      src="/img/swatchbook.png"
+                      className={`h-6 w-6 cursor-pointer`}
+                    />
                     {!isDiscovered && (
                       <>
                         <div className="absolute -right-0.5 -top-0.5 h-3 w-3 animate-ping rounded-full bg-gradient-to-br from-red-600 to-red-700" />
