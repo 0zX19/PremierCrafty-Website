@@ -1,14 +1,32 @@
 import FsLightbox from "fslightbox-react";
 import React, { useState } from "react";
 import Images from "../lib/list_galery";
+import { useInView, animated } from "@react-spring/web";
 
 export default function gallery() {
   const [toggler, setToggler] = useState(false);
   const [select, setSelect] = useState(0);
 
+  const [ref, springs] = useInView(
+    () => ({
+      from: {
+        opacity: 0,
+        y: 100,
+      },
+      to: {
+        opacity: 1,
+        y: 0,
+      },
+      delay: 300,
+    }),
+    {
+      rootMargin: "-40% 0%",
+    },
+  );
+
   return (
     <>
-      <div className="py-10"></div>
+    <div className="mt-5 py-20"></div>
       <h1 className="animate-flip-up text-center text-2xl font-semibold capitalize text-white animate-normal animate-once animate-ease-in lg:text-3xl dark:text-white">
         Gallery
       </h1>
@@ -25,10 +43,13 @@ export default function gallery() {
       >
         <p className="mx-auto mt-6 max-w-2xl animate-flip-up text-center font-semibold text-gray-500 animate-normal animate-once animate-ease-in dark:text-gray-300">
           This is a work created by
-          <span className="text-indigo-600">Almera</span>
+          <span className="text-indigo-600">
+            Almera
+          </span>
         </p>
       </a>
-      <div className="py-20" />
+      <div className="mt-5 py-20"></div>
+      <animated.div ref={ref} style={springs}>
       <button onClick={() => setToggler(!toggler)}>
         <div className="relative grid h-full grid-cols-2 flex-col gap-1 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 xl:grid-cols-5">
           {Images.map((image, index) => {
@@ -43,7 +64,9 @@ export default function gallery() {
             );
           })}
         </div>
+        <div className="mt-5 py-20"></div>
       </button>
+      </animated.div>
       <FsLightbox
         toggler={toggler}
         slide={select}

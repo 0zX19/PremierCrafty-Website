@@ -7,22 +7,22 @@ import { BsDiscord } from "react-icons/bs";
 export default function Product() {
   return (
     <>
-      <div className="py-20" />
-      <div>
-        <h1 className="animate-flip-up text-center text-2xl font-semibold capitalize text-white animate-normal animate-once animate-ease-in lg:text-3xl dark:text-white">
-          Our Products
-        </h1>
+    <div className="mt-5 py-20"></div>
+      <h1 className="animate-flip-up text-center text-2xl font-semibold capitalize text-white animate-normal animate-once animate-ease-in lg:text-3xl dark:text-white">
+        Our Products
+      </h1>
 
-        <div className="mx-auto mt-6 flex justify-center">
-          <span className="inline-block h-1 w-40 rounded-full bg-blue-500"></span>
-          <span className="mx-1 inline-block h-1 w-3 rounded-full bg-blue-500"></span>
-          <span className="inline-block h-1 w-1 rounded-full bg-blue-500"></span>
-        </div>
-        <p className="mx-auto mt-6 max-w-2xl animate-flip-up text-center font-semibold text-gray-500 animate-normal animate-once animate-ease-in dark:text-gray-300">
-          We guarantee and protect the privacy and security of your data by
-          using the latest and best technology.
-        </p>
-        <div className="mx-auto mt-8 max-w-3xl py-20">
+      <div className="mx-auto mt-6 flex justify-center">
+        <span className="inline-block h-1 w-40 rounded-full bg-blue-500"></span>
+        <span className="mx-1 inline-block h-1 w-3 rounded-full bg-blue-500"></span>
+        <span className="inline-block h-1 w-1 rounded-full bg-blue-500"></span>
+      </div>
+      <p className="mx-auto mt-6 max-w-2xl animate-flip-up text-center font-semibold text-white animate-normal animate-once animate-ease-in dark:text-white">
+        We guarantee and protect the privacy and security of your data by
+        using the latest and best technology.
+      </p>
+      <div className="py-20"></div>
+        <div className="mx-auto mt-8 max-w-3xl">
           <div className="my-11 w-full">
             <div className="w-full justify-center md:flex">
               <img width="500" className="rounded-lg" src="/img/hosting.png" />
@@ -141,7 +141,6 @@ export default function Product() {
             </div>
           </div>
         </div>
-      </div>
       <div className="mt-20 py-20"></div>
       <div>
         <div className="mx-auto mt-8 max-w-3xl py-20">
