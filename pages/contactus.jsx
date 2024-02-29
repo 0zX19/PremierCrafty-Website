@@ -258,49 +258,49 @@ export default function contactus() {
                             target="_blank"
                             href="https://instagram.com/premiercrafty/"
                           >
-                            <div className="text-lg font-medium">
+                            <a className="text-lg font-medium">
                               <img
                                 alt="instagram"
                                 src="/img/instagram.png"
                                 className={`fa-brands fa-instagram fa-lg h-6 w-6 text-white transition delay-150 duration-300 ease-in-out hover:-translate-y-1 hover:scale-110`}
                               />
-                            </div>
+                            </a>
                           </Link>
                           <Link
                             target="_blank"
                             href="https://discord.gg/CV5WQuWf9G"
                           >
-                            <div className="ps-7 text-lg font-medium">
+                            <a className="ps-7 text-lg font-medium">
                               <img
                                 alt="instagram"
                                 src="/img/discord.png"
                                 className={`fa-brands fa-instagram fa-lg h-6 w-6 text-white transition delay-150 duration-300 ease-in-out hover:-translate-y-1 hover:scale-110`}
                               />
-                            </div>
+                            </a>
                           </Link>
                           <Link
                             target="_blank"
                             href="mailto:premiercrafty95@gmail.com"
                           >
-                            <div className="ps-7 text-lg font-medium">
+                            <a className="ps-7 text-lg font-medium">
                               <img
                                 alt="gmail-img"
                                 src="/img/gmail.png"
                                 className={`fa-brands fa-instagram fa-lg h-6 w-6 text-white transition delay-150 duration-300 ease-in-out hover:-translate-y-1 hover:scale-110`}
                               />
-                            </div>
+                            </a>
                           </Link>
                           <Link
                             target="_blank"
                             href="https://www.paypal.com/paypalme/andrih1997"
                           >
-                            <div className="ps-7 text-lg font-medium">
+                            <a className="ps-7 text-lg font-medium">
                               <img
                                 alt="paypal-img"
                                 src="/img/paypalnew.png"
                                 className={`fa-brands fa-instagram fa-lg h-6 w-6 text-white transition delay-150 duration-300 ease-in-out hover:-translate-y-1 hover:scale-110`}
                               />
-                            </div>
+                            </a>
                           </Link>
                         </li>
                       </ul>
