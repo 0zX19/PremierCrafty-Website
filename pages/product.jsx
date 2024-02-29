@@ -1,7 +1,5 @@
-import React from "react";
-import Image from "next/image";
-import Link from "next/link";
 import Tippy from "@tippyjs/react";
+import React from "react";
 import { BsDiscord } from "react-icons/bs";
 
 export default function Product() {
@@ -25,7 +23,7 @@ export default function Product() {
       <div className="mx-auto mt-8 max-w-3xl">
         <div className="my-11 w-full">
           <div className="w-full justify-center md:flex">
-            <Image width="500" className="rounded-lg" src="/img/hosting.png" />
+            <img width="500" className="rounded-lg" src="/img/hosting.png" />
           </div>
         </div>
         <h1 className="text-center text-2xl font-semibold capitalize text-white lg:text-3xl dark:text-white">
@@ -146,7 +144,7 @@ export default function Product() {
         <div className="mx-auto mt-8 max-w-3xl py-20">
           <div className="my-11 w-full">
             <div className="w-full justify-center md:flex">
-              <Image
+              <img
                 width="500"
                 className="rounded-lg"
                 src="/img/keranjang2.png"
@@ -358,7 +356,7 @@ export default function Product() {
               arrow={false}
             >
               <a>
-                <Image width="100" src="/img/logo dana.png" />
+                <img width="100" src="/img/logo dana.png" />
               </a>
             </Tippy>
           </div>
@@ -369,7 +367,7 @@ export default function Product() {
               arrow={false}
             >
               <a>
-                <Image width="100" src="/img/logo gopay.png" />
+                <img width="100" src="/img/logo gopay.png" />
               </a>
             </Tippy>
           </div>
@@ -380,7 +378,7 @@ export default function Product() {
               arrow={false}
             >
               <a>
-                <Image width="100" src="/img/logomandi.png" />
+                <img width="100" src="/img/logomandi.png" />
               </a>
             </Tippy>
           </div>
@@ -390,14 +388,14 @@ export default function Product() {
                 target="_blank"
                 href="https://www.paypal.com/paypalme/andrih1997"
               >
-                <Image width="100" src="/img/paypal.png" />
+                <img width="100" src="/img/paypal.png" />
               </a>
             </Tippy>
           </div>
           <div className="flex basis-1/4 items-center justify-center rounded-lg bg-blue-100 p-2 shadow-md transition delay-150 duration-300 ease-in-out hover:-translate-y-1 hover:scale-110 hover:bg-blue-100 md:basis-1/3">
             <Tippy content={`08886934142`} animation="shift-away" arrow={false}>
               <a>
-                <Image width="100" src="/img/logo ovo.png" />
+                <img width="100" src="/img/logo ovo.png" />
               </a>
             </Tippy>
           </div>
@@ -408,7 +406,7 @@ export default function Product() {
               arrow={false}
             >
               <a>
-                <Image width="100" src="/img/bca.png" />
+                <img width="100" src="/img/bca.png" />
               </a>
             </Tippy>
           </div>

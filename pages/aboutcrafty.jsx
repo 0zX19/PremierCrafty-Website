@@ -8,7 +8,7 @@ export default function AboutCrafty() {
       <div className="grid grid-cols-1 gap-y-12 py-24 lg:grid-cols-12 lg:gap-x-12 lg:gap-y-0">
         <div className="col-span-4">
           <div className="flex w-full justify-center">
-            <Image width="500" src="/img/crafty.png" alt="crafty-img" />
+            <img width="500" src="/img/crafty.png" alt="crafty-img" />
           </div>
           <p className="text-center text-3xl text-white">Premier Crafty</p>
           <p className="text-md text-center font-medium text-slate-500">
@@ -24,7 +24,7 @@ export default function AboutCrafty() {
           style={{ zIndex: "-1" }}
           className="undrag pointer-events-none absolute -left-[10vw] top-[8vw] hidden h-[35vw] flex-shrink-0 rotate-[1deg] opacity-10 grayscale xl:block"
         >
-          <Image
+          <img
             width="600"
             height="600"
             src="/img/crafty.png"
@@ -35,7 +35,7 @@ export default function AboutCrafty() {
           style={{ zIndex: "-1" }}
           className="undrag -rotate-9 pointer-events-none absolute -right-[15vw] top-[22vw] hidden h-[90vw] opacity-10 grayscale xl:block"
         >
-          <Image
+          <img
             width="600"
             height="600"
             src="/img/crafty.png"

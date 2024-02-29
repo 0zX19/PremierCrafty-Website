@@ -259,7 +259,7 @@ export default function contactus() {
                             href="https://instagram.com/premiercrafty/"
                           >
                             <div className="text-lg font-medium">
-                              <Image
+                              <img
                                 alt="instagram"
                                 src="/img/instagram.png"
                                 className={`fa-brands fa-instagram fa-lg h-6 w-6 text-white transition delay-150 duration-300 ease-in-out hover:-translate-y-1 hover:scale-110`}
@@ -271,7 +271,7 @@ export default function contactus() {
                             href="https://discord.gg/CV5WQuWf9G"
                           >
                             <div className="ps-7 text-lg font-medium">
-                              <Image
+                              <img
                                 alt="instagram"
                                 src="/img/discord.png"
                                 className={`fa-brands fa-instagram fa-lg h-6 w-6 text-white transition delay-150 duration-300 ease-in-out hover:-translate-y-1 hover:scale-110`}
@@ -283,7 +283,8 @@ export default function contactus() {
                             href="mailto:premiercrafty95@gmail.com"
                           >
                             <div className="ps-7 text-lg font-medium">
-                              <Image
+                              <img
+                                alt="gmail-img"
                                 src="/img/gmail.png"
                                 className={`fa-brands fa-instagram fa-lg h-6 w-6 text-white transition delay-150 duration-300 ease-in-out hover:-translate-y-1 hover:scale-110`}
                               />
@@ -294,7 +295,8 @@ export default function contactus() {
                             href="https://www.paypal.com/paypalme/andrih1997"
                           >
                             <div className="ps-7 text-lg font-medium">
-                              <Image
+                              <img
+                                alt="paypal-img"
                                 src="/img/paypalnew.png"
                                 className={`fa-brands fa-instagram fa-lg h-6 w-6 text-white transition delay-150 duration-300 ease-in-out hover:-translate-y-1 hover:scale-110`}
                               />

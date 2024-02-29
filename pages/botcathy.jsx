@@ -37,7 +37,7 @@ export default function BotCathy() {
           <div className="flex w-full justify-center sm:flex md:flex">
             <div className="justify-between">
               <span className="undrag pointer-events-none -top-[10vw] h-[29vw] items-center justify-between shadow-2xl">
-                <Image
+                <img
                   width="290"
                   alt="cathy-img"
                   src="/img/cathy.png"

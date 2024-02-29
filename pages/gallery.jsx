@@ -47,7 +47,7 @@ export default function gallery() {
           <span className="text-indigo-600">Almera</span>
         </p>
       </a>
-      <div className="mt-5 py-20"></div>
+      <div className="mt-5 py-20" />
       <animated.div ref={ref} style={springs}>
         <button onClick={() => setToggler(!toggler)}>
           <div className="relative grid h-full grid-cols-2 flex-col gap-1 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 xl:grid-cols-5">
@@ -58,7 +58,7 @@ export default function gallery() {
                   className="mx-auto aspect-square w-full max-w-lg overflow-hidden rounded hover:scale-100 md:mx-auto lg:mx-auto"
                   onClick={() => setSelect(index + 1)}
                 >
-                  <Image
+                  <img
                     src={image}
                     width="445"
                     height="400"

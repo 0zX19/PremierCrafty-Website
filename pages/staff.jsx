@@ -1,8 +1,5 @@
-import React from "react";
-import Image from "next/image";
 import Link from "next/link";
-import Tippy from "@tippyjs/react";
-import { BsDiscord } from "react-icons/bs";
+import React from "react";
 
 export default function Staff() {
   return (
@@ -36,7 +33,7 @@ export default function Staff() {
           </div>
           <div className="mt-8 grid grid-cols-1 gap-8 md:grid-cols-2 xl:mt-16 xl:grid-cols-3">
             <div className="group flex flex-col items-center rounded-xl bg-gradient-to-r from-neutral-800 to-neutral-800 p-8 shadow-lg hover:shadow-xl">
-              <Image
+              <img
                 className="h-40 w-40 rounded-full object-cover ring-4 ring-blue-500"
                 src="/img/merta.png"
                 alt=""
@@ -55,33 +52,35 @@ export default function Staff() {
               </div>
 
               <div className="mt-3 flex gap-4">
-                <a
+                <Link
                   target="_blank"
                   rel="norefferer"
                   href="https://discord.com/users/294048373969911819"
                   className="text-gray-400 shadow-lg hover:text-gray-900 dark:hover:text-white"
                 >
-                  <Image
+                  <img
+                    alt="discord-img"
                     src="/img/discord.png"
                     className={`h-6 w-6 text-white`}
                   />
-                </a>
-                <a
+                </Link>
+                <Link
                   target="_blank"
                   rel="norefferer"
                   href="https://instagram.com/mertaperdana_"
                   className="text-gray-400 shadow-lg hover:text-gray-900 dark:hover:text-white"
                 >
-                  <Image
+                  <img
+                    alt="instagram-img"
                     src="/img/instagram.png"
                     className={`h-6 w-6 text-white`}
                   />
-                </a>
+                </Link>
               </div>
             </div>
 
             <div className="group flex flex-col items-center rounded-xl bg-gradient-to-r from-neutral-800 to-neutral-800 p-8 shadow-lg hover:shadow-xl">
-              <Image
+              <img
                 className="h-40 w-40 rounded-full object-cover shadow-md ring-4 ring-blue-500 drop-shadow-md"
                 src="/img/lintang.png"
                 alt=""
@@ -102,33 +101,35 @@ export default function Staff() {
               </div>
 
               <div className="mt-3 flex gap-4">
-                <a
+                <Link
                   target="_blank"
                   rel="norefferer"
                   href="https://discord.com/users/242969117479403520"
                   className="text-gray-400 shadow-lg hover:text-gray-900 dark:hover:text-white"
                 >
-                  <Image
+                  <img
+                    alt="discord-img"
                     src="/img/discord.png"
                     className={`h-6 w-6 text-white`}
                   />
-                </a>
-                <a
+                </Link>
+                <Link
                   target="_blank"
                   rel="norefferer"
                   href="https://github.com/ameliakiara"
                   className="text-gray-400 shadow-lg hover:text-gray-900 dark:hover:text-white"
                 >
-                  <Image
+                  <img
+                    alt="github-img"
                     src="/img/github.png"
                     className={`h-6 w-6 text-white`}
                   />
-                </a>
+                </Link>
               </div>
             </div>
 
             <div className="group flex flex-col items-center rounded-xl bg-gradient-to-r from-neutral-800 to-neutral-800 p-8 shadow-lg hover:shadow-xl">
-              <Image
+              <img
                 className="h-40 w-40 rounded-full object-cover shadow-md ring-4 ring-blue-500 drop-shadow-md"
                 src="/img/andri.png"
                 alt=""
@@ -149,55 +150,59 @@ export default function Staff() {
               </div>
 
               <div className="mt-3 flex gap-4">
-                <a
+                <Link
                   target="_blank"
                   rel="norefferer"
                   href="https://discord.com/users/795708124442918913"
                   className="text-gray-400 shadow-lg hover:text-gray-900 dark:hover:text-white"
                 >
-                  <Image
+                  <img
+                    alt="discord-img"
                     src="/img/discord.png"
                     className={`h-6 w-6 text-white`}
                   />
-                </a>
-                <a
+                </Link>
+                <Link
                   target="_blank"
                   rel="norefferer"
                   href="https://github.com/0zX19"
                   className="text-gray-400 shadow-lg hover:text-gray-900 dark:hover:text-white"
                 >
-                  <Image
+                  <img
+                    alt="github-img"
                     src="/img/github.png"
                     className={`h-6 w-6 text-white`}
                   />
-                </a>
-                <a
+                </Link>
+                <Link
                   target="_blank"
                   rel="norefferer"
                   href="https://instagram.com/andrih_19/"
                   className="text-gray-400 shadow-lg hover:text-gray-900 dark:hover:text-white"
                 >
-                  <Image
+                  <img
+                    alt="instagram-img"
                     src="/img/instagram.png"
                     className={`h-6 w-6 text-white`}
                   />
-                </a>
-                <a
+                </Link>
+                <Link
                   target="_blank"
                   rel="norefferer"
                   href="https://twitter.com/0zX19_19"
                   className="text-gray-400 shadow-lg hover:text-gray-900 dark:hover:text-white"
                 >
-                  <Image
+                  <img
+                    alt="twitter-img"
                     src="/img/twitter putih.png"
                     className={`h-6 w-6 text-white`}
                   />
-                </a>
+                </Link>
               </div>
             </div>
 
             <div className="group flex flex-col items-center rounded-xl bg-gradient-to-r from-neutral-800 to-neutral-800 p-8 shadow-lg hover:shadow-xl">
-              <Image
+              <img
                 className="h-40 w-40 rounded-full object-cover shadow-md ring-4 ring-blue-500 drop-shadow-md"
                 src="/img/key.png"
                 alt=""
@@ -218,65 +223,70 @@ export default function Staff() {
               </div>
 
               <div className="mt-3 flex gap-4">
-                <a
+                <Link
                   target="_blank"
                   rel="norefferer"
                   href="https://discord.com/users/332879996383264768"
                   className="text-gray-400 shadow-lg hover:text-gray-900 dark:hover:text-white"
                 >
-                  <Image
+                  <img
+                    alt="discord-img"
                     src="/img/discord.png"
                     className={`h-6 w-6 text-white`}
                   />
-                </a>
-                <a
+                </Link>
+                <Link
                   target="_blank"
                   rel="norefferer"
                   href="https://github.com/Keyyskuy"
                   className="text-gray-400 shadow-lg hover:text-gray-900 dark:hover:text-white"
                 >
-                  <Image
+                  <img
+                    alt="github-img"
                     src="/img/github.png"
                     className={`h-6 w-6 text-white`}
                   />
-                </a>
-                <a
+                </Link>
+                <Link
                   target="_blank"
                   rel="norefferer"
                   href="https://www.instagram.com/spookyyend/"
                   className="text-gray-400 shadow-lg hover:text-gray-900 dark:hover:text-white"
                 >
-                  <Image
+                  <img
+                    alt="instagram-img"
                     src="/img/instagram.png"
                     className={`h-6 w-6 text-white`}
                   />
-                </a>
-                <a
+                </Link>
+                <Link
                   target="_blank"
                   rel="norefferer"
                   href="mailto:2021.shoob@gmail.com"
                   className="text-gray-400 shadow-lg hover:text-gray-900 dark:hover:text-white"
                 >
-                  <Image
+                  <img
+                    alt="gmail-img"
                     src="/img/gmail.png"
                     className={`h-6 w-6 text-white`}
                   />
-                </a>
-                <a
+                </Link>
+                <Link
                   target="_blank"
                   rel="norefferer"
                   href="https://www.youtube.com/@SpookyyEnd"
                   className="text-gray-400 shadow-lg hover:text-gray-900 dark:hover:text-white"
                 >
-                  <Image
+                  <img
+                    alt="youtube-img"
                     src="/img/youtube.png"
                     className={`h-6 w-6 text-white`}
                   />
-                </a>
+                </Link>
               </div>
             </div>
             <div className="group flex flex-col items-center rounded-xl bg-gradient-to-r from-neutral-800 to-neutral-800 p-8 shadow-lg hover:shadow-xl">
-              <Image
+              <img
                 className="h-40 w-40 rounded-full object-cover shadow-md ring-4 ring-blue-500 drop-shadow-md"
                 src="/img/el.png"
                 alt=""
@@ -297,25 +307,26 @@ export default function Staff() {
               </div>
 
               <div className="mt-3 flex gap-4">
-                <a
+                <Link
                   target="_blank"
                   rel="norefferer"
                   href="https://github.com/ElZestia"
                   className="text-gray-400 shadow-lg hover:text-gray-900 dark:hover:text-white"
                 >
-                  <Image
+                  <img
+                    alt="github-img"
                     src="/img/github.png"
                     className={`h-6 w-6 text-white`}
                   />
-                </a>
+                </Link>
               </div>
             </div>
 
             <div className="group flex flex-col items-center rounded-xl bg-gradient-to-r from-neutral-800 to-neutral-800 p-8 shadow-lg hover:shadow-xl">
-              <Image
+              <img
                 className="h-40 w-40 rounded-full object-cover shadow-md ring-4 ring-blue-500 drop-shadow-md"
                 src="/img/bukanpausorca.png"
-                alt=""
+                alt="bukanpausorca-img"
               />
 
               <h1 className="mt-4 text-2xl font-semibold capitalize text-white group-hover:text-white dark:text-white">
@@ -333,28 +344,30 @@ export default function Staff() {
               </div>
 
               <div className="mt-3 flex gap-4">
-                <a
+                <Link
                   target="_blank"
                   rel="norefferer"
                   href=" https://twitter.com/ibalkocak_"
                   className="text-gray-400 shadow-lg hover:text-gray-900 dark:hover:text-white"
                 >
-                  <Image
+                  <img
+                    alt="twitter-img"
                     src="/img/twitter putih.png"
                     className={`h-6 w-6 bg-no-repeat text-white`}
                   />
-                </a>
-                <a
+                </Link>
+                <Link
                   target="_blank"
                   rel="norefferer"
                   href="https://github.com/MomoPi-Dark"
                   className="text-gray-400 shadow-lg hover:text-gray-900 dark:hover:text-white"
                 >
-                  <Image
+                  <img
+                    alt="github-img"
                     src="/img/github.png"
                     className={`h-6 w-6 text-white`}
                   />
-                </a>
+                </Link>
               </div>
             </div>
           </div>
@@ -375,7 +388,7 @@ export default function Staff() {
           <div className="mt-8 grid grid-cols-1 gap-8 md:grid-cols-2 xl:mt-16 xl:grid-cols-3">
             {/* Almera */}
             <div className="group flex flex-col items-center rounded-xl bg-gradient-to-r from-neutral-800 to-neutral-800 p-8 shadow-lg hover:shadow-xl">
-              <Image
+              <img
                 className="h-40 w-40 rounded-full object-cover shadow-md ring-4 ring-blue-500 drop-shadow-md"
                 src="/img/almera.png"
                 alt=""
@@ -394,55 +407,59 @@ export default function Staff() {
               </div>
 
               <div className="mt-3 flex gap-4">
-                <a
+                <Link
                   target="_blank"
                   rel="norefferer"
                   href="mailto:chaca.roissa@gmail.com"
                   className="text-gray-400 shadow-lg hover:text-gray-900 dark:hover:text-white"
                 >
-                  <Image
+                  <img
+                    alt="gmail-img"
                     src="/img/gmail.png"
                     className={`h-6 w-6 text-white`}
                   />
-                </a>
-                <a
+                </Link>
+                <Link
                   target="_blank"
                   rel="norefferer"
                   href="https://discord.com/users/955101736245264425"
                   className="text-gray-400 shadow-lg hover:text-gray-900 dark:hover:text-white"
                 >
-                  <Image
+                  <img
+                    alt="discord-img"
                     src="/img/discord.png"
                     className={`h-6 w-6 text-white`}
                   />
-                </a>
-                <a
+                </Link>
+                <Link
                   target="_blank"
                   rel="norefferer"
                   href=" https://www.instagram.com/cha.reine"
                   className="text-gray-400 shadow-lg hover:text-gray-900 dark:hover:text-white"
                 >
-                  <Image
+                  <img
+                    alt="instagram-img"
                     src="/img/instagram.png"
                     className={`h-6 w-6 text-white`}
                   />
-                </a>
-                <a
+                </Link>
+                <Link
                   target="_blank"
                   rel="norefferer"
                   href=" https://www.tiktok.com/@_lovelyal"
                   className="text-gray-400 shadow-lg hover:text-gray-900 dark:hover:text-white"
                 >
-                  <Image
+                  <img
+                    alt="tiktok-img"
                     src="/img/tiktok.png"
                     className={`h-6 w-6 text-white`}
                   />
-                </a>
+                </Link>
               </div>
             </div>
             {/* Claraaa */}
             <div className="group flex flex-col items-center rounded-xl bg-gradient-to-r from-neutral-800 to-neutral-800 p-8 shadow-lg hover:shadow-xl">
-              <Image
+              <img
                 className="h-40 w-40 rounded-full object-cover shadow-md ring-4 ring-blue-500 drop-shadow-md"
                 src="/img/clara.jpg"
                 alt=""
@@ -461,34 +478,36 @@ export default function Staff() {
               </div>
 
               <div className="mt-3 flex gap-4">
-                <a
+                <Link
                   target="_blank"
                   rel="norefferer"
                   href="mailto:claracathrine09@gmail.com"
                   className="text-gray-400 shadow-lg hover:text-gray-900 dark:hover:text-white"
                 >
-                  <Image
+                  <img
+                    alt="gmail-img"
                     src="/img/gmail.png"
                     className={`h-6 w-6 text-white`}
                   />
-                </a>
-                <a
+                </Link>
+                <Link
                   target="_blank"
                   rel="norefferer"
                   href="https://discord.com/users/750393138249465937"
                   className="text-gray-400 shadow-lg hover:text-gray-900 dark:hover:text-white"
                 >
-                  <Image
+                  <img
+                    alt="discord-img"
                     src="/img/discord.png"
                     className={`h-6 w-6 text-white`}
                   />
-                </a>
+                </Link>
               </div>
             </div>
           </div>
         </div>
       </section>
-      <div className="py-10"></div>
+      <div className="py-10" />
     </>
   );
 }

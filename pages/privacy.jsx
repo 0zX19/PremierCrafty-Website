@@ -4,7 +4,7 @@ export default function Privacy() {
     <div>
       <div className="my-10 w-full">
         <div className="w-full justify-center md:flex">
-          <Image width="600" src="/img/Privacy Policy.png" />
+          <img width="600" src="/img/Privacy Policy.png" />
         </div>
       </div>
       <h1 className="animateHeader text-center text-4xl font-extrabold text-white">
