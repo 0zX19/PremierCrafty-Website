@@ -12,10 +12,9 @@ const ErrorPage = ({ code, message }) => {
       <Head>
         <title>{code} | Premier Crafty</title>
       </Head>
-
       <div className="mx-auto max-w-7xl py-20 text-center">
         <div className="flex w-full justify-center">
-          <img width="400" src="/img/bck3.png" />
+          <Image width="400" src="/img/bck3.png" alt="bck-img" />
         </div>
         <h1 className="text-4xl font-extrabold text-white">{code}</h1>
         <p className="text-xl font-thin text-white text-opacity-75">

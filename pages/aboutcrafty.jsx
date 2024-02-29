@@ -8,7 +8,7 @@ export default function AboutCrafty() {
       <div className="grid grid-cols-1 gap-y-12 py-24 lg:grid-cols-12 lg:gap-x-12 lg:gap-y-0">
         <div className="col-span-4">
           <div className="flex w-full justify-center">
-            <img width="500" src="/img/crafty.png" />
+            <Image width="500" src="/img/crafty.png" alt="crafty-img" />
           </div>
           <p className="text-center text-3xl text-white">Premier Crafty</p>
           <p className="text-md text-center font-medium text-slate-500">

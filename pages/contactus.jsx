@@ -4,6 +4,7 @@ import { useState } from "react";
 import { useForm } from "react-hook-form";
 import Modal from "../components/Modal";
 import { documentById } from "../lib/listFunc";
+import Image from "next/image";
 
 export default function contactus() {
   const { register, getValues } = useForm();
@@ -220,13 +221,6 @@ export default function contactus() {
                   <div className={"relative mb-6"}>
                     <HCaptcha
                       onError={() => {
-                        // setMessage({
-                        //   title: "Captcha Error",
-                        //   message:
-                        //     "There something went wrong with our captcha service",
-                        // });
-                        // return documentById("modal").showModal();
-
                         setMessage({
                           title: "Captcha Error",
                           message:
@@ -264,45 +258,47 @@ export default function contactus() {
                             target="_blank"
                             href="https://instagram.com/premiercrafty/"
                           >
-                            <a className="text-lg font-medium">
-                              <img
+                            <div className="text-lg font-medium">
+                              <Image
+                                alt="instagram"
                                 src="/img/instagram.png"
                                 className={`fa-brands fa-instagram fa-lg h-6 w-6 text-white transition delay-150 duration-300 ease-in-out hover:-translate-y-1 hover:scale-110`}
                               />
-                            </a>
+                            </div>
                           </Link>
                           <Link
                             target="_blank"
                             href="https://discord.gg/CV5WQuWf9G"
                           >
-                            <a className="ps-7 text-lg font-medium">
-                              <img
+                            <div className="ps-7 text-lg font-medium">
+                              <Image
+                                alt="instagram"
                                 src="/img/discord.png"
                                 className={`fa-brands fa-instagram fa-lg h-6 w-6 text-white transition delay-150 duration-300 ease-in-out hover:-translate-y-1 hover:scale-110`}
                               />
-                            </a>
+                            </div>
                           </Link>
                           <Link
                             target="_blank"
                             href="mailto:premiercrafty95@gmail.com"
                           >
-                            <a className="ps-7 text-lg font-medium">
-                              <img
+                            <div className="ps-7 text-lg font-medium">
+                              <Image
                                 src="/img/gmail.png"
                                 className={`fa-brands fa-instagram fa-lg h-6 w-6 text-white transition delay-150 duration-300 ease-in-out hover:-translate-y-1 hover:scale-110`}
                               />
-                            </a>
+                            </div>
                           </Link>
                           <Link
                             target="_blank"
                             href="https://www.paypal.com/paypalme/andrih1997"
                           >
-                            <a className="ps-7 text-lg font-medium">
-                              <img
+                            <div className="ps-7 text-lg font-medium">
+                              <Image
                                 src="/img/paypalnew.png"
                                 className={`fa-brands fa-instagram fa-lg h-6 w-6 text-white transition delay-150 duration-300 ease-in-out hover:-translate-y-1 hover:scale-110`}
                               />
-                            </a>
+                            </div>
                           </Link>
                         </li>
                       </ul>
