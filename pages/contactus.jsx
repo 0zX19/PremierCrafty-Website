@@ -78,6 +78,7 @@ export default function contactus() {
           <span className="mx-1 inline-block h-1 w-3 rounded-full bg-blue-500"></span>
           <span className="inline-block h-1 w-1 rounded-full bg-blue-500"></span>
         </div>
+
         <p className="mx-auto mt-6 max-w-2xl animate-flip-up text-center font-semibold text-white animate-normal animate-once animate-ease-in dark:text-white">
           Fill up the form below to send us a message.
         </p>
@@ -219,12 +220,19 @@ export default function contactus() {
                   <div className={"relative mb-6"}>
                     <HCaptcha
                       onError={() => {
+                        // setMessage({
+                        //   title: "Captcha Error",
+                        //   message:
+                        //     "There something went wrong with our captcha service",
+                        // });
+                        // return documentById("modal").showModal();
+
                         setMessage({
                           title: "Captcha Error",
                           message:
                             "There something went wrong with our captcha service",
                         });
-                        return documentById("modal").showModal();
+                        setOpen(true);
                       }}
                       custom
                       size="normal"
