@@ -7,22 +7,21 @@ import OurBots from "../lib/list_ourbot";
 export default function Ourbot() {
   return (
     <>
-      <div className="py-10" />
+    <div className="mt-5 py-20"></div>
       <h1 className="animate-flip-up text-center text-2xl font-semibold capitalize text-white animate-normal animate-once animate-ease-in lg:text-3xl dark:text-white">
         Our Bots
       </h1>
 
       <div className="mx-auto mt-6 flex justify-center">
-        <span className="inline-block h-1 w-40 rounded-full bg-blue-500" />
-        <span className="mx-1 inline-block h-1 w-3 rounded-full bg-blue-500" />
-        <span className="inline-block h-1 w-1 rounded-full bg-blue-500" />
+        <span className="inline-block h-1 w-40 rounded-full bg-blue-500"></span>
+        <span className="mx-1 inline-block h-1 w-3 rounded-full bg-blue-500"></span>
+        <span className="inline-block h-1 w-1 rounded-full bg-blue-500"></span>
       </div>
-
-      <p className="mx-auto mt-6 max-w-2xl animate-flip-up text-center font-semibold text-gray-500 animate-normal animate-once animate-ease-in dark:text-gray-300">
-        this is our developer bot
+      <p className="mx-auto mt-6 max-w-2xl animate-flip-up text-center font-semibold text-white animate-normal animate-once animate-ease-in dark:text-white">
+      this is our developer bot
       </p>
-
-      <div className="place-content-center py-4">
+      <div className="py-20"></div>
+      <div className="place-content-center">
         <div className="py-2" />
         <div className="mt-5 grid h-auto grid-cols-1 place-content-center items-center justify-evenly justify-items-center gap-5 rounded-lg duration-300 ease-out sm:grid-cols-2 md:grid-cols-2 lg:mt-0 lg:items-start xl:grid-cols-3">
           {OurBots.map(({ name, description, image, invite: link }, index) => {
