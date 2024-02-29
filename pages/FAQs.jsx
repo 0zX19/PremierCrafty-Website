@@ -1,13 +1,11 @@
-import Link from "next/link";
 import Image from "next/image";
-import Tippy from "@tippyjs/react";
 
 export default function FAQs() {
   return (
     <>
       <div className="py-10">
         <div className="w-full justify-center md:flex">
-          <img width="500" src="/img/Faqs.webp" />
+          <Image width="500" src="/img/Faqs.webp" alt="faq-img" />
         </div>
         <section className="rounded-lg bg-gradient-to-br from-neutral-900/90 to-neutral-900/50 ring-2 ring-blue-500">
           <div className="container mx-auto flex flex-col justify-center px-4 py-8 md:p-8">

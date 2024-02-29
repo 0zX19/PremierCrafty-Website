@@ -1,9 +1,11 @@
+import Image from "next/image";
+
 export default function Tos() {
   return (
     <div>
       <div className="my-10 w-full">
         <div className="w-full justify-center md:flex">
-          <img width="600" src="/img/Terms of Services.png" />
+          <Image width="600" src="/img/Terms of Services.png" />
         </div>
       </div>
       <h1 className="animateHeader text-center text-4xl font-extrabold text-white">

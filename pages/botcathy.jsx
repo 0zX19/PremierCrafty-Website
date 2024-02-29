@@ -1,3 +1,5 @@
+import Image from "next/image";
+
 export default function BotCathy() {
   return (
     <>
@@ -35,8 +37,9 @@ export default function BotCathy() {
           <div className="flex w-full justify-center sm:flex md:flex">
             <div className="justify-between">
               <span className="undrag pointer-events-none -top-[10vw] h-[29vw] items-center justify-between shadow-2xl">
-                <img
+                <Image
                   width="290"
+                  alt="cathy-img"
                   src="/img/cathy.png"
                   className="animation-timing-function animate-fade-left rounded-lg drop-shadow-xl animate-alternate animate-fill-backwards animate-once animate-ease-in-out"
                 />
