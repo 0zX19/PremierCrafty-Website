@@ -50,7 +50,7 @@ const Modal = (props) => {
         ref={selfRef}
       />
 
-      <div className={`rounded-lg bg-white p-8 lg:w-2/4 ${buttonClassName}`}>
+      <div className={`rounded-lg bg-gray-400 p-8 lg:w-2/4 ${buttonClassName}`}>
         <div className="flex w-full justify-end">
           <button type="button" className="w-fit" onClick={handleClose}>
             <X className="h-7 w-7 text-red-500" />
