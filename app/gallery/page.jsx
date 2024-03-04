@@ -7,7 +7,7 @@ import { useState } from "react";
 
 export default function Gallery() {
   const [toggler, setToggler] = useState(false);
-  const [select, setSelect] = useState(0);
+  const [select, setSelect] = useState(1);
 
   return (
     <div className="mt-[10rem]">
@@ -53,12 +53,7 @@ export default function Gallery() {
         </div>
       </button>
 
-      <FsLightbox
-        toggler={toggler}
-        sources={Images}
-        slide={select}
-        openOnMount
-      />
+      <FsLightbox toggler={toggler} sources={Images} slide={select} />
     </div>
   );
 }
