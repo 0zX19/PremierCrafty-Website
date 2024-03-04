@@ -1,0 +1,55 @@
+import "@/public/css/tailwind.css";
+
+import "@/public/css/customColors.css";
+import "@/public/css/global.css";
+import "@/public/css/tippy.css";
+
+import Layout from "@/components/static/Layout";
+import Script from "next/script";
+
+/**
+ * @type {import('next').Metadata}
+ */
+export const metadata = {
+  title: {
+    template: "Premier Crafty - %s",
+    default: "Premier Crafty - Indonesian Market and Developers Team",
+  },
+  description:
+    "Indonesian Market and Developers Team. Serving everything you need for your discord server. Starting Discord Bot Commissions, Server Builder, etc.",
+  appleWebApp: true,
+  icons: [
+    {
+      url: "/img/crafty.png",
+      sizes: "128x128",
+      type: "image/png",
+    },
+  ],
+};
+
+export default function RootLayout({ children }) {
+  return (
+    <html lang="en-ID">
+      <head>
+        <link
+          rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css"
+        />
+        <link
+          href="https://pro.fontawesome.com/releases/v6.0.0-beta1/css/all.css"
+          rel="stylesheet"
+        />
+      </head>
+      <body>
+        <Layout>{children}</Layout>
+
+        {/* Script */}
+        <Script src="../node_modules/preline/dist/preline.js" />
+        <Script src="https://unpkg.com/@lottiefiles/lottie-player@latest/dist/lottie-player.js" />
+        <Script src="https://unpkg.com/tippy.js@4" />
+        <Script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js" />
+        <Script src="https://unpkg.com/aos@2.3.1/dist/aos.js" />
+      </body>
+    </html>
+  );
+}

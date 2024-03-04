@@ -1,0 +1,31 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.link_underline_animation {
+  @apply relative duration-300;
+}
+
+.link_underline_animation:hover {
+  @apply text-white;
+}
+
+.link_underline_animation::after {
+  @apply absolute -bottom-[5px] left-0 h-[3px] w-[0%] rounded-xl bg-white duration-300 content-[''];
+}
+
+.link_underline_animation:hover::after {
+  @apply w-full;
+}
+
+.content {
+  @apply flex max-w-[1280px] flex-col px-[1rem];
+}
+
+.image-alignment {
+  @apply flex flex-col gap-[1rem] p-[1rem] md:grid md:grid-cols-12 md:gap-[2rem] md:p-[2rem] lg:gap-[3rem] lg:p-[3rem];
+}
+
+.wrapper {
+  @apply mx-auto max-w-full px-[1rem] md:w-[768px] lg:w-[1024px] xl:w-[1280px];
+}
