@@ -20,15 +20,15 @@ export default function Privacy() {
         <div className="md:flex">
           <div className="overscroll-auto p-8">
             <p className="text-sans mt-2 list-inside text-left font-bold text-white">
-              1. Access to Data is only permitted to Bot's developers, and only
-              in the scope required for the development, testing, and
+              1. Access to Data is only permitted to Bot&apos;s developers, and
+              only in the scope required for the development, testing, and
               implementation of features for Bot. Data is not sold, provided to,
               or shared with any third party, except where required by law or a
               Terms of Service agreement.
               <div className="p-4" />
               2. All data is stored in the database depending on the features
-              ordered by the customer. And we're not going to do anything bad to
-              that data.
+              ordered by the customer. And we&apos;re not going to do anything
+              bad to that data.
               <div className="p-4" />
               3. Orders other than discord bot, we only store sales data, never
               store user data.
