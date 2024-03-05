@@ -112,7 +112,7 @@ export default function HomePage() {
             </div>
           </div>
 
-          <div className="undrag animation-timing-function pointer-events-none mx-auto w-full animate-fade-left shadow-2xl animate-alternate animate-fill-backwards animate-once animate-ease-in-out">
+          <div className="undrag rounded-xl animation-timing-function pointer-events-none mx-auto w-full animate-fade-left animate-alternate animate-fill-backwards animate-once animate-ease-in-out bg-gradient-to-r from-cyan-500 to-blue-500 shadow-md shadow-sky-400 drop-shadow-md">
             <Image
               alt=""
               height="600"
@@ -127,7 +127,7 @@ export default function HomePage() {
       <animated.div ref={ref} style={springs}>
         <div className="relative mx-auto grid max-w-screen-xl grid-flow-row grid-cols-1 flex-col items-center py-6 sm:grid-flow-col sm:grid-cols-1 sm:py-5 md:grid-rows-1 md:flex-row md:px-5">
           <div className="flex flex-col items-center justify-center">
-            <div className="rounded-xl bg-neutral-800 bg-gradient-to-br p-5 shadow-lg ring-2 ring-blue-500 hover:bg-neutral-800 hover:shadow-xl">
+            <div className="shadow-color_custom-500 drop-shadow-md rounded-xl bg-gradient-to-tl from-color_custom-500 to-color_custom-700 p-5 shadow-lg ring-2 ring-black">
               <div className="">
                 <h1 className="animateHeader mt-2 text-left text-lg font-semibold text-white/90">
                   Premier Crafty is a Market Server for your discord server and
@@ -165,6 +165,7 @@ export default function HomePage() {
         </div>
       </animated.div>
 
+
       <div className="wrapper">
         <div className="wrapper container">
           <div className="content relative mx-auto pt-24 lg:pt-48">
@@ -184,7 +185,7 @@ export default function HomePage() {
                       draggable="false"
                       loading="lazy"
                       src={image}
-                      className="pointer-events-none w-auto md:max-w-[500px] lg:w-full"
+                      className="pointer-events-none w-full md:max-w-[600px] lg:w-full"
                     />
                   </div>
 
@@ -206,6 +207,7 @@ export default function HomePage() {
           </div>
         </div>
       </div>
+
 
       <div className="relative mx-auto mb-24 grid max-w-screen-xl grid-cols-1 flex-col items-center py-6 sm:grid-cols-1 sm:py-5 md:flex-row md:px-5">
         <section className="w-full rounded-lg bg-gradient-to-br from-neutral-900/90 to-neutral-900/50 ring-2 ring-blue-500">
