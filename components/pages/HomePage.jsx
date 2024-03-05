@@ -62,23 +62,6 @@ export default function HomePage() {
     },
   );
 
-  const [ref2, springs2] = useInView(
-    () => ({
-      from: {
-        opacity: 0,
-        y: 100,
-      },
-      to: {
-        opacity: 1,
-        y: 0,
-      },
-      delay: 300,
-    }),
-    {
-      rootMargin: "-40% 0%",
-    },
-  );
-
   return (
     <div className="mb-[15rem] mt-[5rem]">
       <div className="relative mx-auto mb-[5rem] grid max-w-screen-xl grid-flow-row grid-cols-1 flex-col items-center py-6 sm:grid-flow-col sm:grid-cols-1 sm:py-5 md:grid-rows-1 md:flex-row md:px-5">
@@ -90,7 +73,7 @@ export default function HomePage() {
                 Crafty
               </span>
             </div>
-            <div className="shadow-md shadow-cyan-500 drop-shadow-md leading-tighter mb-2 w-max rounded-lg bg-white bg-gradient-to-r from-blue-500 to-teal-400 bg-cover px-3 text-2xl font-extrabold tracking-tighter text-white hover:text-white md:text-4xl dark:bg-white">
+            <div className="leading-tighter mb-2 w-max rounded-lg bg-white bg-gradient-to-r from-blue-500 to-teal-400 bg-cover px-3 text-2xl font-extrabold tracking-tighter text-white shadow-lg drop-shadow-lg hover:text-white md:text-4xl dark:bg-white">
               <Type />
             </div>
             <div className="leading-tighter mb-4 mt-4 text-lg font-semibold tracking-tighter text-gray-300 antialiased">
@@ -144,11 +127,7 @@ export default function HomePage() {
       <animated.div ref={ref} style={springs}>
         <div className="relative mx-auto grid max-w-screen-xl grid-flow-row grid-cols-1 flex-col items-center py-6 sm:grid-flow-col sm:grid-cols-1 sm:py-5 md:grid-rows-1 md:flex-row md:px-5">
           <div className="flex flex-col items-center justify-center">
-<<<<<<< HEAD
-            <div className="shadow-color_custom-500 drop-shadow-md rounded-xl bg-gradient-to-tl from-color_custom-500 to-color_custom-700 p-5 shadow-lg ring-4 ring-blue-500">
-=======
             <div className="rounded-xl bg-gradient-to-tl from-color_custom-500 to-color_custom-700 p-5 shadow-lg shadow-color_custom-500 ring-2 ring-black drop-shadow-md">
->>>>>>> 2e618ce (Refactor loading screen and gallery page)
               <div className="">
                 <h1 className="animateHeader mt-2 text-left text-lg font-semibold text-white/90">
                   Premier Crafty is a Market Server for your discord server and
@@ -158,9 +137,9 @@ export default function HomePage() {
                   of the provisions that we apply include:
                 </h1>
                 <div className="mx-auto mt-6 flex justify-center">
-                  <span className="inline-block h-1 w-40 rounded-full bg-white" />
-                  <span className="mx-1 inline-block h-1 w-3 rounded-full bg-white" />
-                  <span className="inline-block h-1 w-1 rounded-full bg-white" />
+                  <span className="inline-block h-1 w-40 rounded-full bg-blue-500" />
+                  <span className="mx-1 inline-block h-1 w-3 rounded-full bg-blue-500" />
+                  <span className="inline-block h-1 w-1 rounded-full bg-blue-500" />
                 </div>
                 <div className="mt-5 list-inside text-left font-semibold text-white">
                   <p className="py-2">
@@ -187,7 +166,7 @@ export default function HomePage() {
       </animated.div>
 
       <div className="wrapper">
-        <div className="wrapper container flex flex-col items-center justify-center">
+        <div className="wrapper container">
           <div className="content relative mx-auto pt-24 lg:pt-48">
             {icons.map(({ title, image, description }, i) => {
               const alt = title.toLowerCase().replace(" ", "_") + "_image";
@@ -229,10 +208,6 @@ export default function HomePage() {
         </div>
       </div>
 
-<<<<<<< HEAD
-      <animated.div ref={ref2} style={springs2}>
-=======
->>>>>>> 2e618ce (Refactor loading screen and gallery page)
       <div className="relative mx-auto mb-24 grid max-w-screen-xl grid-cols-1 flex-col items-center py-6 sm:grid-cols-1 sm:py-5 md:flex-row md:px-5">
         <section className="w-full rounded-lg bg-gradient-to-br from-neutral-900/90 to-neutral-900/50 ring-2 ring-blue-500">
           <div className="container mx-auto flex flex-col justify-center px-4 py-8 md:p-8">
@@ -287,7 +262,6 @@ export default function HomePage() {
           </div>
         </section>
       </div>
-      </animated.div>
     </div>
   );
 }

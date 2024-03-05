@@ -15,14 +15,9 @@ const Layout = ({ children }) => {
 
   useEffect(() => {
     const timer = setTimeout(() => {
-<<<<<<< HEAD
       upadateLoad(false);
     }, 1100);
 
-=======
-      setIsLoading(false);
-    }, 1000);
->>>>>>> 2e618ce (Refactor loading screen and gallery page)
     return () => clearTimeout(timer);
   }, []);
 
