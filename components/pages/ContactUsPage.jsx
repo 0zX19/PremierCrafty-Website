@@ -93,9 +93,9 @@ export default function PageContactUs() {
           Fill up the form below to send us a message.
         </p>
 
-        <div className="flex min-h-screen items-center">
+        <div className="mt-10 flex items-center">
           <div className="container mx-auto">
-            <div className="mx-auto my-10 max-w-xl rounded-md bg-white py-4 shadow-sm">
+            <div className="mx-auto my-10 max-w-xl rounded-md bg-white py-4 text-white shadow-sm">
               <div className="m-5 lg:m-7">
                 <form id="form" onSubmit={onSubmit}>
                   <Input
@@ -255,7 +255,7 @@ export default function PageContactUs() {
                   <div className="mb-6">
                     <button
                       type="submit"
-                      className="lg:px-13 mt-2 w-full items-center justify-between rounded-lg bg-gradient-to-r from-cyan-500 to-blue-500 px-12 py-3 text-center text-sm font-semibold text-white drop-shadow-xl delay-150 hover:bg-indigo-500 hover:bg-gradient-to-bl focus:outline-none focus:ring-4 focus:ring-cyan-300 lg:py-4 dark:focus:ring-cyan-800"
+                      className="lg:px-13 mt-2 w-full items-center justify-between rounded-lg bg-gradient-to-r from-cyan-500 to-blue-500 px-12 py-3 text-center text-sm font-semibold text-white drop-shadow-2xl delay-150 hover:bg-indigo-500 hover:bg-gradient-to-bl focus:outline-none focus:ring-4 focus:ring-cyan-300 lg:py-4 dark:focus:ring-cyan-800"
                     >
                       Send Message
                     </button>
