@@ -2,6 +2,7 @@
 
 import Image from "next/image";
 import Link from "next/link";
+import Tippy from "@tippyjs/react";
 import { BsDiscord } from "react-icons/bs";
 
 export default function Product() {
@@ -43,7 +44,7 @@ export default function Product() {
           <span className="inline-block h-1 w-1 rounded-full bg-blue-500"></span>
         </div>
       </div>
-      <div className="mt-5 grid h-auto w-full grid-cols-1 place-content-center items-center justify-evenly justify-items-center gap-10 rounded-lg duration-300 ease-out sm:grid-cols-2 md:grid-cols-2 lg:mt-0 lg:grid-cols-2 lg:items-start xl:grid-cols-2">
+      <div className="mt-10 grid h-auto w-full grid-cols-1 place-content-center items-center justify-evenly justify-items-center gap-10 rounded-lg duration-300 ease-out sm:grid-cols-2 md:grid-cols-2 lg:mt-0 lg:grid-cols-2 lg:items-start xl:grid-cols-2">
         {/* Public Bot */}
         <div className="w-full max-w-lg overflow-hidden rounded bg-neutral-800/10 shadow-lg hover:bg-neutral-800/20">
           <div className="h-66 relative mx-4 mt-4 overflow-hidden rounded-xl drop-shadow-xl">
@@ -144,6 +145,280 @@ export default function Product() {
         </div>
         {/* Akhir Private Bot */}
       </div>
+      <div className="mt-20 py-20"></div>
+      <div>
+        <div className="mx-auto mt-8 max-w-3xl py-20">
+          <div className="my-11 w-full">
+            <div className="w-full justify-center md:flex">
+              <img
+                width="500"
+                className="rounded-lg"
+                src="/img/keranjang2.png"
+              />
+            </div>
+          </div>
+          <h1 className="text-center text-2xl font-semibold capitalize text-white lg:text-3xl dark:text-white">
+            Shop Showcase
+          </h1>
+          <div className="mx-auto mt-6 flex justify-center">
+            <span className="inline-block h-1 w-40 rounded-full bg-blue-500" />
+            <span className="mx-1 inline-block h-1 w-3 rounded-full bg-blue-500" />
+            <span className="inline-block h-1 w-1 rounded-full bg-blue-500" />
+          </div>
+        </div>
+        <div className="grid grid-cols-1 gap-3 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-3">
+          <div className="flex aspect-square h-fit flex-col rounded bg-white bg-clip-border text-gray-700 shadow-md">
+            <div className="h-90 relative mx-4 mt-4 overflow-hidden rounded-xl bg-white bg-clip-border text-gray-700 drop-shadow-xl">
+              <img
+                src="/img/productserverbuilder.jpg"
+                alt="card-image"
+                className="h-full w-full object-cover"
+              />
+            </div>
+            <div className="p-6">
+              <div className="mb-2 flex items-center justify-between">
+                <p className="text-blue-gray-900 block font-sans text-base font-medium leading-relaxed antialiased">
+                  BUILDER SERVER DISCORD
+                </p>
+                {/* <p className="block font-sans text-base antialiased font-medium leading-relaxed text-blue-gray-900">
+                    $95.00
+                  </p> */}
+              </div>
+            </div>
+            <div className="p-6 pt-0">
+              <a target="_blank" href="https://discord.gg/GYNcxGSQ4B">
+                <button
+                  className="text-blue-gray-900 block w-full select-none rounded-lg bg-gradient-to-r from-cyan-500 to-blue-500 px-6 py-3 text-center align-middle font-sans text-xs font-bold uppercase text-white shadow-none shadow-gray-900/10 transition-all hover:scale-105 hover:bg-gradient-to-bl hover:shadow-none hover:shadow-gray-900/20 focus:scale-105 focus:opacity-[0.85] focus:shadow-none focus:outline-none focus:ring-4 focus:ring-cyan-300 active:scale-100 active:opacity-[0.85] active:shadow-none disabled:pointer-events-none disabled:opacity-50 disabled:shadow-none dark:focus:ring-cyan-800"
+                  type="button"
+                >
+                  Add to Cart
+                </button>
+              </a>
+            </div>
+          </div>
+
+          <div className="relative flex aspect-square flex-col rounded bg-white bg-clip-border text-gray-700 shadow-md">
+            <div className="h-90 relative mx-4 mt-4 overflow-hidden rounded-xl bg-white bg-clip-border text-gray-700 drop-shadow-xl">
+              <img
+                src="/img/welcomeimage.jpg"
+                alt="card-image"
+                className="h-full w-full object-cover"
+              />
+            </div>
+            <div className="p-6">
+              <div className="mb-2 flex items-center justify-between">
+                <p className="text-blue-gray-900 block font-sans text-base font-medium leading-relaxed antialiased">
+                  DISCORD WELCOMER BOT
+                </p>
+                {/* <p className="block font-sans text-base antialiased font-medium leading-relaxed text-blue-gray-900">
+                    $95.00
+                  </p> */}
+              </div>
+            </div>
+            <div className="p-6 pt-0">
+              <a target="_blank" href="https://discord.gg/GYNcxGSQ4B">
+                <button
+                  className="text-blue-gray-900 block w-full select-none rounded-lg bg-gradient-to-r from-cyan-500 to-blue-500 px-6 py-3 text-center align-middle font-sans text-xs font-bold uppercase text-white shadow-none shadow-gray-900/10 transition-all hover:scale-105 hover:bg-gradient-to-bl hover:shadow-none hover:shadow-gray-900/20 focus:scale-105 focus:opacity-[0.85] focus:shadow-none focus:outline-none focus:ring-4 focus:ring-cyan-300 active:scale-100 active:opacity-[0.85] active:shadow-none disabled:pointer-events-none disabled:opacity-50 disabled:shadow-none dark:focus:ring-cyan-800"
+                  type="button"
+                >
+                  Add to Cart
+                </button>
+              </a>
+            </div>
+          </div>
+
+          <div className="relative flex aspect-square flex-col rounded bg-white bg-clip-border text-gray-700 shadow-md">
+            <div className="h-90 relative mx-4 mt-4 overflow-hidden rounded-xl bg-white bg-clip-border text-gray-700 drop-shadow-xl">
+              <img
+                src="/img/invitetracker.jpg"
+                alt="card-image"
+                className="h-full w-full object-cover"
+              />
+            </div>
+            <div className="p-6">
+              <div className="mb-2 flex items-center justify-between">
+                <p className="text-blue-gray-900 block font-sans text-base font-medium leading-relaxed antialiased">
+                  DISCORD INVITE TRACKER BOT
+                </p>
+                {/* <p className="block font-sans text-base antialiased font-medium leading-relaxed text-blue-gray-900">
+                    $95.00
+                  </p> */}
+              </div>
+            </div>
+            <div className="p-6 pt-0">
+              <a target="_blank" href="https://discord.gg/GYNcxGSQ4B">
+                <button
+                  className="text-blue-gray-900 block w-full select-none rounded-lg bg-gradient-to-r from-cyan-500 to-blue-500 px-6 py-3 text-center align-middle font-sans text-xs font-bold uppercase text-white shadow-none shadow-gray-900/10 transition-all hover:scale-105 hover:bg-gradient-to-bl hover:shadow-none hover:shadow-gray-900/20 focus:scale-105 focus:opacity-[0.85] focus:shadow-none focus:outline-none focus:ring-4 focus:ring-cyan-300 active:scale-100 active:opacity-[0.85] active:shadow-none disabled:pointer-events-none disabled:opacity-50 disabled:shadow-none dark:focus:ring-cyan-800"
+                  type="button"
+                >
+                  Add to Cart
+                </button>
+              </a>
+            </div>
+          </div>
+
+          <div className="relative flex aspect-square flex-col rounded bg-white bg-clip-border text-gray-700 shadow-md">
+            <div className="h-90 relative mx-4 mt-4 overflow-hidden rounded-xl bg-white bg-clip-border text-gray-700 drop-shadow-xl">
+              <img
+                src="/img/levelingbot.jpg"
+                alt="card-image"
+                className="h-full w-full object-cover"
+              />
+            </div>
+            <div className="p-6">
+              <div className="mb-2 flex items-center justify-between">
+                <p className="text-blue-gray-900 block font-sans text-base font-medium leading-relaxed antialiased">
+                  DISCORD LEVELING BOT
+                </p>
+              </div>
+            </div>
+            <div className="p-6 pt-0">
+              <a target="_blank" href="https://discord.gg/GYNcxGSQ4B">
+                <button
+                  className="text-blue-gray-900 block w-full select-none rounded-lg bg-gradient-to-r from-cyan-500 to-blue-500 px-6 py-3 text-center align-middle font-sans text-xs font-bold uppercase text-white shadow-none shadow-gray-900/10 transition-all hover:scale-105 hover:bg-gradient-to-bl hover:shadow-none hover:shadow-gray-900/20 focus:scale-105 focus:opacity-[0.85] focus:shadow-none focus:outline-none focus:ring-4 focus:ring-cyan-300 active:scale-100 active:opacity-[0.85] active:shadow-none disabled:pointer-events-none disabled:opacity-50 disabled:shadow-none dark:focus:ring-cyan-800"
+                  type="button"
+                >
+                  Add to Cart
+                </button>
+              </a>
+            </div>
+          </div>
+
+          <div className="relative flex aspect-square flex-col rounded bg-white bg-clip-border text-gray-700 shadow-md">
+            <div className="h-90 relative mx-4 mt-4 overflow-hidden rounded-xl bg-white bg-clip-border text-gray-700 drop-shadow-xl">
+              <img
+                src="/img/owocash.jpg"
+                alt="card-image"
+                className="h-full w-full object-cover"
+              />
+            </div>
+            <div className="p-6">
+              <div className="mb-2 flex items-center justify-between">
+                <p className="text-blue-gray-900 block font-sans text-base font-medium leading-relaxed antialiased">
+                  DISCORD BOT OWO - Cowoncy / Owokes / Owocash
+                </p>
+              </div>
+            </div>
+            <div className="p-6 pt-0">
+              <a target="_blank" href="https://discord.gg/GYNcxGSQ4B">
+                <button
+                  className="text-blue-gray-900 block w-full select-none rounded-lg bg-gradient-to-r from-cyan-500 to-blue-500 px-6 py-3 text-center align-middle font-sans text-xs font-bold uppercase text-white shadow-none shadow-gray-900/10 transition-all hover:scale-105 hover:bg-gradient-to-bl hover:shadow-none hover:shadow-gray-900/20 focus:scale-105 focus:opacity-[0.85] focus:shadow-none focus:outline-none focus:ring-4 focus:ring-cyan-300 active:scale-100 active:opacity-[0.85] active:shadow-none disabled:pointer-events-none disabled:opacity-50 disabled:shadow-none dark:focus:ring-cyan-800"
+                  type="button"
+                >
+                  Add to Cart
+                </button>
+              </a>
+            </div>
+          </div>
+
+          <div className="relative flex aspect-square flex-col rounded bg-white bg-clip-border text-gray-700 shadow-md">
+            <div className="h-90 relative mx-4 mt-4 overflow-hidden rounded-xl bg-white bg-clip-border text-gray-700 drop-shadow-xl">
+              <img
+                src="/img/giveawaysbot.jpg"
+                alt="card-image"
+                className="h-full w-full object-cover"
+              />
+            </div>
+            <div className="p-6">
+              <div className="mb-2 flex items-center justify-between">
+                <p className="text-blue-gray-900 block font-sans text-base font-medium leading-relaxed antialiased">
+                  DISCORD GIVEAWAY BOT
+                </p>
+                {/* <p className="block font-sans text-base antialiased font-medium leading-relaxed text-blue-gray-900">
+                    $95.00
+                  </p> */}
+              </div>
+            </div>
+            <div className="p-6 pt-0">
+              <a target="_blank" href="https://discord.gg/GYNcxGSQ4B">
+                <button
+                  className="text-blue-gray-900 block w-full select-none rounded-lg bg-gradient-to-r from-cyan-500 to-blue-500 px-6 py-3 text-center align-middle font-sans text-xs font-bold uppercase text-white shadow-none shadow-gray-900/10 transition-all hover:scale-105 hover:bg-gradient-to-bl hover:shadow-none hover:shadow-gray-900/20 focus:scale-105 focus:opacity-[0.85] focus:shadow-none focus:outline-none focus:ring-4 focus:ring-cyan-300 active:scale-100 active:opacity-[0.85] active:shadow-none disabled:pointer-events-none disabled:opacity-50 disabled:shadow-none dark:focus:ring-cyan-800"
+                  type="button"
+                >
+                  Add to Cart
+                </button>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div className="mt-20 py-20">
+        <div className="my-15 w-full"></div>
+        <h1 className="text-center text-2xl font-semibold capitalize text-white lg:text-3xl dark:text-white">
+          Accepted Payment Method
+        </h1>
+        <div className="mx-auto mt-6 flex justify-center">
+          <span className="inline-block h-1 w-40 rounded-full bg-blue-500"></span>
+          <span className="mx-1 inline-block h-1 w-3 rounded-full bg-blue-500"></span>
+          <span className="inline-block h-1 w-1 rounded-full bg-blue-500"></span>
+        </div>
+      </div>
+      <div className="col-span-auto">
+        <div className="mx-auto mb-4 mt-2 grid h-full w-full grid-cols-2 flex-row items-center justify-center gap-4 sm:flex md:mx-auto md:flex md:grid-cols-3 lg:grid-cols-3">
+          <div className="flex basis-1/4 items-center justify-center rounded-lg bg-blue-100 p-2 shadow-md transition delay-150 duration-300 ease-in-out hover:-translate-y-1 hover:scale-110 hover:bg-blue-100 md:basis-1/3">
+            <Tippy
+              content={`083 114 398 015`}
+              animation="shift-away"
+              arrow={false}
+            >
+              <a>
+                <img width="100" src="/img/logo dana.png" />
+              </a>
+            </Tippy>
+          </div>
+          <div className="flex basis-1/4 items-center justify-center rounded-lg bg-blue-100 p-2 shadow-md transition delay-150 duration-300 ease-in-out hover:-translate-y-1 hover:scale-110 hover:bg-blue-100 md:basis-1/3">
+            <Tippy
+              content={`083 114 398 015`}
+              animation="shift-away"
+              arrow={false}
+            >
+              <a>
+                <img width="100" src="/img/logo gopay.png" />
+              </a>
+            </Tippy>
+          </div>
+          <div className="flex basis-1/4 items-center justify-center rounded-lg bg-blue-100 p-2 shadow-md transition delay-150 duration-300 ease-in-out hover:-translate-y-1 hover:scale-110 hover:bg-blue-100 md:basis-1/3">
+            <Tippy
+              content={`9000044146521 a/n Putu Merta Perdana`}
+              animation="shift-away"
+              arrow={false}
+            >
+              <a>
+                <img width="100" src="/img/logomandi.png" />
+              </a>
+            </Tippy>
+          </div>
+          <div className="flex basis-1/4 items-center justify-center rounded-lg bg-blue-100 p-2 shadow-md transition delay-150 duration-300 ease-in-out hover:-translate-y-1 hover:scale-110 hover:bg-blue-100 md:basis-1/3">
+            <Tippy content={`andrih1997`} animation="shift-away" arrow={false}>
+              <a
+                target="_blank"
+                href="https://www.paypal.com/paypalme/andrih1997"
+              >
+                <img width="100" src="/img/paypal.png" />
+              </a>
+            </Tippy>
+          </div>
+          <div className="flex basis-1/4 items-center justify-center rounded-lg bg-blue-100 p-2 shadow-md transition delay-150 duration-300 ease-in-out hover:-translate-y-1 hover:scale-110 hover:bg-blue-100 md:basis-1/3">
+            <Tippy content={`08886934142`} animation="shift-away" arrow={false}>
+              <a>
+                <img width="100" src="/img/logo ovo.png" />
+              </a>
+            </Tippy>
+          </div>
+          <div className="flex basis-1/4 items-center justify-center rounded-lg bg-blue-100 p-2 shadow-md transition delay-150 duration-300 ease-in-out hover:-translate-y-1 hover:scale-110 hover:bg-blue-100 md:basis-1/3">
+            <Tippy
+              content={`8550418127 a/n Indri Cahyani`}
+              animation="shift-away"
+              arrow={false}
+            >
+              <a>
+                <img width="100" src="/img/bca.png" />
+              </a>
+            </Tippy>
+          </div>
+        </div>
+      </div>
+      <div className="py-20" />
     </>
   );
 }

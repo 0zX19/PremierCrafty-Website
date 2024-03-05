@@ -1,6 +1,6 @@
 "use client";
 
-import { useInView } from "@react-spring/web";
+import { useInView, animated } from "@react-spring/web";
 import Image from "next/image";
 import Link from "next/link";
 import Type from "../Type";
@@ -67,7 +67,7 @@ export default function HomePage() {
       <div className="relative mx-auto mb-[5rem] grid max-w-screen-xl grid-flow-row grid-cols-1 flex-col items-center py-6 sm:grid-flow-col sm:grid-cols-1 sm:py-5 md:grid-rows-1 md:flex-row md:px-5">
         <div className="container relative mx-auto flex flex-col-reverse gap-5 px-5 py-6 lg:grid lg:grid-cols-2">
           <div className="mt-5 flex animate-fade-right flex-col animate-alternate animate-fill-backwards animate-once animate-ease-in-out">
-            <div className="leading-tighter mb-3 text-5xl font-extrabold tracking-tighter text-white md:text-5xl">
+            <div className="leading-tighter mb-3 text-3xl font-extrabold tracking-tighter text-white md:text-5xl lg:text-5xl">
               Premier{" "}
               <span className="bg-gradient-to-r from-blue-500 to-teal-400 bg-clip-text text-transparent">
                 Crafty
@@ -124,60 +124,63 @@ export default function HomePage() {
         </div>
       </div>
 
-      <div className="relative mx-auto grid max-w-screen-xl grid-flow-row grid-cols-1 flex-col items-center py-6 sm:grid-flow-col sm:grid-cols-1 sm:py-5 md:grid-rows-1 md:flex-row md:px-5">
-        <div className="flex flex-col items-center justify-center">
-          <div className="rounded-xl bg-neutral-800 bg-gradient-to-br p-5 shadow-lg ring-2 ring-blue-500 hover:bg-neutral-800 hover:shadow-xl">
-            <div className="">
-              <h1 className="animateHeader mt-2 text-left text-lg font-semibold text-white/90">
-                Premier Crafty is a Market Server for your discord server and
-                user needs, we also provide other services such as Top Up
-                Diamond Mobile Legend and Premium App, please check the Product
-                Category to see some of the services we provide. Some of the
-                provisions that we apply include:
-              </h1>
-              <div className="mx-auto mt-6 flex justify-center">
-                <span className="inline-block h-1 w-40 rounded-full bg-blue-500" />
-                <span className="mx-1 inline-block h-1 w-3 rounded-full bg-blue-500" />
-                <span className="inline-block h-1 w-1 rounded-full bg-blue-500" />
-              </div>
-              <div className="mt-5 list-inside text-left font-semibold text-white">
-                <p className="py-2">
-                  1. Shop Open Order from 9.00 AM - 22.00 PM
-                </p>
-                <p className="py-2">
-                  2. If the customer opens the ticket above our open order
-                  hours, it will be responded or worked on the next day
-                </p>
-                <p className="py-2">
-                  3. Especially for discord・bot we do not accept projects that
-                  harm other parties such as spamming, scamming, raids etc.
-                </p>
-                <p className="py-2">
-                  4. Please Open Ticket if you want to ask for more details or
-                  are ready to make an order transaction
-                </p>
+      <animated.div ref={ref} style={springs}>
+        <div className="relative mx-auto grid max-w-screen-xl grid-flow-row grid-cols-1 flex-col items-center py-6 sm:grid-flow-col sm:grid-cols-1 sm:py-5 md:grid-rows-1 md:flex-row md:px-5">
+          <div className="flex flex-col items-center justify-center">
+            <div className="rounded-xl bg-neutral-800 bg-gradient-to-br p-5 shadow-lg ring-2 ring-blue-500 hover:bg-neutral-800 hover:shadow-xl">
+              <div className="">
+                <h1 className="animateHeader mt-2 text-left text-lg font-semibold text-white/90">
+                  Premier Crafty is a Market Server for your discord server and
+                  user needs, we also provide other services such as Top Up
+                  Diamond Mobile Legend and Premium App, please check the
+                  Product Category to see some of the services we provide. Some
+                  of the provisions that we apply include:
+                </h1>
+                <div className="mx-auto mt-6 flex justify-center">
+                  <span className="inline-block h-1 w-40 rounded-full bg-blue-500" />
+                  <span className="mx-1 inline-block h-1 w-3 rounded-full bg-blue-500" />
+                  <span className="inline-block h-1 w-1 rounded-full bg-blue-500" />
+                </div>
+                <div className="mt-5 list-inside text-left font-semibold text-white">
+                  <p className="py-2">
+                    1. Shop Open Order from 9.00 AM - 22.00 PM
+                  </p>
+                  <p className="py-2">
+                    2. If the customer opens the ticket above our open order
+                    hours, it will be responded or worked on the next day
+                  </p>
+                  <p className="py-2">
+                    3. Especially for discord・bot we do not accept projects
+                    that harm other parties such as spamming, scamming, raids
+                    etc.
+                  </p>
+                  <p className="py-2">
+                    4. Please Open Ticket if you want to ask for more details or
+                    are ready to make an order transaction
+                  </p>
+                </div>
               </div>
             </div>
           </div>
         </div>
-      </div>
+      </animated.div>
 
       <div className="wrapper">
         <div className="wrapper container">
-          <div className="content pt-24 lg:pt-48">
+          <div className="content relative mx-auto pt-24 lg:pt-48">
             {icons.map(({ title, image, description }, i) => {
               const alt = title.toLowerCase().replace(" ", "_") + "_image";
               const isEven = i % 2 === 0;
               return (
                 <div
                   key={i}
-                  className="image-alignment flex grid-flow-row-dense grid-cols-12 flex-col gap-20 px-4 pb-32 selection:animate-fade-up selection:animate-delay-1000 md:px-8 lg:grid lg:items-center lg:pb-48 2xl:px-0"
+                  className="image-alignment flex grid-flow-row-dense grid-cols-12 flex-col gap-8 px-4 pb-32 selection:animate-fade-up selection:animate-delay-1000 md:px-10 lg:grid lg:items-center lg:pb-48 2xl:px-0"
                 >
                   <div className={` ${isEven ? "" : "lg:order-2"} col-span-5`}>
                     <Image
                       alt={alt}
-                      width={500}
-                      height={500}
+                      width={600}
+                      height={600}
                       draggable="false"
                       loading="lazy"
                       src={image}
@@ -186,12 +189,16 @@ export default function HomePage() {
                   </div>
 
                   <div
-                    className={`order-0 col-span-7 mt-8 flex flex-col lg:mt-0`}
+                    className={`order-0 relative col-span-7 mt-8 flex flex-col lg:mt-0`}
                   >
                     <div className="flex items-center gap-3">
-                      <h2 className="text-4xl font-bold">{title}</h2>
+                      <h2 className="bg-gradient-to-r from-blue-500 to-teal-400 bg-clip-text text-3xl font-semibold text-transparent">
+                        {title}
+                      </h2>
                     </div>
-                    <p className="mt-2 text-xl opacity-75">{description}</p>
+                    <p className="text-black-500 mb-6 mt-4 text-lg font-semibold text-white antialiased">
+                      {description}
+                    </p>
                   </div>
                 </div>
               );

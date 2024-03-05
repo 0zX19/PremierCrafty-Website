@@ -63,7 +63,7 @@ export default function Navbar() {
                 href="/"
               />
               <div className="flex lg:hidden">
-                <h1 className="leading-tighter text-lg font-extrabold tracking-tighter text-white">
+                <h1 className="leading-tighter md:text-md text-lg font-extrabold tracking-tighter text-white">
                   Premier{" "}
                   <span className="bg-gradient-to-r from-blue-500 to-teal-400 bg-clip-text text-transparent">
                     Crafty
@@ -76,7 +76,7 @@ export default function Navbar() {
               <ul className="flex space-x-6">
                 {NavItems.filter((a) => a.link).map((item, itemIndex) => (
                   <Link key={itemIndex} href={item.href}>
-                    <li className="link_underline_animation after:bg-color_custom-800 font-sans font-semibold tracking-[0.4px] hover:text-gray-200">
+                    <li className="link_underline_animation font-sans font-semibold tracking-[0.4px] after:bg-color_custom-800 hover:text-gray-200">
                       {item.name}
                     </li>
                   </Link>
@@ -87,8 +87,8 @@ export default function Navbar() {
         </div>
 
         <div className="relative flex items-center space-x-1">
-          <ul className="relative flex flex-row items-center gap-1 space-x-3 pr-3">
-            <li className="from-color_custom-500 to-color_custom-700 shadow-color_custom-600/20  relative hidden h-11 w-11 cursor-pointer items-center justify-center gap-x-2 rounded-xl bg-gradient-to-tl py-2.5 font-medium text-white shadow-lg drop-shadow-md transition-all duration-200 hover:opacity-80 custom_navbar_3:flex">
+          <ul className="relative flex flex-row items-center gap-1 space-x-3 pr-2">
+            <li className="relative hidden h-11  w-11 cursor-pointer items-center justify-center gap-x-2 rounded-xl bg-gradient-to-tl from-color_custom-500 to-color_custom-700 py-2.5 font-medium text-white shadow-lg shadow-color_custom-600/20 drop-shadow-md transition-all duration-200 hover:opacity-80 custom_navbar_3:flex">
               <Link href="https://discord.gg/jTCTEWncAD">
                 <Image
                   alt=""
@@ -100,7 +100,7 @@ export default function Navbar() {
               </Link>
             </li>
 
-            <li className="from-color_custom-500 to-color_custom-700 shadow-color_custom-600/20  relative hidden h-11 w-11 cursor-pointer items-center justify-center gap-x-2 rounded-xl bg-gradient-to-tl py-2.5 font-medium text-white shadow-lg drop-shadow-md transition-all duration-200 hover:opacity-80 custom_navbar_2:flex">
+            <li className="relative hidden h-11  w-11 cursor-pointer items-center justify-center gap-x-2 rounded-xl bg-gradient-to-tl from-color_custom-500 to-color_custom-700 py-2.5 font-medium text-white shadow-lg shadow-color_custom-600/20 drop-shadow-md transition-all duration-200 hover:opacity-80 custom_navbar_2:flex">
               <Link href="https://www.paypal.com/paypalme/andrih1997">
                 <Image
                   alt=""
@@ -112,7 +112,7 @@ export default function Navbar() {
               </Link>
             </li>
 
-            <li className="from-color_custom-500 to-color_custom-700 shadow-color_custom-600/20  relative hidden h-11 w-11 cursor-pointer items-center justify-center gap-x-2 rounded-xl bg-gradient-to-tl py-2.5 font-medium text-white shadow-lg drop-shadow-md transition-all duration-200 hover:opacity-80 custom_navbar_1:flex">
+            <li className="relative hidden h-11  w-11 cursor-pointer items-center justify-center gap-x-2 rounded-xl bg-gradient-to-tl from-color_custom-500 to-color_custom-700 py-2.5 font-medium text-white shadow-lg shadow-color_custom-600/20 drop-shadow-md transition-all duration-200 hover:opacity-80 custom_navbar_1:flex">
               <Link href="/faq">
                 <Image
                   alt=""
@@ -133,7 +133,7 @@ export default function Navbar() {
             }}
           >
             <DropdownMenuTrigger className="relative min-w-3 text-left transition-all duration-200">
-              <div className="from-color_custom-500 to-color_custom-700 relative h-11 w-11 flex-none rounded-xl bg-gradient-to-tl text-white hover:opacity-80">
+              <div className="relative h-11 w-11 flex-none rounded-xl bg-gradient-to-tl from-color_custom-500 to-color_custom-700 text-white hover:opacity-80">
                 <div className="flex h-full w-full items-center justify-center">
                   <Image
                     alt=""
@@ -159,7 +159,7 @@ export default function Navbar() {
                       className={`group flex w-full cursor-pointer items-center rounded-md px-3 py-2 transition-all duration-150 ${
                         theme === th.id
                           ? `bg-500 text-white shadow-md shadow-violet-500/10`
-                          : "text-black/75 hover:bg-gray-100/50 hover:text-black/100 dark:text-white/75 dark:hover:bg-gray-800/20 dark:hover:text-white/100"
+                          : "text-black/75 hover:bg-gray-800/20 hover:text-black/100 dark:text-white/75 dark:hover:bg-gray-800/20 dark:hover:text-white/100"
                       }`}
                     >
                       <div className="flex w-full items-center justify-between">
@@ -188,7 +188,7 @@ export default function Navbar() {
             }}
           >
             <SheetTrigger className="text-semibold flex items-center pl-6 lg:hidden">
-              <div className="from-color_custom-500 to-color_custom-700 shadow-color_custom-600/20 relative flex h-11 w-11 cursor-pointer items-center justify-center gap-x-2 rounded-xl bg-gradient-to-tl py-2.5 font-medium text-white shadow-lg drop-shadow-md transition-all duration-200 hover:opacity-80">
+              <div className="relative flex h-11 w-11 cursor-pointer items-center justify-center gap-x-2 rounded-xl bg-gradient-to-tl from-color_custom-500 to-color_custom-700 py-2.5 font-medium text-white shadow-lg shadow-color_custom-600/20 drop-shadow-md transition-all duration-200 hover:opacity-80">
                 <div className="rounded-md bg-transparent px-2 py-2 text-center text-white">
                   {open ? (
                     <FaTimes className="text-lg" />
@@ -212,7 +212,7 @@ export default function Navbar() {
                       src="/img/crafty.png"
                     />
 
-                    <h1 className="ml-1 text-2xl font-extrabold">
+                    <h1 className="ml-1 text-lg font-extrabold">
                       Premier{" "}
                       <span className="bg-gradient-to-r from-blue-500 to-teal-400 bg-clip-text text-transparent">
                         Crafty
