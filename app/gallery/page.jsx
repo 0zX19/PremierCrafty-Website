@@ -3,6 +3,7 @@
 import Images from "@lib/list_galery";
 import FsLightbox from "fslightbox-react";
 import Image from "next/image";
+import Link from "next/link";
 import { useState } from "react";
 
 export default function Gallery() {
@@ -16,20 +17,22 @@ export default function Gallery() {
       </h1>
 
       <div className="mx-auto mt-6 flex justify-center">
-        <span className="inline-block h-1 w-40 rounded-full bg-blue-500"></span>
-        <span className="mx-1 inline-block h-1 w-3 rounded-full bg-blue-500"></span>
-        <span className="inline-block h-1 w-1 rounded-full bg-blue-500"></span>
+        <span className="inline-block h-1 w-40 rounded-full bg-blue-500" />
+        <span className="mx-1 inline-block h-1 w-3 rounded-full bg-blue-500" />
+        <span className="inline-block h-1 w-1 rounded-full bg-blue-500" />
       </div>
-      <a
+
+      <Link
         target="_blank"
         rel="norefferer"
         href="https://discord.com/users/955101736245264425"
       >
-        <p className="mx-auto mt-6 max-w-2xl animate-flip-up text-center font-semibold text-gray-500 animate-normal animate-once animate-ease-in dark:text-gray-300">
+        <h3 className="mx-auto mt-6 max-w-2xl animate-flip-up text-center font-semibold text-gray-500 animate-normal animate-once animate-ease-in dark:text-gray-300">
           This is a work created by{" "}
           <span className="text-indigo-600">Almera</span>
-        </p>
-      </a>
+        </h3>
+      </Link>
+
       <div className="mt-5 py-20" />
       <button onClick={() => setToggler((prev) => !prev)}>
         <div className="relative grid h-full grid-cols-2 flex-col gap-1 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 xl:grid-cols-5">

@@ -4,10 +4,9 @@ import NavItems from "@/lib/list_menu";
 import { useTheme } from "next-themes";
 import Image from "next/image";
 import Link from "next/link";
-import { usePathname, useRouter } from "next/navigation";
-import { useEffect, useRef, useState } from "react";
+import { useRouter } from "next/navigation";
+import { useState } from "react";
 import { FaBars, FaTimes } from "react-icons/fa";
-import { buttonVariants } from "../ui/button";
 import {
   DropdownMenu,
   DropdownMenuContent,
@@ -32,20 +31,16 @@ const colorsThemes = [
 ];
 
 export default function Navbar() {
-  const pathname = usePathname();
   const router = useRouter();
   const { theme, setTheme } = useTheme();
 
   const [open, setOpen] = useState(false);
-  const [colors, setColors] = useState(false);
-  const [isDiscovered, setIsDiscovered] = useState(false);
 
   const [dropDownOpen, setDropDownOpen] = useState(false);
   const [dropDownSelecting, setDropDownSelecting] = useState(false);
 
   const ChangeColor = (id) => {
     setTheme(id);
-    setIsDiscovered(true);
   };
 
   return (
