@@ -4,31 +4,13 @@ import Images from "@lib/list_galery";
 import FsLightbox from "fslightbox-react";
 import Image from "next/image";
 import { useState } from "react";
-import { useInView, animated } from "@react-spring/web";
 
 export default function Gallery() {
   const [toggler, setToggler] = useState(false);
   const [select, setSelect] = useState(1);
 
-  const [ref, springs] = useInView(
-    () => ({
-      from: {
-        opacity: 0,
-        y: 100,
-      },
-      to: {
-        opacity: 1,
-        y: 0,
-      },
-      delay: 300,
-    }),
-    {
-      rootMargin: "-40% 0%",
-    },
-  );
-
   return (
-    <div className="mt-[10rem] py-20">
+    <div className="mb-[20rem] mt-[8rem]">
       <h1 className="animate-flip-up text-center text-2xl font-semibold capitalize text-white animate-normal animate-once animate-ease-in lg:text-3xl dark:text-white">
         Gallery
       </h1>
@@ -45,13 +27,10 @@ export default function Gallery() {
       >
         <p className="mx-auto mt-6 max-w-2xl animate-flip-up text-center font-semibold text-gray-500 animate-normal animate-once animate-ease-in dark:text-gray-300">
           This is a work created by{" "}
-        <span className="text-indigo-600"> 
-          Almera
-        </span>
+          <span className="text-indigo-600">Almera</span>
         </p>
       </a>
       <div className="mt-5 py-20" />
-      <animated.div ref={ref} style={springs}>
       <button onClick={() => setToggler((prev) => !prev)}>
         <div className="relative grid h-full grid-cols-2 flex-col gap-1 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 xl:grid-cols-5">
           {Images.map((image, index) => {
@@ -63,8 +42,8 @@ export default function Gallery() {
               >
                 <Image
                   src={image}
-                  width="445"
-                  height="400"
+                  width="1000"
+                  height="1000"
                   alt={image + "_img"}
                 />
               </div>
@@ -72,7 +51,6 @@ export default function Gallery() {
           })}
         </div>
       </button>
-      </animated.div>
       <FsLightbox toggler={toggler} sources={Images} slide={select} />
     </div>
   );

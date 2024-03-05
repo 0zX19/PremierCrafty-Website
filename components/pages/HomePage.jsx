@@ -80,7 +80,7 @@ export default function HomePage() {
   );
 
   return (
-    <div className="mb-[20rem] mt-[5rem]">
+    <div className="mb-[15rem] mt-[5rem]">
       <div className="relative mx-auto mb-[5rem] grid max-w-screen-xl grid-flow-row grid-cols-1 flex-col items-center py-6 sm:grid-flow-col sm:grid-cols-1 sm:py-5 md:grid-rows-1 md:flex-row md:px-5">
         <div className="container relative mx-auto flex flex-col-reverse gap-5 px-5 py-6 lg:grid lg:grid-cols-2">
           <div className="mt-5 flex animate-fade-right flex-col animate-alternate animate-fill-backwards animate-once animate-ease-in-out">
@@ -129,7 +129,7 @@ export default function HomePage() {
             </div>
           </div>
 
-          <div className="undrag rounded-xl animation-timing-function pointer-events-none mx-auto w-full animate-fade-left animate-alternate animate-fill-backwards animate-once animate-ease-in-out bg-gradient-to-r from-cyan-500 to-blue-500 shadow-md shadow-sky-400 drop-shadow-md">
+          <div className="undrag animation-timing-function pointer-events-none mx-auto w-full animate-fade-left rounded-xl bg-gradient-to-r from-cyan-500 to-blue-500 shadow-md shadow-sky-400 drop-shadow-md animate-alternate animate-fill-backwards animate-once animate-ease-in-out">
             <Image
               alt=""
               height="600"
@@ -144,7 +144,11 @@ export default function HomePage() {
       <animated.div ref={ref} style={springs}>
         <div className="relative mx-auto grid max-w-screen-xl grid-flow-row grid-cols-1 flex-col items-center py-6 sm:grid-flow-col sm:grid-cols-1 sm:py-5 md:grid-rows-1 md:flex-row md:px-5">
           <div className="flex flex-col items-center justify-center">
+<<<<<<< HEAD
             <div className="shadow-color_custom-500 drop-shadow-md rounded-xl bg-gradient-to-tl from-color_custom-500 to-color_custom-700 p-5 shadow-lg ring-4 ring-blue-500">
+=======
+            <div className="rounded-xl bg-gradient-to-tl from-color_custom-500 to-color_custom-700 p-5 shadow-lg shadow-color_custom-500 ring-2 ring-black drop-shadow-md">
+>>>>>>> 2e618ce (Refactor loading screen and gallery page)
               <div className="">
                 <h1 className="animateHeader mt-2 text-left text-lg font-semibold text-white/90">
                   Premier Crafty is a Market Server for your discord server and
@@ -188,32 +192,33 @@ export default function HomePage() {
             {icons.map(({ title, image, description }, i) => {
               const alt = title.toLowerCase().replace(" ", "_") + "_image";
               const isEven = i % 2 === 0;
+
               return (
                 <div
                   key={i}
-                  className="image-alignment flex grid-flow-row-dense grid-cols-12 flex-col gap-8 px-4 pb-32 selection:animate-fade-up selection:animate-delay-1000 md:px-10 lg:grid lg:items-center lg:pb-48 2xl:px-0"
+                  className="image-alignment flex grid-flow-row-dense grid-cols-12 flex-col gap-20 px-4 pb-32 selection:animate-fade-up selection:animate-delay-1000 md:px-8 lg:grid lg:items-center lg:pb-48 2xl:px-0"
                 >
                   <div className={` ${isEven ? "" : "lg:order-2"} col-span-5`}>
                     <Image
                       alt={alt}
-                      width={600}
-                      height={600}
+                      width={500}
+                      height={500}
                       draggable="false"
                       loading="lazy"
                       src={image}
-                      className="pointer-events-none w-full md:max-w-[600px] lg:w-full"
+                      className="pointer-events-none w-auto md:max-w-[400px] lg:w-full"
                     />
                   </div>
 
                   <div
-                    className={`order-0 relative col-span-7 mt-8 flex flex-col lg:mt-0`}
+                    className={`order-0 col-span-7 mt-8 flex flex-col lg:mt-0`}
                   >
                     <div className="flex items-center gap-3">
-                      <h2 className="font-semibold bg-gradient-to-r from-blue-500 to-teal-400 bg-clip-text text-4xl md:text-2xl lg:text-6xl text-transparent">
+                      <h2 className="bg-gradient-to-r from-blue-500 to-teal-400 bg-clip-text text-4xl font-bold text-transparent">
                         {title}
                       </h2>
                     </div>
-                    <p className="text-black-500 mb-6 mt-4 text-lg font-semibold text-white antialiased">
+                    <p className="mt-2 text-xl text-white opacity-75">
                       {description}
                     </p>
                   </div>
@@ -224,7 +229,10 @@ export default function HomePage() {
         </div>
       </div>
 
+<<<<<<< HEAD
       <animated.div ref={ref2} style={springs2}>
+=======
+>>>>>>> 2e618ce (Refactor loading screen and gallery page)
       <div className="relative mx-auto mb-24 grid max-w-screen-xl grid-cols-1 flex-col items-center py-6 sm:grid-cols-1 sm:py-5 md:flex-row md:px-5">
         <section className="w-full rounded-lg bg-gradient-to-br from-neutral-900/90 to-neutral-900/50 ring-2 ring-blue-500">
           <div className="container mx-auto flex flex-col justify-center px-4 py-8 md:p-8">
