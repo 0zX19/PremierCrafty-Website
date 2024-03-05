@@ -1,8 +1,8 @@
 import Image from "next/image";
 export default function Tos() {
   return (
-    <div>
-      <div className="my-10 w-full">
+    <>
+    <div className="my-10 w-full">
       <div className="w-full justify-center md:flex">
           <Image
             alt=""
@@ -46,6 +46,6 @@ export default function Tos() {
           </div>
         </div>
       </div>
-    </div>
+    </>
   );
 }
