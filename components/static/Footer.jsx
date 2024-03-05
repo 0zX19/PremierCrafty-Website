@@ -66,7 +66,7 @@ export default function Footer2() {
           </div>
 
           <div className="col-span-1">
-            <span className="mt-3 bg-gradient-to-r from-teal-500 via-purple-500 to-orange-500 bg-clip-text text-lg font-bold text-transparent sm:mb-3 sm:mt-0">
+            <span className="mt-3 bg-gradient-to-r from-blue-500 to-teal-400 bg-clip-text text-lg font-bold text-transparent sm:mb-3 sm:mt-0">
               Company
             </span>
 
@@ -86,7 +86,7 @@ export default function Footer2() {
           </div>
 
           <div className="col-span-1">
-            <span className="mt-3 bg-gradient-to-r from-teal-500 via-purple-500 to-orange-500 bg-clip-text text-lg font-bold text-transparent sm:mb-3 sm:mt-0">
+            <span className="mt-3 bg-gradient-to-r from-blue-500 to-teal-400 bg-clip-text text-lg font-bold text-transparent sm:mb-3 sm:mt-0">
               Legal
             </span>
 
@@ -106,7 +106,7 @@ export default function Footer2() {
           </div>
 
           <div className="col-span-1">
-            <span className="mb-4 mt-3 bg-gradient-to-r from-teal-500 via-purple-500 to-orange-500 bg-clip-text text-lg font-bold text-transparent sm:mb-3 sm:mt-0">
+            <span className="mb-4 mt-3 bg-gradient-to-r from-blue-500 to-teal-400 bg-clip-text text-lg font-bold text-transparent sm:mb-3 sm:mt-0">
               Our Bots
             </span>
 
@@ -124,7 +124,7 @@ export default function Footer2() {
           </div>
 
           <div className="col-span-1">
-            <span className="mb-4 mt-3 bg-gradient-to-r from-teal-500 via-purple-500 to-orange-500 bg-clip-text text-lg font-bold text-transparent sm:mb-3 sm:mt-0">
+            <span className="mb-4 mt-3 bg-gradient-to-r from-blue-500 to-teal-400 bg-clip-text text-lg font-bold text-transparent sm:mb-3 sm:mt-0">
               Help And Support
             </span>
 
@@ -143,7 +143,7 @@ export default function Footer2() {
           </div>
 
           <div className="col-span-2">
-            <span className="mb-4 mt-3 bg-gradient-to-r from-teal-500 via-purple-500 to-orange-500 bg-clip-text text-lg font-bold text-transparent sm:mb-3 sm:mt-0">
+            <span className="mb-4 mt-3 bg-gradient-to-r from-blue-500 to-teal-400 bg-clip-text text-lg font-bold text-transparent sm:mb-3 sm:mt-0">
               About Premier Crafty
             </span>
 
@@ -156,7 +156,7 @@ export default function Footer2() {
           </div>
 
           <div className="col-span-2">
-            <span className="mt-3 bg-gradient-to-r from-teal-500 via-purple-500 to-orange-500 bg-clip-text text-lg font-bold text-transparent sm:mb-3 sm:mt-0">
+            <span className="mt-3 bg-gradient-to-r from-blue-500 to-teal-400 bg-clip-text text-lg font-bold text-transparent sm:mb-3 sm:mt-0">
               Accepted Payment Method
             </span>
 

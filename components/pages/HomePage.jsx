@@ -192,7 +192,7 @@ export default function HomePage() {
                     className={`order-0 relative col-span-7 mt-8 flex flex-col lg:mt-0`}
                   >
                     <div className="flex items-center gap-3">
-                      <h2 className="bg-gradient-to-r from-blue-500 to-teal-400 bg-clip-text text-3xl font-semibold text-transparent">
+                      <h2 className="font-semibold bg-gradient-to-r from-blue-500 to-teal-400 bg-clip-text text-4xl md:text-2xl lg:text-6xl text-transparent">
                         {title}
                       </h2>
                     </div>
