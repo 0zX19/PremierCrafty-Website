@@ -16,7 +16,7 @@ const Layout = ({ children }) => {
   useEffect(() => {
     const timer = setTimeout(() => {
       upadateLoad(false);
-    }, 1500);
+    }, 1100);
 
     return () => clearTimeout(timer);
   }, []);
