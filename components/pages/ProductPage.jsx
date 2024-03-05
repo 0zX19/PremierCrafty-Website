@@ -33,9 +33,11 @@ export default function Product() {
           />
         </div>
       </div>
+
       <h1 className="text-center text-2xl font-semibold capitalize text-white lg:text-3xl dark:text-white">
         Hosting Bot
       </h1>
+
       <div className="mx-auto mt-6 flex justify-center">
         <span className="inline-block h-1 w-40 rounded-full bg-blue-500"></span>
         <span className="mx-1 inline-block h-1 w-3 rounded-full bg-blue-500"></span>

@@ -69,13 +69,12 @@ export default function Footer2() {
             <span className="mt-3 bg-gradient-to-r from-blue-500 to-teal-400 bg-clip-text text-lg font-bold text-transparent sm:mb-3 sm:mt-0">
               Company
             </span>
-
             <ul className="mt-4 space-y-2">
               {NavItems.filter((v) => v.name !== "Home").map(
                 ({ href, name }, i) => {
                   return (
                     <Link href={href} key={i}>
-                      <li className="text-lg font-medium text-white">
+                      <li className="text-lg font-semibold text-white">
                         <span>{name}</span>
                       </li>
                     </Link>
@@ -92,7 +91,7 @@ export default function Footer2() {
 
             <ul className="mt-4 space-y-2">
               <Link href="/privacy">
-                <li className="text-lg font-medium text-white">
+                <li className="text-lg  font-medium text-white">
                   <span>Privacy Policy</span>
                 </li>
               </Link>
@@ -114,7 +113,7 @@ export default function Footer2() {
               {botsFilter.map((bot, index) => {
                 return (
                   <Link href={bot.invite} key={index}>
-                    <li className="text-lg font-medium text-white">
+                    <li className="text-lg font-semibold text-white">
                       <span>{bot.name}</span>
                     </li>
                   </Link>
@@ -130,12 +129,12 @@ export default function Footer2() {
 
             <ul className="mt-4 space-y-2">
               <Link href="/contactus">
-                <li className="text-lg font-medium text-white">
+                <li className="text-lg font-semibold text-white">
                   <span>Contact Us</span>
                 </li>
               </Link>
               <Link href="/faq">
-                <li className="text-lg font-medium text-white">
+                <li className="text-lg font-semibold text-white">
                   <span>FAQs</span>
                 </li>
               </Link>
