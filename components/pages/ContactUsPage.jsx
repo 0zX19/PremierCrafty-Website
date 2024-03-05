@@ -92,7 +92,7 @@ export default function PageContactUs() {
         <p className="mx-auto mt-6 max-w-2xl animate-flip-up text-center font-semibold text-white animate-normal animate-once animate-ease-in dark:text-white">
           Fill up the form below to send us a message.
         </p>
-        
+
         <div className="flex min-h-screen items-center">
           <div className="container mx-auto">
             <div className="mx-auto my-10 max-w-xl rounded-md bg-white py-4 shadow-sm">
