@@ -61,6 +61,14 @@ module.exports = {
           "0%, 100%": { transform: "rotate(-3deg)" },
           "50%": { transform: "rotate(3deg)" },
         },
+        shimmer: {
+          from: {
+            "backgroundPosition": "0 0"
+          },
+          to: {
+            "backgroundPosition": "-200% 0"
+          }
+        }
       },
 
       animation: {
@@ -69,6 +77,7 @@ module.exports = {
 
         "spin-slow": "spin 3s linear infinite",
         goyang: "goyang 1s ease-in-out infinite",
+        shimmer: "shimmer 2s linear infinite",
       },
 
       spacing: {
