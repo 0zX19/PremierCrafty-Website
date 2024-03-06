@@ -106,7 +106,10 @@ export default function HomePage() {
       <animated.div ref={ref} style={springs}>
         <div className="relative mx-auto grid max-w-screen-xl grid-flow-row grid-cols-1 flex-col items-center py-6 sm:grid-flow-col sm:grid-cols-1 sm:py-5 md:grid-rows-1 md:flex-row md:px-5">
           <div className="flex flex-col items-center justify-center">
-            <div className="rounded-xl bg-gradient-to-tl from-color_custom-500 to-color_custom-700 p-5 shadow-lg shadow-color_custom-500 ring-4 ring-blue-500 drop-shadow-md">
+            <div className="absolute -inset-1">
+              <div className="h-full w-full rotate-180 bg-gradient-to-r from-blue-500 via-blue-600 to-blue-300 opacity-30 blur-lg filter"></div>
+            </div>
+            <div className="rounded-xl bg-gradient-to-br from-neutral-900/90 to-neutral-900/50 p-5 shadow-lg shadow-color_custom-500 ring-4 ring-blue-500 drop-shadow-md">
               <div className="">
                 <h1 className="animateHeader mt-2 text-left text-lg font-semibold text-white/90">
                   Premier Crafty is a Market Server for your discord server and
@@ -164,15 +167,15 @@ export default function HomePage() {
                       draggable="false"
                       loading="lazy"
                       src={image}
-                      className="pointer-events-none w-auto md:max-w-[400px] lg:w-full"
+                      className="pointer-events-none w-auto md:max-w-[500px] lg:w-full"
                     />
                   </div>
 
                   <div
                     className={`order-0 col-span-7 mt-8 flex flex-col lg:mt-0`}
                   >
-                    <div className="flex items-center gap-3">
-                      <h2 className="bg-gradient-to-r from-blue-500 to-teal-400 bg-clip-text text-4xl font-semibold text-transparent">
+                    <div className="flex items-center">
+                      <h2 className="bg-gradient-to-r from-blue-500 to-teal-400 bg-clip-text text-3xl md:text-3xl lg:text-5xl font-semibold text-transparent">
                         {title}
                       </h2>
                     </div>
@@ -189,7 +192,7 @@ export default function HomePage() {
 
       <animated.div ref={ref2} style={springs2}>
       <div className="relative mx-auto mb-24 grid max-w-screen-xl grid-cols-1 flex-col items-center py-6 sm:grid-cols-1 sm:py-5 md:flex-row md:px-5">
-        <section className="w-full rounded-lg bg-gradient-to-br from-neutral-900/90 to-neutral-900/50 ring-2 ring-blue-500">
+        <section className="w-full rounded-lg bg-gradient-to-br from-neutral-900/90 to-neutral-900/50 ring-4 ring-blue-500">
           <div className="container mx-auto flex flex-col justify-center px-4 py-8 md:p-8">
             <h2 className="text-2xl font-semibold text-white sm:text-4xl">
               Frequently Asked{" "}

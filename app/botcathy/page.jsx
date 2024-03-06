@@ -110,7 +110,6 @@ export default function BotCathy() {
               </div>
               <div className="relative h-full overflow-hidden rounded-xl bg-gradient-to-r from-neutral-800 to-neutral-800 shadow-md">
                 <div className="p-9">
-                  {/* <i className={`fa fa-cogs text-2xl text-color_custom-500`} /> */}
                   <FaCogs className="text-3xl text-color_custom-500" />
                   <h3 className="mt-6 text-2xl font-semibold text-white sm:mt-10">
                     Moderation
@@ -130,7 +129,6 @@ export default function BotCathy() {
 
             <div className="relative h-full overflow-hidden rounded-xl bg-gradient-to-r from-neutral-800 to-neutral-800 shadow-md">
               <div className="p-9">
-                {/* <i className={`fa fa-ticket text-2xl text-color_custom-500`} /> */}
                 <FaTicketAlt className="text-3xl text-color_custom-500" />
                 <h3 className="mt-6 text-2xl font-semibold text-white sm:mt-10">
                   Ticket
