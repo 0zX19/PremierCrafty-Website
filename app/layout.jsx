@@ -40,10 +40,6 @@ export default function RootLayout({ children }) {
           href="https://pro.fontawesome.com/releases/v6.0.0-beta1/css/all.css"
           rel="stylesheet"
         />
-        <link
-          href="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.5.1/jquery.min.js"
-          rel="stylesheet"
-        />
         <meta property="og:image" content="/img/crafty.png" />
         <meta property="og:thumbnail" content="/img/crafty.png" />
         <meta name="theme-color" content="#1ff4ff" />
