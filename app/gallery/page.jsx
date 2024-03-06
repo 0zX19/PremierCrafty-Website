@@ -5,10 +5,29 @@ import FsLightbox from "fslightbox-react";
 import Image from "next/image";
 import Link from "next/link";
 import { useState } from "react";
+import { animated, useInView } from "@react-spring/web";
+
 
 export default function Gallery() {
   const [toggler, setToggler] = useState(false);
   const [select, setSelect] = useState(1);
+
+  const [ref, springs] = useInView(
+    () => ({
+      from: {
+        opacity: 0,
+        y: 100,
+      },
+      to: {
+        opacity: 1,
+        y: 0,
+      },
+      delay: 300,
+    }),
+    {
+      rootMargin: "-40% 0%",
+    },
+  );
 
   return (
     <div className="mb-[20rem] mt-[8rem]">
@@ -34,6 +53,7 @@ export default function Gallery() {
       </Link>
 
       <div className="mt-5 py-20" />
+      <animated.div ref={ref} style={springs}>
       <button onClick={() => setToggler((prev) => !prev)}>
         <div className="relative grid h-full grid-cols-2 flex-col gap-1 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 xl:grid-cols-5">
           {Images.map((image, index) => {
@@ -54,6 +74,7 @@ export default function Gallery() {
           })}
         </div>
       </button>
+      </animated.div>
       <FsLightbox toggler={toggler} sources={Images} slide={select} />
     </div>
   );
