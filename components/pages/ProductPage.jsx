@@ -77,14 +77,18 @@ export default function Product() {
               </span>
             </p>
           </div>
-          <div className="px-6 pb-2 pt-4">
-            <div className="mt-2 flex items-center justify-between rounded-lg bg-gradient-to-r from-cyan-500 to-blue-500 px-4 py-2 text-center text-sm font-medium text-white transition-all duration-200 hover:bg-gradient-to-bl focus:outline-none focus:ring-4 focus:ring-cyan-300 dark:focus:ring-cyan-800">
-              <BsDiscord className="mr-3" />
-              <Tippy content="Add to Cart" animation="fade" arrow={false}>
-                <div>Add to Cart</div>
-              </Tippy>
+          <div className="p-6 pt-0">
+              <a target="_blank" href="https://discord.gg/GYNcxGSQ4B">
+                <button
+                  className="text-blue-gray-900 block w-full select-none rounded-lg bg-gradient-to-r from-cyan-500 to-blue-500 px-6 py-3 text-center align-middle font-sans text-xs font-bold uppercase text-white shadow-none shadow-gray-900/10 transition-all hover:scale-105 hover:bg-gradient-to-bl hover:shadow-none hover:shadow-gray-900/20 focus:scale-105 focus:opacity-[0.85] focus:shadow-none focus:outline-none focus:ring-4 focus:ring-cyan-300 active:scale-100 active:opacity-[0.85] active:shadow-none disabled:pointer-events-none disabled:opacity-50 disabled:shadow-none dark:focus:ring-cyan-800"
+                  type="button"
+                >
+                <Tippy content="Add to Cart" animation="fade" arrow={false}>
+                  <div>Add to Cart</div>
+                </Tippy>
+                </button>
+              </a>
             </div>
-          </div>
         </div>
         {/* Akhir Public Bot */}
 
@@ -114,14 +118,18 @@ export default function Product() {
               </span>
             </p>
           </div>
-          <div className="px-6 pb-2 pt-4">
-            <div className="mt-2 flex items-center justify-between rounded-lg bg-gradient-to-r from-cyan-500 to-blue-500 px-4 py-2 text-center text-sm font-medium text-white transition-all duration-200 hover:bg-gradient-to-bl focus:outline-none focus:ring-4 focus:ring-cyan-300 dark:focus:ring-cyan-800">
-              <BsDiscord className="mr-3" />
-              <Tippy content="Add to Cart" animation="fade" arrow={false}>
-                <div>Add to Cart</div>
-              </Tippy>
+          <div className="p-6 pt-0">
+              <a target="_blank" href="https://discord.gg/GYNcxGSQ4B">
+                <button
+                  className="text-blue-gray-900 block w-full select-none rounded-lg bg-gradient-to-r from-cyan-500 to-blue-500 px-6 py-3 text-center align-middle font-sans text-xs font-bold uppercase text-white shadow-none shadow-gray-900/10 transition-all hover:scale-105 hover:bg-gradient-to-bl hover:shadow-none hover:shadow-gray-900/20 focus:scale-105 focus:opacity-[0.85] focus:shadow-none focus:outline-none focus:ring-4 focus:ring-cyan-300 active:scale-100 active:opacity-[0.85] active:shadow-none disabled:pointer-events-none disabled:opacity-50 disabled:shadow-none dark:focus:ring-cyan-800"
+                  type="button"
+                >
+                <Tippy content="Add to Cart" animation="fade" arrow={false}>
+                  <div>Add to Cart</div>
+                </Tippy>
+                </button>
+              </a>
             </div>
-          </div>
         </div>
         {/* Akhir Private Bot */}
       </div>
