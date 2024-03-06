@@ -18,6 +18,7 @@ export const metadata = {
   description:
     "Indonesian Market and Developers Team. Serving everything you need for your discord server. Starting Discord Bot Commissions, Server Builder, etc.",
   appleWebApp: true,
+    images: "https://cdn.discordapp.com/attachments/1194872091112112229/1194872254799024138/premier_crafty.png?ex=65f28801&is=65e01301&hm=4e19ea89c8c9fd02adc6743a9e482fce36b4dd2cd654e4581f4da6b24642cb74&",
   icons: [
     {
       url: "/img/crafty.png",
@@ -39,6 +40,14 @@ export default function RootLayout({ children }) {
           href="https://pro.fontawesome.com/releases/v6.0.0-beta1/css/all.css"
           rel="stylesheet"
         />
+        <link
+          href="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.5.1/jquery.min.js"
+          rel="stylesheet"
+        />
+        <meta property="og:image" content="/img/crafty.png" />
+        <meta property="og:thumbnail" content="/img/crafty.png" />
+        <meta name="theme-color" content="#1ff4ff" />
+        <link rel="icon" href="/img/crafty.png" type="image/x-icon" />
       </head>
       <body>
         <Layout>{children}</Layout>
