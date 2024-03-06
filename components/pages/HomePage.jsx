@@ -24,6 +24,23 @@ export default function HomePage() {
     },
   );
 
+  const [ref2, springs2] = useInView(
+    () => ({
+      from: {
+        opacity: 0,
+        y: 100,
+      },
+      to: {
+        opacity: 1,
+        y: 0,
+      },
+      delay: 300,
+    }),
+    {
+      rootMargin: "-40% 0%",
+    },
+  );
+
   return (
     <div className="mb-[15rem] mt-[5rem]">
       <div className="relative mx-auto mb-[5rem] grid max-w-screen-xl grid-flow-row grid-cols-1 flex-col items-center py-6 sm:grid-flow-col sm:grid-cols-1 sm:py-5 md:grid-rows-1 md:flex-row md:px-5">
@@ -89,7 +106,7 @@ export default function HomePage() {
       <animated.div ref={ref} style={springs}>
         <div className="relative mx-auto grid max-w-screen-xl grid-flow-row grid-cols-1 flex-col items-center py-6 sm:grid-flow-col sm:grid-cols-1 sm:py-5 md:grid-rows-1 md:flex-row md:px-5">
           <div className="flex flex-col items-center justify-center">
-            <div className="rounded-xl bg-gradient-to-tl from-color_custom-500 to-color_custom-700 p-5 shadow-lg shadow-color_custom-500 ring-2 ring-black drop-shadow-md">
+            <div className="rounded-xl bg-gradient-to-tl from-color_custom-500 to-color_custom-700 p-5 shadow-lg shadow-color_custom-500 ring-4 ring-blue-500 drop-shadow-md">
               <div className="">
                 <h1 className="animateHeader mt-2 text-left text-lg font-semibold text-white/90">
                   Premier Crafty is a Market Server for your discord server and
@@ -155,7 +172,7 @@ export default function HomePage() {
                     className={`order-0 col-span-7 mt-8 flex flex-col lg:mt-0`}
                   >
                     <div className="flex items-center gap-3">
-                      <h2 className="bg-gradient-to-r from-blue-500 to-teal-400 bg-clip-text text-4xl font-bold text-transparent">
+                      <h2 className="bg-gradient-to-r from-blue-500 to-teal-400 bg-clip-text text-4xl font-semibold text-transparent">
                         {title}
                       </h2>
                     </div>
@@ -170,6 +187,7 @@ export default function HomePage() {
         </div>
       </div>
 
+      <animated.div ref={ref2} style={springs2}>
       <div className="relative mx-auto mb-24 grid max-w-screen-xl grid-cols-1 flex-col items-center py-6 sm:grid-cols-1 sm:py-5 md:flex-row md:px-5">
         <section className="w-full rounded-lg bg-gradient-to-br from-neutral-900/90 to-neutral-900/50 ring-2 ring-blue-500">
           <div className="container mx-auto flex flex-col justify-center px-4 py-8 md:p-8">
@@ -224,6 +242,7 @@ export default function HomePage() {
           </div>
         </section>
       </div>
+      </animated.div>
     </div>
   );
 }
