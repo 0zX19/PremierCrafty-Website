@@ -48,7 +48,7 @@ export default function Gallery() {
       >
         <h3 className="mx-auto mt-6 max-w-2xl animate-flip-up text-center font-semibold text-gray-500 animate-normal animate-once animate-ease-in dark:text-gray-300">
           This is a work created by{" "}
-          <span className="text-indigo-600">Almera</span>
+          <span className="text-indigo-600">Almeera</span>
         </h3>
       </Link>
 

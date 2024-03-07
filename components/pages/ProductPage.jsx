@@ -294,7 +294,7 @@ export default function Product() {
             <div className="p-6">
               <div className="mb-2 flex items-center justify-between">
                 <p className="text-blue-gray-900 block font-sans text-base font-medium leading-relaxed antialiased">
-                  DISCORD BOT OWO - Cowoncy / Owokes / Owocash
+                  DISCORD BOT OWO - Cowoncy
                 </p>
               </div>
             </div>

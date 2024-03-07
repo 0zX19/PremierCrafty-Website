@@ -106,10 +106,7 @@ export default function HomePage() {
       <animated.div ref={ref} style={springs}>
         <div className="relative mx-auto grid max-w-screen-xl grid-flow-row grid-cols-1 flex-col items-center py-6 sm:grid-flow-col sm:grid-cols-1 sm:py-5 md:grid-rows-1 md:flex-row md:px-5">
           <div className="flex flex-col items-center justify-center">
-            <div className="absolute -inset-1">
-              <div className="h-full w-full rotate-180 bg-gradient-to-r from-blue-500 via-blue-500 to-blue-500 opacity-30 blur-lg filter"></div>
-            </div>
-            <div className="rounded-xl bg-gradient-to-br from-neutral-900 to-neutral-900 p-5 ring-4 ring-blue-500 drop-shadow-md">
+            <div className="rounded-xl bg-gradient-to-br from-neutral-900 to-neutral-900 p-5 ring-4 ring-blue-500">
               <div className="">
                 <h1 className="animateHeader mt-2 text-left text-lg font-semibold text-white/90">
                   Premier Crafty is a Market Server for your discord server and
