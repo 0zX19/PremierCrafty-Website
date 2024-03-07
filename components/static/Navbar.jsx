@@ -58,7 +58,7 @@ export default function Navbar() {
                 href="/"
               />
               <div className="flex lg:hidden">
-                <h1 className="leading-tighter md:text-md text-lg font-extrabold tracking-tighter text-white">
+                <h1 className="leading-tighter md:text-md text-lg font-extrabold tracking-tighter text-white md:text-white lg:text-white">
                   Premier{" "}
                   <span className="bg-gradient-to-r from-blue-500 to-teal-400 bg-clip-text text-transparent">
                     Crafty
