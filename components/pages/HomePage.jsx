@@ -42,8 +42,8 @@ export default function HomePage() {
   );
 
   return (
-    <div className="mb-[15rem] mt-[5rem]">
-      <div className="relative mx-auto mb-[5rem] grid max-w-screen-xl grid-flow-row grid-cols-1 flex-col items-center py-6 sm:grid-flow-col sm:grid-cols-1 sm:py-5 md:grid-rows-1 md:flex-row md:px-5">
+    <div className="mb-[16rem] mt-[4rem]">
+      <div className="relative mx-auto mb-[7rem] grid max-w-screen-xl grid-flow-row grid-cols-1 flex-col items-center py-6 sm:grid-flow-col sm:grid-cols-1 sm:py-5 md:grid-rows-1 md:flex-row md:px-5">
         <div className="container relative mx-auto flex flex-col-reverse gap-5 px-5 py-6 lg:grid lg:grid-cols-2">
           <div className="mt-5 flex animate-fade-right flex-col animate-alternate animate-fill-backwards animate-once animate-ease-in-out">
             <div className="leading-tighter mb-3 text-3xl font-extrabold tracking-tighter text-white md:text-5xl lg:text-5xl">
@@ -104,7 +104,7 @@ export default function HomePage() {
       </div>
 
       <animated.div ref={ref} style={springs}>
-        <div className="relative mx-auto grid max-w-screen-xl grid-flow-row grid-cols-1 flex-col items-center py-6 sm:grid-flow-col sm:grid-cols-1 sm:py-5 md:grid-rows-1 md:flex-row md:px-5">
+        <div className="relative mx-auto grid max-w-screen-xl grid-flow-row grid-cols-1 flex-col items-center py-20 sm:grid-flow-col sm:grid-cols-1 sm:py-5 md:grid-rows-1 md:flex-row md:px-5">
           <div className="flex flex-col items-center justify-center">
             <div className="rounded-xl bg-gradient-to-br from-neutral-900 to-neutral-900 p-5 ring-4 ring-blue-500">
               <div className="">
