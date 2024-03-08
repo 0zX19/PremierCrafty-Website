@@ -1,9 +1,7 @@
 import "@/public/css/tailwind.css";
-
 import "@/public/css/customColors.css";
 import "@/public/css/global.css";
 import "@/public/css/tippy.css";
-
 import WhatsAppWidget from "@/components/WhatsAppWidget";
 import Layout from "@/components/static/Layout";
 import Script from "next/script";

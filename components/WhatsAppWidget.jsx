@@ -6,12 +6,12 @@ import { FaWhatsapp } from "react-icons/fa";
 import Image from "next/image";
 import Merta from "../public/img/merta.png";
 const WhatsAppWidget = () => {
+  const [open, setOpen] = useState(false);
   const { register, handleSubmit } = useForm({
     defaultValues: {
       message: "",
     },
   });
-  const [open, setOpen] = useState(false);
 
   const transitions = useTransition(open, {
     from: { opacity: 0, y: 30 },
@@ -22,16 +22,29 @@ const WhatsAppWidget = () => {
     },
   });
 
-  function onClick() {
+  const onClick = () => {
     return setOpen((a) => !a);
-  }
+  };
+
+  const isMobileDevice = () => {
+    var mobileRegex =
+      /Android|webOS|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i;
+
+    return mobileRegex.test(navigator.userAgent);
+  };
 
   const onSubmit = handleSubmit((data) => {
+    if (isMobileDevice()) {
+      window.open(
+        `whatsapp://send?phone=6283114398015&text=${data?.message ?? "Hello i want to ask you something"}&type=phone_number&app_absent=0`,
+      );
+    }
     window.open(
       `https://web.whatsapp.com/send/?phone=6283114398015&text=${data?.message ?? "Hello i want to ask you something"}&type=phone_number&app_absent=0`,
       "mypopuptitle",
       "width=600,height=400",
     );
+
     return onClick();
   });
 
