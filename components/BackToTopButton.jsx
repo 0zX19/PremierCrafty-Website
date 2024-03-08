@@ -35,7 +35,7 @@ const BackToTopButton = () => {
           className="dark: fixed bottom-4 right-4 transform rounded-full bg-blue-500 p-3 text-white shadow-md shadow-blue-500 hover:bg-blue-600 dark:bg-blue-500"
           onClick={scrollToTop}
         >
-          <FaArrowUp className="animate-bounce" size={20} />
+          <FaArrowUp size={20} />
         </button>
       )}
     </>

@@ -91,7 +91,7 @@ export default function HomePage() {
             </div>
           </div>
 
-          <div className="undrag animation-timing-function pointer-events-none mx-auto w-full animate-fade-left rounded-xl bg-gradient-to-r from-cyan-500 to-blue-500 shadow-md shadow-sky-400 drop-shadow-md animate-alternate animate-fill-backwards animate-once animate-ease-in-out">
+          <div className="undrag animation-timing-function pointer-events-none mx-auto w-full animate-fade-left rounded-xl shadow-md drop-shadow-md animate-alternate animate-fill-backwards animate-once animate-ease-in-out">
             <Image
               alt=""
               height="600"

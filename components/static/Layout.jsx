@@ -3,6 +3,7 @@
 import React, { useState, useEffect } from "react";
 import Providers from "@components/provider/Providers";
 import BackToTopButton from "@components/BackToTopButton";
+import WhatsAppsButtonRight from "@components/WhatsAppsButtonRight";
 import BGLayout from "@components/cosmetic/BGLayout";
 import Footer from "@components/static/Footer";
 import Navbar from "@components/static/Navbar";
@@ -30,6 +31,7 @@ const Layout = ({ children }) => {
           <div className="z-20 mx-auto w-full scroll-smooth px-5 transition-all duration-200">
             {children}
           </div>
+          <WhatsAppsButtonRight />
           <BackToTopButton />
           <SpeedInsights />
           <Analytics />
