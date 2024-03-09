@@ -71,7 +71,7 @@ export default function Navbar() {
               <ul className="flex space-x-6">
                 {NavItems.filter((a) => a.link).map((item, itemIndex) => (
                   <Link key={itemIndex} href={item.href}>
-                    <li className="link_underline_animation font-sans font-semibold tracking-[0.4px] after:bg-color_custom-800 hover:text-gray-200">
+                    <li className="link_underline_animation font-sans font-semibold tracking-[0.4px] after:bg-color_custom-800 hover:text-gray-100">
                       {item.name}
                     </li>
                   </Link>
@@ -127,7 +127,7 @@ export default function Navbar() {
               !dropDownSelecting && setDropDownOpen(value);
             }}
           >
-            <DropdownMenuTrigger className="relative min-w-3 text-left transition-all duration-200">
+            <DropdownMenuTrigger className="relative min-w-3 transition-all duration-200">
               <div className="relative h-11 w-11 flex-none rounded-xl bg-gradient-to-tl from-color_custom-500 to-color_custom-700 text-white hover:opacity-80">
                 <div className="flex h-full w-full items-center justify-center">
                   <Image

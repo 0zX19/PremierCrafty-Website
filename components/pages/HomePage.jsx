@@ -65,7 +65,7 @@ export default function HomePage() {
 
             <div className="flex flex-col justify-start space-y-5 sm:flex-row sm:space-x-4 sm:space-y-0">
               <Link target="_blank" href="https://discord.gg/GYNcxGSQ4B">
-                <button className="inline-flex h-12 animate-shimmer items-center justify-center rounded-md border border-blue-500 bg-[linear-gradient(110deg,#000103,45%,#1e2631,55%,#000103)] bg-[length:200%_100%] px-6 font-medium text-slate-400 transition-colors focus:outline-none focus:ring-2 focus:ring-slate-400 focus:ring-offset-2 focus:ring-offset-slate-50">
+                <button className="inline-flex h-12 animate-shimmer items-center justify-center rounded-md border border-blue-500 bg-[linear-gradient(110deg,#000103,45%,#1e2631,55%,#000103)] bg-[length:200%_100%] px-6 font-medium text-slate-400 transition-colors focus:outline-none focus:ring-2 focus:ring-slate-400 focus:ring-offset-2 focus:ring-offset-blue-500">
                 <Image
                       alt=""
                       width={50}
@@ -77,7 +77,7 @@ export default function HomePage() {
                   </button>
               </Link>
               <Link target="_blank" href="/faq">
-                <button className="inline-flex h-12 animate-shimmer items-center justify-center rounded-md border border-blue-500 bg-[linear-gradient(110deg,#000103,45%,#1e2631,55%,#000103)] bg-[length:200%_100%] px-6 font-medium text-slate-400 transition-colors focus:outline-none focus:ring-2 focus:ring-slate-400 focus:ring-offset-2 focus:ring-offset-slate-50">
+                <button className="inline-flex h-12 animate-shimmer items-center justify-center rounded-md border border-blue-500 bg-[linear-gradient(110deg,#000103,45%,#1e2631,55%,#000103)] bg-[length:200%_100%] px-6 font-medium text-slate-400 transition-colors focus:outline-none focus:ring-2 focus:ring-slate-400 focus:ring-offset-2 focus:ring-offset-blue-500">
                   <Image
                     alt=""
                     width={50}
@@ -94,10 +94,10 @@ export default function HomePage() {
           <div className="undrag animation-timing-function pointer-events-none mx-auto w-full animate-fade-left rounded-xl shadow-md drop-shadow-md animate-alternate animate-fill-backwards animate-once animate-ease-in-out">
             <Image
               alt=""
-              height="600"
-              width="600"
+              height="900"
+              width="900"
               src="/img/banner2.jpg"
-              className="w-full rounded-xl"
+              className="w-full rounded-xl drop-shadow-md shadow-md"
             />
           </div>
         </div>

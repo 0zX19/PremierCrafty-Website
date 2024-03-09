@@ -4,7 +4,7 @@ import { useState, useEffect } from "react";
 import { useForm } from "react-hook-form";
 import { FaWhatsapp } from "react-icons/fa";
 import Image from "next/image";
-import Merta from "../public/img/merta.png";
+import Merta from "../public/img/merta2.png";
 const WhatsAppWidget = () => {
   const [open, setOpen] = useState(false);
   const { register, handleSubmit } = useForm({
@@ -63,7 +63,7 @@ const WhatsAppWidget = () => {
               <div className="flex h-24 items-center justify-between gap-2 bg-white px-4 py-2">
                 <div className="flex items-center gap-2 bg-white">
                   <Image
-                    alt="merta-merti"
+                    alt="merta"
                     className="h-12 w-12 rounded-full bg-black"
                     src={Merta}
                   />
