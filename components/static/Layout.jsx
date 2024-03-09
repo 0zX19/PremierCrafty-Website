@@ -24,7 +24,7 @@ const Layout = ({ children }) => {
     <Providers defaultTheme="blue">
       <main className="land relative z-50 w-full scroll-smooth border-t-4 border-color_custom-800 sm:z-50 md:z-50 lg:z-50">
         <Preloader load={!isLoading} />
-        <div className="h-full w-full" hidden={isLoading}>
+        <div className="h-full w-full">
           <BGLayout />
           <Navbar />
           <div className="z-20 mx-auto w-full scroll-smooth px-5 transition-all duration-200">

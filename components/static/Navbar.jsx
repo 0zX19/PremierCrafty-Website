@@ -154,7 +154,7 @@ export default function Navbar() {
                       className={`group flex w-full cursor-pointer items-center rounded-md px-3 py-2 transition-all duration-150 ${
                         theme === th.id
                           ? `bg-500 text-white shadow-md shadow-violet-500/10`
-                          : "text-black/75 hover:bg-gray-800/20 hover:text-black/100 dark:text-white/75 dark:hover:bg-gray-800/20 dark:hover:text-white/100"
+                          : "text-white hover:bg-gray-800/20 hover:text-white dark:text-white/75 dark:hover:bg-gray-800/20 dark:hover:text-white/100"
                       }`}
                     >
                       <div className="flex w-full items-center justify-between">
