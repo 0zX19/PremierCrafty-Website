@@ -50,10 +50,7 @@ export default function RootLayout({ children }) {
 
         <meta name="theme-color" content="#1ff4ff" />
         <link rel="icon" href="/img/crafty.png" type="image/x-icon" />
-        <meta property="og:image" content="/img/crafty.png" />
-        <meta property="og:thumbnail" content="/img/crafty.png" />
-        <meta name="theme-color" content="#1ff4ff" />
-        <link rel="icon" href="/img/crafty.png" type="image/x-icon" />
+
         {/* whatsapp */}
         <meta property="og:site_name" content="Premier Crafty" />
         <meta property="og:title" content="Premier Crafty" />
