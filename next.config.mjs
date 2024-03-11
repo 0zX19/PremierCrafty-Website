@@ -17,8 +17,13 @@ const nextConfig = withPWA({
   reactStrictMode: true,
   swcMinify: true,
   images: {
-    domains: ["cdn.discordapp.com", "media.discordapp.net", "imgur.com"],
+    remotePatterns: [
+      { hostname: "cdn.discordapp.com", protocol: "https" },
+      { hostname: "media.discordapp.net", protocol: "https" },
+      { hostname: "imgur.com" },
+    ],
   },
+
   i18n: {
     locales: ["en", "id"],
     defaultLocale: "id",

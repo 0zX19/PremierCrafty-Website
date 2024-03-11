@@ -1,7 +1,8 @@
-import "@/public/css/tailwind.css";
 import "@/public/css/customColors.css";
 import "@/public/css/global.css";
+import "@/public/css/tailwind.css";
 import "@/public/css/tippy.css";
+
 import Layout from "@/components/static/Layout";
 import Script from "next/script";
 
@@ -49,23 +50,7 @@ export default function RootLayout({ children }) {
           href="https://pro.fontawesome.com/releases/v6.0.0-beta1/css/all.css"
           rel="stylesheet"
         />
-
-        {/* <meta property="og:image" content="/img/crafty.png" /> */}
-        {/* <meta property="og:thumbnail" content="/img/crafty.png" /> */}
-        {/* <link rel="icon" href="/img/crafty.png" type="image/x-icon" /> */}
-
         <meta name="theme-color" content="#1ff4ff" />
-
-        {/* whatsapp */}
-        {/* <meta property="og:site_name" content="Premier Crafty" />
-        <meta
-          rel="icon"
-          property="og:image"
-          content="/img/crafty.png"
-          type="image/x-icon"
-        />
-        <meta property="og:type" content="website" />
-        <meta name="theme-color" content="#1ff4ff" /> */}
       </head>
       <body>
         <Layout>{children}</Layout>
