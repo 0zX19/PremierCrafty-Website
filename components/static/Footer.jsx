@@ -6,6 +6,8 @@ import Tippy from "@tippyjs/react";
 import Image from "next/image";
 import Link from "next/link";
 
+const NavItemsFilter = NavItems.filter((a) => a.name !== "Home");
+
 export default function Footer() {
   return (
     <footer className="pb-15 lg:pb-15 sm:pb-15 mx-auto w-full p-10 py-10 pt-10 sm:pt-10 md:pb-10 md:pt-10 lg:pt-10">
@@ -34,17 +36,15 @@ export default function Footer() {
               Company
             </span>
             <ul className="mt-4 space-y-2">
-              {NavItems.filter((v) => v.name !== "Home")
-                .filter((a) => a.link)
-                .map(({ href, name }, i) => {
-                  return (
-                    <Link href={href} key={i}>
-                      <li className="text-lg font-semibold text-white">
-                        <span>{name}</span>
-                      </li>
-                    </Link>
-                  );
-                })}
+              {NavItemsFilter.filter((a) => a.link).map(({ href, name }, i) => {
+                return (
+                  <Link href={href} key={i}>
+                    <li className="text-lg font-semibold text-white">
+                      <span>{name}</span>
+                    </li>
+                  </Link>
+                );
+              })}
             </ul>
           </div>
 
