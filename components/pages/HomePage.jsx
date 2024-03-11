@@ -66,15 +66,15 @@ export default function HomePage() {
             <div className="flex flex-col justify-start space-y-5 sm:flex-row sm:space-x-4 sm:space-y-0">
               <Link target="_blank" href="https://discord.gg/GYNcxGSQ4B">
                 <button className="inline-flex h-12 animate-shimmer items-center justify-center rounded-md border border-blue-500 bg-[linear-gradient(110deg,#000103,45%,#1e2631,55%,#000103)] bg-[length:200%_100%] px-6 font-medium text-slate-400 transition-colors focus:outline-none focus:ring-2 focus:ring-slate-400 focus:ring-offset-2 focus:ring-offset-blue-500">
-                <Image
-                      alt=""
-                      width={50}
-                      height={50}
-                      src="/img/discord.png"
-                      className="mr-2 h-5 w-5"
-                    />
-                    Join Our Server
-                  </button>
+                  <Image
+                    alt=""
+                    width={50}
+                    height={50}
+                    src="/img/discord.png"
+                    className="mr-2 h-5 w-5"
+                  />
+                  Join Our Server
+                </button>
               </Link>
               <Link target="_blank" href="/faq">
                 <button className="inline-flex h-12 animate-shimmer items-center justify-center rounded-md border border-blue-500 bg-[linear-gradient(110deg,#000103,45%,#1e2631,55%,#000103)] bg-[length:200%_100%] px-6 font-medium text-slate-400 transition-colors focus:outline-none focus:ring-2 focus:ring-slate-400 focus:ring-offset-2 focus:ring-offset-blue-500">
@@ -97,7 +97,7 @@ export default function HomePage() {
               height="900"
               width="900"
               src="/img/banner2.jpg"
-              className="w-full rounded-xl drop-shadow-md shadow-md"
+              className="w-full rounded-xl shadow-md drop-shadow-md"
             />
           </div>
         </div>
@@ -172,7 +172,7 @@ export default function HomePage() {
                     className={`order-0 col-span-7 mt-8 flex flex-col lg:mt-0`}
                   >
                     <div className="flex items-center">
-                      <h2 className="bg-gradient-to-r from-blue-500 to-teal-400 bg-clip-text text-3xl md:text-3xl lg:text-5xl font-semibold text-transparent">
+                      <h2 className="bg-gradient-to-r from-blue-500 to-teal-400 bg-clip-text text-3xl font-semibold text-transparent md:text-3xl lg:text-5xl">
                         {title}
                       </h2>
                     </div>
@@ -188,62 +188,62 @@ export default function HomePage() {
       </div>
 
       <animated.div ref={ref2} style={springs2}>
-      <div className="relative mx-auto mb-24 grid max-w-screen-xl grid-cols-1 flex-col items-center py-6 sm:grid-cols-1 sm:py-5 md:flex-row md:px-5">
-        <section className="w-full rounded-lg bg-gradient-to-br from-neutral-900/90 to-neutral-900/50 ring-4 ring-blue-500">
-          <div className="container mx-auto flex flex-col justify-center px-4 py-8 md:p-8">
-            <h2 className="text-2xl font-semibold text-white sm:text-4xl">
-              Frequently Asked{" "}
-              <span className="bg-gradient-to-r from-blue-500 to-teal-400 bg-clip-text text-transparent">
-                Questions
-              </span>
-            </h2>
-            <p className="mb-8 mt-4 text-gray-400 dark:text-gray-400">
-              FAQs Source Code
-            </p>
+        <div className="relative mx-auto mb-24 grid max-w-screen-xl grid-cols-1 flex-col items-center py-6 sm:grid-cols-1 sm:py-5 md:flex-row md:px-5">
+          <section className="w-full rounded-lg bg-gradient-to-br from-neutral-900/90 to-neutral-900/50 ring-4 ring-blue-500">
+            <div className="container mx-auto flex flex-col justify-center px-4 py-8 md:p-8">
+              <h2 className="text-2xl font-semibold text-white sm:text-4xl">
+                Frequently Asked{" "}
+                <span className="bg-gradient-to-r from-blue-500 to-teal-400 bg-clip-text text-transparent">
+                  Questions
+                </span>
+              </h2>
+              <p className="mb-8 mt-4 text-gray-400 dark:text-gray-400">
+                FAQs Source Code
+              </p>
 
-            <div className="space-y-4">
-              <details className="w-full rounded-lg border">
-                <summary className="focus-visible:ri px-4 py-6 font-semibold text-white focus:outline-none">
-                  What is Source Code?
-                </summary>
-                <p className="-mt-4 ml-4 px-4 py-6 pt-0 font-semibold text-gray-400 dark:text-gray-400">
-                  Source Code is a pure code that has been made in such a way
-                  and its logic by the{" "}
-                  <a className="text-purple-600 hover:underline dark:text-purple-500">
-                    Premier Crafty
-                  </a>{" "}
-                  and{" "}
-                  <a className="text-purple-600 hover:underline dark:text-purple-500">
-                    Dev Raiden
-                  </a>{" "}
-                  team.
-                </p>
-              </details>
-              <details className="w-full rounded-lg border">
-                <summary className="focus-visible:ri px-4 py-6 font-semibold text-white focus:outline-none">
-                  Can I get a source code?
-                </summary>
-                <p className="-mt-4 ml-4 px-4 py-6 pt-0 font-semibold text-gray-400 dark:text-gray-400">
-                  Of course you can, you can request to get a source code if you
-                  buy a discord bot product that we sell. And also you must obey
-                  the applicable regulations if you want to get a source code.
-                </p>
-              </details>
-              <details className="w-full rounded-lg border">
-                <summary className="focus-visible:ri px-4 py-6 font-semibold text-white focus:outline-none">
-                  Are there additional costs if you take the source code?
-                </summary>
-                <p className="-mt-4 ml-4 px-4 py-6 pt-0 font-semibold text-gray-400 dark:text-gray-400">
-                  There, you can ask further questions on the ticket that you
-                  will make later.
-                </p>
-              </details>
+              <div className="space-y-4">
+                <details className="w-full rounded-lg border">
+                  <summary className="focus-visible:ri px-4 py-6 font-semibold text-white focus:outline-none">
+                    What is Source Code?
+                  </summary>
+                  <p className="-mt-4 ml-4 px-4 py-6 pt-0 font-semibold text-gray-400 dark:text-gray-400">
+                    Source Code is a pure code that has been made in such a way
+                    and its logic by the{" "}
+                    <a className="text-purple-600 hover:underline dark:text-purple-500">
+                      Premier Crafty
+                    </a>{" "}
+                    and{" "}
+                    <a className="text-purple-600 hover:underline dark:text-purple-500">
+                      Dev Raiden
+                    </a>{" "}
+                    team.
+                  </p>
+                </details>
+                <details className="w-full rounded-lg border">
+                  <summary className="focus-visible:ri px-4 py-6 font-semibold text-white focus:outline-none">
+                    Can I get a source code?
+                  </summary>
+                  <p className="-mt-4 ml-4 px-4 py-6 pt-0 font-semibold text-gray-400 dark:text-gray-400">
+                    Of course you can, you can request to get a source code if
+                    you buy a discord bot product that we sell. And also you
+                    must obey the applicable regulations if you want to get a
+                    source code.
+                  </p>
+                </details>
+                <details className="w-full rounded-lg border">
+                  <summary className="focus-visible:ri px-4 py-6 font-semibold text-white focus:outline-none">
+                    Are there additional costs if you take the source code?
+                  </summary>
+                  <p className="-mt-4 ml-4 px-4 py-6 pt-0 font-semibold text-gray-400 dark:text-gray-400">
+                    There, you can ask further questions on the ticket that you
+                    will make later.
+                  </p>
+                </details>
+              </div>
             </div>
-          </div>
-        </section>
-      </div>
+          </section>
+        </div>
       </animated.div>
     </div>
-    
   );
 }

@@ -2,7 +2,6 @@ import "@/public/css/tailwind.css";
 import "@/public/css/customColors.css";
 import "@/public/css/global.css";
 import "@/public/css/tippy.css";
-import WhatsAppWidget from "@/components/WhatsAppWidget";
 import Layout from "@/components/static/Layout";
 import Script from "next/script";
 
@@ -44,9 +43,23 @@ export default function RootLayout({ children }) {
         <meta property="og:thumbnail" content="/img/crafty.png" />
         <meta name="theme-color" content="#1ff4ff" />
         <link rel="icon" href="/img/crafty.png" type="image/x-icon" />
+        {/* whatsapp */}
+        <meta property="og:site_name" content="Premier Crafty" />
+        <meta property="og:title" content="Premier Crafty" />
+        <meta
+          property="og:description"
+          content="Indonesian Market and Developers Team. Serving everything you need for your discord server. Starting Discord Bot Commissions, Server Builder, etc."
+        />
+        <meta
+          rel="icon"
+          property="og:image"
+          content="/img/crafty.png"
+          type="image/x-icon"
+        />
+        <meta property="og:type" content="website" />
+        <meta name="theme-color" content="#1ff4ff" />
       </head>
       <body>
-        <WhatsAppWidget />
         <Layout>{children}</Layout>
 
         {/* Script */}

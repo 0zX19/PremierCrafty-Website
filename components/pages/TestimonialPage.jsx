@@ -1,11 +1,9 @@
 import Image from "next/image";
 import { Testi } from "@/lib/list_testimoni";
 
-
 export default function feedback() {
   const Card = ({ items }) => {
     return (items || []).map(({ avatar, description, name }, i) => {
-
       return (
         <div
           key={i}
@@ -26,8 +24,6 @@ export default function feedback() {
       );
     });
   };
-
-
 
   return (
     <>

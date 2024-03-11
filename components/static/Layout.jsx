@@ -2,12 +2,12 @@
 
 import React, { useState, useEffect } from "react";
 import Providers from "@components/provider/Providers";
-import BackToTopButton from "@components/BackToTopButton";
 import BGLayout from "@components/cosmetic/BGLayout";
 import Footer from "@components/static/Footer";
 import Navbar from "@components/static/Navbar";
 import Preloader from "@/components/LoadingScreen";
 import { Analytics } from "@vercel/analytics/react";
+import WhatsAppWidget from "@/components/WhatsAppWidget";
 import { SpeedInsights } from "@vercel/speed-insights/next";
 
 const Layout = ({ children }) => {
@@ -24,14 +24,13 @@ const Layout = ({ children }) => {
     <Providers defaultTheme="blue">
       <main className="land relative z-50 w-full scroll-smooth border-t-4 border-color_custom-800 sm:z-50 md:z-50 lg:z-50">
         <Preloader load={!isLoading} />
+        <WhatsAppWidget />
         <div className="h-full w-full">
           <BGLayout />
           <Navbar />
           <div className="z-20 mx-auto w-full scroll-smooth px-5 transition-all duration-200">
             {children}
           </div>
-
-          {/* <BackToTopButton /> */}
           <SpeedInsights />
           <Analytics />
           <Footer />

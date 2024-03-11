@@ -7,7 +7,6 @@ import Link from "next/link";
 import { useState } from "react";
 import { animated, useInView } from "@react-spring/web";
 
-
 export default function Gallery() {
   const [toggler, setToggler] = useState(false);
   const [select, setSelect] = useState(1);
@@ -54,26 +53,26 @@ export default function Gallery() {
 
       <div className="mt-5 py-20" />
       <animated.div ref={ref} style={springs}>
-      <button onClick={() => setToggler((prev) => !prev)}>
-        <div className="relative grid h-full grid-cols-2 flex-col gap-1 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 xl:grid-cols-5">
-          {Images.map((image, index) => {
-            return (
-              <div
-                key={index}
-                className="mx-auto aspect-square w-full max-w-lg overflow-hidden rounded hover:scale-100 md:mx-auto lg:mx-auto"
-                onClick={() => setSelect(index + 1)}
-              >
-                <Image
-                  src={image}
-                  width="1000"
-                  height="1000"
-                  alt={image + "_img"}
-                />
-              </div>
-            );
-          })}
-        </div>
-      </button>
+        <button onClick={() => setToggler((prev) => !prev)}>
+          <div className="relative grid h-full grid-cols-2 flex-col gap-1 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 xl:grid-cols-5">
+            {Images.map((image, index) => {
+              return (
+                <div
+                  key={index}
+                  className="mx-auto aspect-square w-full max-w-lg overflow-hidden rounded hover:scale-100 md:mx-auto lg:mx-auto"
+                  onClick={() => setSelect(index + 1)}
+                >
+                  <Image
+                    src={image}
+                    width="1000"
+                    height="1000"
+                    alt={image + "_img"}
+                  />
+                </div>
+              );
+            })}
+          </div>
+        </button>
       </animated.div>
       <FsLightbox toggler={toggler} sources={Images} slide={select} />
     </div>

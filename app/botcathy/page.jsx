@@ -16,9 +16,10 @@ export default function BotCathy() {
           <div className="animation-timing-function row-start-2 flex animate-fade-right flex-col items-start justify-center gap-x-8 animate-alternate animate-fill-backwards animate-once animate-ease-in-out sm:row-start-1">
             <h1 className="leading-tighter text-3xl font-extrabold tracking-tighter text-white md:text-4xl">
               Time to add Cathy to{" "}
-              <span className="bg-gradient-to-r from-blue-500 to-teal-400 bg-clip-text text-transparent"> 
-              your server
-              </span>.
+              <span className="bg-gradient-to-r from-blue-500 to-teal-400 bg-clip-text text-transparent">
+                your server
+              </span>
+              .
             </h1>
             <p className="leading-tighter mb-4 mt-4 text-lg font-semibold tracking-tighter text-gray-300 antialiased">
               <a className="font-semibold text-gray-300">
@@ -27,27 +28,30 @@ export default function BotCathy() {
               </a>
             </p>
             <div className="flex flex-col space-y-4 sm:flex-row sm:items-center sm:justify-center sm:space-x-4 sm:space-y-0 lg:justify-start">
-            <Link target="_blank" href="https://discord.com/api/oauth2/authorize?client_id=909383364555988993&permissions=1618568661073&scope=bot">
+              <Link
+                target="_blank"
+                href="https://discord.com/api/oauth2/authorize?client_id=909383364555988993&permissions=1618568661073&scope=bot"
+              >
                 <button className="inline-flex h-12 animate-shimmer items-center justify-center rounded-md border border-blue-500 bg-[linear-gradient(110deg,#000103,45%,#1e2631,55%,#000103)] bg-[length:200%_100%] px-6 font-medium text-slate-400 transition-colors focus:outline-none focus:ring-2 focus:ring-slate-400 focus:ring-offset-2 focus:ring-offset-slate-50">
-                    <Image
-                      alt=""
-                      width={50}
-                      height={50}
-                      src="/img/discord.png"
-                      className="mr-2 h-5 w-5"
-                    />
-                    Add to Discord
-                  </button>
+                  <Image
+                    alt=""
+                    width={50}
+                    height={50}
+                    src="/img/discord.png"
+                    className="mr-2 h-5 w-5"
+                  />
+                  Add to Discord
+                </button>
               </Link>
               <Link target="_blank" href="https://discord.gg/CV5WQuWf9G">
                 <button className="inline-flex h-12 animate-shimmer items-center justify-center rounded-md border border-blue-500 bg-[linear-gradient(110deg,#000103,45%,#1e2631,55%,#000103)] bg-[length:200%_100%] px-6 font-medium text-slate-400 transition-colors focus:outline-none focus:ring-2 focus:ring-slate-400 focus:ring-offset-2 focus:ring-offset-slate-50">
-                <Image
-                      alt=""
-                      width={50}
-                      height={50}
-                      src="/img/share.png"
-                      className="mr-2 h-5 w-5"
-                    />
+                  <Image
+                    alt=""
+                    width={50}
+                    height={50}
+                    src="/img/share.png"
+                    className="mr-2 h-5 w-5"
+                  />
                   Support Discord
                 </button>
               </Link>
@@ -74,9 +78,10 @@ export default function BotCathy() {
           <div className="mx-auto max-w-xl text-center xl:max-w-2xl">
             <h2 className="mb-6 text-3xl font-bold leading-tight text-gray-50 sm:text-4xl xl:text-5xl">
               Feat
-              <span className="bg-gradient-to-r from-blue-500 to-teal-400 bg-clip-text text-transparent"> 
-              ures
-              </span>.
+              <span className="bg-gradient-to-r from-blue-500 to-teal-400 bg-clip-text text-transparent">
+                ures
+              </span>
+              .
             </h2>
           </div>
 
@@ -123,22 +128,22 @@ export default function BotCathy() {
               </div>
             </div>
             <div className="relative">
-            <div className="absolute -inset-1">
+              <div className="absolute -inset-1">
                 <div className="h-full w-full rotate-180 bg-gradient-to-r from-yellow-400 via-pink-500 to-green-600 opacity-30 blur-lg filter"></div>
               </div>
 
-            <div className="relative h-full overflow-hidden rounded-xl bg-gradient-to-r from-neutral-800 to-neutral-800 shadow-md">
-              <div className="p-9">
-                <FaTicketAlt className="text-3xl text-color_custom-500" />
-                <h3 className="mt-6 text-2xl font-semibold text-white sm:mt-10">
-                  Ticket
-                </h3>
-                <p className="mt-6 text-base font-bold text-gray-400">
-                  This is a system ticket, the special command is very perfect
-                  and detailed
-                </p>
+              <div className="relative h-full overflow-hidden rounded-xl bg-gradient-to-r from-neutral-800 to-neutral-800 shadow-md">
+                <div className="p-9">
+                  <FaTicketAlt className="text-3xl text-color_custom-500" />
+                  <h3 className="mt-6 text-2xl font-semibold text-white sm:mt-10">
+                    Ticket
+                  </h3>
+                  <p className="mt-6 text-base font-bold text-gray-400">
+                    This is a system ticket, the special command is very perfect
+                    and detailed
+                  </p>
+                </div>
               </div>
-            </div>
             </div>
             <div className="relative">
               <div className="absolute -inset-1">
