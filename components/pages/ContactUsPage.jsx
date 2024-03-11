@@ -162,7 +162,7 @@ export default function PageContactUs() {
       handlerSendMessage({
         icon: <XIcon fontSize="inherit" />,
         severity: "error",
-        message: error.message,
+        message: "Internal Error",
         available: true,
       });
     }
