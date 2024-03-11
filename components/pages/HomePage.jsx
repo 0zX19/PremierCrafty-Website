@@ -42,6 +42,7 @@ export default function HomePage() {
     },
   );
 
+
   return (
     <div className="mb-[16rem] mt-[4rem]">
       <div className="relative mx-auto mb-[7rem] grid max-w-screen-xl grid-flow-row grid-cols-1 flex-col items-center py-6 sm:grid-flow-col sm:grid-cols-1 sm:py-5 md:grid-rows-1 md:flex-row md:px-5">
@@ -103,9 +104,8 @@ export default function HomePage() {
           </div>
         </div>
       </div>
-
-      <animated.div ref={ref} style={springs}>
-        <div className="relative mx-auto grid max-w-screen-xl grid-flow-row grid-cols-1 flex-col items-center py-20 sm:grid-flow-col sm:grid-cols-1 sm:py-5 md:grid-rows-1 md:flex-row md:px-5">
+      <animated.div ref={ref2} style={springs2}>
+      <div className="relative mx-auto grid max-w-screen-xl grid-flow-row grid-cols-1 flex-col items-center py-20 sm:grid-flow-col sm:grid-cols-1 sm:py-5 md:grid-rows-1 md:flex-row md:px-5">
           <div className="flex flex-col items-center justify-center">
             <div className="rounded-xl bg-gradient-to-br from-neutral-900 to-neutral-900 p-5 ring-4 ring-blue-500">
               <div className="">
@@ -123,30 +123,66 @@ export default function HomePage() {
                 </div>
                 <div className="mt-5 list-inside text-left font-semibold text-white">
                   <p className="py-2">
-                    1. Open Order from 9.00 AM - 22.00 PM
+                    1. The store is open for orders from 09.00 to 22.00 WIB
                   </p>
                   <p className="py-2">
                     2. If the customer opens the ticket above our open order
                     hours, it will be responded or worked on the next day
                   </p>
                   <p className="py-2">
-                    3. Especially for discord・bot we do not accept projects
-                    that harm other parties such as <span className="text-red-600">spamming, scamming, raids{"  "}</span>
-                    etc.
+                    3. Especially for our {"  "}
+                    <Link target="__blank" href="https://discord.com/channels/921023335356313600/921036483622739998">
+                    <span className="text-indigo-500">
+                        ⠇🤖．discord・bot
+                      </span>,
+                    </Link> 
+                        we do not accept projects that harm others such as{"  "}
+                      <span className="text-red-600">
+                        spamming, scamming, raids{"  "}
+                        </span>
+                        etc.
                   </p>
                   <p className="py-2">
-                    4. Open Ticket if you want to ask for more details or
+                    4. Open {"  "}
+                    <Link target="__blank" href="https://discord.com/channels/921023335356313600/921033756209451018">
+                    <span className="text-indigo-500">
+                    ⁠⠇🎫．ticket
+                    </span>
+                    </Link>{"  "}
+                    if you want to ask for more details or
                     are ready to make an order transaction
                   </p>
                 </div>
+                <div className="relative flex flex-col mt-10">
+                  <h1 className="animateHeader mt-2 text-center text-3xl font-semibold text-white/90">
+                    How to use our orders
+                  </h1>
+                </div>
+
+                <div className="mx-auto mt-6 mb-6 flex justify-center">
+                  <span className="inline-block h-1 w-40 rounded-full bg-blue-500" />
+                  <span className="mx-1 inline-block h-1 w-3 rounded-full bg-blue-500" />
+                  <span className="inline-block h-1 w-1 rounded-full bg-blue-500" />
+                </div>
+                <div className="mt-5 list-inside text-left font-semibold text-white">
+                  <p className="py-2">
+                    1. First, you join our Discord server.{" "}
+                    <Link target="_blank" href="https://discord.gg/evnHNDU4WG" className="">
+                      <span className="text-blue-400">Premier Crafty</span>
+                    </Link>
+                  </p>
+                  <p className="py-2">
+                    2. And click the button named <span className="text-indigo-400">Open Ticket</span> as shown below this image.
+                  </p>
+                </div>
                 <div className="relative flex flex-col animation-timing-function pointer-events-none mx-auto w-full animate-fade-left rounded-xl shadow-md drop-shadow-md animate-alternate animate-fill-backwards animate-once animate-ease-in-out">
-                    <Image
-                      alt=""
-                      height="900"
-                      width="900"
-                      src="/img/ticket_discord.png"
-                      className="w-full rounded-xl shadow-md drop-shadow-md"
-                    />
+                  <Image
+                    alt=""
+                    height="900"
+                    width="900"
+                    src="/img/ticket_discord.png"
+                    className="w-full rounded-xl shadow-md drop-shadow-md"
+                  />
                 </div>
               </div>
             </div>
@@ -202,7 +238,7 @@ export default function HomePage() {
         </div>
       </div>
 
-      <animated.div ref={ref2} style={springs2}>
+      <animated.div ref={ref} style={springs}>
         <div className="relative mx-auto mb-24 grid max-w-screen-xl grid-cols-1 flex-col items-center py-6 sm:grid-cols-1 sm:py-5 md:flex-row md:px-5">
           <section className="w-full rounded-lg bg-gradient-to-br from-neutral-900/90 to-neutral-900/50 ring-4 ring-blue-500">
             <div className="container mx-auto flex flex-col justify-center px-4 py-8 md:p-8">
