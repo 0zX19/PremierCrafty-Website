@@ -96,7 +96,6 @@ export default function BotCathy() {
               <div className="absolute -inset-1">
                 <div className="h-full w-full rotate-180 bg-gradient-to-r from-yellow-400 via-pink-500 to-green-600 opacity-30 blur-lg filter"></div>
               </div>
-
               <div className="relative h-full overflow-hidden rounded-xl bg-gradient-to-r from-neutral-800 to-neutral-800 shadow-md">
                 <div className="p-9">
                   <FaShieldAlt className="text-3xl text-color_custom-500" />
@@ -129,10 +128,9 @@ export default function BotCathy() {
                 </div>
               </div>
             </div>
-
             <div className="relative">
               <div className="absolute -inset-1">
-                <div className="h-full w-full rotate-180 bg-gradient-to-r from-yellow-400 via-pink-500 to-green-600 opacity-30 blur-lg filter" />
+                <div className="h-full w-full rotate-180 bg-gradient-to-r from-yellow-400 via-pink-500 to-green-600 opacity-30 blur-lg filter"></div>
               </div>
 
               <div className="relative h-full overflow-hidden rounded-xl bg-gradient-to-r from-neutral-800 to-neutral-800 shadow-md">
@@ -148,7 +146,6 @@ export default function BotCathy() {
                 </div>
               </div>
             </div>
-
             <div className="relative">
               <div className="absolute -inset-1">
                 <div className="h-full w-full rotate-180 bg-gradient-to-r from-yellow-400 via-pink-500 to-green-600 opacity-30 blur-lg filter" />

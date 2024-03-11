@@ -24,122 +24,124 @@ export default function Footer() {
               />
               <span className="text-xl font-bold text-white lg:text-2xl">
                 Premier{" "}
-                <span className="bg-gradient-to-r from-blue-500 to-teal-400 bg-clip-text text-transparent">
+                <div className="bg-gradient-to-r from-blue-500 to-teal-400 bg-clip-text text-transparent">
                   Crafty
-                </span>
+                </div>
               </span>
             </div>
-          </div>
 
-          <div className="col-span-1">
-            <span className="mt-3 bg-gradient-to-r from-blue-500 to-teal-400 bg-clip-text text-lg font-bold text-transparent sm:mb-3 sm:mt-0">
-              Company
-            </span>
-            <ul className="mt-4 space-y-2">
-              {NavItemsFilter.filter((a) => a.link).map(({ href, name }, i) => {
-                return (
-                  <Link href={href} key={i}>
-                    <li className="text-lg font-semibold text-white">
-                      <span>{name}</span>
-                    </li>
-                  </Link>
-                );
-              })}
-            </ul>
-          </div>
+            <div className="col-span-1">
+              <span className="mt-3 bg-gradient-to-r from-blue-500 to-teal-400 bg-clip-text text-lg font-bold text-transparent sm:mb-3 sm:mt-0">
+                Company
+              </span>
+              <ul className="mt-4 space-y-2">
+                {NavItemsFilter.filter((a) => a.link).map(
+                  ({ href, name }, i) => {
+                    return (
+                      <Link href={href} key={i}>
+                        <li className="text-lg font-semibold text-white">
+                          <span>{name}</span>
+                        </li>
+                      </Link>
+                    );
+                  },
+                )}
+              </ul>
+            </div>
 
-          <div className="col-span-1">
-            <span className="mt-3 bg-gradient-to-r from-blue-500 to-teal-400 bg-clip-text text-lg font-bold text-transparent sm:mb-3 sm:mt-0">
-              Legal
-            </span>
+            <div className="col-span-1">
+              <span className="mt-3 bg-gradient-to-r from-blue-500 to-teal-400 bg-clip-text text-lg font-bold text-transparent sm:mb-3 sm:mt-0">
+                Legal
+              </span>
 
-            <ul className="mt-4 space-y-2">
-              <Link href="/privacy">
-                <li className="text-lg  font-medium text-white">
-                  <span>Privacy Policy</span>
-                </li>
-              </Link>
+              <ul className="mt-4 space-y-2">
+                <Link href="/privacy">
+                  <li className="text-lg  font-medium text-white">
+                    <span>Privacy Policy</span>
+                  </li>
+                </Link>
 
-              <Link href="/tos">
-                <li className="text-lg font-medium text-white">
-                  <span>Terms Of Service</span>
-                </li>
-              </Link>
-            </ul>
-          </div>
+                <Link href="/tos">
+                  <li className="text-lg font-medium text-white">
+                    <span>Terms Of Service</span>
+                  </li>
+                </Link>
+              </ul>
+            </div>
 
-          <div className="col-span-1">
-            <span className="mb-4 mt-3 bg-gradient-to-r from-blue-500 to-teal-400 bg-clip-text text-lg font-bold text-transparent sm:mb-3 sm:mt-0">
-              Our Bots
-            </span>
+            <div className="col-span-1">
+              <span className="mb-4 mt-3 bg-gradient-to-r from-blue-500 to-teal-400 bg-clip-text text-lg font-bold text-transparent sm:mb-3 sm:mt-0">
+                Our Bots
+              </span>
 
-            <ul className="mt-4 space-y-2">
-              {botsFilter.map((bot, index) => {
-                return (
-                  <Link href={bot.invite} key={index}>
-                    <li className="text-lg font-semibold text-white">
-                      <span>{bot.name}</span>
-                    </li>
-                  </Link>
-                );
-              })}
-            </ul>
-          </div>
+              <ul className="mt-4 space-y-2">
+                {botsFilter.map((bot, index) => {
+                  return (
+                    <Link href={bot.invite} key={index}>
+                      <li className="text-lg font-semibold text-white">
+                        <span>{bot.name}</span>
+                      </li>
+                    </Link>
+                  );
+                })}
+              </ul>
+            </div>
 
-          <div className="col-span-1">
-            <span className="mb-4 mt-3 bg-gradient-to-r from-blue-500 to-teal-400 bg-clip-text text-lg font-bold text-transparent sm:mb-3 sm:mt-0">
-              Help And Support
-            </span>
+            <div className="col-span-1">
+              <span className="mb-4 mt-3 bg-gradient-to-r from-blue-500 to-teal-400 bg-clip-text text-lg font-bold text-transparent sm:mb-3 sm:mt-0">
+                Help And Support
+              </span>
 
-            <ul className="mt-4 space-y-2">
-              <Link href="/contactus">
-                <li className="text-lg font-semibold text-white">
-                  <span>Contact Us</span>
-                </li>
-              </Link>
-              <Link href="/faq">
-                <li className="text-lg font-semibold text-white">
-                  <span>FAQs</span>
-                </li>
-              </Link>
-            </ul>
-          </div>
+              <ul className="mt-4 space-y-2">
+                <Link href="/contactus">
+                  <li className="text-lg font-semibold text-white">
+                    <span>Contact Us</span>
+                  </li>
+                </Link>
+                <Link href="/faq">
+                  <li className="text-lg font-semibold text-white">
+                    <span>FAQs</span>
+                  </li>
+                </Link>
+              </ul>
+            </div>
 
-          <div className="col-span-2">
-            <span className="mb-4 mt-3 bg-gradient-to-r from-blue-500 to-teal-400 bg-clip-text text-lg font-bold text-transparent sm:mb-3 sm:mt-0">
-              About Premier Crafty
-            </span>
+            <div className="col-span-2">
+              <span className="mb-4 mt-3 bg-gradient-to-r from-blue-500 to-teal-400 bg-clip-text text-lg font-bold text-transparent sm:mb-3 sm:mt-0">
+                About Premier Crafty
+              </span>
 
-            <p className="animateHeader mt-3 text-wrap text-left text-xl font-semibold text-white">
-              Premier Crafty is a Market Server for your discord server and user
-              needs, we also provide other services such as Top Up Diamond
-              Mobile Legend and Premium App, please check the Product Category
-              to see some of the services we provide.
-            </p>
-          </div>
+              <p className="animateHeader mt-3 text-wrap text-left text-xl font-semibold text-white">
+                Premier Crafty is a Market Server for your discord server and
+                user needs, we also provide other services such as Top Up
+                Diamond Mobile Legend and Premium App, please check the Product
+                Category to see some of the services we provide.
+              </p>
+            </div>
 
-          <div className="col-span-2">
-            <span className="mt-3 bg-gradient-to-r from-blue-500 to-teal-400 bg-clip-text text-lg font-bold text-transparent sm:mb-3 sm:mt-0">
-              Accepted Payment Method
-            </span>
+            <div className="col-span-2">
+              <span className="mt-3 bg-gradient-to-r from-blue-500 to-teal-400 bg-clip-text text-lg font-bold text-transparent sm:mb-3 sm:mt-0">
+                Accepted Payment Method
+              </span>
 
-            <div className="grid h-full w-full grid-cols-3 items-center justify-center gap-2 sm:grid-cols-6">
-              {paymentMethods.map(({ content, image }, i) => {
-                return (
-                  <div
-                    key={i}
-                    className="flex aspect-video items-center justify-center rounded-lg bg-blue-100 p-2 hover:bg-teal-300"
-                  >
-                    <Tippy
-                      content={content}
-                      animation="shift-away"
-                      arrow={true}
+              <div className="grid h-full w-full grid-cols-3 items-center justify-center gap-2 sm:grid-cols-6">
+                {paymentMethods.map(({ content, image }, i) => {
+                  return (
+                    <div
+                      key={i}
+                      className="flex aspect-video items-center justify-center rounded-lg bg-blue-100 p-2 hover:bg-teal-300"
                     >
-                      <Image alt="" height="128" width="128" src={image} />
-                    </Tippy>
-                  </div>
-                );
-              })}
+                      <Tippy
+                        content={content}
+                        animation="shift-away"
+                        arrow={true}
+                      >
+                        <Image alt="" height="128" width="128" src={image} />
+                      </Tippy>
+                    </div>
+                  );
+                })}
+              </div>
             </div>
           </div>
         </div>
