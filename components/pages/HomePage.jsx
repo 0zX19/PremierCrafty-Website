@@ -167,21 +167,40 @@ export default function HomePage() {
                 <div className="mt-5 list-inside text-left font-semibold text-white">
                   <p className="py-2">
                     1. First, you join our Discord server.{" "}
-                    <Link target="_blank" href="https://discord.gg/evnHNDU4WG" className="">
-                      <span className="text-blue-400">Premier Crafty</span>
+                    <Link target="__blank" href="https://discord.gg/evnHNDU4WG" className="">
+                      <span className="text-blue-400">
+                        Premier Crafty
+                      </span>
                     </Link>
                   </p>
+                  <p className="py-2">
+                    2. You will be directed to the{"  "} 
+                    <Link target="__blank" href="https://discord.com/channels/921023335356313600/923908473232687115">
+                      <span className="text-blue-400">
+                        ⠇✅．verify
+                      </span>
+                    </Link>{" "}channel to verify that you are not a bot
+                  </p>
+                  <div className="relative flex flex-col animation-timing-function pointer-events-none mx-auto w-full animate-fade-left animate-alternate animate-fill-backwards animate-once animate-ease-in-out">
+                    <Image
+                      alt=""
+                      height="900"
+                      width="900"
+                      src="/img/verify_discord.png"
+                      className="w-29 rounded-xl"
+                    />
+                  </div>
                   <p className="py-2">
                     2. And click the button named <span className="text-indigo-400">Open Ticket</span> as shown below this image.
                   </p>
                 </div>
-                <div className="relative flex flex-col animation-timing-function pointer-events-none mx-auto w-full animate-fade-left rounded-xl shadow-md drop-shadow-md animate-alternate animate-fill-backwards animate-once animate-ease-in-out">
+                <div className="relative flex flex-col animation-timing-function pointer-events-none mx-auto w-full animate-fade-left animate-alternate animate-fill-backwards animate-once animate-ease-in-out">
                   <Image
                     alt=""
                     height="900"
                     width="900"
                     src="/img/ticket_discord.png"
-                    className="w-full rounded-xl shadow-md drop-shadow-md"
+                    className="w-full rounded-xl"
                   />
                 </div>
               </div>
@@ -191,7 +210,7 @@ export default function HomePage() {
       </animated.div>
 
       <div className="wrapper">
-        <div className="wrapper container">
+        <div className="wrapper container max-w-screen-xl">
           <div className="content relative mx-auto pt-24 lg:pt-48">
             {icons.map(({ title, image, description }, i) => {
               const alt = title.toLowerCase().replace(" ", "_") + "_image";
@@ -227,7 +246,7 @@ export default function HomePage() {
                         {title}
                       </h2>
                     </div>
-                    <p className="mt-2 text-xl text-white opacity-75">
+                    <p className="mt-2 text-xl text-white font-semibold opacity-75">
                       {description}
                     </p>
                   </div>
