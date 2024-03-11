@@ -25,6 +25,16 @@ export const metadata = {
       type: "image/png",
     },
   ],
+  openGraph: {
+    siteName: "Premier Crafty",
+    title: "Premier Crafty",
+    description:
+      "Indonesian Market and Developers Team. Serving everything you need for your discord server. Starting Discord Bot Commissions, Server Builder, etc.",
+    images: [
+      "https://cdn.discordapp.com/attachments/1194872091112112229/1194872254799024138/premier_crafty.png?ex=65f28801&is=65e01301&hm=4e19ea89c8c9fd02adc6743a9e482fce36b4dd2cd654e4581f4da6b24642cb74&",
+    ],
+    type: "website",
+  },
 };
 
 export default function RootLayout({ children }) {
@@ -48,11 +58,6 @@ export default function RootLayout({ children }) {
 
         {/* whatsapp */}
         {/* <meta property="og:site_name" content="Premier Crafty" />
-        <meta property="og:title" content="Premier Crafty" />
-        <meta
-          property="og:description"
-          content="Indonesian Market and Developers Team. Serving everything you need for your discord server. Starting Discord Bot Commissions, Server Builder, etc."
-        />
         <meta
           rel="icon"
           property="og:image"
