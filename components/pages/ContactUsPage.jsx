@@ -9,7 +9,6 @@ import { useForm } from "react-hook-form";
 import { Input } from "../ui/input";
 import { Textarea } from "../ui/textarea";
 import HCaptcha from "@hcaptcha/react-hcaptcha";
-import { webhookBody } from "@/lib/list_contact_us";
 
 const getWindowDimensions = () => {
   const { innerWidth: width, innerHeight: height } =
@@ -92,13 +91,59 @@ export default function PageContactUs() {
       return;
     }
 
+    const { first_name, last_name, discord_username, message } = data;
+    const fullname = `${first_name} ${last_name}`;
+
+    const profileUser = {
+      name: fullname,
+      avatar:
+        "https://cdn.discordapp.com/attachments/922681442885054565/1216455230317662388/discord-avatar-512-M4TQB.png?ex=66007337&is=65edfe37&hm=f6c60022631f6815d1eba41955da3d5ba41b89b216064c8e824a46f3dc100db4&",
+    };
+
+    const fields = [
+      {
+        name: "Full Name",
+        value: fullname,
+        inline: true,
+      },
+      {
+        name: "Discord Username",
+        value: discord_username,
+        inline: true,
+      },
+      {
+        name: "Message",
+        value: message,
+        inline: false,
+      },
+    ];
+
+    const webhookBody = {
+      username: "Cathy Bot",
+      avatar_url:
+        "https://media.discordapp.net/attachments/922681442885054565/1208951265720274984/cattyyy.png?ex=6600d61a&is=65ee611a&hm=181483f56c2528c0725d93290c6edbd680f714e48dfeeb7ab466d64ca9553503&=&format=webp&quality=lossless&width=314&height=314",
+      content:
+        "`Ping!🚨`||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​|| _ _ _ _ _ _<@&921035965139652679>",
+      embeds: [
+        {
+          color: 15258703,
+          author: {
+            name: profileUser.name,
+            icon_url: profileUser.avatar,
+          },
+          fields: fields,
+          title: "新しいメッセージがあります!!",
+        },
+      ],
+    };
+
     try {
       const response = await fetch(process.env.WEBHOOK_KEY, {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
         },
-        body: JSON.stringify(webhookBody(data)),
+        body: JSON.stringify(webhookBody),
       });
 
       if (response.ok) {
@@ -113,7 +158,7 @@ export default function PageContactUs() {
         throw new Error(await response.text());
       }
     } catch (error) {
-      console.error(error);
+      // console.error(error);
       handlerSendMessage({
         icon: <CheckIcon fontSize="inherit" />,
         severity: "error",
@@ -158,64 +203,47 @@ export default function PageContactUs() {
           <div className="rounded-md bg-white py-1 text-white shadow-sm">
             <div className="m-5 lg:m-7">
               <form id="form" onSubmit={handleSubmit(onSubmitForm)}>
-                <div className="mb-6 flex w-full gap-5 vm:grid vm:grid-rows-2 md:grid-cols-2">
-                  <div className="w-full">
-                    <Label
-                      htmlFor="fname"
-                      className="mb-2 block text-sm text-black after:text-color_custom-400 after:content-['*']"
-                    >
-                      First Name
-                    </Label>
-                    <Input
-                      type="text"
-                      required
-                      autoComplete="off"
-                      name="name"
-                      id="first_name"
-                      placeholder="e.g.,Andri"
-                      className="w-full rounded-lg border-2 border-gray-300 p-2 px-3 py-2 text-black focus:border-transparent focus:outline-none focus:ring-2 focus:ring-indigo-500 dark:border-gray-300 dark:bg-white"
-                      {...register("first_name", {
-                        required: true,
-                      })}
-                    />
+                <div className="mb-6 grid w-full gap-5">
+                  <div className="grid w-full grid-rows-1 gap-5 md:grid-cols-2">
+                    <div className="w-full">
+                      <Label
+                        htmlFor="fname"
+                        className="mb-2 block text-sm text-black after:text-color_custom-400 after:content-['*']"
+                      >
+                        First Name
+                      </Label>
+                      <Input
+                        type="text"
+                        required
+                        autoComplete="off"
+                        name="name"
+                        id="first_name"
+                        placeholder="e.g.,Andri"
+                        className="w-full rounded-lg border-2 border-gray-300 p-2 px-3 py-2 text-black focus:border-transparent focus:outline-none focus:ring-2 focus:ring-indigo-500 dark:border-gray-300 dark:bg-white"
+                        {...register("first_name", {
+                          required: true,
+                        })}
+                      />
+                    </div>
+                    <div className="w-full">
+                      <Label
+                        htmlFor="lname"
+                        className="mb-2 block text-sm text-black after:text-color_custom-400 after:content-['*']"
+                      >
+                        Last Name
+                      </Label>
+                      <Input
+                        type="text"
+                        required
+                        autoComplete="off"
+                        name="last_name"
+                        id="lname"
+                        placeholder="Hermawan"
+                        className="w-full rounded-lg border-2 border-gray-300 p-2 px-3 py-2 text-black focus:border-transparent focus:outline-none focus:ring-2 focus:ring-indigo-500 dark:border-gray-300 dark:bg-white"
+                        {...register("last_name", { required: true })}
+                      />
+                    </div>
                   </div>
-                  <div className="w-full">
-                    <Label
-                      htmlFor="lname"
-                      className="mb-2 block text-sm text-black after:text-color_custom-400 after:content-['*']"
-                    >
-                      Last Name
-                    </Label>
-                    <Input
-                      type="text"
-                      required
-                      autoComplete="off"
-                      name="last_name"
-                      id="lname"
-                      placeholder="Hermawan"
-                      className="w-full rounded-lg border-2 border-gray-300 p-2 px-3 py-2 text-black focus:border-transparent focus:outline-none focus:ring-2 focus:ring-indigo-500 dark:border-gray-300 dark:bg-white"
-                      {...register("last_name", { required: true })}
-                    />
-                  </div>
-
-                  <div className="w-full">
-                    <Label
-                      htmlFor="email"
-                      className="mb-2 block text-sm text-black after:text-color_custom-400 after:content-['*']"
-                    >
-                      Email
-                    </Label>
-                    <Input
-                      type="email"
-                      required
-                      name="email"
-                      id="email"
-                      placeholder="Email"
-                      className="w-full rounded-lg border-2 border-gray-300 p-2 px-3 py-2 text-black focus:border-transparent focus:outline-none focus:ring-2 focus:ring-indigo-500 dark:border-gray-300 dark:bg-white"
-                      {...register("email", { required: true })}
-                    />
-                  </div>
-
                   <div className="w-full">
                     <Label
                       htmlFor="discord_username"
@@ -235,6 +263,7 @@ export default function PageContactUs() {
                     />
                   </div>
                 </div>
+
                 <div className="mb-6 h-full">
                   <Label
                     htmlFor="message"

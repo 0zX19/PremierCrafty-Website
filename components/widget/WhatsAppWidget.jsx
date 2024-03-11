@@ -1,26 +1,24 @@
 "use client";
 
-import { animated, useTransition } from "@react-spring/web";
-import Image from "next/image";
-import { useState } from "react";
+import { useTransition, animated } from "@react-spring/web";
+import { useState, useEffect } from "react";
 import { useForm } from "react-hook-form";
 import { FaWhatsapp } from "react-icons/fa";
+import Image from "next/image";
 import Merta from "@/public/img/merta2.png";
 
 const WhatsAppWidget = () => {
   const [open, setOpen] = useState(false);
-  const [sendOpen, setSendOpen] = useState(false);
-
-  const { register, handleSubmit, getValues } = useForm({
+  const { register, handleSubmit } = useForm({
     defaultValues: {
       message: "",
     },
   });
 
   const transitions = useTransition(open, {
-    from: { opacity: 0, x: -30 },
-    enter: { opacity: 1, x: 0 },
-    leave: { opacity: 0, x: 30 },
+    from: { opacity: 0, y: 30 },
+    enter: { opacity: 1, y: 0 },
+    leave: { opacity: 0, y: -30 },
     config: {
       friction: 30,
     },
@@ -53,8 +51,8 @@ const WhatsAppWidget = () => {
   });
 
   return (
-    <div className="fixed bottom-4 left-4 z-[9999999] shadow-sm">
-      <div className="flex flex-col items-start gap-4">
+    <div className="fixed bottom-4 right-4 z-[99999] shadow-sm">
+      <div className="flex flex-col items-end gap-4">
         {transitions(
           (style, key) =>
             key && (
@@ -113,15 +111,8 @@ const WhatsAppWidget = () => {
                     {...register("message")}
                     placeholder="type a message..."
                     className="w-full rounded-2xl border bg-gray-100 px-3 py-2 text-black outline-none"
-                    onChange={(e) => {
-                      if (e.target.value === "") {
-                        setSendOpen(true);
-                      } else {
-                        setSendOpen(false);
-                      }
-                    }}
                   />
-                  <button type="submit" disabled={sendOpen}>
+                  <button type="submit">
                     <svg
                       xmlns="http://www.w3.org/2000/svg"
                       fill="none"
@@ -147,7 +138,7 @@ const WhatsAppWidget = () => {
           type="button"
           className="rounded-full bg-green-500 p-2 text-white lg:p-3"
         >
-          <FaWhatsapp className="h-auto w-6" />
+          <FaWhatsapp className="h-8 w-8 lg:h-10 lg:w-10" />
         </button>
       </div>
     </div>
