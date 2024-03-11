@@ -1,12 +1,10 @@
+import paymentMethods from "@/lib/ListFooter/list_payment_method";
+import SocialMedia from "@/lib/ListFooter/list_social_media";
 import NavItems from "@/lib/list_menu";
 import botsFilter from "@/lib/list_ourbot";
 import Tippy from "@tippyjs/react";
 import Image from "next/image";
 import Link from "next/link";
-import SocialMedia from "@/lib/ListFooter/list_social_media";
-import paymentMethods from "@/lib/ListFooter/list_payment_method";
-
-const NavItemsFilter = NavItems.filter((a) => a.name !== "Home");
 
 export default function Footer() {
   return (
@@ -24,124 +22,124 @@ export default function Footer() {
               />
               <span className="text-xl font-bold text-white lg:text-2xl">
                 Premier{" "}
-                <div className="bg-gradient-to-r from-blue-500 to-teal-400 bg-clip-text text-transparent">
+                <span className="bg-gradient-to-r from-blue-500 to-teal-400 bg-clip-text text-transparent">
                   Crafty
-                </div>
+                </span>
               </span>
             </div>
+          </div>
 
-            <div className="col-span-1">
-              <span className="mt-3 bg-gradient-to-r from-blue-500 to-teal-400 bg-clip-text text-lg font-bold text-transparent sm:mb-3 sm:mt-0">
-                Company
-              </span>
-              <ul className="mt-4 space-y-2">
-                {NavItemsFilter.filter((a) => a.link).map(
-                  ({ href, name }, i) => {
-                    return (
-                      <Link href={href} key={i}>
-                        <li className="text-lg font-semibold text-white">
-                          <span>{name}</span>
-                        </li>
-                      </Link>
-                    );
-                  },
-                )}
-              </ul>
-            </div>
-
-            <div className="col-span-1">
-              <span className="mt-3 bg-gradient-to-r from-blue-500 to-teal-400 bg-clip-text text-lg font-bold text-transparent sm:mb-3 sm:mt-0">
-                Legal
-              </span>
-
-              <ul className="mt-4 space-y-2">
-                <Link href="/privacy">
-                  <li className="text-lg  font-medium text-white">
-                    <span>Privacy Policy</span>
-                  </li>
-                </Link>
-
-                <Link href="/tos">
-                  <li className="text-lg font-medium text-white">
-                    <span>Terms Of Service</span>
-                  </li>
-                </Link>
-              </ul>
-            </div>
-
-            <div className="col-span-1">
-              <span className="mb-4 mt-3 bg-gradient-to-r from-blue-500 to-teal-400 bg-clip-text text-lg font-bold text-transparent sm:mb-3 sm:mt-0">
-                Our Bots
-              </span>
-
-              <ul className="mt-4 space-y-2">
-                {botsFilter.map((bot, index) => {
+          <div className="col-span-1">
+            <span className="mt-3 bg-gradient-to-r from-blue-500 to-teal-400 bg-clip-text text-lg font-bold text-transparent sm:mb-3 sm:mt-0">
+              Company
+            </span>
+            <ul className="mt-4 space-y-2">
+              {NavItems.filter((v) => v.name !== "Home")
+                .filter((a) => a.link)
+                .map(({ href, name }, i) => {
                   return (
-                    <Link href={bot.invite} key={index}>
+                    <Link href={href} key={i}>
                       <li className="text-lg font-semibold text-white">
-                        <span>{bot.name}</span>
+                        <span>{name}</span>
                       </li>
                     </Link>
                   );
                 })}
-              </ul>
-            </div>
+            </ul>
+          </div>
 
-            <div className="col-span-1">
-              <span className="mb-4 mt-3 bg-gradient-to-r from-blue-500 to-teal-400 bg-clip-text text-lg font-bold text-transparent sm:mb-3 sm:mt-0">
-                Help And Support
-              </span>
+          <div className="col-span-1">
+            <span className="mt-3 bg-gradient-to-r from-blue-500 to-teal-400 bg-clip-text text-lg font-bold text-transparent sm:mb-3 sm:mt-0">
+              Legal
+            </span>
 
-              <ul className="mt-4 space-y-2">
-                <Link href="/contactus">
-                  <li className="text-lg font-semibold text-white">
-                    <span>Contact Us</span>
-                  </li>
-                </Link>
-                <Link href="/faq">
-                  <li className="text-lg font-semibold text-white">
-                    <span>FAQs</span>
-                  </li>
-                </Link>
-              </ul>
-            </div>
+            <ul className="mt-4 space-y-2">
+              <Link href="/privacy">
+                <li className="text-lg  font-medium text-white">
+                  <span>Privacy Policy</span>
+                </li>
+              </Link>
 
-            <div className="col-span-2">
-              <span className="mb-4 mt-3 bg-gradient-to-r from-blue-500 to-teal-400 bg-clip-text text-lg font-bold text-transparent sm:mb-3 sm:mt-0">
-                About Premier Crafty
-              </span>
+              <Link href="/tos">
+                <li className="text-lg font-medium text-white">
+                  <span>Terms Of Service</span>
+                </li>
+              </Link>
+            </ul>
+          </div>
 
-              <p className="animateHeader mt-3 text-wrap text-left text-xl font-semibold text-white">
-                Premier Crafty is a Market Server for your discord server and
-                user needs, we also provide other services such as Top Up
-                Diamond Mobile Legend and Premium App, please check the Product
-                Category to see some of the services we provide.
-              </p>
-            </div>
+          <div className="col-span-1">
+            <span className="mb-4 mt-3 bg-gradient-to-r from-blue-500 to-teal-400 bg-clip-text text-lg font-bold text-transparent sm:mb-3 sm:mt-0">
+              Our Bots
+            </span>
 
-            <div className="col-span-2">
-              <span className="mt-3 bg-gradient-to-r from-blue-500 to-teal-400 bg-clip-text text-lg font-bold text-transparent sm:mb-3 sm:mt-0">
-                Accepted Payment Method
-              </span>
+            <ul className="mt-4 space-y-2">
+              {botsFilter.map((bot, index) => {
+                return (
+                  <Link href={bot.invite} key={index}>
+                    <li className="text-lg font-semibold text-white">
+                      <span>{bot.name}</span>
+                    </li>
+                  </Link>
+                );
+              })}
+            </ul>
+          </div>
 
-              <div className="grid h-full w-full grid-cols-3 items-center justify-center gap-2 sm:grid-cols-6">
-                {paymentMethods.map(({ content, image }, i) => {
-                  return (
-                    <div
-                      key={i}
-                      className="flex aspect-video items-center justify-center rounded-lg bg-blue-100 p-2 hover:bg-teal-300"
+          <div className="col-span-1">
+            <span className="mb-4 mt-3 bg-gradient-to-r from-blue-500 to-teal-400 bg-clip-text text-lg font-bold text-transparent sm:mb-3 sm:mt-0">
+              Help And Support
+            </span>
+
+            <ul className="mt-4 space-y-2">
+              <Link href="/contactus">
+                <li className="text-lg font-semibold text-white">
+                  <span>Contact Us</span>
+                </li>
+              </Link>
+              <Link href="/faq">
+                <li className="text-lg font-semibold text-white">
+                  <span>FAQs</span>
+                </li>
+              </Link>
+            </ul>
+          </div>
+
+          <div className="col-span-2">
+            <span className="mb-4 mt-3 bg-gradient-to-r from-blue-500 to-teal-400 bg-clip-text text-lg font-bold text-transparent sm:mb-3 sm:mt-0">
+              About Premier Crafty
+            </span>
+
+            <p className="animateHeader mt-3 text-wrap text-left text-xl font-semibold text-white">
+              Premier Crafty is a Market Server for your discord server and user
+              needs, we also provide other services such as Top Up Diamond
+              Mobile Legend and Premium App, please check the Product Category
+              to see some of the services we provide.
+            </p>
+          </div>
+
+          <div className="col-span-2">
+            <span className="mt-3 bg-gradient-to-r from-blue-500 to-teal-400 bg-clip-text text-lg font-bold text-transparent sm:mb-3 sm:mt-0">
+              Accepted Payment Method
+            </span>
+
+            <div className="grid h-full w-full grid-cols-3 items-center justify-center gap-2 sm:grid-cols-6">
+              {paymentMethods.map(({ content, image }, i) => {
+                return (
+                  <div
+                    key={i}
+                    className="flex aspect-video items-center justify-center rounded-lg bg-blue-100 p-2 hover:bg-teal-300"
+                  >
+                    <Tippy
+                      content={content}
+                      animation="shift-away"
+                      arrow={true}
                     >
-                      <Tippy
-                        content={content}
-                        animation="shift-away"
-                        arrow={true}
-                      >
-                        <Image alt="" height="128" width="128" src={image} />
-                      </Tippy>
-                    </div>
-                  );
-                })}
-              </div>
+                      <Image alt="" height="128" width="128" src={image} />
+                    </Tippy>
+                  </div>
+                );
+              })}
             </div>
           </div>
         </div>
