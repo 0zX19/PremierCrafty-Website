@@ -123,7 +123,7 @@ export default function HomePage() {
                 </div>
                 <div className="mt-5 list-inside text-left font-semibold text-white">
                   <p className="py-2">
-                    1. Shop Open Order from 9.00 AM - 22.00 PM
+                    1. Open Order from 9.00 AM - 22.00 PM
                   </p>
                   <p className="py-2">
                     2. If the customer opens the ticket above our open order
@@ -135,7 +135,7 @@ export default function HomePage() {
                     etc.
                   </p>
                   <p className="py-2">
-                    4. Please Open Ticket if you want to ask for more details or
+                    4. Open Ticket if you want to ask for more details or
                     are ready to make an order transaction
                   </p>
                 </div>
