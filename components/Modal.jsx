@@ -1,28 +1,46 @@
 import { useEffect, useRef, useState } from "react";
 import { X } from "./Icon";
+import { cn } from "@/lib/utils";
 
 /**
  *
- * @param {React.DetailedHTMLProps<React.DialogHTMLAttributes<HTMLDialogElement>, HTMLDialogElement> & { onClose?: () => void, open: boolean, dialogClassName?: string, mainClassName?: string, buttonClassName?: string }} props
+ * @param {Omit<React.DetailedHTMLProps<React.DialogHTMLAttributes<HTMLDialogElement>, HTMLDialogElement>, "onClose"> & { setOpen?: (value: boolean) => void, onClose?: () => void, open: boolean, dialogClassName?: string, mainClassName?: string, buttonClassName?: string }} props
  */
 const Modal = (props) => {
-  const { onClose, dialogClassName, mainClassName, buttonClassName, open } =
-    props;
+  const {
+    onClose,
+    dialogClassName,
+    mainClassName,
+    buttonClassName,
+    open: eventOpen,
+    setOpen: eventSetOpen,
+  } = props;
 
   const selfRef = useRef(null);
-  const opens = typeof open === "boolean" ? open : false;
-  const [isOpen, setIsOpen] = useState(opens);
+
+  const [stateOpen, setStateOpen] = useState(true);
+
+  const setOpen =
+    typeof eventSetOpen === "function" ? eventSetOpen : setStateOpen;
+  const open = typeof eventOpen === "boolean" ? eventOpen : stateOpen;
 
   useEffect(() => {
-    setIsOpen(opens);
-  }, [opens]);
+    setOpen(open);
+  }, [open, setOpen]);
 
   /**
    * @param {Event | undefined} e
    */
   const handleClose = (e) => {
-    setIsOpen(false);
-    onClose && e ? onClose(e) : onClose();
+    setOpen(false);
+
+    if (onClose) {
+      if (e) {
+        onClose(e);
+      } else {
+        onClose();
+      }
+    }
   };
 
   /**
@@ -37,16 +55,19 @@ const Modal = (props) => {
 
   return (
     <dialog
-      {...props}
       id="modal"
-      className={`modal outline-none ${dialogClassName || ""}`}
+      {...props}
+      className={cn("modal outline-none", dialogClassName || "")}
       onClose={handleIsClose}
-      open={isOpen}
+      open={open}
       onMouseDown={handleIsClose}
     >
       <form
         method="dialog"
-        className={`modal-backdrop absolute h-full w-full outline-none ${mainClassName}`}
+        className={cn(
+          "modal-backdrop absolute h-full w-full outline-none",
+          mainClassName || "",
+        )}
         ref={selfRef}
       />
 

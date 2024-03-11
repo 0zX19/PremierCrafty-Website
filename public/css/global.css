@@ -4,6 +4,10 @@
 @import url("https://fonts.googleapis.com/css?family=Rubik:300,regular,500,600,700,800,900,300italic,italic,500italic,600italic,700italic,800italic,900italic");
 @import url("https://fonts.googleapis.com/css2?family=Gloria+Hallelujah&display=swap");
 
+/* html {
+  background-color: #0f0f0f;
+} */
+
 main {
   font-family: "Rubik", sans-serif;
 }
@@ -12,9 +16,10 @@ main {
   font-family: "Rubik", cursive;
 }
 
+html,
 body {
-  background-color: #0f0f0f;
   overflow-x: hidden;
+  width: auto;
 }
 
 .windui-window-header {

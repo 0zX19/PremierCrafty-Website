@@ -5,6 +5,7 @@ import { animated, useInView } from "@react-spring/web";
 import Image from "next/image";
 import Link from "next/link";
 import Type from "../Type";
+import { cn } from "@/lib/utils";
 
 export default function HomePage() {
   const [ref, springs] = useInView(
@@ -122,7 +123,7 @@ export default function HomePage() {
                 </div>
                 <div className="mt-5 list-inside text-left font-semibold text-white">
                   <p className="py-2">
-                    1. Open Order from 9.00 AM - 22.00 PM
+                    1. Shop Open Order from 9.00 AM - 22.00 PM
                   </p>
                   <p className="py-2">
                     2. If the customer opens the ticket above our open order
@@ -134,7 +135,7 @@ export default function HomePage() {
                     etc.
                   </p>
                   <p className="py-2">
-                    4. Open Ticket if you want to ask for more details or
+                    4. Please Open Ticket if you want to ask for more details or
                     are ready to make an order transaction
                   </p>
                 </div>
@@ -146,7 +147,7 @@ export default function HomePage() {
 
       <div className="wrapper">
         <div className="wrapper container">
-          <div className="content relative mx-auto pt-24 lg:pt-48 max-w-screen-xl">
+          <div className="content relative mx-auto pt-24 lg:pt-48">
             {icons.map(({ title, image, description }, i) => {
               const alt = title.toLowerCase().replace(" ", "_") + "_image";
               const isEven = i % 2 === 0;
@@ -156,7 +157,12 @@ export default function HomePage() {
                   key={i}
                   className="image-alignment flex grid-flow-row-dense grid-cols-12 flex-col gap-20 px-4 pb-32 selection:animate-fade-up selection:animate-delay-1000 md:px-8 lg:grid lg:items-center lg:pb-48 2xl:px-0"
                 >
-                  <div className={` ${isEven ? "" : "lg:order-2"} col-span-5`}>
+                  <div
+                    className={cn(
+                      "col-span-5",
+                      `${isEven ? "" : "lg:order-2"}`,
+                    )}
+                  >
                     <Image
                       alt={alt}
                       width={500}

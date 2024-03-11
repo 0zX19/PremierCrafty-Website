@@ -1,14 +1,14 @@
 "use client";
 
-import React, { useState, useEffect } from "react";
-import Providers from "@components/provider/Providers";
+import Preloader from "@/components/LoadingScreen";
 import BGLayout from "@components/cosmetic/BGLayout";
+import Providers from "@components/provider/Providers";
 import Footer from "@components/static/Footer";
 import Navbar from "@components/static/Navbar";
-import Preloader from "@/components/LoadingScreen";
 import { Analytics } from "@vercel/analytics/react";
-import WhatsAppWidget from "@/components/WhatsAppWidget";
 import { SpeedInsights } from "@vercel/speed-insights/next";
+import { useEffect, useState } from "react";
+import WidgedPage from "./Widged";
 
 const Layout = ({ children }) => {
   const [isLoading, setIsLoading] = useState(true);
@@ -21,20 +21,22 @@ const Layout = ({ children }) => {
   }, []);
 
   return (
-    <Providers defaultTheme="blue">
-      <main className="land relative z-50 w-full scroll-smooth border-t-4 border-color_custom-800 sm:z-50 md:z-50 lg:z-50">
+    <Providers theme={{ defaultTheme: "blue" }}>
+      <main className="relative z-50 w-full min-w-[23rem] scroll-smooth border-t-4 border-color_custom-800 bg-[#0f0f0f] sm:z-50 md:z-50 lg:z-50">
         <Preloader load={!isLoading} />
-        <WhatsAppWidget />
-        <div className="h-full w-full">
+
+        <div className="h-full w-full" hidden={isLoading}>
           <BGLayout />
           <Navbar />
-          <div className="z-20 mx-auto w-full scroll-smooth px-5 transition-all duration-200">
+          <section className="z-20 mx-auto w-full scroll-smooth px-5 transition-all duration-200">
             {children}
-          </div>
+          </section>
           <SpeedInsights />
           <Analytics />
           <Footer />
         </div>
+
+        <WidgedPage hidden={isLoading} />
       </main>
     </Providers>
   );

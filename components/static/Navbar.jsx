@@ -67,16 +67,16 @@ export default function Navbar() {
               </div>
             </Link>
 
-            <nav className="hidden items-center pl-4 lg:flex">
-              <ul className="flex space-x-6">
-                {NavItems.filter((a) => a.link).map((item, itemIndex) => (
-                  <Link key={itemIndex} href={item.href}>
-                    <li className="link_underline_animation font-sans font-semibold tracking-[0.4px] after:bg-color_custom-800 hover:text-gray-100">
-                      {item.name}
-                    </li>
-                  </Link>
-                ))}
-              </ul>
+            <nav className="hidden items-center space-x-4 pl-4 lg:flex">
+              {NavItems.filter((a) => a.link).map((item, itemIndex) => (
+                <Link
+                  key={itemIndex}
+                  href={item.href}
+                  className="link_underline_animation font-sans font-semibold tracking-[0.4px] after:bg-color_custom-800 hover:text-gray-100"
+                >
+                  {item.name}
+                </Link>
+              ))}
             </nav>
           </div>
         </div>
@@ -196,7 +196,7 @@ export default function Navbar() {
 
             <SheetContent className="border-0">
               <SheetHeader>
-                <SheetTitle className="flex  border-b-4 border-white/20 px-5 py-4">
+                <SheetTitle className="flex border-b-4 border-white/20 px-5 py-4">
                   <div className="flex items-center">
                     <Image
                       alt=""

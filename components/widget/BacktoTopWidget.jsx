@@ -7,7 +7,7 @@ const BackToTopButton = () => {
   const [isVisible, setIsVisible] = useState(false);
 
   const toggleVisibility = () => {
-    if (window.pageYOffset > 500) {
+    if (typeof window !== "undefined" && window.pageYOffset > 500) {
       setIsVisible(true);
     } else {
       setIsVisible(false);
@@ -15,24 +15,26 @@ const BackToTopButton = () => {
   };
 
   const scrollToTop = () => {
-    window.scrollTo({
-      top: 0,
-      behavior: "smooth",
-    });
+    if (typeof window !== "undefined") {
+      window.scrollTo({
+        top: 0,
+        behavior: "smooth",
+      });
+    }
   };
 
   useEffect(() => {
-    window.addEventListener("scroll", toggleVisibility);
-    return () => {
-      window.removeEventListener("scroll", toggleVisibility);
-    };
+    if (typeof window !== "undefined") {
+      window.addEventListener("scroll", toggleVisibility);
+      return () => window.removeEventListener("scroll", toggleVisibility);
+    }
   }, []);
 
   return (
     <>
       {isVisible && (
         <button
-          className="dark: fixed bottom-4 right-4 transform rounded-full bg-blue-500 p-3 text-white shadow-md shadow-blue-500 hover:bg-blue-600 dark:bg-blue-500"
+          className="fixed bottom-4 right-4 transform animate-jump-in rounded-full bg-blue-500 p-3 text-white shadow-md shadow-blue-500 animate-duration-500 hover:bg-blue-600 dark:bg-blue-500"
           onClick={scrollToTop}
         >
           <FaArrowUp size={20} />

@@ -1,139 +1,210 @@
 "use client";
 
-import Modal from "@/components/Modal";
-import HCaptcha from "@hcaptcha/react-hcaptcha";
+import { cn } from "@/lib/utils";
+import { Alert } from "@mui/material";
 import { Label } from "@radix-ui/react-label";
-import { useState } from "react";
+import { CheckIcon, XIcon } from "lucide-react";
+import { useEffect, useRef, useState } from "react";
 import { useForm } from "react-hook-form";
 import { Input } from "../ui/input";
 import { Textarea } from "../ui/textarea";
+import HCaptcha from "@hcaptcha/react-hcaptcha";
+
+const getWindowDimensions = () => {
+  const { innerWidth: width, innerHeight: height } =
+    typeof window !== "undefined"
+      ? window
+      : {
+          innerWidth: 0,
+          innerHeight: 0,
+        };
+  return {
+    width,
+    height,
+  };
+};
+
+const useWindowDimensions = () => {
+  const [windowDimensions, setWindowDimensions] = useState(
+    getWindowDimensions(),
+  );
+  useEffect(() => {
+    function handleResize() {
+      setWindowDimensions(getWindowDimensions());
+    }
+    window.addEventListener("resize", handleResize);
+    return () => window.removeEventListener("resize", handleResize);
+  }, []);
+  return windowDimensions;
+};
 
 export default function PageContactUs() {
-  const { register, getValues } = useForm();
-  const [hasToken, setHasToken] = useState(false);
-  const [message, setMessage] = useState({
-    title: "",
+  const defaultSendMessage = {
+    icon: undefined,
+    severity: "success",
     message: "",
-  });
-  const [open, setOpen] = useState(false);
+  };
+  const defaultTimeout = 5000;
 
-  const handleOpen = (value) => {
-    setOpen(value);
+  const { register, handleSubmit, reset } = useForm();
+
+  const [token, setToken] = useState(null);
+  const captchaRef = useRef(null);
+
+  const [valid, setValid] = useState(false);
+  const [alertCaptcha, setAlertCaptcha] = useState(false);
+
+  const [sendTimeout, setSendTimeout] = useState(false);
+
+  const [sendMessage, setSendMessage] = useState(defaultSendMessage);
+
+  const handlerCleanUp = () => {
+    reset();
+    setAlertCaptcha(false);
+    setToken(null);
+    setValid(false);
+    captchaRef.current?.resetCaptcha();
   };
 
-  const getSiteKey = async () => {
-    while (!process.env.HCAPTCHA_KEY_SITE) {
-      await new Promise((resolve) => setTimeout(resolve, 1000));
+  const handlerTimeoutSendMessage = (valueFirst) => {
+    if (valueFirst) {
+      setSendTimeout(valueFirst);
+      setTimeout(() => {
+        setSendTimeout((prev) => !prev);
+      }, defaultTimeout);
     }
   };
 
-  /**
-   * @param {Event} event
-   * @description - Buat submit form
-   */
-  const onSubmit = async (event) => {
-    event.preventDefault();
+  const handlerSendMessage = ({
+    icon,
+    severity,
+    message,
+    available = false,
+  }) => {
+    setSendMessage({ icon, severity, message });
+    handlerTimeoutSendMessage(available);
+  };
 
-    if (!hasToken) {
-      setMessage({
-        title: "❌ Please complete the captcha",
-        message: `"Complete the Captcha" ensures online security by prompting users to prove they're human with simple tasks, safeguarding against bot attacks and preserving user privacy`,
-      });
-      handleOpen(true);
+  const onSubmitForm = async (data) => {
+    if (!valid) {
+      setAlertCaptcha(true);
       return;
     }
 
+    const { first_name, last_name, discord_username, message } = data;
+    const fullname = `${first_name} ${last_name}`;
+
+    const profileUser = {
+      name: fullname,
+      avatar:
+        "https://cdn.discordapp.com/attachments/922681442885054565/1216455230317662388/discord-avatar-512-M4TQB.png?ex=66007337&is=65edfe37&hm=f6c60022631f6815d1eba41955da3d5ba41b89b216064c8e824a46f3dc100db4&",
+    };
+
+    const fields = [
+      {
+        name: "Full Name",
+        value: fullname,
+        inline: true,
+      },
+      {
+        name: "Discord Username",
+        value: discord_username,
+        inline: true,
+      },
+      {
+        name: "Message",
+        value: message,
+        inline: false,
+      },
+    ];
+
+    const webhookBody = {
+      username: "Cathy Bot",
+      avatar_url:
+        "https://media.discordapp.net/attachments/922681442885054565/1208951265720274984/cattyyy.png?ex=6600d61a&is=65ee611a&hm=181483f56c2528c0725d93290c6edbd680f714e48dfeeb7ab466d64ca9553503&=&format=webp&quality=lossless&width=314&height=314",
+      content:
+        "`Ping!🚨`||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​|| _ _ _ _ _ _<@&921035965139652679>",
+      embeds: [
+        {
+          color: 15258703,
+          author: {
+            name: profileUser.name,
+            icon_url: profileUser.avatar,
+          },
+          fields: fields,
+          title: "新しいメッセージがあります!!",
+        },
+      ],
+    };
+
     try {
-      await fetch("https://api.web3forms.com/submit", {
+      const response = await fetch(process.env.WEBHOOK_KEY, {
         method: "POST",
-        body: JSON.stringify(getValues()),
         headers: {
           "Content-Type": "application/json",
         },
+        body: JSON.stringify(webhookBody),
       });
 
-      setMessage({
-        title: "📨 Your message has been sent!",
-        message: "Confirmation that your message has been successfully sent",
-      });
-      handleOpen(true);
-
-      return;
+      if (response.ok) {
+        handlerSendMessage({
+          icon: <CheckIcon fontSize="inherit" />,
+          severity: "success",
+          message: "📨 Your message has been sent!",
+          available: true,
+        });
+        handlerCleanUp();
+      } else {
+        throw new Error(await response.text());
+      }
     } catch (error) {
-      console.error(error);
-      setMessage({
-        title: "Form Submission Error",
-        message:
-          "This message indicates that there was an issue encountered while attempting to submit the form. Please try again later",
+      // console.error(error);
+      handlerSendMessage({
+        icon: <CheckIcon fontSize="inherit" />,
+        severity: "error",
+        message: error.message,
+        available: true,
       });
-      handleOpen(true);
     }
+
+    setTimeout(() => {
+      handlerSendMessage({ ...defaultSendMessage, available: false });
+    }, defaultTimeout);
   };
 
   return (
-    <div className="relative w-auto">
-      <Modal open={open} onClose={() => setOpen(false)}>
-        <p className="text-md font-semibold text-black">{message.title}</p>
-        <hr className="my-2" />
-        <p className="text-black">{message.message}</p>
-      </Modal>
+    <div className="mb-[20rem] mt-[10rem]">
+      <h1 className="animate-flip-up text-center text-2xl font-semibold capitalize text-white animate-normal animate-once animate-ease-in lg:text-3xl dark:text-white">
+        Contact Us
+      </h1>
 
-      <div className="py-20">
-        <h1 className="animate-flip-up text-center text-2xl font-semibold capitalize text-white animate-normal animate-once animate-ease-in lg:text-3xl dark:text-white">
-          Contact Us
-        </h1>
+      <div className="mx-auto mt-6 flex justify-center">
+        <span className="inline-block h-1 w-40 rounded-full bg-blue-500" />
+        <span className="mx-1 inline-block h-1 w-3 rounded-full bg-blue-500" />
+        <span className="inline-block h-1 w-1 rounded-full bg-blue-500" />
+      </div>
 
-        <div className="mx-auto mt-6 flex justify-center">
-          <span className="inline-block h-1 w-40 rounded-full bg-blue-500" />
-          <span className="mx-1 inline-block h-1 w-3 rounded-full bg-blue-500" />
-          <span className="inline-block h-1 w-1 rounded-full bg-blue-500" />
-        </div>
+      <p className="mx-auto mt-6 max-w-2xl animate-flip-up text-center font-semibold text-white animate-normal animate-once animate-ease-in dark:text-white">
+        Fill up the form below to send us a message.
+      </p>
 
-        <p className="mx-auto mt-6 max-w-2xl animate-flip-up text-center font-semibold text-white animate-normal animate-once animate-ease-in dark:text-white">
-          Fill up the form below to send us a message.
-        </p>
+      <div className="mt-[8rem] flex w-full items-center">
+        <div className="mx-auto mb-10 w-full max-w-xl">
+          {sendTimeout && (
+            <Alert
+              icon={sendMessage.icon}
+              severity={sendMessage.severity}
+              className="my-2"
+            >
+              {sendMessage.message}
+            </Alert>
+          )}
 
-        <div className="mt-10 flex items-center">
-          <div className="container mx-auto">
-            <div className="mx-auto my-10 max-w-xl rounded-md bg-white py-4 text-white shadow-sm">
-              <div className="m-5 lg:m-7">
-                <form id="form" onSubmit={onSubmit}>
-                  <Input
-                    type="hidden"
-                    name="access_key"
-                    value="6932e95c-5cfa-4216-9f7a-2f1b9e96171b"
-                    {...register("access_key")}
-                  />
-
-                  <Input
-                    type="hidden"
-                    name="subject"
-                    value="Hey ada pesan masuk."
-                    {...register("subject")}
-                  />
-
-                  <Input
-                    type="hidden"
-                    name="from_name"
-                    value="noreply"
-                    {...register("from_name")}
-                  />
-
-                  <Input
-                    type="hidden"
-                    name="recaptcha_response"
-                    id="recaptchaResponse"
-                    {...register("recaptcha_response")}
-                  />
-
-                  <Input
-                    type="hidden"
-                    name="redirect"
-                    value="https://web3forms.com/success"
-                    {...register("redirect")}
-                  />
-
-                  <div className="mb-6 flex w-full gap-5 vm:grid vm:grid-rows-2 md:grid-cols-2">
+          <div className="rounded-md bg-white py-1 text-white shadow-sm">
+            <div className="m-5 lg:m-7">
+              <form id="form" onSubmit={handleSubmit(onSubmitForm)}>
+                <div className="mb-6 grid w-full gap-5">
+                  <div className="grid w-full grid-rows-1 gap-5 md:grid-cols-2">
                     <div className="w-full">
                       <Label
                         htmlFor="fname"
@@ -172,102 +243,102 @@ export default function PageContactUs() {
                         {...register("last_name", { required: true })}
                       />
                     </div>
-
-                    <div className="w-full">
-                      <Label
-                        htmlFor="email"
-                        className="mb-2 block text-sm text-black after:text-color_custom-400 after:content-['*']"
-                      >
-                        Email
-                      </Label>
-                      <Input
-                        type="email"
-                        required
-                        name="email"
-                        id="email"
-                        placeholder="Email"
-                        className="w-full rounded-lg border-2 border-gray-300 p-2 px-3 py-2 text-black focus:border-transparent focus:outline-none focus:ring-2 focus:ring-indigo-500 dark:border-gray-300 dark:bg-white"
-                        {...register("email", { required: true })}
-                      />
-                    </div>
-
-                    <div className="w-full">
-                      <Label
-                        htmlFor="Discord Username"
-                        className="mb-2 block text-sm text-black after:text-color_custom-400 after:content-['*']"
-                      >
-                        Discord User
-                      </Label>
-                      <Input
-                        type="text"
-                        required
-                        autoComplete="off"
-                        name="Discord Username"
-                        id="discordusername"
-                        placeholder="Username"
-                        className="w-full rounded-lg border-2 border-gray-300 p-2 px-3 py-2 text-black focus:border-transparent focus:outline-none focus:ring-2 focus:ring-indigo-500 dark:border-gray-300 dark:bg-white"
-                        {...register("Discord Username", { required: true })}
-                      />
-                    </div>
                   </div>
-
-                  <div className="mb-6 h-full">
+                  <div className="w-full">
                     <Label
-                      htmlFor="message"
+                      htmlFor="discord_username"
                       className="mb-2 block text-sm text-black after:text-color_custom-400 after:content-['*']"
                     >
-                      Message
+                      Discord User
                     </Label>
-                    <Textarea
-                      rows="5"
-                      name="message"
-                      id="message"
-                      placeholder="Type here..."
-                      className="w-full rounded-lg border-2 border-gray-300 bg-white p-2 px-3 py-2 text-black focus:border-transparent focus:outline-none focus:ring-2 focus:ring-indigo-500 dark:border-gray-300 dark:bg-white"
+                    <Input
+                      type="text"
                       required
-                      {...register("message", { required: true })}
+                      autoComplete="off"
+                      name="discord_username"
+                      id="discord_username"
+                      placeholder="Username"
+                      className="w-full rounded-lg border-2 border-gray-300 p-2 px-3 py-2 text-black focus:border-transparent focus:outline-none focus:ring-2 focus:ring-indigo-500 dark:border-gray-300 dark:bg-white"
+                      {...register("discord_username", { required: true })}
                     />
                   </div>
+                </div>
 
-                  {getSiteKey() && (
-                    <div className={`relative mb-6 flex w-fit justify-start`}>
-                      <HCaptcha
-                        onError={() => {
-                          setMessage({
-                            title: "Captcha Error",
-                            message:
-                              "There something went wrong with our captcha service",
-                          });
-                          setOpen(true);
-                        }}
-                        custom
-                        loadAsync
-                        sitekey={process.env.KEY_SITE}
-                        onVerify={() => setHasToken(true)}
-                        onChalExpired={() => setHasToken(false)}
-                        onExpire={() => setHasToken(false)}
-                        cleanup={hasToken}
-                        size="compact"
-                      />
-                    </div>
-                  )}
+                <div className="mb-6 h-full">
+                  <Label
+                    htmlFor="message"
+                    className="mb-2 block text-sm text-black after:text-color_custom-400 after:content-['*']"
+                  >
+                    Message
+                  </Label>
+                  <Textarea
+                    rows="5"
+                    name="message"
+                    id="message"
+                    placeholder="Type here..."
+                    className="w-full rounded-lg border-2 border-gray-300 bg-white p-2 px-3 py-2 text-black focus:border-transparent focus:outline-none focus:ring-2 focus:ring-indigo-500 dark:border-gray-300 dark:bg-white"
+                    required
+                    {...register("message", { required: true })}
+                  />
+                </div>
 
-                  <div className="mb-6">
-                    <button
-                      type="submit"
-                      className="lg:px-13 mt-2 w-full items-center justify-between rounded-lg bg-gradient-to-r from-cyan-500 to-blue-500 px-12 py-3 text-center text-sm font-semibold text-white drop-shadow-2xl delay-150 hover:bg-indigo-500 hover:bg-gradient-to-bl focus:outline-none focus:ring-4 focus:ring-cyan-300 lg:py-4 dark:focus:ring-cyan-800"
+                <div className="flex justify-center">
+                  <HCaptcha
+                    custom
+                    reCaptchaCompat
+                    sitekey={process.env.KEY_SITE}
+                    ref={captchaRef}
+                    onError={(err) => {
+                      setToken(null);
+                      setValid(false);
+                      setAlertCaptcha(true);
+                    }}
+                    onChalExpired={() => {
+                      setToken(null);
+                      setValid(false);
+                      setAlertCaptcha(true);
+                    }}
+                    onVerify={(token) => {
+                      setToken(token);
+                      setValid(true);
+                      setAlertCaptcha(false);
+                    }}
+                    onExpire={() => {
+                      setToken(null);
+                      setValid(false);
+                      setAlertCaptcha(true);
+                    }}
+                    size="normal"
+                  />
+                </div>
+
+                <div className="flex justify-center" hidden={!alertCaptcha}>
+                  {alertCaptcha && (
+                    <Alert
+                      icon={<XIcon />}
+                      className={`h-[3rem] w-auto sm:w-[19rem]`}
+                      severity="error"
                     >
-                      Send Message
-                    </button>
-                  </div>
-                </form>
-              </div>
+                      Please complete the captcha
+                    </Alert>
+                  )}
+                </div>
+
+                <div className={cn("mb-6 mt-6", !alertCaptcha && "mt-3")}>
+                  <button
+                    type="submit"
+                    className="lg:px-13 mt-2 w-full items-center justify-between rounded-lg bg-gradient-to-r from-cyan-500 to-blue-500 px-12 py-3 text-center text-sm font-semibold text-white drop-shadow-2xl delay-150 hover:bg-indigo-500 hover:bg-gradient-to-bl focus:outline-none focus:ring-4 focus:ring-cyan-300 lg:py-4 dark:focus:ring-cyan-800"
+                  >
+                    Send Message
+                  </button>
+                </div>
+              </form>
             </div>
           </div>
         </div>
-
-        <script src="https://web3forms.com/client/script.js" async defer />
       </div>
+
+      <script src="https://web3forms.com/client/script.js" async defer />
     </div>
   );
 }

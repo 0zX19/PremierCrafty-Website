@@ -64,21 +64,24 @@ export default function Staff() {
   };
 
   return (
-    <>
-      <div className="mt-5 py-20" />
+    <div className="mb-[20rem] mt-[10rem]">
       <h1 className="animate-flip-up text-center text-2xl font-semibold capitalize text-white animate-normal animate-once animate-ease-in lg:text-3xl dark:text-white">
         Staff & Teams
       </h1>
+
       <div className="mx-auto mt-6 flex justify-center">
         <span className="inline-block h-1 w-40 rounded-full bg-blue-500"></span>
         <span className="mx-1 inline-block h-1 w-3 rounded-full bg-blue-500"></span>
         <span className="inline-block h-1 w-1 rounded-full bg-blue-500"></span>
       </div>
+
       <p className="mx-auto mt-6 max-w-2xl animate-flip-up text-center font-semibold text-white animate-normal animate-once animate-ease-in dark:text-white">
         These are our staff and developers who work hard in their respective
         fields
       </p>
+
       <div className="py-20" />
+
       {/* DEVELOPER SECTION */}
       <section className="rounded-t-lg">
         <div className="container mx-auto px-6 py-20">
@@ -114,6 +117,6 @@ export default function Staff() {
           </div>
         </div>
       </section>
-    </>
+    </div>
   );
 }
