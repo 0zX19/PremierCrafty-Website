@@ -123,7 +123,7 @@ export default function HomePage() {
                 </div>
                 <div className="mt-5 list-inside text-left font-semibold text-white">
                   <p className="py-2">
-                    1. Shop Open Order from 9.00 AM - 22.00 PM
+                    1. Open Order from 9.00 AM - 22.00 PM
                   </p>
                   <p className="py-2">
                     2. If the customer opens the ticket above our open order
@@ -131,13 +131,22 @@ export default function HomePage() {
                   </p>
                   <p className="py-2">
                     3. Especially for discord・bot we do not accept projects
-                    that harm other parties such as spamming, scamming, raids
+                    that harm other parties such as <span className="text-red-600">spamming, scamming, raids{"  "}</span>
                     etc.
                   </p>
                   <p className="py-2">
-                    4. Please Open Ticket if you want to ask for more details or
+                    4. Open Ticket if you want to ask for more details or
                     are ready to make an order transaction
                   </p>
+                </div>
+                <div className="relative flex flex-col animation-timing-function pointer-events-none mx-auto w-full animate-fade-left rounded-xl shadow-md drop-shadow-md animate-alternate animate-fill-backwards animate-once animate-ease-in-out">
+                    <Image
+                      alt=""
+                      height="900"
+                      width="900"
+                      src="/img/ticket_discord.png"
+                      className="w-full rounded-xl shadow-md drop-shadow-md"
+                    />
                 </div>
               </div>
             </div>
