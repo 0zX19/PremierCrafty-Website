@@ -1,6 +1,7 @@
 "use client";
 
 import { cn } from "@/lib/utils";
+import HCaptcha from "@hcaptcha/react-hcaptcha";
 import { Alert } from "@mui/material";
 import { Label } from "@radix-ui/react-label";
 import { CheckIcon, XIcon } from "lucide-react";
@@ -8,7 +9,6 @@ import { useEffect, useRef, useState } from "react";
 import { useForm } from "react-hook-form";
 import { Input } from "../ui/input";
 import { Textarea } from "../ui/textarea";
-import HCaptcha from "@hcaptcha/react-hcaptcha";
 
 const getWindowDimensions = () => {
   const { innerWidth: width, innerHeight: height } =
@@ -160,7 +160,7 @@ export default function PageContactUs() {
     } catch (error) {
       // console.error(error);
       handlerSendMessage({
-        icon: <CheckIcon fontSize="inherit" />,
+        icon: <XIcon fontSize="inherit" />,
         severity: "error",
         message: error.message,
         available: true,
