@@ -5,10 +5,10 @@ import BGLayout from "@components/cosmetic/BGLayout";
 import Providers from "@components/provider/Providers";
 import Footer from "@components/static/Footer";
 import Navbar from "@components/static/Navbar";
+import WidgedPage from "@components/static/Widged";
 import { Analytics } from "@vercel/analytics/react";
 import { SpeedInsights } from "@vercel/speed-insights/next";
 import { useEffect, useState } from "react";
-import WidgedPage from "./Widged";
 
 const Layout = ({ children }) => {
   const [isLoading, setIsLoading] = useState(true);
@@ -16,15 +16,14 @@ const Layout = ({ children }) => {
   useEffect(() => {
     const timer = setTimeout(() => {
       setIsLoading(false);
-    }, 1000);
+    }, 1500);
     return () => clearTimeout(timer);
   }, []);
 
   return (
     <Providers theme={{ defaultTheme: "blue" }}>
       <main className="relative z-50 w-full min-w-[23rem] scroll-smooth border-t-4 border-color_custom-800 bg-[#0f0f0f] sm:z-50 md:z-50 lg:z-50">
-        <Preloader load={!isLoading} />
-
+        <Preloader load={isLoading} />
         <div className="h-full w-full" hidden={isLoading}>
           <BGLayout />
           <Navbar />
@@ -34,9 +33,8 @@ const Layout = ({ children }) => {
           <SpeedInsights />
           <Analytics />
           <Footer />
+          <WidgedPage />
         </div>
-
-        <WidgedPage hidden={isLoading} />
       </main>
     </Providers>
   );
