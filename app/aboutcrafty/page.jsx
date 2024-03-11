@@ -3,7 +3,7 @@ import React from "react";
 
 export default function AboutCrafty() {
   return (
-    <>
+    <div className="mb-[20rem] mt-[10rem]">
       <div className="py-10" />
       <div className="grid grid-cols-1 gap-y-12 py-24 lg:grid-cols-12 lg:gap-x-12 lg:gap-y-0">
         <div className="col-span-4">
@@ -82,6 +82,6 @@ export default function AboutCrafty() {
         </div>
       </div>
       <div className="py-10"></div>
-    </>
+    </div>
   );
 }

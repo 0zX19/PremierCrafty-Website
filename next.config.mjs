@@ -20,11 +20,13 @@ const nextConfig = withPWA({
     domains: ["cdn.discordapp.com", "media.discordapp.net", "imgur.com"],
   },
   i18n: {
-    locales: ["en-EN", "en-ID"],
-    defaultLocale: "en-ID",
+    locales: ["en", "id"],
+    defaultLocale: "id",
   },
   env: {
     KEY_SITE: process.env.HCAPTCHA_KEY_SITE,
+    ACCESS_KEY: process.env.ACCESS_KEY,
+    WEBHOOK_KEY: process.env.WEBHOOK_CONTACTUS,
   },
 });
 export default nextConfig;

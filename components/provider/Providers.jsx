@@ -4,10 +4,8 @@ import * as React from "react";
 import { ThemeProvider as NextThemesProvider } from "next-themes";
 
 /**
- *
- * @param {import("next-themes/dist/types").ThemeProviderProps} param0
- * @returns
+ * @param {{theme: Omit<import("next-themes/dist/types").ThemeProviderProps, "children">}} param0
  */
-export default function Providers({ children, ...props }) {
-  return <NextThemesProvider {...props}>{children}</NextThemesProvider>;
+export default function Providers({ theme, children }) {
+  return <NextThemesProvider {...theme}>{children}</NextThemesProvider>;
 }

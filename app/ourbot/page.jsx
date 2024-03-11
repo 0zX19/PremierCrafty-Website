@@ -10,8 +10,7 @@ export const metadata = {
 
 export default function Ourbot() {
   return (
-    <>
-      <div className="mt-5 py-20" />
+    <div className="mb-[20rem] mt-[10rem]">
       <h1 className="animate-flip-up text-center text-2xl font-semibold capitalize text-white animate-normal animate-once animate-ease-in lg:text-3xl dark:text-white">
         Our Bots
       </h1>
@@ -84,6 +83,6 @@ export default function Ourbot() {
           })}
         </div>
       </div>
-    </>
+    </div>
   );
 }

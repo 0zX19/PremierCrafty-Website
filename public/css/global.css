@@ -4,6 +4,10 @@
 @import url("https://fonts.googleapis.com/css?family=Rubik:300,regular,500,600,700,800,900,300italic,italic,500italic,600italic,700italic,800italic,900italic");
 @import url("https://fonts.googleapis.com/css2?family=Gloria+Hallelujah&display=swap");
 
+/* html {
+  background-color: #0f0f0f;
+} */
+
 main {
   font-family: "Rubik", sans-serif;
 }
@@ -12,9 +16,10 @@ main {
   font-family: "Rubik", cursive;
 }
 
+html,
 body {
-  background-color: #0f0f0f;
   overflow-x: hidden;
+  width: auto;
 }
 
 .windui-window-header {
@@ -495,26 +500,6 @@ code.embed-code {
   background-position: 0 100%;
 }
 
-#preloader {
-  position: fixed;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-  z-index: 999999;
-  background-color: #000000;
-  background-image: url(/img/crafty.png);
-  background-repeat: no-repeat;
-  background-position: center;
-  background-attachment: fixed;
-  background-size: 33%;
-  backdrop-filter: blur(8px);
-}
-
-#preloader-none {
-  opacity: 0;
-}
-
 #no-scroll {
   overflow: hidden;
   height: 100vh;
@@ -522,4 +507,27 @@ code.embed-code {
 
 #i {
   display: inline;
+}
+
+.preloader_img {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 999999;
+  background-color: #000000;
+  background-image: url("/img/crafty.png");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-attachment: fixed;
+  backdrop-filter: blur(8px);
+  background-size: 20%;
+}
+
+@media (max-width: 800px) {
+  /* Aturan CSS untuk mode mobile */
+  .preloader_img {
+    background-size: 30%;
+  }
 }

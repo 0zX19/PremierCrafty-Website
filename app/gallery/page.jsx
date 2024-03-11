@@ -1,59 +1,9 @@
-"use client";
+import GalleryPage from "@/components/pages/GaleryPage";
 
-import Images from "@lib/list_galery";
-import FsLightbox from "fslightbox-react";
-import Image from "next/image";
-import { useState } from "react";
+export const metadata = {
+  title: "Gallery",
+};
 
 export default function Gallery() {
-  const [toggler, setToggler] = useState(false);
-  const [select, setSelect] = useState(1);
-
-  return (
-    <div className="mt-[10rem]">
-      <h1 className="animate-flip-up text-center text-2xl font-semibold capitalize text-white animate-normal animate-once animate-ease-in lg:text-3xl dark:text-white">
-        Gallery
-      </h1>
-
-      <div className="mx-auto mt-6 flex justify-center">
-        <span className="inline-block h-1 w-40 rounded-full bg-blue-500"></span>
-        <span className="mx-1 inline-block h-1 w-3 rounded-full bg-blue-500"></span>
-        <span className="inline-block h-1 w-1 rounded-full bg-blue-500"></span>
-      </div>
-      <a
-        target="_blank"
-        rel="norefferer"
-        href="https://discord.com/users/955101736245264425"
-      >
-        <p className="mx-auto mt-6 max-w-2xl animate-flip-up text-center font-semibold text-gray-500 animate-normal animate-once animate-ease-in dark:text-gray-300">
-          This is a work created by
-          <span className="text-indigo-600">Almera</span>
-        </p>
-      </a>
-      <div className="mt-5 py-20" />
-
-      <button onClick={() => setToggler((prev) => !prev)}>
-        <div className="relative grid h-full grid-cols-2 flex-col gap-1 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 xl:grid-cols-5">
-          {Images.map((image, index) => {
-            return (
-              <div
-                key={index}
-                className="mx-auto aspect-square w-full max-w-lg overflow-hidden rounded hover:scale-100 md:mx-auto lg:mx-auto"
-                onClick={() => setSelect(index + 1)}
-              >
-                <Image
-                  src={image}
-                  width="445"
-                  height="400"
-                  alt={image + "_img"}
-                />
-              </div>
-            );
-          })}
-        </div>
-      </button>
-
-      <FsLightbox toggler={toggler} sources={Images} slide={select} />
-    </div>
-  );
+  return <GalleryPage />;
 }
