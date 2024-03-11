@@ -47,12 +47,12 @@ export default function RootLayout({ children }) {
 
         {/* <meta property="og:image" content="/img/crafty.png" /> */}
         {/* <meta property="og:thumbnail" content="/img/crafty.png" /> */}
+        {/* <link rel="icon" href="/img/crafty.png" type="image/x-icon" /> */}
 
         <meta name="theme-color" content="#1ff4ff" />
-        <link rel="icon" href="/img/crafty.png" type="image/x-icon" />
 
         {/* whatsapp */}
-        <meta property="og:site_name" content="Premier Crafty" />
+        {/* <meta property="og:site_name" content="Premier Crafty" />
         <meta property="og:title" content="Premier Crafty" />
         <meta
           property="og:description"
@@ -65,7 +65,7 @@ export default function RootLayout({ children }) {
           type="image/x-icon"
         />
         <meta property="og:type" content="website" />
-        <meta name="theme-color" content="#1ff4ff" />
+        <meta name="theme-color" content="#1ff4ff" /> */}
       </head>
       <body>
         <Layout>{children}</Layout>
