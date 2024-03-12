@@ -191,7 +191,7 @@ export default function HomePage() {
                     />
                   </div>
                   <p className="py-2">
-                    2. And click the button named <span className="text-indigo-400">Open Ticket</span> as shown below this image.
+                    3. And click the button named <span className="text-indigo-400">Open Ticket</span> as shown below this image.
                   </p>
                 </div>
                 <div className="relative flex flex-col animation-timing-function pointer-events-none mx-auto w-full animate-fade-left animate-alternate animate-fill-backwards animate-once animate-ease-in-out">
