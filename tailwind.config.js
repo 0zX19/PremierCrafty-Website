@@ -18,7 +18,6 @@ module.exports = {
     "./app/**/*.{js,jsx}",
     "./src/**/*.{js,jsx}",
     "node_modules/flowbite-react/lib/esm/**/*.js",
-    "node_modules/preline/dist/*.js",
   ],
   prefix: "",
   theme: {
@@ -142,7 +141,6 @@ module.exports = {
     require("tailwindcss-animate"),
     require("tailwindcss-animated"),
     require("flowbite/plugin"),
-    require("preline/plugin"),
     require("daisyui"),
   ],
 };
