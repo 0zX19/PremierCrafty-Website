@@ -24,10 +24,10 @@ const nextConfig = withPWA({
     ],
   },
 
-  i18n: {
-    locales: ["en", "id"],
-    defaultLocale: "id",
-  },
+  // i18n: {
+  //   locales: ["en", "id"],
+  //   defaultLocale: "id",
+  // },
   env: {
     KEY_SITE: process.env.HCAPTCHA_KEY_SITE,
     ACCESS_KEY: process.env.ACCESS_KEY,
