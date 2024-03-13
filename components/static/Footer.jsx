@@ -29,7 +29,7 @@ export default function Footer() {
                 </span>
               </span>
             </div>
-            <div className="mt-4 copyright font-semibold text-white">
+            <div className="mt-5 copyright font-semibold text-white">
               Copyright &copy; {new Date().getFullYear()}{" "}
               <Link
                 href="https://discord.gg/CV5WQuWf9G"
@@ -188,12 +188,12 @@ export default function Footer() {
           </div>
         </div>
       </div>
-      <div className="mt-10 grid grid-cols-1 content-center sm:grid-cols-1">
+      <div className="mt-10 grid grid-cols-1 place-content-center sm:grid-cols-1">
         <div className="text-center text-white sm:text-left">
-        <h1 className="mt-4 bg-gradient-to-r from-blue-500 to-teal-400 bg-clip-text text-xl font-bold text-transparent sm:mb-3 sm:mt-0">
+        <h1 className="mt-4 bg-gradient-to-r text-center from-blue-500 to-teal-400 bg-clip-text text-xl font-bold text-transparent sm:mb-3 sm:mt-0">
           Created by{" "}
         </h1>
-        <div className="flex items-center space-x-2">
+        <div className="flex place-content-center space-x-2">
           <Image
             alt=""
             width="428"
@@ -207,12 +207,6 @@ export default function Footer() {
               </span>
               </Link>
             </div>
-          {/* Created by:{" "}
-          <Link target="_blank" href="https://github.com/0zX19" className="">
-            <span className="text-blue-400 text-center items-center">
-              Andri Hermawan
-            </span>
-          </Link> */}
         </div>
       </div>
     </footer>

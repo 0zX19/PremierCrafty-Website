@@ -1,4 +1,4 @@
-import { Developers, StaffUsers } from "@/lib/list_ourteam";
+import { Developers, StaffUsers, Owner } from "@/lib/list_ourteam";
 import Image from "next/image";
 import Link from "next/link";
 import React from "react";
@@ -80,7 +80,23 @@ export default function Staff() {
         fields
       </p>
 
-      <div className="py-20" />
+      <div className="py-20 pt-20" />
+      {/* OWNER SECTION */}
+      <div className="container mx-auto px-6 py-10">
+          <div className="max-w-xl">
+            <h3 className="text-3xl font-semibold text-white sm:text-4xl">
+              Owner
+            </h3>
+            <div className="mx-auto mt-2">
+              <span className="inline-block h-1 w-40 rounded-full bg-blue-500" />
+              <span className="mx-1 inline-block h-1 w-3 rounded-full bg-blue-500" />
+              <span className="inline-block h-1 w-1 rounded-full bg-blue-500" />
+            </div>
+          </div>
+          <div className="mt-8 grid grid-cols-1 md:grid-cols-2 xl:mt-16 xl:grid-cols-1">
+            <Card items={Owner} />
+          </div>
+        </div>
 
       {/* DEVELOPER SECTION */}
       <section className="rounded-t-lg">
