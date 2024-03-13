@@ -6,6 +6,12 @@ import Image from "next/image";
 import Link from "next/link";
 import Type from "../Type";
 import { cn } from "@/lib/utils";
+import {
+  Accordion,
+  AccordionContent,
+  AccordionItem,
+  AccordionTrigger,
+} from "@/components/ui/accordion";
 
 export default function HomePage() {
   const [ref, springs] = useInView(
@@ -226,43 +232,43 @@ export default function HomePage() {
               </p>
 
               <div className="space-y-4">
-                <details className="w-full rounded-lg border">
-                  <summary className="focus-visible:ri px-4 py-6 font-semibold text-white focus:outline-none">
-                    What is Source Code?
-                  </summary>
-                  <p className="-mt-4 ml-4 px-4 py-6 pt-0 font-semibold text-gray-400 dark:text-gray-400">
-                    Source Code is a pure code that has been made in such a way
-                    and its logic by the{" "}
-                    <a className="text-purple-600 hover:underline dark:text-purple-500">
-                      Premier Crafty
-                    </a>{" "}
-                    and{" "}
-                    <a className="text-purple-600 hover:underline dark:text-purple-500">
-                      Dev Raiden
-                    </a>{" "}
-                    team.
-                  </p>
-                </details>
-                <details className="w-full rounded-lg border">
-                  <summary className="focus-visible:ri px-4 py-6 font-semibold text-white focus:outline-none">
-                    Can I get a source code?
-                  </summary>
-                  <p className="-mt-4 ml-4 px-4 py-6 pt-0 font-semibold text-gray-400 dark:text-gray-400">
-                    Of course you can, you can request to get a source code if
-                    you buy a discord bot product that we sell. And also you
-                    must obey the applicable regulations if you want to get a
-                    source code.
-                  </p>
-                </details>
-                <details className="w-full rounded-lg border">
-                  <summary className="focus-visible:ri px-4 py-6 font-semibold text-white focus:outline-none">
-                    Are there additional costs if you take the source code?
-                  </summary>
-                  <p className="-mt-4 ml-4 px-4 py-6 pt-0 font-semibold text-gray-400 dark:text-gray-400">
-                    There, you can ask further questions on the ticket that you
-                    will make later.
-                  </p>
-                </details>
+                <Accordion type="single" collapsible className="w-full">
+                  <AccordionItem value="item-1">
+                    <AccordionTrigger>What is Source Code?</AccordionTrigger>
+                    <AccordionContent>
+                      Source Code is a pure code that has been made in such a
+                      way and its logic by the{" "}
+                      <span className="text-purple-600 hover:underline dark:text-purple-500">
+                        Premier Crafty
+                      </span>{" "}
+                      and{" "}
+                      <span className="text-purple-600 hover:underline dark:text-purple-500">
+                        Dev Raiden
+                      </span>{" "}
+                      team.
+                    </AccordionContent>
+                  </AccordionItem>
+                  <AccordionItem value="item-2">
+                    <AccordionTrigger>
+                      Can I get a source code?
+                    </AccordionTrigger>
+                    <AccordionContent>
+                      Of course you can, you can request to get a source code if
+                      you buy a discord bot product that we sell. And also you
+                      must obey the applicable regulations if you want to get a
+                      source code.
+                    </AccordionContent>
+                  </AccordionItem>
+                  <AccordionItem value="item-3">
+                    <AccordionTrigger>
+                      Are there additional costs if you take the source code?
+                    </AccordionTrigger>
+                    <AccordionContent>
+                      There, you can ask further questions on the ticket that
+                      you will make later.
+                    </AccordionContent>
+                  </AccordionItem>
+                </Accordion>
               </div>
             </div>
           </section>

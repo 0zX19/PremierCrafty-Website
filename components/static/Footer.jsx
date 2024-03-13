@@ -6,7 +6,6 @@ import Tippy from "@tippyjs/react";
 import Image from "next/image";
 import Link from "next/link";
 
-
 const NavItemsFilter = NavItems.filter((a) => a.name !== "Home");
 
 export default function Footer() {
@@ -30,7 +29,7 @@ export default function Footer() {
                 </span>
               </span>
             </div>
-            <div className="mt-5 copyright font-semibold text-white">
+            <div className="copyright mt-5 font-semibold text-white">
               Copyright &copy; {new Date().getFullYear()}{" "}
               <Link
                 href="https://discord.gg/CV5WQuWf9G"
@@ -160,54 +159,54 @@ export default function Footer() {
               Social Media
             </span>
 
-              <div className="grid h-full w-full grid-cols-3 items-center justify-center gap-2 sm:grid-cols-6">
-                {SocialMedia.map(({ content2, image, link }, index) => {
-                  return (
+            <div className="grid h-full w-full grid-cols-3 items-center justify-center gap-2 sm:grid-cols-6">
+              {SocialMedia.map(({ content2, image, link }, index) => {
+                return (
                   <div
                     key={index}
                     className="flex aspect-video items-center justify-center rounded-lg bg-blue-100 p-2 hover:bg-teal-300"
                   >
                     <Link target="_blank" href={link} key={index}>
-                    <Tippy
-                      content={content2}
-                      animation="shift-away"
-                      arrow={true}
-                    >
-                      <Image
-                        alt=""
-                        width={128}
-                        height={128}
-                        src={image}
-                        className={`fa-lg h-9 w-9 text-white`}
-                      />
+                      <Tippy
+                        content={content2}
+                        animation="shift-away"
+                        arrow={true}
+                      >
+                        <Image
+                          alt=""
+                          width={128}
+                          height={128}
+                          src={image}
+                          className={`fa-lg h-9 w-9 text-white`}
+                        />
                       </Tippy>
                     </Link>
-                    </div>
-                  );
-                })}
-              </div>
+                  </div>
+                );
+              })}
+            </div>
           </div>
         </div>
       </div>
       <div className="mt-10 grid grid-cols-1 content-center sm:grid-cols-1">
         <div className="text-center text-white sm:text-left">
-        <h1 className="mt-4 bg-gradient-to-r from-blue-500 to-teal-400 bg-clip-text text-xl font-bold text-transparent sm:mb-3 sm:mt-0">
-          Created by{" "}
-        </h1>
-        <div className="flex items-center space-x-2">
-          <Image
-            alt=""
-            width="428"
-            height="128"
-            src="/img/andri.png"
-            className="w-7 rounded-full lg:max-w-20"
-          />
-              <Link target="_blank" href="https://github.com/0zX19">
+          <h1 className="mt-4 bg-gradient-to-r from-blue-500 to-teal-400 bg-clip-text text-xl font-bold text-transparent sm:mb-3 sm:mt-0">
+            Created by{" "}
+          </h1>
+          <div className="flex items-center space-x-2">
+            <Image
+              alt=""
+              width="428"
+              height="128"
+              src="/img/andri.png"
+              className="w-7 rounded-full lg:max-w-20"
+            />
+            <Link target="_blank" href="https://github.com/0zX19">
               <span className="text-xl font-bold text-white lg:text-2xl">
                 Andri Hermawan
               </span>
-              </Link>
-            </div>
+            </Link>
+          </div>
         </div>
       </div>
     </footer>
