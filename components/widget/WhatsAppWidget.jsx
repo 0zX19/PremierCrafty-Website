@@ -119,7 +119,7 @@ const WhatsAppWidget = () => {
                       viewBox="0 0 24 24"
                       strokeWidth={1.5}
                       stroke="currentColor"
-                      className="h-8 w-8"
+                      className="h-8 w-8 text-blue-500"
                     >
                       <path
                         strokeLinecap="round"

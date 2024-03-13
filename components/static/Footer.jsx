@@ -29,6 +29,17 @@ export default function Footer() {
                 </span>
               </span>
             </div>
+            <div className="mt-4 copyright font-semibold text-white">
+              Copyright &copy; {new Date().getFullYear()}{" "}
+              <Link
+                href="https://discord.gg/CV5WQuWf9G"
+                target="_blank"
+                className="text-blue-400"
+              >
+                Premier Crafty
+              </Link>
+              . All rights reserved.
+            </div>
           </div>
 
           <div className="col-span-1">
@@ -142,45 +153,50 @@ export default function Footer() {
               })}
             </div>
           </div>
+
+          <div className="col-span-2">
+            <span className="mt-3 bg-gradient-to-r from-blue-500 to-teal-400 bg-clip-text text-lg font-bold text-transparent sm:mb-3 sm:mt-0">
+              Social Media
+            </span>
+
+              <div className="grid h-full w-full grid-cols-3 items-center justify-center gap-2 sm:grid-cols-6">
+                {SocialMedia.map(({ content2, image, link }, index) => {
+                  return (
+                  <div
+                    key={index}
+                    className="flex aspect-video items-center justify-center rounded-lg bg-blue-100 p-2 hover:bg-teal-300"
+                  >
+                    <Link target="_blank" href={link} key={index}>
+                    <Tippy
+                      content={content2}
+                      animation="shift-away"
+                      arrow={true}
+                    >
+                      <Image
+                        alt=""
+                        width={128}
+                        height={128}
+                        src={image}
+                        className={`fa-lg h-9 w-9 text-white`}
+                      />
+                      </Tippy>
+                    </Link>
+                    </div>
+                  );
+                })}
+              </div>
+          </div>
         </div>
       </div>
       <div className="mt-10 grid grid-cols-1 content-center sm:grid-cols-3">
-        <div className="copyright text-center text-white sm:text-left">
-          Copyright &copy; {new Date().getFullYear()}{" "}
-          <Link
-            href="https://discord.gg/CV5WQuWf9G"
-            target="_blank"
-            className="text-blue-200"
-          >
-            Premier Crafty
-          </Link>
-          . All rights reserved.
-        </div>
-
-        <div className="hidden items-center justify-center lg:flex">
-          <ul className="flex space-x-6 text-white">
-            {SocialMedia.map(({ image, link }, index) => {
-              return (
-                <Link target="_blank" href={link} key={index}>
-                  <Image
-                    alt=""
-                    width={50}
-                    height={50}
-                    src={image}
-                    className={`fa-brands fa-instagram fa-lg h-6 w-6 text-white transition delay-150 duration-300 ease-in-out hover:-translate-y-1 hover:scale-110`}
-                  />
-                </Link>
-              );
-            })}
-          </ul>
-        </div>
-
-        <span className="text-center text-white sm:text-right">
+        <div className="text-center text-white sm:text-left">
           Created by:{" "}
           <Link target="_blank" href="https://github.com/0zX19" className="">
-            <span className="text-blue-200">Andri Hermawan</span>
+            <span className="text-blue-400 text-center items-center">
+              Andri Hermawan
+            </span>
           </Link>
-        </span>
+        </div>
       </div>
     </footer>
   );
