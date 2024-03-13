@@ -56,7 +56,6 @@ export default function RootLayout({ children }) {
         <Layout>{children}</Layout>
 
         {/* Script */}
-        <Script src="../node_modules/preline/dist/preline.js" />
         <Script src="https://unpkg.com/@lottiefiles/lottie-player@latest/dist/lottie-player.js" />
         <Script src="https://unpkg.com/tippy.js@4" />
         <Script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js" />
