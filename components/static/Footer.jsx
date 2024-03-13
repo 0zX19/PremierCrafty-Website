@@ -6,6 +6,7 @@ import Tippy from "@tippyjs/react";
 import Image from "next/image";
 import Link from "next/link";
 
+
 const NavItemsFilter = NavItems.filter((a) => a.name !== "Home");
 
 export default function Footer() {

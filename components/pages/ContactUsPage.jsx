@@ -132,7 +132,7 @@ export default function PageContactUs() {
             icon_url: profileUser.avatar,
           },
           fields: fields,
-          title: "Hey ada pesan masuk",
+          title: "🚨 Hey ada pesan masuk",
         },
       ],
     };

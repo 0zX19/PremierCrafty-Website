@@ -5,7 +5,7 @@ import Image from "next/image";
 
 export default function Product() {
   return (
-    <div className="mb-[10rem] mt-[10rem]">
+    <div className="mb-[16rem] mt-[13rem]">
       <div className="my-[10rem]">
         <h1 className="animate-flip-up text-center text-2xl font-semibold capitalize text-white animate-normal animate-once animate-ease-in lg:text-3xl dark:text-white">
           Our Products
