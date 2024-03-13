@@ -188,14 +188,31 @@ export default function Footer() {
           </div>
         </div>
       </div>
-      <div className="mt-10 grid grid-cols-1 content-center sm:grid-cols-3">
+      <div className="mt-10 grid grid-cols-1 content-center sm:grid-cols-1">
         <div className="text-center text-white sm:text-left">
-          Created by:{" "}
+        <h1 className="mt-4 bg-gradient-to-r from-blue-500 to-teal-400 bg-clip-text text-xl font-bold text-transparent sm:mb-3 sm:mt-0">
+          Created by{" "}
+        </h1>
+        <div className="flex items-center space-x-2">
+          <Image
+            alt=""
+            width="428"
+            height="128"
+            src="/img/andri.png"
+            className="w-7 rounded-full lg:max-w-20"
+          />
+              <Link target="_blank" href="https://github.com/0zX19">
+              <span className="text-xl font-bold text-white lg:text-2xl">
+                Andri Hermawan
+              </span>
+              </Link>
+            </div>
+          {/* Created by:{" "}
           <Link target="_blank" href="https://github.com/0zX19" className="">
             <span className="text-blue-400 text-center items-center">
               Andri Hermawan
             </span>
-          </Link>
+          </Link> */}
         </div>
       </div>
     </footer>
