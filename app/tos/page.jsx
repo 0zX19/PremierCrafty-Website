@@ -2,7 +2,7 @@ import Image from "next/image";
 
 export default function Privacy() {
   return (
-    <div className="mb-32">
+    <div className="mb-[16rem] mt-[8rem]">
       <div className="my-10 w-full">
         <div className="w-full justify-center md:flex">
           <Image
