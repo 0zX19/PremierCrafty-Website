@@ -6,19 +6,27 @@ import "@/public/css/tippy.css";
 import Layout from "@/components/static/Layout";
 import Script from "next/script";
 
+import config from "@/company.config.mjs";
+const {
+  company: { description, thumnail, images, name, sortDescription },
+} = config;
+
+/**
+ * @type {import('next').Viewport}
+ */
+export const viewport = {
+  themeColor: "#1ff4ff",
+};
+
 /**
  * @type {import('next').Metadata}
  */
 export const metadata = {
   title: {
-    template: "Premier Crafty - %s",
-    default: "Premier Crafty - Indonesian Market and Developers Team",
+    template: `${name} - %s`,
+    default: `${name} - ${sortDescription}`,
   },
-  description:
-    "Indonesian Market and Developers Team. Serving everything you need for your discord server. Starting Discord Bot Commissions, Server Builder, etc.",
-  appleWebApp: true,
-  thumbnail:
-    "https://cdn.discordapp.com/attachments/1194872091112112229/1194872254799024138/premier_crafty.png?ex=65f28801&is=65e01301&hm=4e19ea89c8c9fd02adc6743a9e482fce36b4dd2cd654e4581f4da6b24642cb74&",
+  description,
   icons: [
     {
       url: "/img/crafty.png",
@@ -26,15 +34,23 @@ export const metadata = {
       type: "image/png",
     },
   ],
+
+  twitter: {
+    card: "summary",
+    site: "@PremierCrafty",
+    creator: "@PremierCrafty",
+    images: images,
+    title: name,
+    description: description,
+  },
+
   openGraph: {
-    siteName: "Premier Crafty",
-    title: "Premier Crafty",
-    description:
-      "Indonesian Market and Developers Team. Serving everything you need for your discord server. Starting Discord Bot Commissions, Server Builder, etc.",
-    thumbnail: [
-      "https://cdn.discordapp.com/attachments/1194872091112112229/1194872254799024138/premier_crafty.png?ex=65f28801&is=65e01301&hm=4e19ea89c8c9fd02adc6743a9e482fce36b4dd2cd654e4581f4da6b24642cb74&",
-    ],
     type: "website",
+    title: name,
+    siteName: name,
+    description: description,
+    images: images,
+    thumnail: thumnail,
   },
 };
 
@@ -50,7 +66,6 @@ export default function RootLayout({ children }) {
           href="https://pro.fontawesome.com/releases/v6.0.0-beta1/css/all.css"
           rel="stylesheet"
         />
-        <meta name="theme-color" content="#1ff4ff" />
       </head>
       <body>
         <Layout>{children}</Layout>
