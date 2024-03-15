@@ -53,7 +53,7 @@ export default function HomePage() {
       <div className="relative mx-auto mb-[7rem] grid grid-flow-row grid-cols-1 flex-col items-center py-6 sm:grid-flow-col sm:grid-cols-1 sm:py-5 md:grid-rows-1 md:flex-row md:px-5">
         <div className="container relative mx-auto flex flex-col-reverse gap-5 px-5 py-6 lg:grid lg:grid-cols-2">
           <div className="mt-5 flex animate-fade-right flex-col animate-alternate animate-fill-backwards animate-once animate-ease-in-out">
-            <div className="leading-tighter mb-3 text-3xl font-extrabold tracking-tighter text-white md:text-5xl lg:text-5xl">
+            <div className="leading-tighter mb-3 text-4xl font-extrabold tracking-tighter text-white md:text-5xl lg:text-7xl">
               Premier{" "}
               <span className="bg-gradient-to-r from-blue-500 to-teal-400 bg-clip-text text-transparent">
                 Crafty
@@ -179,7 +179,7 @@ export default function HomePage() {
               return (
                 <div
                   key={i}
-                  className="image-alignment flex grid-flow-row-dense grid-cols-12 flex-col gap-20 px-4 pb-32 selection:animate-fade-up selection:animate-delay-1000 md:px-8 lg:grid lg:items-center lg:pb-48 2xl:px-0"
+                  className="image-alignment 3xl:px-0 flex grid-flow-row-dense grid-cols-12 flex-col gap-20 px-4 pb-32 selection:animate-fade-up selection:animate-delay-1000 md:px-10 lg:grid lg:items-center lg:pb-48"
                 >
                   <div
                     className={cn(
@@ -199,9 +199,9 @@ export default function HomePage() {
                   </div>
 
                   <div
-                    className={`order-0 col-span-7 mt-8 flex flex-col lg:mt-0`}
+                    className={`order-0 relative col-span-7 mt-8 flex flex-col lg:mt-0`}
                   >
-                    <div className="flex items-center">
+                    <div className="relative flex items-center">
                       <h2 className="bg-gradient-to-r from-blue-500 to-teal-400 bg-clip-text text-3xl font-semibold text-transparent md:text-3xl lg:text-5xl">
                         {title}
                       </h2>

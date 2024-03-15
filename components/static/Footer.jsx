@@ -9,7 +9,7 @@ const NavItemsFilter = NavItems.filter((a) => a.name !== "Home");
 
 export default function Footer({ userBot, userCreateBy }) {
   return (
-    <footer className="pb-15 lg:pb-15 sm:pb-15 mx-auto w-full p-10 py-10 pt-10 sm:pt-10 md:pb-10 md:pt-10 lg:pt-10">
+    <footer className="pb-15 lg:pb-15 sm:pb-15 mx-auto w-full p-3 py-10 pt-10 sm:pt-10 md:pb-10 md:pt-10 lg:pt-10">
       <div className="mx-auto pt-10 md:mx-auto">
         <div className="mx-auto grid grid-cols-1 gap-x-11 gap-y-11 md:mx-auto md:grid-cols-6 lg:grid-cols-4">
           <div className="col-span-2">
@@ -28,7 +28,7 @@ export default function Footer({ userBot, userCreateBy }) {
                 </span>
               </span>
             </div>
-            <div className="copyright mt-5 font-semibold text-white">
+            <div className="copyright mt-5 text-xs font-semibold text-white opacity-75 lg:text-xl">
               Copyright &copy; {new Date().getFullYear()}{" "}
               <Link
                 href="https://discord.gg/CV5WQuWf9G"
@@ -49,7 +49,7 @@ export default function Footer({ userBot, userCreateBy }) {
               {NavItemsFilter.filter((a) => a.link).map(({ href, name }, i) => {
                 return (
                   <Link href={href} key={i}>
-                    <li className="text-lg font-semibold text-white">
+                    <li className="text-lg font-semibold text-white opacity-75">
                       <span>{name}</span>
                     </li>
                   </Link>
@@ -65,13 +65,13 @@ export default function Footer({ userBot, userCreateBy }) {
 
             <ul className="mt-4 space-y-2">
               <Link href="/privacy">
-                <li className="text-lg  font-medium text-white">
+                <li className="text-lg  font-medium text-white opacity-75">
                   <span>Privacy Policy</span>
                 </li>
               </Link>
 
               <Link href="/tos">
-                <li className="text-lg font-medium text-white">
+                <li className="text-lg font-medium text-white opacity-75">
                   <span>Terms Of Service</span>
                 </li>
               </Link>
@@ -87,7 +87,7 @@ export default function Footer({ userBot, userCreateBy }) {
               {userBot.map((bot, index) => {
                 return (
                   <Link href={bot.invite} target="_blank" key={index}>
-                    <li className="text-lg font-semibold text-white">
+                    <li className="text-lg font-semibold text-white opacity-75">
                       <span>{bot.name}</span>
                     </li>
                   </Link>
@@ -103,12 +103,12 @@ export default function Footer({ userBot, userCreateBy }) {
 
             <ul className="mt-4 space-y-2">
               <Link href="/contactus">
-                <li className="text-lg font-semibold text-white">
+                <li className="text-lg font-semibold text-white opacity-75">
                   <span>Contact Us</span>
                 </li>
               </Link>
               <Link href="/faq">
-                <li className="text-lg font-semibold text-white">
+                <li className="text-lg font-semibold text-white opacity-75">
                   <span>FAQs</span>
                 </li>
               </Link>
@@ -120,7 +120,7 @@ export default function Footer({ userBot, userCreateBy }) {
               About Premier Crafty
             </span>
 
-            <p className="animateHeader mt-3 text-wrap text-left text-xl font-semibold text-white">
+            <p className="animateHeader mt-3 text-wrap text-left text-xl font-semibold text-white opacity-75">
               Premier Crafty is a Market Server for your discord server and user
               needs, we also provide other services such as Top Up Diamond
               Mobile Legend and Premium App, please check the Product Category
@@ -202,7 +202,7 @@ export default function Footer({ userBot, userCreateBy }) {
                       width="428"
                       height="128"
                       src={avatar}
-                      className="w-10 rounded-full lg:max-w-20"
+                      className="lg:max-w-22 w-12 rounded-full"
                     />
                   </Tippy>
                 </Link>
