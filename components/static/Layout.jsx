@@ -9,7 +9,7 @@ import Navbar from "@components/static/Navbar";
 import { useEffect, useState } from "react";
 import Analystics from "@components/static/Analystic";
 
-export default function Layout({ children, footer: { userBot }, ...data }) {
+export default function Layout({ children, footer: { userBot } }) {
   const [isLoading, setIsLoading] = useState(true);
 
   useEffect(() => {

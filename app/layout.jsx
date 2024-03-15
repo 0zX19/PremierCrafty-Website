@@ -7,7 +7,7 @@ import Layout from "@/components/static/Layout";
 import Script from "next/script";
 
 import config from "@/company.config.mjs";
-import Ourbots, { getDataBot } from "@/lib/list_ourbot";
+import { getDataBot, Ourbots } from "@/lib/list_ourbot";
 const {
   company: { description, thumnail, images, name, sortDescription },
 } = config;

@@ -1,5 +1,5 @@
 import { IconCustom } from "@/components/Icon";
-import OurBots, { getDataBot } from "@/lib/list_ourbot";
+import { Ourbots, getDataBot } from "@/lib/list_ourbot";
 import Image from "next/image";
 import Link from "next/link";
 import { BsBoxArrowRight } from "react-icons/bs";
@@ -9,7 +9,7 @@ export const metadata = {
 };
 
 async function getData() {
-  return { userBot: await getDataBot(OurBots) };
+  return { userBot: await getDataBot(Ourbots) };
 }
 
 export default async function Ourbot() {
