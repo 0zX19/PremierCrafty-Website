@@ -236,6 +236,7 @@ export default function HomePage() {
                   <AccordionItem value="item-1">
                     <AccordionTrigger>What is Source Code?</AccordionTrigger>
                     <AccordionContent>
+                      <p className="text-white/50">
                       Source Code is a pure code that has been made in such a
                       way and its logic by the{" "}
                       <span className="text-purple-600 hover:underline dark:text-purple-500">
@@ -246,6 +247,7 @@ export default function HomePage() {
                         Dev Raiden
                       </span>{" "}
                       team.
+                      </p>
                     </AccordionContent>
                   </AccordionItem>
                   <AccordionItem value="item-2">
@@ -253,10 +255,12 @@ export default function HomePage() {
                       Can I get a source code?
                     </AccordionTrigger>
                     <AccordionContent>
-                      Of course you can, you can request to get a source code if
-                      you buy a discord bot product that we sell. And also you
-                      must obey the applicable regulations if you want to get a
-                      source code.
+                      <p className="text-white/50">
+                        Of course you can, you can request to get a source code if
+                        you buy a discord bot product that we sell. And also you
+                        must obey the applicable regulations if you want to get a
+                        source code.
+                      </p>
                     </AccordionContent>
                   </AccordionItem>
                   <AccordionItem value="item-3">
@@ -264,8 +268,10 @@ export default function HomePage() {
                       Are there additional costs if you take the source code?
                     </AccordionTrigger>
                     <AccordionContent>
-                      There, you can ask further questions on the ticket that
-                      you will make later.
+                      <p className="text-white/50">
+                        There, you can ask further questions on the ticket that
+                        you will make later.
+                      </p>
                     </AccordionContent>
                   </AccordionItem>
                 </Accordion>
