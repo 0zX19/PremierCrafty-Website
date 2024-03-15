@@ -7,7 +7,7 @@ export default function Product() {
   return (
     <div className="mb-[16rem] mt-[13rem]">
       <div className="my-[10rem]">
-        <h1 className="animate-flip-up text-center text-2xl font-semibold capitalize text-white animate-normal animate-once animate-ease-in dark:text-white lg:text-3xl">
+        <h1 className="animate-flip-up text-center text-2xl font-semibold capitalize text-white animate-normal animate-once animate-ease-in lg:text-3xl dark:text-white">
           Our Products
         </h1>
 
@@ -35,7 +35,7 @@ export default function Product() {
             </div>
           </div>
 
-          <h1 className="text-center text-2xl font-semibold capitalize text-white dark:text-white lg:text-3xl">
+          <h1 className="text-center text-2xl font-semibold capitalize text-white lg:text-3xl dark:text-white">
             Hosting Bot
           </h1>
 
@@ -143,7 +143,7 @@ export default function Product() {
             />
           </div>
         </div>
-        <h1 className="text-center text-2xl font-semibold capitalize text-white dark:text-white lg:text-3xl">
+        <h1 className="text-center text-2xl font-semibold capitalize text-white lg:text-3xl dark:text-white">
           Shop Showcase
         </h1>
         <div className="mx-auto mt-6 flex justify-center">
