@@ -1,5 +1,5 @@
-import BackToTopButton from "@components/widget/BacktoTopWidget";
-import WhatsAppWidget from "@components/widget/WhatsAppWidget";
+import BackToTopButton from "@/components/widget/BacktoTopWidget";
+import WhatsAppWidget from "@/components/widget/WhatsAppWidget";
 
 /**
  * @param {import("react").DetailedHTMLProps<import("react").HTMLAttributes<HTMLElement>, HTMLElement>} props

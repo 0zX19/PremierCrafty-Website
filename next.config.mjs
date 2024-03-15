@@ -15,6 +15,9 @@ const withPWA = PWA({
  */
 const nextConfig = withPWA({
   reactStrictMode: true,
+  experimental: {
+    typedRoutes: true,
+  },
   swcMinify: true,
   images: {
     remotePatterns: [
@@ -28,6 +31,7 @@ const nextConfig = withPWA({
   //   locales: ["en", "id"],
   //   defaultLocale: "id",
   // },
+
   env: {
     KEY_SITE: process.env.HCAPTCHA_KEY_SITE,
     ACCESS_KEY: process.env.ACCESS_KEY,

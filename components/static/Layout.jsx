@@ -1,15 +1,18 @@
 "use client";
 
 import WidgedPage from "@/components/static/Widget";
-import Preloader from "@components/LoadingScreen";
-import BGLayout from "@components/cosmetic/BGLayout";
-import Providers from "@components/provider/Providers";
-import Footer from "@components/static/Footer";
-import Navbar from "@components/static/Navbar";
+import Preloader from "@/components/LoadingScreen";
+import BGLayout from "@/components/cosmetic/BGLayout";
+import Providers from "@/components/provider/Providers";
+import Analystics from "@/components/static/Analystic";
+import Footer from "@/components/static/Footer";
+import Navbar from "@/components/static/Navbar";
 import { useEffect, useState } from "react";
-import Analystics from "@components/static/Analystic";
 
-export default function Layout({ children, footer: { userBot } }) {
+export default function Layout({
+  children,
+  footer: { userBot, userCreateBy },
+}) {
   const [isLoading, setIsLoading] = useState(true);
 
   useEffect(() => {
@@ -37,7 +40,7 @@ export default function Layout({ children, footer: { userBot } }) {
           <section className="z-20 mx-auto w-full scroll-smooth px-5 transition-all duration-200">
             {children}
           </section>
-          <Footer userBot={userBot} />
+          <Footer userBot={userBot} userCreateBy={userCreateBy} />
           <WidgedPage />
           {/* End Pages Component */}
 

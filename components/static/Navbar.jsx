@@ -6,7 +6,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useState } from "react";
-import { FaBars, FaTimes } from "react-icons/fa";
+import { FaBars, FaCircle, FaTimes } from "react-icons/fa";
 import {
   DropdownMenu,
   DropdownMenuContent,
@@ -21,6 +21,7 @@ import {
   SheetTitle,
   SheetTrigger,
 } from "../ui/sheet";
+import { cn } from "@/lib/utils";
 
 const colorsThemes = [
   { id: "violet", color: "violet", label: "Violet" },
@@ -144,29 +145,29 @@ export default function Navbar() {
             <DropdownMenuContent
               onMouseLeave={() => setDropDownSelecting(false)}
               onMouseEnter={() => setDropDownSelecting(true)}
+              className="border-gray-800 bg-gray-950 text-gray-50"
             >
-              <div className="w-52 space-y-1 bg-black px-1 py-2 dark:text-white">
-                {colorsThemes.map((th, index) => {
+              <div className="w-52 space-y-1 px-1 py-2">
+                {colorsThemes.map(({ color, id, label }, index) => {
                   return (
                     <DropdownMenuItem
                       key={index}
-                      onClick={() => ChangeColor(th.id)}
-                      className={`group flex w-full cursor-pointer items-center rounded-md px-3 py-2 transition-all duration-150 ${
-                        theme === th.id
-                          ? `bg-500 text-white shadow-md shadow-violet-500/10`
-                          : "text-black/75 hover:bg-gray-100/50 hover:text-black/100 dark:text-white/75 dark:hover:bg-gray-800/20 dark:hover:text-white/100"
-                      }`}
+                      onClick={() => ChangeColor(id)}
+                      className={cn(
+                        "group flex w-full cursor-pointer items-center rounded-md px-3 py-2 text-gray-50 transition-all duration-150 focus:bg-gray-800 focus:text-gray-50",
+                        theme === id
+                          ? "bg-color_custom-900 focus:bg-color_custom-900 dark:focus:bg-color_custom-900"
+                          : "",
+                      )}
                     >
                       <div className="flex w-full items-center justify-between">
-                        <span>{th.label}</span>
-                        <div
-                          className={`${
-                            theme === th.id
-                              ? "border-white dark:border-black"
-                              : "border-black/0"
-                          } fad fa-circle rounded-full text-500-${String(
-                            th.color,
-                          )} mr-1`}
+                        <span className="font-sans">{label}</span>
+                        <FaCircle
+                          className={cn(
+                            `mr-1 rounded-full`,
+                            `text-${color}-500`,
+                            `bg-${color}-500`,
+                          )}
                         />
                       </div>
                     </DropdownMenuItem>

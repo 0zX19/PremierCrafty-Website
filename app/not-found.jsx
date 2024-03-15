@@ -1,4 +1,4 @@
-import ErrorPage from "@components/pages/ErrorPage";
+import ErrorPage from "@/components/pages/ErrorPage";
 
 const UnkownPage = () => {
   const messages = [
