@@ -127,7 +127,7 @@ export default function Navbar() {
               !dropDownSelecting && setDropDownOpen(value);
             }}
           >
-            <DropdownMenuTrigger className="relative min-w-3 transition-all duration-200">
+            <DropdownMenuTrigger className="relative min-w-3 text-left transition-all duration-200">
               <div className="relative h-11 w-11 flex-none rounded-xl bg-gradient-to-tl from-color_custom-500 to-color_custom-700 text-white hover:opacity-80">
                 <div className="flex h-full w-full items-center justify-center">
                   <Image
@@ -145,7 +145,7 @@ export default function Navbar() {
               onMouseLeave={() => setDropDownSelecting(false)}
               onMouseEnter={() => setDropDownSelecting(true)}
             >
-              <div className="w-52 space-y-1 px-1 py-2">
+              <div className="w-52 space-y-1 bg-black px-1 py-2 dark:text-white">
                 {colorsThemes.map((th, index) => {
                   return (
                     <DropdownMenuItem
@@ -154,7 +154,7 @@ export default function Navbar() {
                       className={`group flex w-full cursor-pointer items-center rounded-md px-3 py-2 transition-all duration-150 ${
                         theme === th.id
                           ? `bg-500 text-white shadow-md shadow-violet-500/10`
-                          : "text-white hover:bg-gray-800/20 hover:text-white dark:text-white/80 dark:hover:bg-gray-800/20 dark:hover:text-white/100"
+                          : "text-black/75 hover:bg-gray-100/50 hover:text-black/100 dark:text-white/75 dark:hover:bg-gray-800/20 dark:hover:text-white/100"
                       }`}
                     >
                       <div className="flex w-full items-center justify-between">
