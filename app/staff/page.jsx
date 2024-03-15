@@ -1,4 +1,4 @@
-import { getMemberByIds } from "@/lib/discord/getMemById";
+import { getMemberByIds } from "@/lib/discord/getMemByIds";
 import { Developers, StaffUsers, Owner } from "@/lib/list_ourteam";
 import Image from "next/image";
 import Link from "next/link";

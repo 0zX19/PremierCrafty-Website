@@ -42,7 +42,7 @@ export default function Layout({ children, footer: { userBot }, ...data }) {
           {/* End Pages Component */}
 
           {/* Analytics Component */}
-          {/* {process.env.NODE_ENV === "development" && <Analystics />} */}
+          {process.env.NODE_ENV === "development" && <Analystics />}
           {/* End Analytics Component */}
         </div>
       </main>
