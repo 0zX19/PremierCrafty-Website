@@ -11,7 +11,7 @@ const tones = Array.from({ length: 10 }).reduce((obj, val, index) => {
 /** @type {import('tailwindcss').Config} */
 module.exports = {
   important: true,
-  darkMode: ["media"],
+  darkMode: ["class"],
   content: [
     "./pages/**/*.{js,jsx}",
     "./components/**/*.{js,jsx}",

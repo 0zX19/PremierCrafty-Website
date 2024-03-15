@@ -7,6 +7,7 @@ import Layout from "@/components/static/Layout";
 import Script from "next/script";
 
 import config from "@/company.config.mjs";
+import Ourbots, { getDataBot } from "@/lib/list_ourbot";
 const {
   company: { description, thumnail, images, name, sortDescription },
 } = config;
@@ -54,7 +55,13 @@ export const metadata = {
   },
 };
 
-export default function RootLayout({ children }) {
+async function getData() {
+  return { userBot: await getDataBot(Ourbots) };
+}
+
+export default async function RootLayout({ children }) {
+  const { userBot } = await getData();
+
   return (
     <html lang="id">
       <head>
@@ -68,13 +75,19 @@ export default function RootLayout({ children }) {
         />
       </head>
       <body>
-        <Layout>{children}</Layout>
+        <Layout footer={{ userBot: userBot }}>{children}</Layout>
 
         {/* Script */}
-        <Script src="https://unpkg.com/@lottiefiles/lottie-player@latest/dist/lottie-player.js" />
-        <Script src="https://unpkg.com/tippy.js@4" />
-        <Script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js" />
-        <Script src="https://unpkg.com/aos@2.3.1/dist/aos.js" />
+        <Script
+          src="https://unpkg.com/@lottiefiles/lottie-player@latest/dist/lottie-player.js"
+          async
+        />
+        <Script src="https://unpkg.com/tippy.js@4" async />
+        <Script
+          src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js"
+          async
+        />
+        <Script src="https://unpkg.com/aos@2.3.1/dist/aos.js" async />
       </body>
     </html>
   );

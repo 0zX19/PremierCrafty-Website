@@ -72,7 +72,7 @@ export default function Navbar() {
                 <Link
                   key={itemIndex}
                   href={item.href}
-                  className="link_underline_animation font-sans font-semibold tracking-[0.4px] after:bg-color_custom-800 hover:text-blue-500"
+                  className="link_underline_animation font-sans font-semibold tracking-[0.4px] text-gray-400 after:bg-color_custom-800 hover:text-blue-500 dark:text-gray-400"
                 >
                   {item.name}
                 </Link>

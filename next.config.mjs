@@ -32,6 +32,7 @@ const nextConfig = withPWA({
     KEY_SITE: process.env.HCAPTCHA_KEY_SITE,
     ACCESS_KEY: process.env.ACCESS_KEY,
     WEBHOOK_KEY: process.env.WEBHOOK_CONTACTUS,
+    BOT_TOKEN: process.env.BOT_TOKEN,
   },
 });
 export default nextConfig;

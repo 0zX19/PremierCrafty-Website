@@ -1,3 +1,4 @@
+import { getMemberByIds } from "@/lib/discord/getMemById";
 import { Developers, StaffUsers, Owner } from "@/lib/list_ourteam";
 import Image from "next/image";
 import Link from "next/link";
@@ -7,7 +8,46 @@ export const metadata = {
   title: "Staff & Teams",
 };
 
-export default function Staff() {
+async function getData() {
+  const dataMapped = (value, obj) => {
+    if (!value || !obj) return null;
+
+    const listDev = obj.find((x) => x.id === value.id);
+    const avatar = `https://cdn.discordapp.com/avatars/${value.id}/${value.avatar}.jpg?size=512`;
+
+    return {
+      name: value.global_name || value.username,
+      avatar: avatar,
+      role: listDev?.role || "",
+      socialMedia: listDev?.socialMedia || [],
+    };
+  };
+
+  // Get Owner
+  const owner = await getMemberByIds(...Owner.map((x) => x.id)).then((res) =>
+    res.map((value) => dataMapped(value, Owner)),
+  );
+
+  // Get all developers
+  const dev = await getMemberByIds(...Developers.map((x) => x.id)).then((res) =>
+    res.map((value) => dataMapped(value, Developers)),
+  );
+
+  // Get All Staff
+  const staff = await getMemberByIds(...StaffUsers.map((x) => x.id)).then(
+    (res) => res.map((value) => dataMapped(value, StaffUsers)),
+  );
+
+  return {
+    dev,
+    owner,
+    staff,
+  };
+}
+
+export default async function Staff() {
+  const { dev, owner, staff } = await getData();
+
   const Card = ({ items }) => {
     return (items || []).map(({ avatar, role, name, socialMedia }, i) => {
       const IfSMNot = !socialMedia || (socialMedia && !socialMedia.length);
@@ -20,7 +60,7 @@ export default function Staff() {
           <Image
             height={1000}
             width={1000}
-            className="h-40 w-40 rounded-full object-cover ring-4 ring-blue-500"
+            className="pointer-events-none h-40 w-40 rounded-full object-cover ring-4 ring-blue-500"
             src={avatar}
             alt={name + "_avatar"}
           />
@@ -65,7 +105,7 @@ export default function Staff() {
 
   return (
     <div className="mb-[20rem] mt-[10rem]">
-      <h1 className="animate-flip-up text-center text-2xl font-semibold capitalize text-white animate-normal animate-once animate-ease-in lg:text-3xl dark:text-white">
+      <h1 className="animate-flip-up text-center text-2xl font-semibold capitalize text-white animate-normal animate-once animate-ease-in dark:text-white lg:text-3xl">
         Staff & Teams
       </h1>
 
@@ -94,7 +134,7 @@ export default function Staff() {
           </div>
         </div>
         <div className="mt-8 grid grid-cols-1 md:grid-cols-2 xl:mt-16 xl:grid-cols-1">
-          <Card items={Owner} />
+          <Card items={owner} />
         </div>
       </div>
 
@@ -112,7 +152,7 @@ export default function Staff() {
             </div>
           </div>
           <div className="mt-8 grid grid-cols-1 gap-8 md:grid-cols-2 xl:mt-16 xl:grid-cols-3">
-            <Card items={Developers} />
+            <Card items={dev} />
           </div>
         </div>
       </section>
@@ -129,7 +169,7 @@ export default function Staff() {
             </div>
           </div>
           <div className="mt-8 grid grid-cols-1 gap-8 md:grid-cols-2 xl:mt-16 xl:grid-cols-3">
-            <Card items={StaffUsers} />
+            <Card items={staff} />
           </div>
         </div>
       </section>

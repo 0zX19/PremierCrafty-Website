@@ -5,10 +5,12 @@
 /.pnp
 .pnp.js
 .yarn/install-state.gz
-package-lock.json
+yarn.lock
 
 # testing
 /coverage
+/test
+test
 
 # next.js
 /.next/

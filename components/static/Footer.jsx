@@ -1,14 +1,13 @@
 import paymentMethods from "@/lib/ListFooter/list_payment_method";
 import SocialMedia from "@/lib/ListFooter/list_social_media";
 import NavItems from "@/lib/list_menu";
-import botsFilter from "@/lib/list_ourbot";
 import Tippy from "@tippyjs/react";
 import Image from "next/image";
 import Link from "next/link";
 
 const NavItemsFilter = NavItems.filter((a) => a.name !== "Home");
 
-export default function Footer() {
+export default function Footer({ userBot }) {
   return (
     <footer className="pb-15 lg:pb-15 sm:pb-15 mx-auto w-full p-10 py-10 pt-10 sm:pt-10 md:pb-10 md:pt-10 lg:pt-10">
       <div className="mx-auto pt-10 md:mx-auto">
@@ -85,7 +84,7 @@ export default function Footer() {
             </span>
 
             <ul className="mt-4 space-y-2">
-              {botsFilter.map((bot, index) => {
+              {userBot.map((bot, index) => {
                 return (
                   <Link href={bot.invite} key={index}>
                     <li className="text-lg font-semibold text-white">
