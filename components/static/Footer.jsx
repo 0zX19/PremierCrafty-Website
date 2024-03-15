@@ -1,5 +1,6 @@
 import paymentMethods from "@/lib/ListFooter/list_payment_method";
 import SocialMedia from "@/lib/ListFooter/list_social_media";
+import CreateBy from "@/lib/ListFooter/list_create_by";
 import NavItems from "@/lib/list_menu";
 import Tippy from "@tippyjs/react";
 import Image from "next/image";
@@ -11,7 +12,7 @@ export default function Footer({ userBot }) {
   return (
     <footer className="pb-15 lg:pb-15 sm:pb-15 mx-auto w-full p-10 py-10 pt-10 sm:pt-10 md:pb-10 md:pt-10 lg:pt-10">
       <div className="mx-auto pt-10 md:mx-auto">
-        <div className="mx-auto grid grid-cols-2 gap-x-11 gap-y-11 md:mx-auto md:grid-cols-5 lg:grid-cols-4">
+        <div className="mx-auto grid grid-cols-1 gap-x-11 gap-y-11 md:mx-auto md:grid-cols-6 lg:grid-cols-4">
           <div className="col-span-2">
             <div className="flex items-center space-x-5">
               <Image
@@ -187,24 +188,27 @@ export default function Footer({ userBot }) {
           </div>
         </div>
       </div>
-      <div className="mt-10 grid grid-cols-1 content-center sm:grid-cols-1">
-        <div className="text-center text-white sm:text-left">
+      <div className="mt-10 grid grid-cols-1 content-center sm:grid-cols-2">
+        <div className="justify-items-center">
           <h1 className="mt-4 bg-gradient-to-r from-blue-500 to-teal-400 bg-clip-text text-xl font-bold text-transparent sm:mb-3 sm:mt-0">
-            Created by{" "}
+            Created by our team{" "}
           </h1>
-          <div className="flex items-center space-x-2">
-            <Image
-              alt=""
-              width="428"
-              height="128"
-              src="/img/andri.png"
-              className="w-7 rounded-full lg:max-w-20"
-            />
-            <Link target="_blank" href="https://github.com/0zX19">
-              <span className="text-xl font-bold text-white lg:text-2xl">
-                Andri Hermawan
-              </span>
-            </Link>
+          <div className="mt-3 flex gap-2 space-x-1">
+            {CreateBy.map(({ content3, image, link2 }, x) => {
+              return (
+                <Link target="_blank" href={link2} key={x}>
+                  <Tippy content={content3} animation="shift-away" arrow={true}>
+                    <Image
+                      alt=""
+                      width="428"
+                      height="128"
+                      src={image}
+                      className="w-10 rounded-full lg:max-w-20"
+                    />
+                  </Tippy>
+                </Link>
+              );
+            })}
           </div>
         </div>
       </div>
