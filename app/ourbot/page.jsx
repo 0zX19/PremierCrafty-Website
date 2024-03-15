@@ -1,17 +1,23 @@
+import { IconCustom } from "@/components/Icon";
+import { Ourbots, getDataBot } from "@/lib/list_ourbot";
 import Image from "next/image";
 import Link from "next/link";
 import { BsBoxArrowRight } from "react-icons/bs";
-import OurBots from "@/lib/list_ourbot";
-import { IconCustom } from "@/components/Icon";
 
 export const metadata = {
   title: "Our Bots",
 };
 
-export default function Ourbot() {
+async function getData() {
+  return { userBot: await getDataBot(Ourbots) };
+}
+
+export default async function Ourbot() {
+  const { userBot } = await getData();
+
   return (
     <div className="mb-[20rem] mt-[10rem]">
-      <h1 className="animate-flip-up text-center text-2xl font-semibold capitalize text-white animate-normal animate-once animate-ease-in lg:text-3xl dark:text-white">
+      <h1 className="animate-flip-up text-center text-2xl font-semibold capitalize text-white animate-normal animate-once animate-ease-in dark:text-white lg:text-3xl">
         Our Bots
       </h1>
 
@@ -26,10 +32,9 @@ export default function Ourbot() {
       </p>
 
       <div className="py-20" />
-      <div className="place-content-center">
-        <div className="py-2" />
+      <div className="place-content-center pb-2">
         <div className="mt-5 grid h-auto grid-cols-1 place-content-center items-center justify-evenly justify-items-center gap-5 rounded-lg duration-300 ease-out md:grid-cols-2 lg:mt-0 lg:grid-cols-3 lg:items-start">
-          {OurBots.map(({ name, description, image, invite: link }, index) => {
+          {userBot.map(({ name, description, image, invite: link }, index) => {
             const alt = name.toLowerCase().replace(" ", "_") + "_image";
 
             return (
@@ -48,25 +53,25 @@ export default function Ourbot() {
                     alt={alt}
                     width={1000}
                     height={1000}
-                    className="mx-auto h-auto w-full cursor-pointer rounded-lg"
+                    className="pointer-events-none mx-auto h-auto w-full cursor-pointer rounded-lg"
                   />
                 </Link>
 
                 <div className="mt-5">
-                  <span className="text-sm font-semibold uppercase tracking-wide text-indigo-500">
+                  <span className="pointer-events-none text-sm font-semibold uppercase tracking-wide text-indigo-500">
                     {name}
                   </span>
                 </div>
 
                 <p
-                  className="text-md overflow-small h-24 font-normal text-white/90"
+                  className="text-md overflow-small pointer-events-none h-24 font-normal text-white/90"
                   style={{ overflow: "auto" }}
                 >
                   {description}
                 </p>
 
                 <Link target="_blank" rel="norefferer" href={link}>
-                  <div className="mt-2 flex cursor-pointer items-center justify-between rounded-lg bg-gradient-to-r from-cyan-500 to-blue-500 px-4 py-2 text-center text-sm font-medium text-white transition-all duration-200 hover:bg-gradient-to-bl focus:outline-none focus:ring-4 focus:ring-cyan-300 dark:focus:ring-cyan-800">
+                  <div className="pointer-events-none mt-2 flex cursor-pointer items-center justify-between rounded-lg bg-gradient-to-r from-cyan-500 to-blue-500 px-4 py-2 text-center text-sm font-medium text-white transition-all duration-200 hover:bg-gradient-to-bl focus:outline-none focus:ring-4 focus:ring-cyan-300 dark:focus:ring-cyan-800">
                     <BsBoxArrowRight className="mr-3" />
                     Invite Our Bots
                     <IconCustom

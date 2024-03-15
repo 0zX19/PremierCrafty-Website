@@ -145,7 +145,6 @@ export default function PageContactUs() {
         },
         body: JSON.stringify(webhookBody),
       });
-
       if (response.ok) {
         handlerSendMessage({
           icon: <CheckIcon fontSize="inherit" />,
@@ -174,7 +173,7 @@ export default function PageContactUs() {
 
   return (
     <div className="mb-[20rem] mt-[10rem]">
-      <h1 className="animate-flip-up text-center text-2xl font-semibold capitalize text-white animate-normal animate-once animate-ease-in lg:text-3xl dark:text-white">
+      <h1 className="animate-flip-up text-center text-2xl font-semibold capitalize text-white animate-normal animate-once animate-ease-in dark:text-white lg:text-3xl">
         Contact Us
       </h1>
 
@@ -194,7 +193,7 @@ export default function PageContactUs() {
             <Alert
               icon={sendMessage.icon}
               severity={sendMessage.severity}
-              className="my-2"
+              className="absolute top-[21rem] w-full max-w-xl"
             >
               {sendMessage.message}
             </Alert>
@@ -327,7 +326,7 @@ export default function PageContactUs() {
                 <div className={cn("mb-6 mt-6", !alertCaptcha && "mt-3")}>
                   <button
                     type="submit"
-                    className="lg:px-13 mt-2 w-full items-center justify-between rounded-lg bg-gradient-to-r from-cyan-500 to-blue-500 px-12 py-3 text-center text-sm font-semibold text-white drop-shadow-2xl delay-150 hover:bg-indigo-500 hover:bg-gradient-to-bl focus:outline-none focus:ring-4 focus:ring-cyan-300 lg:py-4 dark:focus:ring-cyan-800"
+                    className="lg:px-13 mt-2 w-full items-center justify-between rounded-lg bg-gradient-to-r from-cyan-500 to-blue-500 px-12 py-3 text-center text-sm font-semibold text-white drop-shadow-2xl delay-150 hover:bg-indigo-500 hover:bg-gradient-to-bl focus:outline-none focus:ring-4 focus:ring-cyan-300 dark:focus:ring-cyan-800 lg:py-4"
                   >
                     Send Message
                   </button>
