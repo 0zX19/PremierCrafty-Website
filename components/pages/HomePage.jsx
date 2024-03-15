@@ -237,16 +237,16 @@ export default function HomePage() {
                     <AccordionTrigger>What is Source Code?</AccordionTrigger>
                     <AccordionContent>
                       <p className="text-white/50">
-                      Source Code is a pure code that has been made in such a
-                      way and its logic by the{" "}
-                      <span className="text-purple-600 hover:underline dark:text-purple-500">
-                        Premier Crafty
-                      </span>{" "}
-                      and{" "}
-                      <span className="text-purple-600 hover:underline dark:text-purple-500">
-                        Dev Raiden
-                      </span>{" "}
-                      team.
+                        Source Code is a pure code that has been made in such a
+                        way and its logic by the{" "}
+                        <span className="text-purple-600 hover:underline dark:text-purple-500">
+                          Premier Crafty
+                        </span>{" "}
+                        and{" "}
+                        <span className="text-purple-600 hover:underline dark:text-purple-500">
+                          Dev Raiden
+                        </span>{" "}
+                        team.
                       </p>
                     </AccordionContent>
                   </AccordionItem>
@@ -256,10 +256,10 @@ export default function HomePage() {
                     </AccordionTrigger>
                     <AccordionContent>
                       <p className="text-white/50">
-                        Of course you can, you can request to get a source code if
-                        you buy a discord bot product that we sell. And also you
-                        must obey the applicable regulations if you want to get a
-                        source code.
+                        Of course you can, you can request to get a source code
+                        if you buy a discord bot product that we sell. And also
+                        you must obey the applicable regulations if you want to
+                        get a source code.
                       </p>
                     </AccordionContent>
                   </AccordionItem>

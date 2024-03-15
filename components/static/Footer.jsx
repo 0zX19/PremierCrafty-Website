@@ -1,6 +1,5 @@
 import paymentMethods from "@/lib/ListFooter/list_payment_method";
 import SocialMedia from "@/lib/ListFooter/list_social_media";
-import CreateBy from "@/lib/ListFooter/list_create_by";
 import NavItems from "@/lib/list_menu";
 import Tippy from "@tippyjs/react";
 import Image from "next/image";
@@ -8,7 +7,7 @@ import Link from "next/link";
 
 const NavItemsFilter = NavItems.filter((a) => a.name !== "Home");
 
-export default function Footer({ userBot }) {
+export default function Footer({ userBot, userCreateBy }) {
   return (
     <footer className="pb-15 lg:pb-15 sm:pb-15 mx-auto w-full p-10 py-10 pt-10 sm:pt-10 md:pb-10 md:pt-10 lg:pt-10">
       <div className="mx-auto pt-10 md:mx-auto">
@@ -87,7 +86,7 @@ export default function Footer({ userBot }) {
             <ul className="mt-4 space-y-2">
               {userBot.map((bot, index) => {
                 return (
-                  <Link href={bot.invite} key={index}>
+                  <Link href={bot.invite} target="_blank" key={index}>
                     <li className="text-lg font-semibold text-white">
                       <span>{bot.name}</span>
                     </li>
@@ -194,15 +193,15 @@ export default function Footer({ userBot }) {
             Created by our team{" "}
           </h1>
           <div className="mt-3 flex gap-2 space-x-1">
-            {CreateBy.map(({ content3, image, link2 }, x) => {
+            {userCreateBy.map(({ link, name, avatar }, i) => {
               return (
-                <Link target="_blank" href={link2} key={x}>
-                  <Tippy content={content3} animation="shift-away" arrow={true}>
+                <Link target="_blank" href={link} key={i}>
+                  <Tippy content={name} animation="shift-away" arrow={true}>
                     <Image
                       alt=""
                       width="428"
                       height="128"
-                      src={image}
+                      src={avatar}
                       className="w-10 rounded-full lg:max-w-20"
                     />
                   </Tippy>

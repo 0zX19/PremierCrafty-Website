@@ -5,9 +5,10 @@ import "@/public/css/tippy.css";
 
 import Layout from "@/components/static/Layout";
 import Script from "next/script";
+import { getDataBot, Ourbots } from "@/lib/list_ourbot";
 
 import config from "@/company.config.mjs";
-import { getDataBot, Ourbots } from "@/lib/list_ourbot";
+import { CreateBy, getDataCreateBy } from "@/lib/ListFooter/list_create_by";
 const {
   company: { description, thumnail, images, name, sortDescription },
 } = config;
@@ -56,11 +57,13 @@ export const metadata = {
 };
 
 async function getData() {
-  return { userBot: await getDataBot(Ourbots) };
+  const userBot = await getDataBot(Ourbots);
+  const userCreateBy = await getDataCreateBy(CreateBy);
+  return { userBot, userCreateBy };
 }
 
 export default async function RootLayout({ children }) {
-  const { userBot } = await getData();
+  const { userBot, userCreateBy } = await getData();
 
   return (
     <html lang="id">
@@ -75,7 +78,7 @@ export default async function RootLayout({ children }) {
         />
       </head>
       <body>
-        <Layout footer={{ userBot: userBot }}>{children}</Layout>
+        <Layout footer={{ userBot, userCreateBy }}>{children}</Layout>
 
         {/* Script */}
         <Script
