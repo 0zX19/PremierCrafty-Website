@@ -165,8 +165,7 @@ export default function Navbar() {
                         <FaCircle
                           className={cn(
                             `mr-1 rounded-full`,
-                            `text-${color}-500`,
-                            `bg-${color}-500`,
+                            `text-500-${color}`,
                           )}
                         />
                       </div>
