@@ -24,7 +24,7 @@ export default function HomePage() {
         opacity: 1,
         y: 0,
       },
-      delay: 300,
+      delay: 1000,
     }),
     {
       rootMargin: "-40% 0%",
@@ -41,7 +41,7 @@ export default function HomePage() {
         opacity: 1,
         y: 0,
       },
-      delay: 300,
+      delay: 1000,
     }),
     {
       rootMargin: "-40% 0%",
@@ -170,8 +170,8 @@ export default function HomePage() {
       </animated.div>
 
       <div className="wrapper">
-        <div className="wrapper container">
-          <div className="content relative mx-auto pt-24 lg:pt-48">
+        <div className="wrapper container mx-auto">
+          <div className="content relative mx-auto pt-30 lg:pt-48">
             {icons.map(({ title, image, description }, i) => {
               const alt = title.toLowerCase().replace(" ", "_") + "_image";
               const isEven = i % 2 === 0;
@@ -194,7 +194,7 @@ export default function HomePage() {
                       draggable="false"
                       loading="lazy"
                       src={image}
-                      className="pointer-events-none w-auto md:max-w-[500px] lg:w-full"
+                      className="pointer-events-auto w-auto mx-auto md:max-w-[500px] lg:w-full"
                     />
                   </div>
 
@@ -202,7 +202,7 @@ export default function HomePage() {
                     className={`order-0 relative col-span-7 mt-8 flex flex-col lg:mt-0`}
                   >
                     <div className="relative flex items-center">
-                      <h2 className="bg-gradient-to-r from-blue-500 to-teal-400 bg-clip-text text-3xl font-semibold text-transparent md:text-3xl lg:text-5xl">
+                      <h2 className="bg-gradient-to-r from-blue-500 to-teal-400 bg-clip-text text-3xl font-semibold text-transparent md:text-3xl lg:text-6xl">
                         {title}
                       </h2>
                     </div>
@@ -217,8 +217,38 @@ export default function HomePage() {
         </div>
       </div>
 
+      <div className="mb-15 mt-15 relative mx-auto flex flex-col items-center justify-center text-center">
+        <div className="mb-5 mt-5 flex animate-fade-right flex-col animate-alternate animate-fill-backwards animate-once animate-ease-in-out">
+          <div className="leading-tighter mb-3 text-4xl font-extrabold tracking-tighter text-white md:text-5xl lg:text-7xl">
+            Enter now to order our products{" "}
+            <span className="text-orange-600">immediately!</span>
+          </div>
+        </div>
+        <div className="mb-5 flex h-10 w-10 animate-bounce items-center justify-center rounded-full bg-white p-2 shadow-lg ring-1 ring-slate-900/5 dark:bg-slate-800 dark:ring-slate-200/20">
+          <svg
+            className="h-6 w-6 text-blue-500"
+            fill="none"
+            viewBox="0 0 24 24"
+            stroke="currentColor"
+          >
+            <path d="M19 14l-7 7m0 0l-7-7m7 7V3"></path>
+          </svg>
+        </div>
+        <div className="relative mx-auto flex flex-col">
+          <div className="w-full max-w-lg overflow-hidden rounded-lg">
+            <iframe
+              src="https://discord.com/widget?id=921023335356313600&theme=dark"
+              width="470"
+              height="500"
+              allowtransparency="true"
+              sandbox="allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts"
+            ></iframe>
+          </div>
+        </div>
+      </div>
+
       <animated.div ref={ref} style={springs}>
-        <div className="relative mx-auto grid max-w-screen-xl grid-flow-row grid-cols-1 flex-col items-center py-20 sm:grid-flow-col sm:grid-cols-1 sm:py-5 md:grid-rows-1 md:flex-row md:px-5">
+        <div className="relative mx-auto mt-[10rem] grid max-w-screen-xl grid-flow-row grid-cols-1 flex-col items-center py-20 sm:grid-flow-col sm:grid-cols-1 sm:py-5 md:grid-rows-1 md:flex-row md:px-5">
           <section className="w-full rounded-lg bg-gradient-to-br from-neutral-900/90 to-neutral-900/50 ring-4 ring-blue-500">
             <div className="container mx-auto flex flex-col justify-center px-4 py-8 md:p-8">
               <h2 className="text-2xl font-semibold text-white sm:text-4xl">
