@@ -7,6 +7,7 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useState } from "react";
 import { FaBars, FaCircle, FaTimes } from "react-icons/fa";
+import { FaSwatchbook } from "react-icons/fa6";
 import {
   DropdownMenu,
   DropdownMenuContent,
@@ -131,13 +132,19 @@ export default function Navbar() {
             <DropdownMenuTrigger className="relative min-w-3 text-left transition-all duration-200">
               <div className="relative h-11 w-11 flex-none rounded-xl bg-gradient-to-tl from-color_custom-500 to-color_custom-700 text-white hover:opacity-80">
                 <div className="flex h-full w-full items-center justify-center">
-                  <Image
-                    alt=""
-                    width="24"
-                    height="24"
-                    src="/img/swatchbook.png"
-                    className={`h-6 w-6 cursor-pointer`}
-                  />
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    viewBox="0 0 24 24"
+                    fill="currentColor"
+                    className="h-6 w-6 cursor-pointer"
+                  >
+                    <path
+                      fillRule="evenodd"
+                      d="M2.25 4.125c0-1.036.84-1.875 1.875-1.875h5.25c1.036 0 1.875.84 1.875 1.875V17.25a4.5 4.5 0 1 1-9 0V4.125Zm4.5 14.25a1.125 1.125 0 1 0 0-2.25 1.125 1.125 0 0 0 0 2.25Z"
+                      clipRule="evenodd"
+                    />
+                    <path d="M10.719 21.75h9.156c1.036 0 1.875-.84 1.875-1.875v-5.25c0-1.036-.84-1.875-1.875-1.875h-.14l-8.742 8.743c-.09.089-.18.175-.274.257ZM12.738 17.625l6.474-6.474a1.875 1.875 0 0 0 0-2.651L15.5 4.787a1.875 1.875 0 0 0-2.651 0l-.1.099V17.25c0 .126-.003.251-.01.375Z" />
+                  </svg>
                 </div>
               </div>
             </DropdownMenuTrigger>

@@ -281,7 +281,7 @@ export default function HomePage() {
         </div>
       </animated.div>
 
-      <div className="lg:px-30 my-15 flex h-auto w-full flex-row items-center justify-start rounded-lg bg-gradient-to-br from-neutral-900/90 to-neutral-900/50 p-1 shadow-md lg:my-40 lg:h-56 ring-4 ring-blue-500">
+      <div className="lg:px-30 my-15 flex h-auto w-full flex-row items-center justify-start rounded-lg bg-gradient-to-br from-neutral-900/90 to-neutral-900/50 p-1 shadow-md ring-4 ring-blue-500 lg:my-40 lg:h-56">
         <div className="flex w-full flex-col items-center justify-center py-5 text-center lg:mx-4 lg:w-auto lg:flex-none lg:p-7 lg:py-16 lg:text-left">
           <Image
             alt="banner3"
@@ -316,7 +316,7 @@ export default function HomePage() {
           height="900"
           width="900"
           src="/img/banner3.webp"
-          className="perspective-right pointer-events-auto mx-auto w-auto md:max-w-[500px] lg:w-full hidden rounded-xl shadow-xl shadow-black lg:block"
+          className="perspective-right pointer-events-auto mx-auto hidden w-auto rounded-xl shadow-xl shadow-black md:max-w-[500px] lg:block lg:w-full"
         />
       </div>
     </div>
