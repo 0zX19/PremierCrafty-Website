@@ -171,7 +171,7 @@ export default function HomePage() {
 
       <div className="wrapper">
         <div className="wrapper container mx-auto">
-          <div className="content relative mx-auto pt-30 lg:pt-48">
+          <div className="content pt-30 relative mx-auto lg:pt-48">
             {icons.map(({ title, image, description }, i) => {
               const alt = title.toLowerCase().replace(" ", "_") + "_image";
               const isEven = i % 2 === 0;
@@ -194,7 +194,7 @@ export default function HomePage() {
                       draggable="false"
                       loading="lazy"
                       src={image}
-                      className="pointer-events-auto w-auto mx-auto md:max-w-[500px] lg:w-full"
+                      className="pointer-events-auto mx-auto w-auto md:max-w-[500px] lg:w-full"
                     />
                   </div>
 
@@ -217,38 +217,8 @@ export default function HomePage() {
         </div>
       </div>
 
-      <div className="mb-15 mt-15 relative mx-auto flex flex-col items-center justify-center text-center">
-        <div className="mb-5 mt-5 flex animate-fade-right flex-col animate-alternate animate-fill-backwards animate-once animate-ease-in-out">
-          <div className="leading-tighter mb-3 text-4xl font-extrabold tracking-tighter text-white md:text-5xl lg:text-7xl">
-            Enter now to order our products{" "}
-            <span className="text-orange-600">immediately!</span>
-          </div>
-        </div>
-        <div className="mb-5 flex h-10 w-10 animate-bounce items-center justify-center rounded-full bg-white p-2 shadow-lg ring-1 ring-slate-900/5 dark:bg-slate-800 dark:ring-slate-200/20">
-          <svg
-            className="h-6 w-6 text-blue-500"
-            fill="none"
-            viewBox="0 0 24 24"
-            stroke="currentColor"
-          >
-            <path d="M19 14l-7 7m0 0l-7-7m7 7V3"></path>
-          </svg>
-        </div>
-        <div className="relative mx-auto flex flex-col">
-          <div className="w-full max-w-lg overflow-hidden rounded-lg">
-            <iframe
-              src="https://discord.com/widget?id=921023335356313600&theme=dark"
-              width="470"
-              height="500"
-              allowtransparency="true"
-              sandbox="allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts"
-            ></iframe>
-          </div>
-        </div>
-      </div>
-
       <animated.div ref={ref} style={springs}>
-        <div className="relative mx-auto mt-[10rem] grid max-w-screen-xl grid-flow-row grid-cols-1 flex-col items-center py-20 sm:grid-flow-col sm:grid-cols-1 sm:py-5 md:grid-rows-1 md:flex-row md:px-5">
+        <div className="relative mx-auto mb-[17rem] mt-[4rem] grid max-w-screen-xl grid-flow-row grid-cols-1 flex-col items-center py-20 sm:grid-flow-col sm:grid-cols-1 sm:py-5 md:grid-rows-1 md:flex-row md:px-5">
           <section className="w-full rounded-lg bg-gradient-to-br from-neutral-900/90 to-neutral-900/50 ring-4 ring-blue-500">
             <div className="container mx-auto flex flex-col justify-center px-4 py-8 md:p-8">
               <h2 className="text-2xl font-semibold text-white sm:text-4xl">
@@ -310,6 +280,45 @@ export default function HomePage() {
           </section>
         </div>
       </animated.div>
+
+      <div className="lg:px-30 my-15 flex h-auto w-full flex-row items-center justify-start rounded-lg bg-gradient-to-br from-neutral-900/90 to-neutral-900/50 p-1 shadow-md lg:my-40 lg:h-56 ring-4 ring-blue-500">
+        <div className="flex w-full flex-col items-center justify-center py-5 text-center lg:mx-4 lg:w-auto lg:flex-none lg:p-7 lg:py-16 lg:text-left">
+          <Image
+            alt="banner3"
+            height="900"
+            width="900"
+            src="/img/banner3.webp"
+            className="mb-5 rounded-xl shadow-xl shadow-black lg:hidden"
+          />
+          <div className="line-clamp-5 text-3xl font-semibold text-white">
+            Come join our Discord server to order products
+          </div>
+          <p className="text-md line-clamp-5 font-medium text-gray-500">
+            Craft Your Creativity, Cheap, Choosen, Accurately
+          </p>
+          <div className="mt-5 flex flex-col justify-start space-y-5 sm:flex-row sm:space-x-4 sm:space-y-0">
+            <Link target="_blank" href="https://discord.gg/GYNcxGSQ4B">
+              <button className="inline-flex h-12 animate-shimmer items-center justify-center rounded-md border border-blue-500 bg-[linear-gradient(110deg,#000103,45%,#1e2631,55%,#000103)] bg-[length:200%_100%] px-7 font-medium text-slate-400 shadow-lg drop-shadow-lg transition-colors focus:outline-none focus:ring-2 focus:ring-slate-400 focus:ring-offset-2 focus:ring-offset-blue-500">
+                <Image
+                  alt=""
+                  width={50}
+                  height={50}
+                  src="/img/discord.png"
+                  className="mr-2 h-5 w-5"
+                />
+                Start Joining Our Discord
+              </button>
+            </Link>
+          </div>
+        </div>
+        <Image
+          alt="banner3"
+          height="900"
+          width="900"
+          src="/img/banner3.webp"
+          className="perspective-right pointer-events-auto mx-auto w-auto md:max-w-[500px] lg:w-full hidden rounded-xl shadow-xl shadow-black lg:block"
+        />
+      </div>
     </div>
   );
 }
