@@ -218,15 +218,15 @@ export default function HomePage() {
       </div>
 
       <animated.div ref={ref} style={springs}>
-        <div className="relative mx-auto mb-[17rem] mt-[4rem] grid max-w-screen-xl grid-flow-row grid-cols-1 flex-col items-center py-20 sm:grid-flow-col sm:grid-cols-1 sm:py-5 md:grid-rows-1 md:flex-row md:px-5">
+      <h2 className="animate-flip-up text-center text-3xl font-semibold capitalize text-white animate-normal animate-once animate-ease-in lg:text-7xl dark:text-white">
+            Frequently Asked{" "}
+            <span className="bg-gradient-to-r from-blue-500 to-teal-400 bg-clip-text text-transparent">
+              Questions
+            </span>
+          </h2>
+        <div className="relative mx-auto mb-[15rem] mt-[3rem] grid max-w-screen-xl grid-flow-row grid-cols-1 flex-col items-center py-20 sm:grid-flow-col sm:grid-cols-1 sm:py-5 md:grid-rows-1 md:flex-row md:px-5">
           <section className="w-full rounded-lg bg-gradient-to-br from-neutral-900/90 to-neutral-900/50 ring-4 ring-blue-500">
             <div className="container mx-auto flex flex-col justify-center px-4 py-8 md:p-8">
-              <h2 className="text-2xl font-semibold text-white sm:text-4xl">
-                Frequently Asked{" "}
-                <span className="bg-gradient-to-r from-blue-500 to-teal-400 bg-clip-text text-transparent">
-                  Questions
-                </span>
-              </h2>
               <p className="mb-8 mt-4 text-gray-400 dark:text-gray-400">
                 FAQs Source Code
               </p>
@@ -281,12 +281,12 @@ export default function HomePage() {
         </div>
       </animated.div>
 
-      <div className="lg:px-30 my-15 flex h-auto w-full flex-row items-center justify-start rounded-lg bg-gradient-to-br from-neutral-900/90 to-neutral-900/50 p-1 shadow-md ring-4 ring-blue-500 lg:my-40 lg:h-56">
+      <div className="relative mx-auto max-w-screen-xl lg:px-30 my-15 flex h-auto w-full flex-row items-center justify-start rounded-lg bg-gradient-to-br from-neutral-900/90 to-neutral-900/50 p-1 shadow-md ring-4 ring-blue-500 lg:my-40 lg:h-56">
         <div className="flex w-full flex-col items-center justify-center py-5 text-center lg:mx-4 lg:w-auto lg:flex-none lg:p-7 lg:py-16 lg:text-left">
           <Image
             alt="banner3"
-            height="900"
-            width="900"
+            width={500}
+            height={500}
             src="/img/banner3.webp"
             className="mb-5 rounded-xl shadow-xl shadow-black lg:hidden"
           />
@@ -313,10 +313,10 @@ export default function HomePage() {
         </div>
         <Image
           alt="banner3"
-          height="900"
-          width="900"
+          width={500}
+          height={500}
           src="/img/banner3.webp"
-          className="perspective-right pointer-events-auto mx-auto hidden w-auto rounded-xl shadow-xl shadow-black md:max-w-[500px] lg:block lg:w-full"
+          className="perspective-right pointer-events-auto mx-auto hidden w-auto rounded-xl shadow-xl shadow-blue-500 md:max-w-[500px] lg:block lg:w-full ring-4 ring-blue-300"
         />
       </div>
     </div>

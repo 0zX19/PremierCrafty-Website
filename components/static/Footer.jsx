@@ -138,7 +138,7 @@ export default function Footer({ userBot, userCreateBy }) {
                 return (
                   <div
                     key={i}
-                    className="flex aspect-video items-center justify-center rounded-lg bg-blue-100 p-2 hover:bg-teal-300"
+                    className="flex aspect-video items-center justify-center rounded-lg bg-blue-100 p-2 hover:bg-teal-200"
                   >
                     <Tippy
                       content={content}
@@ -158,12 +158,12 @@ export default function Footer({ userBot, userCreateBy }) {
               Social Media
             </span>
 
-            <div className="grid h-full w-full grid-cols-3 items-center justify-center gap-2 sm:grid-cols-6">
+            <div className="grid h-full w-full grid-cols-2 items-center justify-center gap-2 sm:grid-cols-6">
               {SocialMedia.map(({ content2, image, link }, index) => {
                 return (
                   <div
                     key={index}
-                    className="flex aspect-video items-center justify-center rounded-lg bg-blue-100 p-2 hover:bg-teal-300"
+                    className="flex aspect-video items-center justify-center rounded-lg bg-blue-100 p-2 hover:bg-teal-200"
                   >
                     <Link target="_blank" href={link} key={index}>
                       <Tippy
@@ -192,7 +192,7 @@ export default function Footer({ userBot, userCreateBy }) {
           <h1 className="mt-4 bg-gradient-to-r from-blue-500 to-teal-400 bg-clip-text text-xl font-bold text-transparent sm:mb-3 sm:mt-0">
             Created by our team{" "}
           </h1>
-          <div className="mt-3 flex gap-2 space-x-1">
+          <div className="relative mt-3 flex gap-4 space-x-1">
             {userCreateBy.map(({ link, name, avatar }, i) => {
               return (
                 <Link target="_blank" href={link} key={i}>
