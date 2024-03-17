@@ -91,7 +91,7 @@ export default function PageContactUs() {
       return;
     }
 
-    const { first_name, last_name, discord_username, message } = data;
+    const { first_name, last_name, discord_username, discord_id, message } = data;
     const fullname = `${first_name} ${last_name}`;
 
     const profileUser = {
@@ -112,6 +112,11 @@ export default function PageContactUs() {
         inline: true,
       },
       {
+        name: "Discord ID",
+        value: discord_id,
+        inline: true,
+      },
+      {
         name: "Message",
         value: message,
         inline: false,
@@ -126,7 +131,7 @@ export default function PageContactUs() {
         "`Ping!🚨`||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​|| _ _ _ _ _ _<@&921035965139652679>",
       embeds: [
         {
-          color: 15258703,
+          color: 2094335,
           author: {
             name: profileUser.name,
             icon_url: profileUser.avatar,
@@ -218,7 +223,7 @@ export default function PageContactUs() {
                         name="name"
                         id="first_name"
                         placeholder="e.g.,Andri"
-                        className="w-full rounded-lg border-2 border-gray-300 p-2 px-3 py-2 text-black focus:border-transparent focus:outline-none focus:ring-2 focus:ring-indigo-500 dark:border-gray-300 dark:bg-white"
+                        className="w-full rounded-lg border-2 border-blue-300 p-2 px-3 py-2 text-black focus:border-transparent focus:outline-none focus:ring-2 focus:ring-indigo-500 dark:border-blue-300 dark:bg-white"
                         {...register("first_name", {
                           required: true,
                         })}
@@ -238,7 +243,7 @@ export default function PageContactUs() {
                         name="last_name"
                         id="lname"
                         placeholder="Hermawan"
-                        className="w-full rounded-lg border-2 border-gray-300 p-2 px-3 py-2 text-black focus:border-transparent focus:outline-none focus:ring-2 focus:ring-indigo-500 dark:border-gray-300 dark:bg-white"
+                        className="w-full rounded-lg border-2 border-blue-300 p-2 px-3 py-2 text-black focus:border-transparent focus:outline-none focus:ring-2 focus:ring-indigo-500 dark:border-blue-300 dark:bg-white"
                         {...register("last_name", { required: true })}
                       />
                     </div>
@@ -256,9 +261,27 @@ export default function PageContactUs() {
                       autoComplete="off"
                       name="discord_username"
                       id="discord_username"
-                      placeholder="Username"
-                      className="w-full rounded-lg border-2 border-gray-300 p-2 px-3 py-2 text-black focus:border-transparent focus:outline-none focus:ring-2 focus:ring-indigo-500 dark:border-gray-300 dark:bg-white"
+                      placeholder="@andrihermawan"
+                      className="w-full rounded-lg border-2 border-blue-300 p-2 px-3 py-2 text-black focus:border-transparent focus:outline-none focus:ring-2 focus:ring-indigo-500 dark:border-blue-300 dark:bg-white"
                       {...register("discord_username", { required: true })}
+                    />
+                  </div>
+                  <div className="w-full">
+                    <Label
+                      htmlFor="discord_id"
+                      className="mb-2 block text-sm text-black after:text-color_custom-400 after:content-['*']"
+                    >
+                      Discord User
+                    </Label>
+                    <Input
+                      type="text"
+                      required
+                      autoComplete="off"
+                      name="discord_id"
+                      id="discord_id"
+                      placeholder="795708124442918913"
+                      className="w-full rounded-lg border-2 border-blue-300 p-2 px-3 py-2 text-black focus:border-transparent focus:outline-none focus:ring-2 focus:ring-indigo-500 dark:border-blue-300 dark:bg-white"
+                      {...register("discord_id", { required: true })}
                     />
                   </div>
                 </div>
@@ -275,7 +298,7 @@ export default function PageContactUs() {
                     name="message"
                     id="message"
                     placeholder="Type here..."
-                    className="w-full rounded-lg border-2 border-gray-300 bg-white p-2 px-3 py-2 text-black focus:border-transparent focus:outline-none focus:ring-2 focus:ring-indigo-500 dark:border-gray-300 dark:bg-white"
+                    className="w-full rounded-lg border-2 border-blue-300 bg-white p-2 px-3 py-2 text-black focus:border-transparent focus:outline-none focus:ring-2 focus:ring-indigo-500 dark:border-blue-300 dark:bg-white"
                     required
                     {...register("message", { required: true })}
                   />
