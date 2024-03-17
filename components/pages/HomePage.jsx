@@ -1,10 +1,12 @@
 "use client";
 
 import icons from "@/lib/list_icons";
+import stats from "@/lib/list_stats";
 import { animated, useInView } from "@react-spring/web";
 import Image from "next/image";
 import Link from "next/link";
 import Type from "../Type";
+import Type_stats from "../Type_stats";
 import { cn } from "@/lib/utils";
 import {
   Accordion,
@@ -217,6 +219,29 @@ export default function HomePage() {
         </div>
       </div>
 
+
+      <section className="py-28">
+            <div className="max-w-screen-xl mx-auto px-4 md:px-8">
+                <div className="max-w-2xl mx-auto text-center">
+                    <h3 className="text-white text-3xl font-semibold sm:text-4xl lg:text-7xl">
+                      <Type_stats />
+                    </h3>
+                </div>
+                <div className="mt-12">
+                    <ul className="flex flex-col gap-4 items-center justify-center sm:flex-row">
+                        {
+                            stats.map((item, idx) => (
+                                <li key={idx} className="w-full text-center bg-gray-800 px-12 py-4 rounded-lg sm:w-auto">
+                                    <h4 className="text-4xl text-white font-semibold">{item.data}</h4>
+                                    <p className="mt-3 text-gray-400 font-medium">{item.title}</p>
+                                </li>
+                            ))
+                        }
+                    </ul>
+                </div>
+            </div>
+        </section>
+
       <animated.div ref={ref} style={springs} className="mb-[14rem] mt-[2rem]">
       <h2 className="animate-flip-up text-center text-3xl font-semibold capitalize text-white animate-normal animate-once animate-ease-in lg:text-7xl dark:text-white">
             Frequently Asked{" "}
@@ -224,6 +249,13 @@ export default function HomePage() {
               Questions
             </span>
           </h2>
+
+          <div className="mx-auto mt-6 mb-2 flex justify-center">
+                  <span className="inline-block h-1 w-40 rounded-full bg-blue-500" />
+                  <span className="mx-1 inline-block h-1 w-3 rounded-full bg-blue-500" />
+                  <span className="inline-block h-1 w-1 rounded-full bg-blue-500" />
+                </div>
+
         <div className="relative mx-auto grid max-w-screen-xl grid-flow-row grid-cols-1 flex-col items-center py-20 sm:grid-flow-col sm:grid-cols-1 sm:py-5 md:grid-rows-1 md:flex-row md:px-5">
           <section className="w-full rounded-lg bg-gradient-to-br from-neutral-900/90 to-neutral-900/50 ring-4 ring-blue-500">
             <div className="container mx-auto flex flex-col justify-center px-4 py-8 md:p-8">
