@@ -29,7 +29,7 @@ export default function BotCathy() {
             </div>
 
             <div className="flex flex-col justify-start space-y-5 sm:flex-row sm:space-x-4 sm:space-y-0">
-              <Link target="_blank" href="https://discord.gg/GYNcxGSQ4B">
+              <Link target="_blank" href="https://discord.com/api/oauth2/authorize?client_id=909383364555988993&permissions=1618568661073&scope=bot">
                 <button className="inline-flex h-12 animate-shimmer items-center justify-center rounded-md border border-blue-500 bg-[linear-gradient(110deg,#000103,45%,#1e2631,55%,#000103)] bg-[length:200%_100%] px-6 font-medium text-slate-400 transition-colors focus:outline-none focus:ring-2 focus:ring-slate-400 focus:ring-offset-2 focus:ring-offset-blue-500">
                   <Image
                     alt=""
@@ -38,7 +38,7 @@ export default function BotCathy() {
                     src="/img/discord.png"
                     className="mr-2 h-5 w-5"
                   />
-                  Join Our Server
+                  Add to Discord
                 </button>
               </Link>
               <Link target="_blank" href="/faq">
