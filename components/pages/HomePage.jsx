@@ -137,13 +137,13 @@ export default function HomePage() {
                     2. Open{" "}
                     <span className="text-indigo-500">
                       ⁠⠇🎫.ticket
-                    </span> 
+                    </span>{" "}
                     to ask about product or ordered.
                   </p>
                   <p className="py-2">3. If you Open{" "}
                     <span className="text-indigo-500">
                       ⁠⠇🎫.ticket
-                    </span> 
+                    </span>{" "}
                     outside working hours, our staff wil reply in next day or on duty hours.</p>
                   <p className="py-2">
                     4. Premier Crafty reject all bots for project spamming, scamming, raiding etc
