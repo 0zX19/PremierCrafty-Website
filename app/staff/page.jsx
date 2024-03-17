@@ -133,7 +133,7 @@ export default async function Staff() {
             <span className="inline-block h-1 w-1 rounded-full bg-blue-500" />
           </div>
         </div>
-        <div className="mt-8 grid grid-cols-1 grid-rows-2 gap-8 md:grid-cols-1 xl:mt-16 xl:grid-cols-1">
+        <div className="mt-8 grid grid-cols-1 grid-rows-1 gap-8 md:grid-cols-1 xl:mt-16 xl:grid-cols-1">
           <Card items={owner} />
         </div>
       </div>
