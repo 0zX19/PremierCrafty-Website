@@ -7,7 +7,7 @@ import WhatsAppWidget from "@/components/widget/WhatsAppWidget";
 export default function WidgedPage(props) {
   return (
     <section {...props}>
-      <WhatsAppWidget />
+      {/* <WhatsAppWidget /> */}
       <BackToTopButton />
     </section>
   );
