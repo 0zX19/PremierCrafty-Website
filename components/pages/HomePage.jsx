@@ -206,7 +206,7 @@ export default function HomePage() {
       <section className="py-28">
         <div className="mx-auto max-w-screen-xl px-4 md:px-8">
           <div className="mx-auto max-w-2xl text-center">
-            <h3 className="text-4xl font-semibold text-white sm:text-4xl lg:text-5xl">
+            <h3 className="text-4xl font-semibold text-white sm:text-4xl lg:text-4xl">
               <Type_stats />
             </h3>
           </div>
@@ -308,7 +308,7 @@ export default function HomePage() {
             src="/img/banner3.webp"
             className="mb-5 rounded-xl shadow-xl shadow-black lg:hidden"
           />
-          <div className="line-clamp-5 text-3xl font-semibold text-white">
+          <div className="line-clamp-5 text-3xl lg:text-2xl font-semibold text-white">
             Join Our Discord and get informations about Our Products.
           </div>
           <p className="text-md line-clamp-5 font-medium text-gray-500">
