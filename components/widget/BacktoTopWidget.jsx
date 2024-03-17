@@ -1,7 +1,6 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { FaArrowUp } from "react-icons/fa";
 
 const BackToTopButton = () => {
   const [isVisible, setIsVisible] = useState(false);
@@ -33,12 +32,27 @@ const BackToTopButton = () => {
   return (
     <>
       {isVisible && (
-        <button
-          className="fixed bottom-4 right-4 transform animate-jump-in rounded-full bg-blue-500 p-3 text-white shadow-md shadow-blue-500 animate-duration-500 hover:bg-blue-600 dark:bg-blue-500"
-          onClick={scrollToTop}
-        >
-          <FaArrowUp size={20} />
-        </button>
+        <div className="fixed bottom-24 right-4 z-[99999] shadow-sm">
+          <div className="flex flex-col items-end gap-4">
+            <button
+              className="duration-400 transform rounded-full bg-blue-500 p-2 text-white shadow-blue-500 transition animate-duration-500 hover:-translate-y-1 hover:bg-blue-600 lg:p-3 dark:bg-blue-500"
+              onClick={scrollToTop}
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                viewBox="0 0 24 24"
+                fill="currentColor"
+                className="duration-400 h-8 w-8 transform rounded-full shadow-md shadow-blue-600 drop-shadow-md transition hover:-translate-y-1 lg:h-8 lg:w-8"
+              >
+                <path
+                  fillRule="evenodd"
+                  d="M11.47 7.72a.75.75 0 0 1 1.06 0l7.5 7.5a.75.75 0 1 1-1.06 1.06L12 9.31l-6.97 6.97a.75.75 0 0 1-1.06-1.06l7.5-7.5Z"
+                  clipRule="evenodd"
+                />
+              </svg>
+            </button>
+          </div>
+        </div>
       )}
     </>
   );

@@ -64,11 +64,12 @@ export default function HomePage() {
             <div className="leading-tighter mb-2 w-max rounded-lg bg-white bg-gradient-to-r from-blue-500 to-teal-400 bg-cover px-3 text-2xl font-extrabold tracking-tighter text-white shadow-lg drop-shadow-lg hover:text-white md:text-4xl dark:bg-white">
               <Type />
             </div>
-            <div className="leading-tighter mb-4 mt-4 text-lg font-semibold tracking-tighter text-gray-300 antialiased">
-              <p className="font-semibold text-gray-300">
-                Welcome to Premier Crafty, a place that provides server building
-                services, discord bots, design, which of course can make your
-                server look more attractive
+            <div className="leading-tighter mb-4 mt-4 text-lg tracking-tighter text-gray-300 antialiased">
+              <p className="font-sans font-semibold text-gray-300">
+                Welcome to Premier Crafty. Crafting your needed with heart.
+                Available for building Discord Server, Bots Discord, Website
+                Design, etc. More to know about Premier Crafty? Join our discord
+                server, click Link below!
               </p>
             </div>
 
@@ -219,42 +220,44 @@ export default function HomePage() {
         </div>
       </div>
 
-
       <section className="py-28">
-            <div className="max-w-screen-xl mx-auto px-4 md:px-8">
-                <div className="max-w-2xl mx-auto text-center">
-                    <h3 className="text-white text-3xl font-semibold sm:text-4xl lg:text-7xl">
-                      <Type_stats />
-                    </h3>
-                </div>
-                <div className="mt-12">
-                    <ul className="flex flex-col gap-4 items-center justify-center sm:flex-row">
-                        {
-                            stats.map((item, idx) => (
-                                <li key={idx} className="w-full text-center bg-gray-800 px-12 py-4 rounded-lg sm:w-auto">
-                                    <h4 className="text-4xl text-white font-semibold">{item.data}</h4>
-                                    <p className="mt-3 text-gray-400 font-medium">{item.title}</p>
-                                </li>
-                            ))
-                        }
-                    </ul>
-                </div>
-            </div>
-        </section>
+        <div className="mx-auto max-w-screen-xl px-4 md:px-8">
+          <div className="mx-auto max-w-2xl text-center">
+            <h3 className="text-4xl font-semibold text-white sm:text-4xl lg:text-5xl">
+              <Type_stats />
+            </h3>
+          </div>
+          <div className="mt-12">
+            <ul className="flex flex-col items-center justify-center gap-4 sm:flex-row">
+              {stats.map((item, idx) => (
+                <li
+                  key={idx}
+                  className="duration-400 duration-400 relative w-full transform rounded-lg bg-gray-800 px-9 py-4 text-center transition hover:-translate-y-1 sm:w-auto"
+                >
+                  <h4 className="text-4xl font-semibold text-white">
+                    {item.data}
+                  </h4>
+                  <p className="mt-3 font-medium text-gray-400">{item.title}</p>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </div>
+      </section>
 
       <animated.div ref={ref} style={springs} className="mb-[14rem] mt-[2rem]">
-      <h2 className="animate-flip-up text-center text-3xl font-semibold capitalize text-white animate-normal animate-once animate-ease-in lg:text-7xl dark:text-white">
-            Frequently Asked{" "}
-            <span className="bg-gradient-to-r from-blue-500 to-teal-400 bg-clip-text text-transparent">
-              Questions
-            </span>
-          </h2>
+        <h2 className="animate-flip-up text-center text-3xl font-semibold capitalize text-white animate-normal animate-once animate-ease-in lg:text-7xl dark:text-white">
+          Frequently Asked{" "}
+          <span className="bg-gradient-to-r from-blue-500 to-teal-400 bg-clip-text text-transparent">
+            Questions
+          </span>
+        </h2>
 
-          <div className="mx-auto mt-6 mb-2 flex justify-center">
-                  <span className="inline-block h-1 w-40 rounded-full bg-blue-500" />
-                  <span className="mx-1 inline-block h-1 w-3 rounded-full bg-blue-500" />
-                  <span className="inline-block h-1 w-1 rounded-full bg-blue-500" />
-                </div>
+        <div className="mx-auto mb-2 mt-6 flex justify-center">
+          <span className="inline-block h-1 w-40 rounded-full bg-blue-500" />
+          <span className="mx-1 inline-block h-1 w-3 rounded-full bg-blue-500" />
+          <span className="inline-block h-1 w-1 rounded-full bg-blue-500" />
+        </div>
 
         <div className="relative mx-auto grid max-w-screen-xl grid-flow-row grid-cols-1 flex-col items-center py-20 sm:grid-flow-col sm:grid-cols-1 sm:py-5 md:grid-rows-1 md:flex-row md:px-5">
           <section className="w-full rounded-lg bg-gradient-to-br from-neutral-900/90 to-neutral-900/50 ring-4 ring-blue-500">
@@ -313,7 +316,7 @@ export default function HomePage() {
         </div>
       </animated.div>
 
-      <div className="relative mx-auto max-w-screen-xl lg:px-30 my-15 flex h-auto w-full flex-row items-center justify-start rounded-lg bg-gradient-to-br from-neutral-900/90 to-neutral-900/50 p-1 shadow-md ring-4 ring-blue-500 lg:my-40 lg:h-56">
+      <div className="lg:px-30 my-15 relative mx-auto flex h-auto w-full max-w-screen-xl flex-row items-center justify-start rounded-lg bg-gradient-to-br from-neutral-900/90 to-neutral-900/50 p-1 shadow-md ring-4 ring-blue-500 lg:my-40 lg:h-56">
         <div className="flex w-full flex-col items-center justify-center py-5 text-center lg:mx-4 lg:w-auto lg:flex-none lg:p-7 lg:py-16 lg:text-left">
           <Image
             alt="banner3"
@@ -323,7 +326,7 @@ export default function HomePage() {
             className="mb-5 rounded-xl shadow-xl shadow-black lg:hidden"
           />
           <div className="line-clamp-5 text-3xl font-semibold text-white">
-            Come join our Discord server to order products
+            Join Our Discord and get informations about Our Products.
           </div>
           <p className="text-md line-clamp-5 font-medium text-gray-500">
             Craft Your Creativity, Cheap, Choosen, Accurately
@@ -348,7 +351,7 @@ export default function HomePage() {
           width={500}
           height={500}
           src="/img/banner3.webp"
-          className="perspective-right pointer-events-auto mx-auto hidden w-auto rounded-xl shadow-xl shadow-blue-500 md:max-w-[500px] lg:block lg:w-full ring-4 ring-blue-300"
+          className="perspective-right pointer-events-auto mx-auto hidden w-auto rounded-xl shadow-xl shadow-blue-500 ring-4 ring-blue-300 md:max-w-[500px] lg:block lg:w-full"
         />
       </div>
     </div>

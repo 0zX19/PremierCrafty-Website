@@ -8,7 +8,7 @@ export default function WidgedPage(props) {
   return (
     <section {...props}>
       <WhatsAppWidget />
-      {/* <BackToTopButton /> */}
+      <BackToTopButton />
     </section>
   );
 }

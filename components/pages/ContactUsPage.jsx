@@ -91,7 +91,8 @@ export default function PageContactUs() {
       return;
     }
 
-    const { first_name, last_name, discord_username, discord_id, message } = data;
+    const { first_name, last_name, discord_username, discord_id, message } =
+      data;
     const fullname = `${first_name} ${last_name}`;
 
     const profileUser = {

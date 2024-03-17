@@ -7,7 +7,7 @@ function Type() {
    * @type {import("typewriter-effect").Options}
    */
   const options = {
-    strings: ["We do our best to make customers always happy"],
+    strings: ["CRAFTING YOUR DREAM with PREMIER CRAFTY. SOLVING with HEART."],
     autoStart: true,
     loop: true,
     deleteSpeed: 70,
