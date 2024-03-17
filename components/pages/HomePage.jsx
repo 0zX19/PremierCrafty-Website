@@ -131,39 +131,22 @@ export default function HomePage() {
                 </div>
                 <div className="mt-5 list-inside text-left font-semibold text-white">
                   <p className="py-2">
-                    1. The store is open for orders from 09.00 to 22.00 WIB
+                    1. Store open from 9 a.m to 10 p.m (GMT+7)
                   </p>
                   <p className="py-2">
-                    2. If the customer opens the ticket above our open order
-                    hours, it will be responded or worked on the next day
+                    2. Open{" "}
+                    <span className="text-indigo-500">
+                      ⁠⠇🎫.ticket
+                    </span> 
+                    to ask about product or ordered.
                   </p>
+                  <p className="py-2">3. If you Open{" "}
+                    <span className="text-indigo-500">
+                      ⁠⠇🎫.ticket
+                    </span> 
+                    outside working hours, our staff wil reply in next day or on duty hours.</p>
                   <p className="py-2">
-                    3. Especially for our {"  "}
-                    <Link
-                      target="__blank"
-                      href="https://discord.com/channels/921023335356313600/921036483622739998"
-                    >
-                      <span className="text-indigo-500">⠇🤖．discord・bot</span>
-                      ,
-                    </Link>
-                    {"  "}we do not accept projects that harm others such as
-                    {"  "}
-                    <span className="text-red-600">
-                      spamming, scamming, raids{"  "}
-                    </span>
-                    etc.
-                  </p>
-                  <p className="py-2">
-                    4. Open {"  "}
-                    <Link
-                      target="__blank"
-                      href="https://discord.com/channels/921023335356313600/921033756209451018"
-                    >
-                      <span className="text-indigo-500">⁠⠇🎫．ticket</span>
-                    </Link>
-                    {"  "}
-                    if you want to ask for more details or are ready to make an
-                    order transaction
+                    4. Premier Crafty reject all bots for project spamming, scamming, raiding etc
                   </p>
                 </div>
               </div>
