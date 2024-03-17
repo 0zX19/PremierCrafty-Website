@@ -217,14 +217,14 @@ export default function HomePage() {
         </div>
       </div>
 
-      <animated.div ref={ref} style={springs}>
+      <animated.div ref={ref} style={springs} className="mb-[14rem] mt-[2rem]">
       <h2 className="animate-flip-up text-center text-3xl font-semibold capitalize text-white animate-normal animate-once animate-ease-in lg:text-7xl dark:text-white">
             Frequently Asked{" "}
             <span className="bg-gradient-to-r from-blue-500 to-teal-400 bg-clip-text text-transparent">
               Questions
             </span>
           </h2>
-        <div className="relative mx-auto mb-[15rem] mt-[3rem] grid max-w-screen-xl grid-flow-row grid-cols-1 flex-col items-center py-20 sm:grid-flow-col sm:grid-cols-1 sm:py-5 md:grid-rows-1 md:flex-row md:px-5">
+        <div className="relative mx-auto grid max-w-screen-xl grid-flow-row grid-cols-1 flex-col items-center py-20 sm:grid-flow-col sm:grid-cols-1 sm:py-5 md:grid-rows-1 md:flex-row md:px-5">
           <section className="w-full rounded-lg bg-gradient-to-br from-neutral-900/90 to-neutral-900/50 ring-4 ring-blue-500">
             <div className="container mx-auto flex flex-col justify-center px-4 py-8 md:p-8">
               <p className="mb-8 mt-4 text-gray-400 dark:text-gray-400">
