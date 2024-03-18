@@ -21,7 +21,7 @@ export default function BotCathy() {
               </span>
               .
             </div>
-            <div className="leading-tighter mb-3 mt-3 text-lg font-semibold tracking-tighter text-gray-300 antialiased">
+            <div className="leading-tighter mb-3 mt-2 text-lg font-semibold tracking-tighter text-gray-300 antialiased">
               <p className="font-semibold text-gray-300">
                 Multipurpose discord bot using english language, helpfull for
                 your server events and daily activity
