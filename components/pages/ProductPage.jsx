@@ -5,7 +5,7 @@ import Image from "next/image";
 
 export default function Product() {
   return (
-    <div className="mb-[16rem] mt-[13rem]">
+    <div className="mb-[16rem] mt-[15rem]">
       <div className="my-[10rem]">
         <h1 className="animate-flip-up text-center text-2xl font-semibold capitalize text-white animate-normal animate-once animate-ease-in lg:text-3xl dark:text-white">
           Our Products
@@ -22,7 +22,7 @@ export default function Product() {
           using the latest and best technology.
         </p>
 
-        <div className="mx-auto mt-8 max-w-3xl py-20">
+        <div className="mx-auto mt-10 max-w-3xl py-20">
           <div className="my-11 w-full">
             <div className="w-full justify-center md:flex">
               <Image

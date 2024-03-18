@@ -62,8 +62,8 @@ export default function BotCathy() {
             <div className="justify-between">
               <span className="undrag pointer-events-none -top-[10vw] h-[25vw] items-center justify-between shadow-2xl">
                 <Image
-                  height="290"
-                  width="290"
+                  height="320"
+                  width="320"
                   alt="cathy-img"
                   src="/img/cattyyy.png"
                   className="animation-timing-function animate-fade-left rounded-lg drop-shadow-xl animate-alternate animate-fill-backwards animate-once animate-ease-in-out"
