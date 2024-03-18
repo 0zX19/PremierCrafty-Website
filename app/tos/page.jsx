@@ -15,10 +15,6 @@ export default function Privacy() {
         </div>
       </div>
 
-      <h1 className="animateHeader text-center text-4xl font-extrabold text-white">
-        Terms Of Service
-      </h1>
-
       <div className="mx-auto my-10 max-w-md overflow-hidden rounded-xl bg-gradient-to-br from-neutral-900/90 to-neutral-900/50 shadow-lg shadow-blue-500 md:max-w-2xl">
         <div className="overscroll-auto p-8 md:flex">
           <div className="text-sans mt-2 list-inside text-left font-bold text-white">
