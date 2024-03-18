@@ -102,11 +102,11 @@ export default function Footer({ userBot, userCreateBy }) {
             </span>
 
             <ul className="mt-4 space-y-2">
-              <Link href="/contactus">
+              {/* <Link href="/contactus">
                 <li className="text-lg font-semibold text-white opacity-75">
                   <span>Contact Us</span>
                 </li>
-              </Link>
+              </Link> */}
               <Link href="/faq">
                 <li className="text-lg font-semibold text-white opacity-75">
                   <span>FAQs</span>

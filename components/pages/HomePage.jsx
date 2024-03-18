@@ -135,15 +135,20 @@ export default function HomePage() {
                   </p>
                   <p className="py-2">
                     2. Open{" "}
-                    <span className="text-indigo-500">
-                      ⁠⠇🎫.ticket
-                    </span>{" "}
+                    <Link target="_blank" href="https://discord.com/channels/921023335356313600/921033756209451018">
+                      <span className="text-indigo-500">
+                        ⁠⠇🎫.ticket
+                      </span>{" "}
+                    </Link>
                     to ask about product or ordered.
                   </p>
-                  <p className="py-2">3. If you Open{" "}
-                    <span className="text-indigo-500">
-                      ⁠⠇🎫.ticket
-                    </span>{" "}
+                  <p className="py-2">
+                    3. If you Open{" "}
+                    <Link target="_blank" href="https://discord.com/channels/921023335356313600/921033756209451018">
+                        <span className="text-indigo-500">
+                          ⁠⠇🎫.ticket
+                        </span>{" "}
+                    </Link>
                     outside working hours, our staff wil reply in next day or on duty hours.</p>
                   <p className="py-2">
                     4. Premier Crafty reject all bots for project spamming, scamming, raiding etc
