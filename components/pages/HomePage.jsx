@@ -14,6 +14,7 @@ import {
   AccordionItem,
   AccordionTrigger,
 } from "@/components/ui/accordion";
+import { motion, useAnimation } from "framer-motion";
 
 export default function HomePage() {
   const [ref, springs] = useInView(
@@ -55,7 +56,7 @@ export default function HomePage() {
       <div className="relative mx-auto mb-[7rem] grid grid-flow-row grid-cols-1 flex-col items-center py-6 sm:grid-flow-col sm:grid-cols-1 sm:py-5 md:grid-rows-1 md:flex-row md:px-5">
         <div className="container relative mx-auto flex flex-col-reverse gap-5 px-5 py-6 lg:grid lg:grid-cols-2">
           <div className="mt-5 flex animate-fade-right flex-col animate-alternate animate-fill-backwards animate-once animate-ease-in-out">
-            <div className="leading-tighter mb-3 text-4xl font-extrabold tracking-tighter text-white md:text-5xl lg:text-7xl">
+            <div className="leading-tighter mb-2 text-5xl font-extrabold tracking-tighter text-white md:text-5xl lg:text-7xl">
               Premier{" "}
               <span className="bg-gradient-to-r from-blue-500 to-teal-400 bg-clip-text text-transparent">
                 Crafty
@@ -64,14 +65,27 @@ export default function HomePage() {
             <div className="leading-tighter mb-2 w-max rounded-lg bg-white bg-gradient-to-r from-blue-500 to-teal-400 bg-cover px-3 text-2xl font-extrabold tracking-tighter text-white shadow-lg drop-shadow-lg hover:text-white md:text-4xl dark:bg-white">
               <Type />
             </div>
-            <div className="leading-tighter mb-4 mt-4 text-lg tracking-tighter text-gray-300 antialiased">
-              <p className="font-sans font-semibold text-gray-300">
+            <motion.div
+              initial={{ y: 100, opacity: 0 }}
+              animate={{
+                y: 0,
+                opacity: 1,
+                transition: {
+                  duration: 0.8,
+                  delay: 0.6,
+                  type: "spring",
+                  stiffness: 200,
+                },
+              }}
+              className="leading-tighter mb-4 mt-4 text-xl tracking-tighter text-gray-300 antialiased"
+            >
+              <p className="font-semibold text-gray-300">
                 Welcome to Premier Crafty. Crafting your needed with heart.
                 Available for building Discord Server, Bots Discord, Website
                 Design, etc. More to know about Premier Crafty? Join our discord
                 server, click Link below!
               </p>
-            </div>
+            </motion.div>
 
             <div className="flex flex-col justify-start space-y-5 sm:flex-row sm:space-x-4 sm:space-y-0">
               <Link target="_blank" href="https://discord.gg/GYNcxGSQ4B">
@@ -135,23 +149,28 @@ export default function HomePage() {
                   </p>
                   <p className="py-2">
                     2. Open{" "}
-                    <Link target="_blank" href="https://discord.com/channels/921023335356313600/921033756209451018">
-                      <span className="text-indigo-500">
-                        ⁠⠇🎫.ticket
-                      </span>{" "}
+                    <Link
+                      target="_blank"
+                      href="https://discord.com/channels/921023335356313600/921033756209451018"
+                    >
+                      <span className="text-indigo-500">⁠⠇🎫.ticket</span>{" "}
                     </Link>
                     to ask about product or ordered.
                   </p>
                   <p className="py-2">
                     3. If you Open{" "}
-                    <Link target="_blank" href="https://discord.com/channels/921023335356313600/921033756209451018">
-                        <span className="text-indigo-500">
-                          ⁠⠇🎫.ticket
-                        </span>{" "}
+                    <Link
+                      target="_blank"
+                      href="https://discord.com/channels/921023335356313600/921033756209451018"
+                    >
+                      <span className="text-indigo-500">⁠⠇🎫.ticket</span>{" "}
                     </Link>
-                    outside working hours, our staff wil reply in next day or on duty hours.</p>
+                    outside working hours, our staff wil reply in next day or on
+                    duty hours.
+                  </p>
                   <p className="py-2">
-                    4. Premier Crafty reject all bots for project spamming, scamming, raiding etc
+                    4. Premier Crafty reject all bots for project spamming,
+                    scamming, raiding etc
                   </p>
                 </div>
               </div>
@@ -168,9 +187,15 @@ export default function HomePage() {
               const isEven = i % 2 === 0;
 
               return (
-                <div
+                <motion.div
                   key={i}
-                  className="image-alignment 3xl:px-0 flex grid-flow-row-dense grid-cols-12 flex-col gap-20 px-4 pb-32 selection:animate-fade-up selection:animate-delay-1000 md:px-10 lg:grid lg:items-center lg:pb-48"
+                  initial={{ y: 30, opacity: 0 }}
+                  whileInView={{
+                    y: 0,
+                    opacity: 1,
+                    transition: { duration: 0.7, delay: 0.4 },
+                  }}
+                  className="image-alignment 3xl:px-0 flex grid-flow-row-dense grid-cols-12 flex-col gap-20 px-4 pb-32 selection:animate-fade-up selection:animate-delay-1000 md:px-10 lg:grid lg:items-center lg:pb-48 "
                 >
                   <div
                     className={cn(
@@ -201,7 +226,7 @@ export default function HomePage() {
                       {description}
                     </p>
                   </div>
-                </div>
+                </motion.div>
               );
             })}
           </div>
@@ -209,7 +234,15 @@ export default function HomePage() {
       </div>
 
       <section className="py-28">
-        <div className="mx-auto max-w-screen-xl px-4 md:px-8">
+        <motion.div
+          initial={{ y: 30, opacity: 0 }}
+          whileInView={{
+            y: 0,
+            opacity: 1,
+            transition: { duration: 0.7, delay: 0.4 },
+          }}
+          className="mx-auto max-w-screen-xl px-4 md:px-8"
+        >
           <div className="mx-auto max-w-2xl text-center">
             <h3 className="text-4xl font-semibold text-white sm:text-4xl lg:text-4xl">
               <Type_stats />
@@ -230,7 +263,7 @@ export default function HomePage() {
               ))}
             </ul>
           </div>
-        </div>
+        </motion.div>
       </section>
 
       <animated.div ref={ref} style={springs} className="mb-[14rem] mt-[2rem]">
@@ -313,7 +346,7 @@ export default function HomePage() {
             src="/img/banner3.webp"
             className="mb-5 rounded-xl shadow-xl shadow-black lg:hidden"
           />
-          <div className="line-clamp-5 text-3xl lg:text-2xl font-semibold text-white">
+          <div className="line-clamp-5 text-3xl font-semibold text-white lg:text-2xl">
             Join Our Discord and get informations about Our Products.
           </div>
           <p className="text-md line-clamp-5 font-medium text-gray-500">

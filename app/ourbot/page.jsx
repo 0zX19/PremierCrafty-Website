@@ -16,8 +16,8 @@ export default async function Ourbot() {
   const { userBot } = await getData();
 
   return (
-    <div className="mb-[20rem] mt-[10rem]">
-      <h1 className="animate-flip-up text-center text-2xl font-semibold capitalize text-white animate-normal animate-once animate-ease-in lg:text-3xl dark:text-white">
+    <div className="mb-[20rem] mt-[13rem]">
+      <h1 className="animate-flip-up text-center text-4xl font-semibold capitalize text-white animate-normal animate-once animate-ease-in lg:text-5xl dark:text-white">
         Our Bots
       </h1>
 
@@ -27,7 +27,7 @@ export default async function Ourbot() {
         <span className="inline-block h-1 w-1 rounded-full bg-blue-500" />
       </div>
 
-      <p className="mx-auto mt-6 max-w-2xl animate-flip-up text-center font-semibold text-white animate-normal animate-once animate-ease-in dark:text-white">
+      <p className="lg:text-1xl mx-auto mb-[6rem] mt-6 max-w-2xl animate-flip-up text-center text-2xl font-semibold text-white animate-normal animate-once animate-ease-in dark:text-white">
         this is our developer bot
       </p>
 

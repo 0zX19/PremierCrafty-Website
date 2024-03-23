@@ -29,8 +29,8 @@ export default function GalleryPage() {
   );
 
   return (
-    <div className="mb-[20rem] mt-[11rem]">
-      <h1 className="animate-flip-up text-center text-2xl font-semibold capitalize text-white animate-normal animate-once animate-ease-in lg:text-3xl dark:text-white">
+    <div className="mb-[20rem] mt-[14rem]">
+      <h1 className="animate-flip-up text-center text-3xl font-semibold capitalize text-white animate-normal animate-once animate-ease-in lg:text-5xl dark:text-white">
         Gallery
       </h1>
 
@@ -45,7 +45,7 @@ export default function GalleryPage() {
         rel="norefferer"
         href="https://discord.com/users/955101736245264425"
       >
-        <h3 className="mx-auto mt-6 max-w-2xl animate-flip-up text-center font-semibold text-gray-500 animate-normal animate-once animate-ease-in dark:text-gray-300">
+        <h3 className="mx-auto mt-6 max-w-2xl animate-flip-up text-center text-2xl font-semibold text-gray-500 animate-normal animate-once animate-ease-in lg:text-4xl dark:text-gray-300">
           This is a work created by{" "}
           <span className="text-indigo-600">Almeera</span>
         </h3>
