@@ -26,8 +26,8 @@ export default function Feedback() {
   };
 
   return (
-    <div className="mb-[20rem] mt-[10rem]">
-      <h1 className="animate-flip-up text-center text-2xl font-semibold capitalize text-white animate-normal animate-once animate-ease-in lg:text-3xl dark:text-white">
+    <div className="mb-[20rem] mt-[15rem]">
+      <h1 className="animate-flip-up text-center text-3xl font-semibold capitalize text-white animate-normal animate-once animate-ease-in lg:text-5xl dark:text-white">
         Testimonial
       </h1>
 
@@ -37,7 +37,7 @@ export default function Feedback() {
         <span className="inline-block h-1 w-1 rounded-full bg-blue-500"></span>
       </div>
 
-      <p className="mx-auto mt-6 max-w-2xl animate-flip-up text-center font-semibold text-white animate-normal animate-once animate-ease-in dark:text-white">
+      <p className="mx-auto mt-6 mb-[6rem] max-w-2xl text-2xl lg:text-3xl animate-flip-up text-center font-semibold text-white animate-normal animate-once animate-ease-in dark:text-white">
         public testifying about our works
       </p>
 
