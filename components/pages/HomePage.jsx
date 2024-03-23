@@ -34,23 +34,6 @@ export default function HomePage() {
     },
   );
 
-  const [ref2, springs2] = useInView(
-    () => ({
-      from: {
-        opacity: 0,
-        y: 100,
-      },
-      to: {
-        opacity: 1,
-        y: 0,
-      },
-      delay: 1000,
-    }),
-    {
-      rootMargin: "-40% 0%",
-    },
-  );
-
   return (
     <div className="mb-[16rem] mt-[8rem]">
       <div className="relative mx-auto mb-[7rem] grid grid-flow-row grid-cols-1 flex-col items-center py-6 sm:grid-flow-col sm:grid-cols-1 sm:py-5 md:grid-rows-1 md:flex-row md:px-5">
@@ -94,7 +77,7 @@ export default function HomePage() {
                     alt=""
                     width={50}
                     height={50}
-                    src="/img/discord.png"
+                    src="/img/discord.webp"
                     className="mr-2 h-5 w-5"
                   />
                   Join Our Server
@@ -106,7 +89,7 @@ export default function HomePage() {
                     alt=""
                     width={50}
                     height={50}
-                    src="/img/question.png"
+                    src="/img/question.webp"
                     className="mr-2 h-5 w-5"
                   />
                   FAQs
@@ -120,13 +103,13 @@ export default function HomePage() {
               alt=""
               height="900"
               width="900"
-              src="/img/banner2.jpg"
+              src="/img/banner2.webp"
               className="w-full rounded-xl shadow-md drop-shadow-md"
             />
           </div>
         </div>
       </div>
-      <animated.div ref={ref2} style={springs2}>
+      <animated.div ref={ref} style={springs}>
         <div className="relative mx-auto grid max-w-screen-xl grid-flow-row grid-cols-1 flex-col items-center py-20 sm:grid-flow-col sm:grid-cols-1 sm:py-5 md:grid-rows-1 md:flex-row md:px-5">
           <div className="flex flex-col items-center justify-center">
             <div className="rounded-xl bg-gradient-to-br from-neutral-900 to-neutral-900 p-5 ring-4 ring-blue-500">
@@ -215,7 +198,7 @@ export default function HomePage() {
                   </div>
 
                   <div
-                    className={`order-0 relative col-span-7 mt-8 flex flex-col lg:mt-0`}
+                    className={`order-0 relative col-span-7 mt-7 flex flex-col lg:mt-1`}
                   >
                     <div className="relative flex items-center">
                       <h2 className="bg-gradient-to-r from-blue-500 to-teal-400 bg-clip-text text-3xl font-semibold text-transparent md:text-3xl lg:text-6xl">
@@ -266,7 +249,16 @@ export default function HomePage() {
         </motion.div>
       </section>
 
-      <animated.div ref={ref} style={springs} className="mb-[14rem] mt-[2rem]">
+      <motion.div
+          initial={{ y: 30, opacity: 0 }}
+          whileInView={{
+            y: 0,
+            opacity: 1,
+            transition: { duration: 0.7, delay: 0.4 },
+          }}
+          className="mb-[14rem] mt-[2rem]"
+        >
+          
         <h2 className="animate-flip-up text-center text-3xl font-semibold capitalize text-white animate-normal animate-once animate-ease-in lg:text-7xl dark:text-white">
           Frequently Asked{" "}
           <span className="bg-gradient-to-r from-blue-500 to-teal-400 bg-clip-text text-transparent">
@@ -335,7 +327,7 @@ export default function HomePage() {
             </div>
           </section>
         </div>
-      </animated.div>
+        </motion.div>
 
       <div className="lg:px-30 my-15 relative mx-auto flex h-auto w-full max-w-screen-xl flex-row items-center justify-start rounded-lg bg-gradient-to-br from-neutral-900/90 to-neutral-900/50 p-1 shadow-md ring-4 ring-blue-500 lg:my-40 lg:h-56">
         <div className="flex w-full flex-col items-center justify-center py-5 text-center lg:mx-4 lg:w-auto lg:flex-none lg:p-7 lg:py-16 lg:text-left">
