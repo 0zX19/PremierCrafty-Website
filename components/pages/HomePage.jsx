@@ -183,7 +183,7 @@ export default function HomePage() {
                   <div
                     className={cn(
                       "col-span-5",
-                      `${isEven ? "" : "lg:order-2"}`,
+                      `${isEven ? "" : "lg:order-1"}`,
                     )}
                   >
                     <Image
@@ -250,15 +250,14 @@ export default function HomePage() {
       </section>
 
       <motion.div
-          initial={{ y: 30, opacity: 0 }}
-          whileInView={{
-            y: 0,
-            opacity: 1,
-            transition: { duration: 0.7, delay: 0.4 },
-          }}
-          className="mb-[14rem] mt-[2rem]"
-        >
-          
+        initial={{ y: 30, opacity: 0 }}
+        whileInView={{
+          y: 0,
+          opacity: 1,
+          transition: { duration: 0.7, delay: 0.4 },
+        }}
+        className="mb-[14rem] mt-[2rem]"
+      >
         <h2 className="animate-flip-up text-center text-3xl font-semibold capitalize text-white animate-normal animate-once animate-ease-in lg:text-7xl dark:text-white">
           Frequently Asked{" "}
           <span className="bg-gradient-to-r from-blue-500 to-teal-400 bg-clip-text text-transparent">
@@ -327,7 +326,7 @@ export default function HomePage() {
             </div>
           </section>
         </div>
-        </motion.div>
+      </motion.div>
 
       <div className="lg:px-30 my-15 relative mx-auto flex h-auto w-full max-w-screen-xl flex-row items-center justify-start rounded-lg bg-gradient-to-br from-neutral-900/90 to-neutral-900/50 p-1 shadow-md ring-4 ring-blue-500 lg:my-40 lg:h-56">
         <div className="flex w-full flex-col items-center justify-center py-5 text-center lg:mx-4 lg:w-auto lg:flex-none lg:p-7 lg:py-16 lg:text-left">

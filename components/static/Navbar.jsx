@@ -53,7 +53,7 @@ export default function Navbar() {
             <Link href="/" className="flex items-center space-x-3 text-center">
               <Image
                 alt=""
-                src="/img/crafty.png"
+                src="/img/crafty.webp"
                 className="h-12 w-12 rounded-full"
                 width="1000"
                 height="1000"
@@ -91,7 +91,7 @@ export default function Navbar() {
                   alt=""
                   width="24"
                   height="24"
-                  src="/img/discord.png"
+                  src="/img/discord.webp"
                   className={`h-6 w-6 cursor-pointer`}
                 />
               </Link>
@@ -103,7 +103,7 @@ export default function Navbar() {
                   alt=""
                   width="24"
                   height="24"
-                  src="/img/paypalnew.png"
+                  src="/img/paypalnew.webp"
                   className={`h-6 w-6 cursor-pointer`}
                 />
               </Link>
@@ -115,7 +115,7 @@ export default function Navbar() {
                   alt=""
                   width="24"
                   height="24"
-                  src="/img/question.png"
+                  src="/img/question.webp"
                   className={`h-6 w-6 cursor-pointer`}
                 />
               </Link>
@@ -211,7 +211,7 @@ export default function Navbar() {
                       width="33"
                       height="33"
                       className="icon-glow mr-2 rounded-full"
-                      src="/img/crafty.png"
+                      src="/img/crafty.webp"
                     />
 
                     <h1 className="ml-1 text-lg font-extrabold">

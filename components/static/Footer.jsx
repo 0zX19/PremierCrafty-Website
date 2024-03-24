@@ -18,7 +18,7 @@ export default function Footer({ userBot, userCreateBy }) {
                 alt=""
                 width="428"
                 height="128"
-                src="/img/crafty.png"
+                src="/img/crafty.webp"
                 className="w-12 rounded-full lg:max-w-20"
               />
               <span className="text-xl font-bold text-white lg:text-2xl">

@@ -11,7 +11,7 @@ export default function AboutCrafty() {
             <Image
               height="500"
               width="500"
-              src="/img/crafty.png"
+              src="/img/crafty.webp"
               alt="crafty-img"
             />
           </div>
@@ -33,7 +33,7 @@ export default function AboutCrafty() {
             alt=""
             width="600"
             height="600"
-            src="/img/crafty.png"
+            src="/img/crafty.webp"
             className="rounded-full"
           />
         </div>
@@ -45,7 +45,7 @@ export default function AboutCrafty() {
             alt=""
             width="600"
             height="600"
-            src="/img/crafty.png"
+            src="/img/crafty.webp"
             className="rounded-full"
           />
         </div>

@@ -517,7 +517,7 @@ code.embed-code {
   height: 100%;
   z-index: 999999;
   background-color: #000000;
-  background-image: url("/img/crafty.png");
+  background-image: url("/img/crafty.webp");
   background-repeat: no-repeat;
   background-position: center;
   background-attachment: fixed;

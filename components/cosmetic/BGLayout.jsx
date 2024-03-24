@@ -10,7 +10,7 @@ export default function BGLayout() {
           alt=""
           width="600"
           height="600"
-          src="/img/crafty.png"
+          src="/img/crafty.webp"
           className="rounded-full"
         />
       </div>
@@ -20,7 +20,7 @@ export default function BGLayout() {
           alt=""
           width="600"
           height="600"
-          src="/img/crafty.png"
+          src="/img/crafty.webp"
           className="rounded-full"
         />
       </div>

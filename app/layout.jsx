@@ -31,7 +31,7 @@ export const metadata = {
   description,
   icons: [
     {
-      url: "/img/crafty.png",
+      url: "/img/crafty.webp",
       sizes: "128x128",
       type: "image/png",
     },
