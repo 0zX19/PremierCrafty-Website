@@ -2,11 +2,9 @@
 
 import icons from "@/lib/list_icons";
 import stats from "@/lib/list_stats";
-import { animated, useInView } from "@react-spring/web";
 import Image from "next/image";
 import Link from "next/link";
 import Type from "../Type";
-import Type_stats from "../Type_stats";
 import { cn } from "@/lib/utils";
 import {
   Accordion,
@@ -17,23 +15,6 @@ import {
 import { motion, useAnimation } from "framer-motion";
 
 export default function HomePage() {
-  const [ref, springs] = useInView(
-    () => ({
-      from: {
-        opacity: 0,
-        y: 100,
-      },
-      to: {
-        opacity: 1,
-        y: 0,
-      },
-      delay: 1000,
-    }),
-    {
-      rootMargin: "-40% 0%",
-    },
-  );
-
   return (
     <div className="mb-[16rem] mt-[8rem]">
       <div className="relative mx-auto mb-[7rem] grid grid-flow-row grid-cols-1 flex-col items-center py-6 sm:grid-flow-col sm:grid-cols-1 sm:py-5 md:grid-rows-1 md:flex-row md:px-5">
@@ -109,62 +90,102 @@ export default function HomePage() {
           </div>
         </div>
       </div>
-      <animated.div ref={ref} style={springs}>
-        <div className="relative mx-auto grid max-w-screen-xl grid-flow-row grid-cols-1 flex-col items-center py-20 sm:grid-flow-col sm:grid-cols-1 sm:py-5 md:grid-rows-1 md:flex-row md:px-5">
-          <div className="flex flex-col items-center justify-center">
-            <div className="rounded-xl bg-gradient-to-br from-neutral-900 to-neutral-900 p-5 ring-4 ring-blue-500">
-              <div className="">
-                <h1 className="animateHeader mt-2 text-left text-lg font-semibold text-white/90">
-                  Premier Crafty is a Market Server for your discord server and
-                  user needs, we also provide other services such as Top Up
-                  Diamond Mobile Legend and Premium App, please check the
-                  Product Category to see some of the services we provide. Some
-                  of the provisions that we apply include:
-                </h1>
-                <div className="mx-auto mt-6 flex justify-center">
-                  <span className="inline-block h-1 w-40 rounded-full bg-blue-500" />
-                  <span className="mx-1 inline-block h-1 w-3 rounded-full bg-blue-500" />
-                  <span className="inline-block h-1 w-1 rounded-full bg-blue-500" />
-                </div>
-                <div className="mt-5 list-inside text-left font-semibold text-white">
-                  <p className="py-2">
-                    1. Store open from 9 a.m to 10 p.m (GMT+7)
-                  </p>
-                  <p className="py-2">
-                    2. Open{" "}
-                    <Link
-                      target="_blank"
-                      href="https://discord.com/channels/921023335356313600/921033756209451018"
-                    >
-                      <span className="text-indigo-500">⁠⠇🎫.ticket</span>{" "}
-                    </Link>
-                    to ask about product or ordered.
-                  </p>
-                  <p className="py-2">
-                    3. If you Open{" "}
-                    <Link
-                      target="_blank"
-                      href="https://discord.com/channels/921023335356313600/921033756209451018"
-                    >
-                      <span className="text-indigo-500">⁠⠇🎫.ticket</span>{" "}
-                    </Link>
-                    outside working hours, our staff wil reply in next day or on
-                    duty hours.
-                  </p>
-                  <p className="py-2">
-                    4. Premier Crafty reject all bots for project spamming,
-                    scamming, raiding etc
-                  </p>
-                </div>
+
+      <motion.div
+        initial={{ y: 30, opacity: 0 }}
+        whileInView={{
+          y: 0,
+          opacity: 1,
+          transition: { duration: 0.7, delay: 0.4 },
+        }}
+        className="relative mx-auto grid max-w-screen-xl grid-flow-row grid-cols-1 flex-col items-center py-20 sm:grid-flow-col sm:grid-cols-1 sm:py-5 md:grid-rows-1 md:flex-row md:px-5"
+      >
+        <div className="flex flex-col items-center justify-center">
+          <div className="rounded-xl bg-gradient-to-br from-neutral-900 to-neutral-900 p-5 ring-4 ring-blue-500">
+            <div className="">
+              <h1 className="animateHeader mt-2 text-left text-lg font-semibold text-white/90">
+                Premier Crafty is a Market Server for your discord server and
+                user needs, we also provide other services such as Top Up
+                Diamond Mobile Legend and Premium App, please check the Product
+                Category to see some of the services we provide. Some of the
+                provisions that we apply include:
+              </h1>
+              <div className="mx-auto mt-6 flex justify-center">
+                <span className="inline-block h-1 w-40 rounded-full bg-blue-500" />
+                <span className="mx-1 inline-block h-1 w-3 rounded-full bg-blue-500" />
+                <span className="inline-block h-1 w-1 rounded-full bg-blue-500" />
+              </div>
+              <div className="mt-5 list-inside text-left font-semibold text-white">
+                <p className="py-2">
+                  1. Store open from 9 a.m to 10 p.m (GMT+7)
+                </p>
+                <p className="py-2">
+                  2. Open{" "}
+                  <Link
+                    target="_blank"
+                    href="https://discord.com/channels/921023335356313600/921033756209451018"
+                  >
+                    <span className="text-indigo-500">⁠⠇🎫.ticket</span>{" "}
+                  </Link>
+                  to ask about product or ordered.
+                </p>
+                <p className="py-2">
+                  3. If you Open{" "}
+                  <Link
+                    target="_blank"
+                    href="https://discord.com/channels/921023335356313600/921033756209451018"
+                  >
+                    <span className="text-indigo-500">⁠⠇🎫.ticket</span>{" "}
+                  </Link>
+                  outside working hours, our staff wil reply in next day or on
+                  duty hours.
+                </p>
+                <p className="py-2">
+                  4. Premier Crafty reject all bots for project spamming,
+                  scamming, raiding etc
+                </p>
               </div>
             </div>
           </div>
         </div>
-      </animated.div>
+      </motion.div>
+
+      <section className="mb-[10rem] mt-[15rem]">
+        <motion.div
+          initial={{ y: 30, opacity: 0 }}
+          whileInView={{
+            y: 0,
+            opacity: 1,
+            transition: { duration: 0.7, delay: 0.4 },
+          }}
+          className="mx-auto max-w-screen-xl px-4 md:px-8"
+        >
+          <div className="mx-auto max-w-2xl text-center">
+            <h3 className="text-4xl font-semibold text-white sm:text-4xl lg:text-4xl">
+              CRAFTING YOUR DREAM with PREMIER CRAFTY. SOLVING with HEART.
+            </h3>
+          </div>
+          <div className="mt-12">
+            <ul className="flex flex-col items-center justify-center gap-4 sm:flex-row">
+              {stats.map((item, idx) => (
+                <li
+                  key={idx}
+                  className="duration-400 duration-400 relative w-full transform rounded-lg bg-gray-800 px-9 py-4 text-center transition hover:-translate-y-1 sm:w-auto"
+                >
+                  <h4 className="text-4xl font-semibold text-white">
+                    {item.data}
+                  </h4>
+                  <p className="mt-3 font-medium text-gray-400">{item.title}</p>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </motion.div>
+      </section>
 
       <div className="wrapper">
         <div className="wrapper container mx-auto">
-          <div className="content pt-30 relative mx-auto lg:pt-48">
+          <div className="content pt-30 relative mx-auto lg:pt-42">
             {icons.map(({ title, image, description }, i) => {
               const alt = title.toLowerCase().replace(" ", "_") + "_image";
               const isEven = i % 2 === 0;
@@ -178,7 +199,7 @@ export default function HomePage() {
                     opacity: 1,
                     transition: { duration: 0.7, delay: 0.4 },
                   }}
-                  className="image-alignment 3xl:px-0 flex grid-flow-row-dense grid-cols-12 flex-col gap-20 px-4 pb-32 selection:animate-fade-up selection:animate-delay-1000 md:px-10 lg:grid lg:items-center lg:pb-48 "
+                  className="image-alignment 3xl:px-0 flex grid-flow-row-dense grid-cols-12 flex-col gap-20 px-4 pb-32 selection:animate-fade-up selection:animate-delay-1000 md:px-10 lg:grid lg:items-center lg:pb-46 "
                 >
                   <div
                     className={cn(
@@ -215,39 +236,6 @@ export default function HomePage() {
           </div>
         </div>
       </div>
-
-      <section className="py-28">
-        <motion.div
-          initial={{ y: 30, opacity: 0 }}
-          whileInView={{
-            y: 0,
-            opacity: 1,
-            transition: { duration: 0.7, delay: 0.4 },
-          }}
-          className="mx-auto max-w-screen-xl px-4 md:px-8"
-        >
-          <div className="mx-auto max-w-2xl text-center">
-            <h3 className="text-4xl font-semibold text-white sm:text-4xl lg:text-4xl">
-              <Type_stats />
-            </h3>
-          </div>
-          <div className="mt-12">
-            <ul className="flex flex-col items-center justify-center gap-4 sm:flex-row">
-              {stats.map((item, idx) => (
-                <li
-                  key={idx}
-                  className="duration-400 duration-400 relative w-full transform rounded-lg bg-gray-800 px-9 py-4 text-center transition hover:-translate-y-1 sm:w-auto"
-                >
-                  <h4 className="text-4xl font-semibold text-white">
-                    {item.data}
-                  </h4>
-                  <p className="mt-3 font-medium text-gray-400">{item.title}</p>
-                </li>
-              ))}
-            </ul>
-          </div>
-        </motion.div>
-      </section>
 
       <motion.div
         initial={{ y: 30, opacity: 0 }}

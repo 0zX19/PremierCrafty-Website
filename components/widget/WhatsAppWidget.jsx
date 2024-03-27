@@ -138,7 +138,7 @@ const WhatsAppWidget = () => {
           type="button"
           className="rounded-full bg-green-500 p-2 text-white lg:p-3"
         >
-          <FaWhatsapp className="h-8 w-8 lg:h-8 lg:w-8" />
+          <FaWhatsapp className="h-8 w-8 lg:h-9 lg:w-9" />
         </button>
       </div>
     </div>
