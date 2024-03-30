@@ -28,7 +28,7 @@ export default function Footer({ userBot, userCreateBy }) {
                 </span>
               </span>
             </div>
-            <div className="copyright mt-5 text-xs font-semibold text-white opacity-75 lg:text-xl">
+            <div className="copyright mt-5 text-md font-semibold text-white opacity-75 lg:text-xl">
               Copyright &copy; {new Date().getFullYear()}{" "}
               <Link
                 href="https://discord.gg/CV5WQuWf9G"
@@ -158,7 +158,7 @@ export default function Footer({ userBot, userCreateBy }) {
               Social Media
             </span>
 
-            <div className="grid h-full w-full grid-cols-2 items-center justify-center gap-2 sm:grid-cols-6">
+            <div className="grid h-full w-full grid-cols-3 items-center justify-center gap-2 sm:grid-cols-6">
               {SocialMedia.map(({ content2, image, link }, index) => {
                 return (
                   <div
@@ -176,7 +176,7 @@ export default function Footer({ userBot, userCreateBy }) {
                           width={128}
                           height={128}
                           src={image}
-                          className={`fa-lg h-9 w-9 text-white`}
+                          className={`fa-lg h-10 w-10 text-white`}
                         />
                       </Tippy>
                     </Link>
