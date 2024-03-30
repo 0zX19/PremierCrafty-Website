@@ -150,7 +150,7 @@ export default function HomePage() {
         </div>
       </motion.div>
 
-      <section className="mb-[10rem] mt-[15rem]">
+      <section className="mb-[14rem] mt-[14rem]">
         <motion.div
           initial={{ y: 30, opacity: 0 }}
           whileInView={{
