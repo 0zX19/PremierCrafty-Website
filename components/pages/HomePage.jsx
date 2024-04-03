@@ -185,7 +185,7 @@ export default function HomePage() {
 
       <div className="wrapper">
         <div className="wrapper container mx-auto">
-          <div className="content pt-30 relative mx-auto lg:pt-42">
+          <div className="content pt-30 lg:pt-42 relative mx-auto">
             {icons.map(({ title, image, description }, i) => {
               const alt = title.toLowerCase().replace(" ", "_") + "_image";
               const isEven = i % 2 === 0;
@@ -199,7 +199,7 @@ export default function HomePage() {
                     opacity: 1,
                     transition: { duration: 0.7, delay: 0.4 },
                   }}
-                  className="image-alignment 3xl:px-0 flex grid-flow-row-dense grid-cols-12 flex-col gap-20 px-4 pb-32 selection:animate-fade-up selection:animate-delay-1000 md:px-10 lg:grid lg:items-center lg:pb-46 "
+                  className="image-alignment 3xl:px-0 lg:pb-46 flex grid-flow-row-dense grid-cols-12 flex-col gap-20 px-4 pb-32 selection:animate-fade-up selection:animate-delay-1000 md:px-10 lg:grid lg:items-center "
                 >
                   <div
                     className={cn(

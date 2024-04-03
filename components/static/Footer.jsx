@@ -28,7 +28,7 @@ export default function Footer({ userBot, userCreateBy }) {
                 </span>
               </span>
             </div>
-            <div className="copyright mt-5 text-md font-semibold text-white opacity-75 lg:text-xl">
+            <div className="copyright text-md mt-5 font-semibold text-white opacity-75 lg:text-xl">
               Copyright &copy; {new Date().getFullYear()}{" "}
               <Link
                 href="https://discord.gg/CV5WQuWf9G"
