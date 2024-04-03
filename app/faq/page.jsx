@@ -9,7 +9,6 @@ import { motion, useAnimation } from "framer-motion";
 
 export default function FAQs() {
   return (
-    <div className="mb-[10rem] mt-[10rem]">
       <motion.div
         initial={{ y: 30, opacity: 0 }}
         whileInView={{
@@ -88,6 +87,5 @@ export default function FAQs() {
           </section>
         </div>
       </motion.div>
-    </div>
   );
 }
