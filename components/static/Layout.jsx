@@ -28,7 +28,7 @@ export default function Layout({
         defaultTheme: "blue",
       }}
     >
-      <main className="relative z-50 w-full min-w-[23rem] scroll-smooth border-t-4 border-color_custom-800 bg-[#0f0f0f] sm:z-50 md:z-50 lg:z-50">
+      <main className="relative z-50 w-full min-w-[23rem] scroll-smooth border-t-2 border-color_custom-800 bg-[#0f0f0f] sm:z-50 md:z-50 lg:z-50">
         <Preloader load={isLoading} />
         <div className="h-full w-full" hidden={isLoading}>
           {/* Background Component */}
