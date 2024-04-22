@@ -189,7 +189,7 @@ export default function PageContactUs() {
         <span className="inline-block h-1 w-1 rounded-full bg-blue-500" />
       </div>
 
-      <h3 className="mx-auto mt-6 max-w-2xl animate-flip-up text-center text-2xl font-semibold text-white animate-normal animate-once animate-ease-in lg:text-4xl dark:text-gray-300">
+      <h3 className="mx-auto mt-6 max-w-2xl animate-flip-up text-center text-2xl font-semibold text-white animate-normal animate-once animate-ease-in lg:text-4xl dark:text-white">
         Fill up the form below to send us a message.
       </h3>
 
@@ -224,7 +224,7 @@ export default function PageContactUs() {
                         name="name"
                         id="first_name"
                         placeholder="e.g.,Andri"
-                        className="w-full rounded-lg border-2 border-blue-300 p-2 px-3 py-2 text-black focus:border-transparent focus:outline-none focus:ring-2 focus:ring-indigo-500 dark:border-blue-300 dark:bg-white"
+                        className="w-full rounded-lg border-2 border-blue-300 p-2 px-3 py-2 text-black focus:border-transparent focus:outline-none focus:ring-2 focus:ring-indigo-500 dark:border-blue-300  dark:bg-white"
                         {...register("first_name", {
                           required: true,
                         })}
