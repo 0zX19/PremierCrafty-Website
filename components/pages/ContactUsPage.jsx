@@ -178,7 +178,7 @@ export default function PageContactUs() {
   };
 
   return (
-    <div className="mb-[20rem] mt-[10rem]">
+    <div className="mb-[20rem] mt-[15rem]">
       <h1 className="animate-flip-up text-center text-3xl font-semibold capitalize text-white animate-normal animate-once animate-ease-in lg:text-5xl dark:text-white">
         Contact Us
       </h1>
@@ -193,7 +193,7 @@ export default function PageContactUs() {
         Fill up the form below to send us a message.
       </h3>
 
-      <div className="mt-[8rem] flex w-full items-center">
+      <div className="mt-[15rem] flex w-full items-center">
         <div className="mx-auto mb-10 w-full max-w-xl">
           {sendTimeout && (
             <Alert
