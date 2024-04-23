@@ -29,28 +29,14 @@ export default function HomePage() {
             <div className="leading-tighter mb-2 w-max rounded-lg bg-white bg-gradient-to-r from-blue-500 to-teal-400 bg-cover px-3 text-2xl font-extrabold tracking-tighter text-white shadow-lg drop-shadow-lg hover:text-white md:text-4xl dark:bg-white">
               <Type />
             </div>
-            <motion.div
-              initial={{ y: 100, opacity: 0 }}
-              animate={{
-                y: 0,
-                opacity: 1,
-                transition: {
-                  duration: 0.8,
-                  delay: 0.6,
-                  type: "spring",
-                  stiffness: 200,
-                },
-              }}
-              className="leading-tighter mb-4 mt-4 text-xl tracking-tighter text-gray-300 antialiased"
-            >
-              <p className="font-semibold text-gray-300">
+            <div className="leading-tighter mb-4 mt-4 text-xl tracking-tighter text-gray-300 antialiased">
+              <div className="font-semibold text-gray-300">
                 Welcome to Premier Crafty. Crafting your needed with heart.
                 Available for building Discord Server, Bots Discord, Website
                 Design, etc. More to know about Premier Crafty? Join our discord
                 server, click Link below!
-              </p>
-            </motion.div>
-
+              </div>
+            </div>
             <div className="flex flex-col justify-start space-y-5 sm:flex-row sm:space-x-4 sm:space-y-0">
               <Link target="_blank" href="https://discord.gg/GYNcxGSQ4B">
                 <button className="inline-flex h-12 animate-shimmer items-center justify-center rounded-md border border-blue-500 bg-[linear-gradient(110deg,#000103,45%,#1e2631,55%,#000103)] bg-[length:200%_100%] px-6 font-medium text-slate-400 transition-colors focus:outline-none focus:ring-2 focus:ring-slate-400 focus:ring-offset-2 focus:ring-offset-blue-500">
