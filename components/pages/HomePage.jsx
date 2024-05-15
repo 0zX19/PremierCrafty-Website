@@ -230,9 +230,9 @@ export default function HomePage() {
           opacity: 1,
           transition: { duration: 0.7, delay: 0.4 },
         }}
-        className="mb-[14rem] mt-[2rem]"
+        className="mb-[23rem] mt-[13rem]"
       >
-        <h2 className="animate-flip-up text-center text-3xl font-semibold capitalize text-white animate-normal animate-once animate-ease-in lg:text-7xl dark:text-white">
+        <h2 className="animate-flip-up text-center text-4xl font-semibold capitalize text-white animate-normal animate-once animate-ease-in lg:text-7xl dark:text-white">
           Frequently Asked{" "}
           <span className="bg-gradient-to-r from-blue-500 to-teal-400 bg-clip-text text-transparent">
             Questions
@@ -257,7 +257,7 @@ export default function HomePage() {
                   <AccordionItem value="item-1">
                     <AccordionTrigger>What is Source Code?</AccordionTrigger>
                     <AccordionContent>
-                      <p className="text-white/50">
+                      <p className="text-white/70">
                         Source Code is a pure code that has been made in such a
                         way and its logic by the{" "}
                         <span className="text-purple-600 hover:underline dark:text-purple-500">
@@ -276,7 +276,7 @@ export default function HomePage() {
                       Can I get a source code?
                     </AccordionTrigger>
                     <AccordionContent>
-                      <p className="text-white/50">
+                      <p className="text-white/70">
                         Of course you can, you can request to get a source code
                         if you buy a discord bot product that we sell. And also
                         you must obey the applicable regulations if you want to
@@ -289,7 +289,7 @@ export default function HomePage() {
                       Are there additional costs if you take the source code?
                     </AccordionTrigger>
                     <AccordionContent>
-                      <p className="text-white/50">
+                      <p className="text-white/70">
                         There, you can ask further questions on the ticket that
                         you will make later.
                       </p>

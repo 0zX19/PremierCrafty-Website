@@ -52,7 +52,7 @@ export default async function Ourbot() {
           </div>
         </div>
 
-        <div className="mt-5 grid h-auto grid-cols-1 place-content-center items-center justify-evenly justify-items-center gap-5 rounded-lg duration-300 ease-out md:grid-cols-2 lg:mt-0 lg:grid-cols-3 lg:items-start">
+        <div className="mt-5 grid h-auto grid-cols-1 place-content-center items-center justify-evenly justify-items-center gap-5 rounded-lg duration-300 ease-out md:grid-cols-2 lg:mt-0 lg:grid-cols-2 lg:items-start">
           {userBot2.map(({ name, description, image, invite: link }, index) => {
             const alt = name.toLowerCase().replace(" ", "_") + "_image";
 
