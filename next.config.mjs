@@ -23,6 +23,8 @@ const nextConfig = withPWA({
     remotePatterns: [
       { hostname: "cdn.discordapp.com", protocol: "https" },
       { hostname: "media.discordapp.net", protocol: "https" },
+      { hostname: "api.uifaces.co", protocol: "https" },
+      { hostname: "randomuser.me", protocol: "https" },
       { hostname: "imgur.com" },
     ],
   },

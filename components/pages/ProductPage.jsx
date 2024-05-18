@@ -154,7 +154,7 @@ export default function Product() {
       </div>
       <div className="grid grid-cols-1 gap-3 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-3">
         <div className="flex aspect-square h-fit flex-col rounded bg-neutral-800/10 bg-clip-border text-white shadow-md hover:bg-neutral-800/20">
-          <div className="h-90 relative mx-4 mt-4 overflow-hidden rounded-xl bg-neutral-800/10 bg-clip-border text-white shadow-xl shadow-cyan-400 hover:bg-neutral-800/20">
+          <div className="h-90 relative mx-4 mt-4 overflow-hidden rounded-xl bg-neutral-800/10 bg-clip-border text-white shadow-xl drop-shadow-md hover:bg-neutral-800/20">
             <Image
               src="/img/productserverbuilder.jpg"
               alt="Card Image"
@@ -183,7 +183,7 @@ export default function Product() {
         </div>
 
         <div className="relative flex aspect-square flex-col rounded bg-neutral-800/10 bg-clip-border text-white shadow-md hover:bg-neutral-800/20">
-          <div className="h-90 relative mx-4 mt-4 overflow-hidden rounded-xl bg-neutral-800/10 bg-clip-border text-white shadow-xl shadow-cyan-400 hover:bg-neutral-800/20">
+          <div className="h-90 relative mx-4 mt-4 overflow-hidden rounded-xl bg-neutral-800/10 bg-clip-border text-white shadow-xl drop-shadow-md hover:bg-neutral-800/20">
             <Image
               src="/img/welcomeimage.jpg"
               alt="Card Image"
@@ -215,7 +215,7 @@ export default function Product() {
         </div>
 
         <div className="relative flex aspect-square flex-col rounded bg-neutral-800/10 bg-clip-border text-white shadow-md hover:bg-neutral-800/20">
-          <div className="h-90 relative mx-4 mt-4 overflow-hidden rounded-xl bg-neutral-800/10 bg-clip-border text-white shadow-xl shadow-cyan-400 hover:bg-neutral-800/20">
+          <div className="h-90 relative mx-4 mt-4 overflow-hidden rounded-xl bg-neutral-800/10 bg-clip-border text-white shadow-xl drop-shadow-md hover:bg-neutral-800/20">
             <Image
               src="/img/invitetracker.jpg"
               alt="Card Image"
@@ -247,7 +247,7 @@ export default function Product() {
         </div>
 
         <div className="relative flex aspect-square flex-col rounded bg-neutral-800/10 bg-clip-border text-white shadow-md hover:bg-neutral-800/20">
-          <div className="h-90 relative mx-4 mt-4 overflow-hidden rounded-xl bg-neutral-800/10 bg-clip-border text-white shadow-xl shadow-cyan-400 hover:bg-neutral-800/20">
+          <div className="h-90 relative mx-4 mt-4 overflow-hidden rounded-xl bg-neutral-800/10 bg-clip-border text-white shadow-xl drop-shadow-md hover:bg-neutral-800/20">
             <Image
               src="/img/levelingbot.jpg"
               alt="Card Image"
@@ -276,7 +276,7 @@ export default function Product() {
         </div>
 
         <div className="relative flex aspect-square flex-col rounded bg-neutral-800/10 bg-clip-border text-white shadow-md hover:bg-neutral-800/20">
-          <div className="h-90 relative mx-4 mt-4 overflow-hidden rounded-xl bg-neutral-800/10 bg-clip-border text-white shadow-xl shadow-cyan-400 hover:bg-neutral-800/20">
+          <div className="h-90 relative mx-4 mt-4 overflow-hidden rounded-xl bg-neutral-800/10 bg-clip-border text-white shadow-xl drop-shadow-md hover:bg-neutral-800/20">
             <Image
               src="/img/owocash.jpg"
               alt="Card Image"
@@ -305,7 +305,7 @@ export default function Product() {
         </div>
 
         <div className="relative flex aspect-square flex-col rounded bg-neutral-800/10 bg-clip-border text-white shadow-md hover:bg-neutral-800/20">
-          <div className="h-90 relative mx-4 mt-4 overflow-hidden rounded-xl bg-neutral-800/10 bg-clip-border text-white shadow-xl shadow-cyan-400 hover:bg-neutral-800/20">
+          <div className="h-90 relative mx-4 mt-4 overflow-hidden rounded-xl bg-neutral-800/10 bg-clip-border text-white shadow-xl drop-shadow-md hover:bg-neutral-800/20">
             <Image
               src="/img/giveawaysbot.jpg"
               alt="Card Image"

@@ -3,9 +3,11 @@
 import icons from "@/lib/list_icons";
 import stats from "@/lib/list_stats";
 import Image from "next/image";
+import testimonials from "@/lib/testimonials";
 import Link from "next/link";
 import Type from "../Type";
 import { cn } from "@/lib/utils";
+import { useState } from "react";
 import {
   Accordion,
   AccordionContent,
@@ -15,6 +17,8 @@ import {
 import { motion, useAnimation } from "framer-motion";
 
 export default function HomePage() {
+  const [currentTestimonial, setCurrentTestimonial] = useState(0);
+
   return (
     <div className="mb-[16rem] mt-[8rem]">
       <div className="relative mx-auto mb-[7rem] grid grid-flow-row grid-cols-1 flex-col items-center py-6 sm:grid-flow-col sm:grid-cols-1 sm:py-5 md:grid-rows-1 md:flex-row md:px-5">
@@ -223,6 +227,64 @@ export default function HomePage() {
         </div>
       </div>
 
+      <section className="mb-[22rem] mt-[17rem]">
+        <div className="mx-auto max-w-screen-2xl px-4 md:px-20">
+          <div className="mx-auto max-w-4xl text-center">
+            {/* <h3 className="pb-6 font-semibold text-indigo-600">
+              What people are saying
+            </h3> */}
+            <h2 className="mt-[3rem] mb-[2rem] text-center text-4xl font-semibold capitalize lg:text-7xl bg-gradient-to-r from-blue-500 to-teal-400 bg-clip-text text-transparent">
+              public testifying about our works
+            </h2>
+            <ul>
+              {testimonials.map((item, idx) =>
+                currentTestimonial == idx ? (
+                  <li key={idx}>
+                    <figure>
+                      <blockquote>
+                        <p className="text-xl font-semibold text-white sm:text-2xl">
+                          “{item.quote}“
+                        </p>
+                      </blockquote>
+                      <div className="mt-6">
+                        <Image
+                          alt={" "}
+                          height={500}
+                          width={500}
+                          draggable="false"
+                          loading="lazy"
+                          src={item.avatar}
+                          className="w-16 h-16 mx-auto rounded-full"
+                        />
+                        <div className="mt-3">
+                          <span className="block font-semibold text-gray-500">
+                            {item.name}
+                          </span>
+                        </div>
+                      </div>
+                    </figure>
+                  </li>
+                ) : (
+                  ""
+                ),
+              )}
+            </ul>
+          </div>
+          <div className="mt-9">
+            <ul className="flex justify-center gap-x-3">
+              {testimonials.map((item, idx) => (
+                <li key={idx}>
+                  <button
+                    className={`h-2.5 w-2.5 rounded-full ring-indigo-600 ring-offset-2 duration-150 focus:ring ${currentTestimonial == idx ? "bg-indigo-600" : "bg-gray-300"}`}
+                    onClick={() => setCurrentTestimonial(idx)}
+                  ></button>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </div>
+      </section>
+
       <motion.div
         initial={{ y: 30, opacity: 0 }}
         whileInView={{
@@ -230,7 +292,7 @@ export default function HomePage() {
           opacity: 1,
           transition: { duration: 0.7, delay: 0.4 },
         }}
-        className="mb-[23rem] mt-[13rem]"
+        className="mb-[22rem] mt-[17rem]"
       >
         <h2 className="animate-flip-up text-center text-4xl font-semibold capitalize text-white animate-normal animate-once animate-ease-in lg:text-7xl dark:text-white">
           Frequently Asked{" "}

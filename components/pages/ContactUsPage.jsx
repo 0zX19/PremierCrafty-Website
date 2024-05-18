@@ -9,6 +9,10 @@ import { useEffect, useRef, useState } from "react";
 import { useForm } from "react-hook-form";
 import { Input } from "../ui/input";
 import { Textarea } from "../ui/textarea";
+import Image from "next/image";
+import Link from "next/link";
+import SocialMedia from "@/lib/ListFooter/list_social_media";
+import Tippy from "@tippyjs/react";
 
 const getWindowDimensions = () => {
   const { innerWidth: width, innerHeight: height } =
@@ -91,8 +95,14 @@ export default function PageContactUs() {
       return;
     }
 
-    const { first_name, last_name, discord_username, discord_id, message } =
-      data;
+    const {
+      email,
+      first_name,
+      last_name,
+      discord_username,
+      discord_id,
+      message,
+    } = data;
     const fullname = `${first_name} ${last_name}`;
 
     const profileUser = {
@@ -103,19 +113,24 @@ export default function PageContactUs() {
 
     const fields = [
       {
+        name: "Email",
+        value: email,
+        inline: false,
+      },
+      {
         name: "Full Name",
         value: fullname,
-        inline: true,
+        inline: false,
       },
       {
         name: "Discord Username",
         value: discord_username,
-        inline: true,
+        inline: false,
       },
       {
         name: "Discord ID",
         value: discord_id,
-        inline: true,
+        inline: false,
       },
       {
         name: "Message",
@@ -178,184 +193,253 @@ export default function PageContactUs() {
   };
 
   return (
-    <div className="mb-[20rem] mt-[15rem]">
-      <h1 className="animate-flip-up text-center text-3xl font-semibold capitalize text-white animate-normal animate-once animate-ease-in lg:text-5xl dark:text-white">
-        Contact Us
-      </h1>
-
-      <div className="mx-auto mt-6 flex justify-center">
-        <span className="inline-block h-1 w-40 rounded-full bg-blue-500" />
-        <span className="mx-1 inline-block h-1 w-3 rounded-full bg-blue-500" />
-        <span className="inline-block h-1 w-1 rounded-full bg-blue-500" />
+    <div className="mb-[10rem] mt-[15rem]">
+      <div className="mb-12 flex w-full flex-col text-center">
+        <h1 className="animate-flip-up text-center text-3xl font-semibold capitalize text-white animate-normal animate-once animate-ease-in lg:text-5xl dark:text-white">
+          Contact Us
+        </h1>
+        <p className="mx-auto text-base leading-relaxed lg:w-2/3">
+          Fill up the form below to send us a message.
+        </p>
       </div>
+      <div className="relative mx-auto mb-[7rem] grid grid-flow-row grid-cols-1 flex-col items-center py-6 sm:grid-flow-col sm:grid-cols-1 sm:py-5 md:grid-rows-1 md:flex-row md:px-5">
+        <div className="container relative mx-auto flex flex-col-reverse gap-5 px-5 py-6 lg:grid lg:grid-cols-2">
+          <div className="undrag animation-timing-function mx-auto w-full animate-fade-left rounded-xl shadow-md drop-shadow-md animate-alternate animate-fill-backwards animate-once animate-ease-in-out">
+            <div className="flex w-full items-center">
+              <div className="mx-auto mb-10 w-full max-w-xl">
+                <div className="rounded-md bg-white py-1 text-white shadow-sm">
+                  <div className="m-5 lg:m-7">
+                    <form id="form" onSubmit={handleSubmit(onSubmitForm)}>
+                      <div className="mb-6 grid w-full gap-5">
+                        <div className="grid w-full grid-rows-1 gap-5 md:grid-cols-2">
+                          <div className="w-full">
+                            <Label
+                              htmlFor="fname"
+                              className="mb-2 block text-sm text-black after:text-color_custom-400 after:content-['*']"
+                            >
+                              First Name
+                            </Label>
+                            <Input
+                              type="text"
+                              required
+                              autoComplete="off"
+                              name="name"
+                              id="first_name"
+                              placeholder="e.g.,Andri"
+                              className="w-full rounded-lg border-2 border-blue-300 p-2 px-3 py-2 text-black focus:border-transparent focus:outline-none focus:ring-2 focus:ring-indigo-500 dark:border-blue-300  dark:bg-white"
+                              {...register("first_name", {
+                                required: true,
+                              })}
+                            />
+                          </div>
+                          <div className="w-full">
+                            <Label
+                              htmlFor="lname"
+                              className="mb-2 block text-sm text-black after:text-color_custom-400 after:content-['*']"
+                            >
+                              Last Name
+                            </Label>
+                            <Input
+                              type="text"
+                              required
+                              autoComplete="off"
+                              name="last_name"
+                              id="lname"
+                              placeholder="Hermawan"
+                              className="w-full rounded-lg border-2 border-blue-300 p-2 px-3 py-2 text-black focus:border-transparent focus:outline-none focus:ring-2 focus:ring-indigo-500 dark:border-blue-300 dark:bg-white"
+                              {...register("last_name", { required: true })}
+                            />
+                          </div>
+                        </div>
+                        <div className="w-full">
+                          <Label
+                            htmlFor="email"
+                            className="mb-2 block text-sm text-black after:text-color_custom-400 after:content-['*']"
+                          >
+                            Email
+                          </Label>
+                          <Input
+                            type="text"
+                            required
+                            autoComplete="off"
+                            name="email"
+                            id="email"
+                            placeholder="chevlax.ab@gmail.com"
+                            className="w-full rounded-lg border-2 border-blue-300 p-2 px-3 py-2 text-black focus:border-transparent focus:outline-none focus:ring-2 focus:ring-indigo-500 dark:border-blue-300  dark:bg-white"
+                            {...register("email", {
+                              required: true,
+                            })}
+                          />
+                        </div>
+                        <div className="w-full">
+                          <Label
+                            htmlFor="discord_username"
+                            className="mb-2 block text-sm text-black after:text-color_custom-400 after:content-['*']"
+                          >
+                            Discord Username
+                          </Label>
+                          <Input
+                            type="text"
+                            required
+                            autoComplete="off"
+                            name="discord_username"
+                            id="discord_username"
+                            placeholder="andrihermawan"
+                            className="w-full rounded-lg border-2 border-blue-300 p-2 px-3 py-2 text-black focus:border-transparent focus:outline-none focus:ring-2 focus:ring-indigo-500 dark:border-blue-300 dark:bg-white"
+                            {...register("discord_username", {
+                              required: true,
+                            })}
+                          />
+                        </div>
+                        <div className="w-full">
+                          <Label
+                            htmlFor="discord_id"
+                            className="mb-2 block text-sm text-black after:text-color_custom-400 after:content-['*']"
+                          >
+                            Discord ID
+                          </Label>
+                          <Input
+                            type="text"
+                            required
+                            autoComplete="off"
+                            name="discord_id"
+                            id="discord_id"
+                            placeholder="Example: 795708124442918913"
+                            className="w-full rounded-lg border-2 border-blue-300 p-2 px-3 py-2 text-black focus:border-transparent focus:outline-none focus:ring-2 focus:ring-indigo-500 dark:border-blue-300 dark:bg-white"
+                            {...register("discord_id", { required: true })}
+                          />
+                        </div>
+                      </div>
 
-      <h3 className="mx-auto mt-6 max-w-2xl animate-flip-up text-center text-2xl font-semibold text-white animate-normal animate-once animate-ease-in lg:text-4xl dark:text-white">
-        Fill up the form below to send us a message.
-      </h3>
+                      <div className="mb-6 h-full">
+                        <Label
+                          htmlFor="message"
+                          className="mb-2 block text-sm text-black after:text-color_custom-400 after:content-['*']"
+                        >
+                          Message
+                        </Label>
+                        <Textarea
+                          rows="5"
+                          name="message"
+                          id="message"
+                          placeholder="Type here..."
+                          className="w-full rounded-lg border-2 border-blue-300 bg-white p-2 px-3 py-2 text-black focus:border-transparent focus:outline-none focus:ring-2 focus:ring-indigo-500 dark:border-blue-300 dark:bg-white"
+                          required
+                          {...register("message", { required: true })}
+                        />
+                      </div>
 
-      <div className="mt-[15rem] flex w-full items-center">
-        <div className="mx-auto mb-10 w-full max-w-xl">
-          {sendTimeout && (
-            <Alert
-              icon={sendMessage.icon}
-              severity={sendMessage.severity}
-              className="absolute top-[21rem] w-full max-w-xl"
-            >
-              {sendMessage.message}
-            </Alert>
-          )}
+                      <div className="flex justify-center">
+                        <HCaptcha
+                          custom
+                          reCaptchaCompat
+                          sitekey={process.env.KEY_SITE}
+                          ref={captchaRef}
+                          onError={(err) => {
+                            setToken(null);
+                            setValid(false);
+                            setAlertCaptcha(true);
+                          }}
+                          onChalExpired={() => {
+                            setToken(null);
+                            setValid(false);
+                            setAlertCaptcha(true);
+                          }}
+                          onVerify={(token) => {
+                            setToken(token);
+                            setValid(true);
+                            setAlertCaptcha(false);
+                          }}
+                          onExpire={() => {
+                            setToken(null);
+                            setValid(false);
+                            setAlertCaptcha(true);
+                          }}
+                          size="normal"
+                        />
+                      </div>
 
-          <div className="rounded-md bg-white py-1 text-white shadow-sm">
-            <div className="m-5 lg:m-7">
-              <form id="form" onSubmit={handleSubmit(onSubmitForm)}>
-                <div className="mb-6 grid w-full gap-5">
-                  <div className="grid w-full grid-rows-1 gap-5 md:grid-cols-2">
-                    <div className="w-full">
-                      <Label
-                        htmlFor="fname"
-                        className="mb-2 block text-sm text-black after:text-color_custom-400 after:content-['*']"
+                      <div
+                        className="flex justify-center"
+                        hidden={!alertCaptcha}
                       >
-                        First Name
-                      </Label>
-                      <Input
-                        type="text"
-                        required
-                        autoComplete="off"
-                        name="name"
-                        id="first_name"
-                        placeholder="e.g.,Andri"
-                        className="w-full rounded-lg border-2 border-blue-300 p-2 px-3 py-2 text-black focus:border-transparent focus:outline-none focus:ring-2 focus:ring-indigo-500 dark:border-blue-300  dark:bg-white"
-                        {...register("first_name", {
-                          required: true,
-                        })}
-                      />
-                    </div>
-                    <div className="w-full">
-                      <Label
-                        htmlFor="lname"
-                        className="mb-2 block text-sm text-black after:text-color_custom-400 after:content-['*']"
+                        {alertCaptcha && (
+                          <Alert
+                            icon={<XIcon />}
+                            className={`h-[3rem] w-auto sm:w-[19rem]`}
+                            severity="error"
+                          >
+                            Please complete the captcha
+                          </Alert>
+                        )}
+                      </div>
+                      <div className="flex justify-center">
+                        {sendTimeout && (
+                          <Alert
+                            icon={sendMessage.icon}
+                            severity={sendMessage.severity}
+                            className={`h-[3rem] w-auto sm:w-[19rem]`}
+                          >
+                            {sendMessage.message}
+                          </Alert>
+                        )}
+                      </div>
+
+                      <div className={cn("mb-6 mt-6", !alertCaptcha && "mt-3")}>
+                        <button
+                          type="submit"
+                          className="lg:px-13 mt-2 w-full animate-shimmer items-center justify-between rounded-lg border-blue-500 bg-[linear-gradient(110deg,#000103,45%,#1e2631,55%,#000103)] bg-[length:200%_100%] px-6 py-4 font-medium text-white transition-colors focus:outline-none focus:ring-2 focus:ring-slate-400 focus:ring-offset-2 focus:ring-offset-blue-500 lg:py-4"
+                        >
+                          Send Message
+                        </button>
+                      </div>
+                    </form>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div className="flex animate-fade-right flex-col animate-alternate animate-fill-backwards animate-once animate-ease-in-out">
+            <h1 className="animate-flip-up text-center text-3xl font-semibold capitalize text-white animate-normal animate-once animate-ease-in lg:text-4xl dark:text-white">
+              How can we help you ?
+            </h1>
+
+            <div className="mx-auto mt-6 flex justify-center">
+              <span className="inline-block h-1 w-40 rounded-full bg-blue-500" />
+              <span className="mx-1 inline-block h-1 w-3 rounded-full bg-blue-500" />
+              <span className="inline-block h-1 w-1 rounded-full bg-blue-500" />
+            </div>
+
+            <div class="mt-8 w-full p-2 pt-8 text-center">
+              <div className="col-span-1">
+                <div className="grid grid-cols-3 place-items-center sm:grid-cols-3">
+                  {SocialMedia.map(({ content2, image, link }, index) => {
+                    return (
+                      <div
+                        key={index}
+                        className="aspect-video place-items-center rounded-lg bg-blue-100 p-2 shadow-md drop-shadow-md hover:bg-teal-200"
                       >
-                        Last Name
-                      </Label>
-                      <Input
-                        type="text"
-                        required
-                        autoComplete="off"
-                        name="last_name"
-                        id="lname"
-                        placeholder="Hermawan"
-                        className="w-full rounded-lg border-2 border-blue-300 p-2 px-3 py-2 text-black focus:border-transparent focus:outline-none focus:ring-2 focus:ring-indigo-500 dark:border-blue-300 dark:bg-white"
-                        {...register("last_name", { required: true })}
-                      />
-                    </div>
-                  </div>
-                  <div className="w-full">
-                    <Label
-                      htmlFor="discord_username"
-                      className="mb-2 block text-sm text-black after:text-color_custom-400 after:content-['*']"
-                    >
-                      Discord User
-                    </Label>
-                    <Input
-                      type="text"
-                      required
-                      autoComplete="off"
-                      name="discord_username"
-                      id="discord_username"
-                      placeholder="@andrihermawan"
-                      className="w-full rounded-lg border-2 border-blue-300 p-2 px-3 py-2 text-black focus:border-transparent focus:outline-none focus:ring-2 focus:ring-indigo-500 dark:border-blue-300 dark:bg-white"
-                      {...register("discord_username", { required: true })}
-                    />
-                  </div>
-                  <div className="w-full">
-                    <Label
-                      htmlFor="discord_id"
-                      className="mb-2 block text-sm text-black after:text-color_custom-400 after:content-['*']"
-                    >
-                      Discord User ID
-                    </Label>
-                    <Input
-                      type="text"
-                      required
-                      autoComplete="off"
-                      name="discord_id"
-                      id="discord_id"
-                      placeholder="795708124442918913"
-                      className="w-full rounded-lg border-2 border-blue-300 p-2 px-3 py-2 text-black focus:border-transparent focus:outline-none focus:ring-2 focus:ring-indigo-500 dark:border-blue-300 dark:bg-white"
-                      {...register("discord_id", { required: true })}
-                    />
-                  </div>
+                        <Link target="_blank" href={link} key={index}>
+                          <Tippy
+                            content={content2}
+                            animation="shift-away"
+                            arrow={true}
+                          >
+                            <Image
+                              alt=""
+                              width={128}
+                              height={128}
+                              src={image}
+                              className={`fa-lg h-10 w-10 text-white`}
+                            />
+                          </Tippy>
+                        </Link>
+                      </div>
+                    );
+                  })}
                 </div>
-
-                <div className="mb-6 h-full">
-                  <Label
-                    htmlFor="message"
-                    className="mb-2 block text-sm text-black after:text-color_custom-400 after:content-['*']"
-                  >
-                    Message
-                  </Label>
-                  <Textarea
-                    rows="5"
-                    name="message"
-                    id="message"
-                    placeholder="Type here..."
-                    className="w-full rounded-lg border-2 border-blue-300 bg-white p-2 px-3 py-2 text-black focus:border-transparent focus:outline-none focus:ring-2 focus:ring-indigo-500 dark:border-blue-300 dark:bg-white"
-                    required
-                    {...register("message", { required: true })}
-                  />
-                </div>
-
-                <div className="flex justify-center">
-                  <HCaptcha
-                    custom
-                    reCaptchaCompat
-                    sitekey={process.env.KEY_SITE}
-                    ref={captchaRef}
-                    onError={(err) => {
-                      setToken(null);
-                      setValid(false);
-                      setAlertCaptcha(true);
-                    }}
-                    onChalExpired={() => {
-                      setToken(null);
-                      setValid(false);
-                      setAlertCaptcha(true);
-                    }}
-                    onVerify={(token) => {
-                      setToken(token);
-                      setValid(true);
-                      setAlertCaptcha(false);
-                    }}
-                    onExpire={() => {
-                      setToken(null);
-                      setValid(false);
-                      setAlertCaptcha(true);
-                    }}
-                    size="normal"
-                  />
-                </div>
-
-                <div className="flex justify-center" hidden={!alertCaptcha}>
-                  {alertCaptcha && (
-                    <Alert
-                      icon={<XIcon />}
-                      className={`h-[3rem] w-auto sm:w-[19rem]`}
-                      severity="error"
-                    >
-                      Please complete the captcha
-                    </Alert>
-                  )}
-                </div>
-
-                <div className={cn("mb-6 mt-6", !alertCaptcha && "mt-3")}>
-                  <button
-                    type="submit"
-                    className="lg:px-13 mt-2 w-full animate-shimmer items-center justify-between rounded-lg border-blue-500 bg-[linear-gradient(110deg,#000103,45%,#1e2631,55%,#000103)] bg-[length:200%_100%] px-6 py-4 font-medium text-white transition-colors focus:outline-none focus:ring-2 focus:ring-slate-400 focus:ring-offset-2 focus:ring-offset-blue-500 lg:py-4"
-                  >
-                    Send Message
-                  </button>
-                </div>
-              </form>
+              </div>
             </div>
           </div>
         </div>

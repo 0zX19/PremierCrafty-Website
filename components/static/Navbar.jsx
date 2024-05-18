@@ -97,18 +97,6 @@ export default function Navbar() {
               </Link>
             </li>
 
-            <li className="relative hidden h-11 w-11 cursor-pointer items-center justify-center gap-x-2 rounded-xl bg-gradient-to-tl from-color_custom-500 to-color_custom-700 py-2.5 font-medium text-white shadow-lg shadow-color_custom-600/20 drop-shadow-md transition-all duration-200 hover:opacity-80 custom_navbar_2:flex">
-              <Link href="https://www.paypal.com/paypalme/andrih1997">
-                <Image
-                  alt=""
-                  width="24"
-                  height="24"
-                  src="/img/paypalnew.webp"
-                  className={`h-6 w-6 cursor-pointer`}
-                />
-              </Link>
-            </li>
-
             <li className="relative hidden h-11 w-11 cursor-pointer items-center justify-center gap-x-2 rounded-xl bg-gradient-to-tl from-color_custom-500 to-color_custom-700 py-2.5 font-medium text-white shadow-lg shadow-color_custom-600/20 drop-shadow-md transition-all duration-200 hover:opacity-80 custom_navbar_1:flex">
               <Link href="/faq">
                 <Image
