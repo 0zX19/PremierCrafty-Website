@@ -43,8 +43,8 @@ export default function HomePage() {
             </div>
             <div className="flex flex-col justify-start space-y-5 sm:flex-row sm:space-x-4 sm:space-y-0">
               <Link target="_blank" href="https://discord.gg/GYNcxGSQ4B">
-                <button className="inline-flex h-12 animate-shimmer items-center justify-center rounded-md border border-blue-500 bg-[linear-gradient(110deg,#000103,45%,#1e2631,55%,#000103)] bg-[length:200%_100%] px-6 font-medium text-slate-400 transition-colors focus:outline-none focus:ring-2 focus:ring-slate-400 focus:ring-offset-2 focus:ring-offset-blue-500">
-                  <Image
+              <button className="transition ease-out delay-120 hover:-translate-y-1 hover:scale-110 duration-300 inline-flex items-center justify-center px-6 py-3.5 text-indigo-500 bg-indigo-50 border shadow-md focus:shadow-none rounded-lg hover:bg-indigo-100 active:bg-indigo-300">
+                <Image
                     alt=""
                     width={50}
                     height={50}
@@ -52,11 +52,11 @@ export default function HomePage() {
                     className="mr-2 h-5 w-5"
                   />
                   Join Our Server
-                </button>
+              </button>
               </Link>
               <Link target="_blank" href="/faq">
-                <button className="inline-flex h-12 animate-shimmer items-center justify-center rounded-md border border-blue-500 bg-[linear-gradient(110deg,#000103,45%,#1e2631,55%,#000103)] bg-[length:200%_100%] px-6 font-medium text-slate-400 transition-colors focus:outline-none focus:ring-2 focus:ring-slate-400 focus:ring-offset-2 focus:ring-offset-blue-500">
-                  <Image
+              <button className="transition ease-out delay-120 hover:-translate-y-1 hover:scale-110 duration-300 inline-flex items-center justify-center px-6 py-3.5 text-indigo-500 bg-indigo-50 border shadow-md focus:shadow-none rounded-lg hover:bg-indigo-100 active:bg-indigo-300">
+                <Image
                     alt=""
                     width={50}
                     height={50}
@@ -64,7 +64,7 @@ export default function HomePage() {
                     className="mr-2 h-5 w-5"
                   />
                   FAQs
-                </button>
+              </button>
               </Link>
             </div>
           </div>
