@@ -43,8 +43,8 @@ export default function HomePage() {
             </div>
             <div className="flex flex-col justify-start space-y-5 sm:flex-row sm:space-x-4 sm:space-y-0">
               <Link target="_blank" href="https://discord.gg/GYNcxGSQ4B">
-              <button className="transition ease-out delay-120 hover:-translate-y-1 hover:scale-110 duration-300 inline-flex items-center justify-center px-6 py-3.5 text-indigo-500 bg-indigo-50 border shadow-md focus:shadow-none rounded-lg hover:bg-indigo-100 active:bg-indigo-300">
-                <Image
+                <button className="duration-400 inline-flex transform items-center justify-center rounded-lg border bg-indigo-50 px-6 py-3.5 font-semibold text-indigo-500 shadow-md transition hover:-translate-y-1 hover:bg-indigo-100 focus:shadow-none active:bg-indigo-300">
+                  <Image
                     alt=""
                     width={50}
                     height={50}
@@ -52,11 +52,11 @@ export default function HomePage() {
                     className="mr-2 h-5 w-5"
                   />
                   Join Our Server
-              </button>
+                </button>
               </Link>
               <Link target="_blank" href="/faq">
-              <button className="transition ease-out delay-120 hover:-translate-y-1 hover:scale-110 duration-300 inline-flex items-center justify-center px-6 py-3.5 text-indigo-500 bg-indigo-50 border shadow-md focus:shadow-none rounded-lg hover:bg-indigo-100 active:bg-indigo-300">
-                <Image
+                <button className="duration-400 inline-flex transform items-center justify-center rounded-lg border bg-indigo-50 px-6 py-3.5 font-semibold text-indigo-500 shadow-md transition hover:-translate-y-1 hover:bg-indigo-100 focus:shadow-none active:bg-indigo-300">
+                  <Image
                     alt=""
                     width={50}
                     height={50}
@@ -64,7 +64,7 @@ export default function HomePage() {
                     className="mr-2 h-5 w-5"
                   />
                   FAQs
-              </button>
+                </button>
               </Link>
             </div>
           </div>
@@ -140,7 +140,7 @@ export default function HomePage() {
         </div>
       </motion.div>
 
-      <section className="mb-[14rem] mt-[14rem]">
+      <section className="mb-[22rem] mt-[17rem]">
         <motion.div
           initial={{ y: 30, opacity: 0 }}
           whileInView={{
@@ -152,20 +152,24 @@ export default function HomePage() {
         >
           <div className="mx-auto max-w-2xl text-center">
             <h3 className="text-4xl font-semibold text-white sm:text-4xl lg:text-4xl">
-              CRAFTING YOUR DREAM with PREMIER CRAFTY. SOLVING with HEART.
+              CRAFTING YOUR DREAM with{" "}
+              <span className="bg-gradient-to-r from-blue-500 to-teal-400 bg-clip-text text-transparent">
+                PREMIER CRAFTY
+              </span>
+              . SOLVING with HEART.
             </h3>
           </div>
           <div className="mt-12">
-            <ul className="flex flex-col items-center justify-center gap-4 sm:flex-row">
+            <ul className="flex flex-col items-center justify-center gap-6 sm:flex-row">
               {stats.map((item, idx) => (
                 <li
                   key={idx}
-                  className="duration-400 duration-400 relative w-full transform rounded-lg bg-gray-800 px-9 py-4 text-center transition hover:-translate-y-1 sm:w-auto"
+                  className="duration-400 relative w-full transform rounded-lg bg-indigo-50 px-10 py-4 text-center transition hover:-translate-y-1 hover:bg-indigo-100 active:bg-indigo-300 sm:w-auto"
                 >
-                  <h4 className="text-4xl font-semibold text-white">
+                  <h4 className="text-4xl font-semibold text-indigo-500">
                     {item.data}
                   </h4>
-                  <p className="mt-3 font-medium text-gray-400">{item.title}</p>
+                  <p className="mt-3 font-medium text-gray-500">{item.title}</p>
                 </li>
               ))}
             </ul>
@@ -175,7 +179,7 @@ export default function HomePage() {
 
       <div className="wrapper">
         <div className="wrapper container mx-auto">
-          <div className="content pt-30 lg:pt-42 relative mx-auto">
+          <div className="content pt-30 lg:pt-53 relative mx-auto">
             {icons.map(({ title, image, description }, i) => {
               const alt = title.toLowerCase().replace(" ", "_") + "_image";
               const isEven = i % 2 === 0;
@@ -187,9 +191,9 @@ export default function HomePage() {
                   whileInView={{
                     y: 0,
                     opacity: 1,
-                    transition: { duration: 0.7, delay: 0.4 },
+                    transition: { duration: 0.7, delay: 0.6 },
                   }}
-                  className="image-alignment 3xl:px-0 lg:pb-46 flex grid-flow-row-dense grid-cols-12 flex-col gap-20 px-4 pb-32 selection:animate-fade-up selection:animate-delay-1000 md:px-10 lg:grid lg:items-center "
+                  className="image-alignment 3xl:px-0 lg:pb-50 gap-25 flex grid-flow-row-dense grid-cols-12 flex-col px-6 pb-32 selection:animate-fade-up selection:animate-delay-1000 md:px-10 lg:grid lg:items-center "
                 >
                   <div
                     className={cn(
@@ -230,11 +234,11 @@ export default function HomePage() {
       <section className="mb-[22rem] mt-[17rem]">
         <div className="mx-auto max-w-screen-2xl px-4 md:px-20">
           <div className="mx-auto max-w-4xl text-center">
-            {/* <h3 className="pb-6 font-semibold text-indigo-600">
-              What people are saying
-            </h3> */}
-            <h2 className="mt-[3rem] mb-[2rem] text-center text-4xl font-semibold capitalize lg:text-7xl bg-gradient-to-r from-blue-500 to-teal-400 bg-clip-text text-transparent">
-              public testifying about our works
+            <h2 className="mb-[2rem] mt-[3rem] text-center text-4xl font-semibold capitalize text-white shadow-black lg:text-7xl">
+              public testifying about{" "}
+              <span className="bg-gradient-to-r from-blue-500 to-teal-400 bg-clip-text text-transparent">
+                our works
+              </span>
             </h2>
             <ul>
               {testimonials.map((item, idx) =>
@@ -254,7 +258,7 @@ export default function HomePage() {
                           draggable="false"
                           loading="lazy"
                           src={item.avatar}
-                          className="w-16 h-16 mx-auto rounded-full"
+                          className="mx-auto h-16 w-16 rounded-full"
                         />
                         <div className="mt-3">
                           <span className="block font-semibold text-gray-500">
@@ -294,7 +298,7 @@ export default function HomePage() {
         }}
         className="mb-[22rem] mt-[17rem]"
       >
-        <h2 className="animate-flip-up text-center text-4xl font-semibold capitalize text-white animate-normal animate-once animate-ease-in lg:text-7xl dark:text-white">
+        <h2 className="animate-flip-up text-center text-4xl font-semibold capitalize text-white shadow-black animate-normal animate-once animate-ease-in lg:text-7xl dark:text-white">
           Frequently Asked{" "}
           <span className="bg-gradient-to-r from-blue-500 to-teal-400 bg-clip-text text-transparent">
             Questions
@@ -308,7 +312,7 @@ export default function HomePage() {
         </div>
 
         <div className="relative mx-auto grid max-w-screen-xl grid-flow-row grid-cols-1 flex-col items-center py-20 sm:grid-flow-col sm:grid-cols-1 sm:py-5 md:grid-rows-1 md:flex-row md:px-5">
-          <section className="w-full rounded-lg bg-gradient-to-br from-neutral-900/90 to-neutral-900/50 ring-4 ring-blue-500">
+          <section className="w-full rounded-lg bg-gradient-to-br from-neutral-900 to-neutral-900 ring-4 ring-blue-500">
             <div className="container mx-auto flex flex-col justify-center px-4 py-8 md:p-8">
               <p className="mb-8 mt-4 text-gray-400 dark:text-gray-400">
                 FAQs Source Code
@@ -364,15 +368,16 @@ export default function HomePage() {
         </div>
       </motion.div>
 
-      <div className="lg:px-30 my-15 relative mx-auto flex h-auto w-full max-w-screen-xl flex-row items-center justify-start rounded-lg bg-gradient-to-br from-neutral-900/90 to-neutral-900/50 p-1 shadow-md ring-4 ring-blue-500 lg:my-40 lg:h-56">
+      <div className="lg:px-30 my-15 relative mx-auto flex h-auto w-full max-w-screen-xl flex-row items-center justify-start rounded-lg bg-gradient-to-br from-neutral-900 to-neutral-900 p-1 shadow-md shadow-black ring-4 ring-blue-500 lg:my-40 lg:h-56">
         <div className="flex w-full flex-col items-center justify-center py-5 text-center lg:mx-4 lg:w-auto lg:flex-none lg:p-7 lg:py-16 lg:text-left">
-          <Image
-            alt="banner3"
-            width={500}
-            height={500}
-            src="/img/banner3.webp"
+          <iframe
+            src="https://discord.com/widget?id=921023335356313600&theme=dark"
+            width="430"
+            height="500"
+            allowtransparency="true"
+            sandbox="allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts"
             className="mb-5 rounded-xl shadow-xl shadow-black lg:hidden"
-          />
+          ></iframe>
           <div className="line-clamp-5 text-3xl font-semibold text-white lg:text-2xl">
             Join Our Discord and get informations about Our Products.
           </div>
@@ -381,7 +386,7 @@ export default function HomePage() {
           </p>
           <div className="mt-5 flex flex-col justify-start space-y-5 sm:flex-row sm:space-x-4 sm:space-y-0">
             <Link target="_blank" href="https://discord.gg/GYNcxGSQ4B">
-              <button className="inline-flex h-12 animate-shimmer items-center justify-center rounded-md border border-blue-500 bg-[linear-gradient(110deg,#000103,45%,#1e2631,55%,#000103)] bg-[length:200%_100%] px-7 font-medium text-slate-400 shadow-lg drop-shadow-lg transition-colors focus:outline-none focus:ring-2 focus:ring-slate-400 focus:ring-offset-2 focus:ring-offset-blue-500">
+              <button className="duration-400 inline-flex transform items-center justify-center rounded-lg border bg-indigo-50 px-6 py-3.5 font-semibold text-indigo-500 shadow-md transition hover:-translate-y-1 hover:bg-indigo-100 focus:shadow-none active:bg-indigo-300">
                 <Image
                   alt=""
                   width={50}
@@ -392,15 +397,33 @@ export default function HomePage() {
                 Start Joining Our Discord
               </button>
             </Link>
+            <Link target="_blank" href="/faq">
+              <button className="duration-400 inline-flex transform items-center justify-center rounded-lg border bg-indigo-50 px-6 py-3.5 font-semibold text-indigo-500 shadow-md transition hover:-translate-y-1 hover:bg-indigo-100 focus:shadow-none active:bg-indigo-300">
+                <Image
+                  alt=""
+                  width={50}
+                  height={50}
+                  src="/img/question.webp"
+                  className="mr-2 h-5 w-5"
+                />
+                FAQs
+              </button>
+            </Link>
+            <Link target="_blank" href="/contactus">
+              <button className="duration-400 inline-flex transform items-center justify-center rounded-lg border bg-indigo-50 px-6 py-3.5 font-semibold text-indigo-500 shadow-md transition hover:-translate-y-1 hover:bg-indigo-100 focus:shadow-none active:bg-indigo-300">
+                🗯️ Contact Us
+              </button>
+            </Link>
           </div>
         </div>
-        <Image
-          alt="banner3"
-          width={500}
-          height={500}
-          src="/img/banner3.webp"
+        <iframe
+          src="https://discord.com/widget?id=921023335356313600&theme=dark"
+          width="350"
+          height="500"
+          allowtransparency="true"
+          sandbox="allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts"
           className="perspective-right pointer-events-auto mx-auto hidden w-auto rounded-xl shadow-xl shadow-blue-500 ring-4 ring-blue-300 md:max-w-[500px] lg:block lg:w-full"
-        />
+        ></iframe>
       </div>
     </div>
   );

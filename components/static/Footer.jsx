@@ -9,8 +9,8 @@ const NavItemsFilter = NavItems.filter((a) => a.name !== "Home");
 
 export default function Footer({ userBot, userCreateBy }) {
   return (
-    <footer className="pb-15 lg:pb-15 sm:pb-15 mx-auto w-full p-3 py-10 pt-10 sm:pt-10 md:pb-10 md:pt-10 lg:pt-10">
-      <div className="mx-auto pt-10 md:mx-auto">
+    <footer className="pb-15 drop-blur-md lg:pb-15 sm:pb-15 mx-auto w-full bg-gradient-to-br from-neutral-900 to-neutral-900 p-3 py-10 pt-10 backdrop-blur-md sm:pt-10 md:pb-10 md:pt-10 lg:pt-10">
+      <div className="mx-auto pt-5 md:mx-auto">
         <div className="mx-auto grid grid-cols-1 gap-x-11 gap-y-11 md:mx-auto md:grid-cols-6 lg:grid-cols-4">
           <div className="col-span-2">
             <div className="flex items-center space-x-5">
@@ -133,12 +133,12 @@ export default function Footer({ userBot, userCreateBy }) {
               Accepted Payment Method
             </span>
 
-            <div className="grid h-full w-full grid-cols-3 items-center justify-center gap-2 sm:grid-cols-6">
+            <div className="grid h-full w-full grid-cols-3 items-center justify-center gap-2 sm:grid-cols-7">
               {paymentMethods.map(({ content, image }, i) => {
                 return (
                   <div
                     key={i}
-                    className="flex aspect-video items-center justify-center rounded-lg bg-blue-100 p-2 hover:bg-teal-200"
+                    className="flex aspect-video items-center justify-center rounded-lg bg-blue-100 p-2 hover:bg-indigo-300"
                   >
                     <Tippy
                       content={content}
@@ -158,12 +158,12 @@ export default function Footer({ userBot, userCreateBy }) {
               Social Media
             </span>
 
-            <div className="grid h-full w-full grid-cols-3 items-center justify-center gap-2 sm:grid-cols-6">
+            <div className="grid h-full w-full grid-cols-5 items-center justify-center gap-2 sm:grid-cols-7">
               {SocialMedia.map(({ content2, image, link }, index) => {
                 return (
                   <div
                     key={index}
-                    className="flex aspect-video items-center justify-center rounded-lg bg-blue-100 p-2 hover:bg-teal-200"
+                    className="flex aspect-video items-center justify-center rounded-lg bg-blue-100 p-2 hover:bg-indigo-300"
                   >
                     <Link target="_blank" href={link} key={index}>
                       <Tippy

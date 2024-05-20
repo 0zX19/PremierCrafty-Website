@@ -204,7 +204,7 @@ export default function PageContactUs() {
       </div>
       <div className="relative mx-auto mb-[7rem] grid grid-flow-row grid-cols-1 flex-col items-center py-6 sm:grid-flow-col sm:grid-cols-1 sm:py-5 md:grid-rows-1 md:flex-row md:px-5">
         <div className="container relative mx-auto flex flex-col-reverse gap-5 px-5 py-6 lg:grid lg:grid-cols-2">
-          <div className="undrag animation-timing-function mx-auto w-full animate-fade-left rounded-xl shadow-md drop-shadow-md animate-alternate animate-fill-backwards animate-once animate-ease-in-out">
+          <div className="undrag animation-timing-function mx-auto w-full animate-fade-left rounded-xl animate-alternate animate-fill-backwards animate-once animate-ease-in-out">
             <div className="flex w-full items-center">
               <div className="mx-auto mb-10 w-full max-w-xl">
                 <div className="rounded-md bg-white py-1 text-white shadow-sm">
@@ -386,12 +386,28 @@ export default function PageContactUs() {
                       </div>
 
                       <div className={cn("mb-6 mt-6", !alertCaptcha && "mt-3")}>
-                        <button
-                          type="submit"
-                          className="lg:px-13 mt-2 w-full animate-shimmer items-center justify-between rounded-lg border-blue-500 bg-[linear-gradient(110deg,#000103,45%,#1e2631,55%,#000103)] bg-[length:200%_100%] px-6 py-4 font-medium text-white transition-colors focus:outline-none focus:ring-2 focus:ring-slate-400 focus:ring-offset-2 focus:ring-offset-blue-500 lg:py-4"
-                        >
-                          Send Message
-                        </button>
+                        <div className="flex justify-end">
+                          <button
+                            type="submit"
+                            className="duration-400 inline-flex transform place-items-end rounded-lg border bg-indigo-50 px-10 py-3.5 text-indigo-500 shadow-md transition hover:-translate-y-1 hover:bg-indigo-100 focus:shadow-none active:bg-indigo-300"
+                          >
+                            Send Message
+                            <svg
+                              xmlns="http://www.w3.org/2000/svg"
+                              fill="none"
+                              viewBox="0 0 24 24"
+                              strokeWidth={1.5}
+                              stroke="currentColor"
+                              className="h-6 w-6"
+                            >
+                              <path
+                                strokeLinecap="round"
+                                strokeLinejoin="round"
+                                d="M6 12 3.269 3.125A59.769 59.769 0 0 1 21.485 12 59.768 59.768 0 0 1 3.27 20.875L5.999 12Zm0 0h7.5"
+                              />
+                            </svg>
+                          </button>
+                        </div>
                       </div>
                     </form>
                   </div>
@@ -411,7 +427,7 @@ export default function PageContactUs() {
               <span className="inline-block h-1 w-1 rounded-full bg-blue-500" />
             </div>
 
-            <div class="mt-8 w-full p-2 pt-8 text-center">
+            <div className="mt-8 w-full p-2 pt-8 text-center">
               <div className="col-span-1">
                 <div className="grid grid-cols-3 place-items-center sm:grid-cols-3">
                   {SocialMedia.map(({ content2, image, link }, index) => {
