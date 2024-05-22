@@ -1,4 +1,4 @@
-import { IconCustom } from "@/components/Icon";
+// import { IconCustom } from "@/components/Icon";
 import { Ourbots, getDataBot } from "@/lib/list_ourbot";
 import { OfficialBots, getDataBot2 } from "@/lib/list_officialbots";
 import Image from "next/image";
@@ -40,26 +40,24 @@ export default async function Ourbot() {
       <div className="py-20 pt-20" />
       {/* OFFICIAL SECTION */}
       <div className="container mx-auto px-6 py-10">
-        <div className="max-w-xl">
-          <h3 className="text-3xl font-semibold text-white sm:text-4xl">
-            OFFICIAL BOTS
-          </h3>
+        <h3 className="text-center text-3xl font-semibold text-white sm:text-4xl">
+          OFFICIAL BOTS
+        </h3>
 
-          <div className="mx-auto mt-2">
-            <span className="inline-block h-1 w-40 rounded-full bg-blue-500" />
-            <span className="mx-1 inline-block h-1 w-3 rounded-full bg-blue-500" />
-            <span className="inline-block h-1 w-1 rounded-full bg-blue-500" />
-          </div>
+        <div className="mx-auto mb-[4rem] mt-6 flex justify-center">
+          <span className="inline-block h-1 w-40 rounded-full bg-blue-500" />
+          <span className="mx-1 inline-block h-1 w-3 rounded-full bg-blue-500" />
+          <span className="inline-block h-1 w-1 rounded-full bg-blue-500" />
         </div>
 
-        <div className="mt-5 grid h-auto grid-cols-1 place-content-center items-center justify-evenly justify-items-center gap-5 rounded-lg duration-300 ease-out md:grid-cols-2 lg:mt-0 lg:grid-cols-2 lg:items-start">
+        <div className="mt-5 grid h-auto grid-cols-1 place-content-center items-center justify-evenly justify-items-center gap-5 rounded-lg duration-300 ease-out md:grid-cols-2 lg:mt-0 lg:grid-cols-3 lg:items-start">
           {userBot2.map(({ name, description, image, invite: link }, index) => {
             const alt = name.toLowerCase().replace(" ", "_") + "_image";
 
             return (
               <div
                 key={index}
-                className="w-auto place-content-center justify-evenly rounded-lg bg-zinc-600/10 p-4 shadow-lg transition-all duration-200 hover:bg-neutral-800/20 hover:shadow-xl vm:w-[19rem] md:w-[22rem] lg:w-[19rem] xl:w-[25rem] 2xl:w-[28rem]"
+                className="w-auto place-content-center justify-evenly rounded-lg bg-gradient-to-br from-neutral-900 to-neutral-900 p-4 shadow-lg transition-all duration-200 hover:shadow-xl vm:w-[19rem] md:w-[22rem] lg:w-[19rem] xl:w-[25rem] 2xl:w-[28rem]"
               >
                 <Link
                   href={link}
@@ -90,16 +88,10 @@ export default async function Ourbot() {
                 </div>
 
                 <Link target="_blank" rel="norefferer" href={link}>
-                  <div className="pointer-events-none mt-2 flex cursor-pointer items-center justify-between rounded-lg bg-gradient-to-r from-cyan-500 to-blue-500 px-4 py-2 text-center text-sm font-medium text-white transition-all duration-200 hover:bg-gradient-to-bl focus:outline-none focus:ring-4 focus:ring-cyan-300 dark:focus:ring-cyan-800">
-                    <BsBoxArrowRight className="mr-3" />
-                    Invite Our Bots
-                    <IconCustom
-                      aria-hidden="true"
-                      className="-mr-1 ml-2 h-4 w-4"
-                      fill="currentColor"
-                      viewBox="0 0 20 20"
-                      xmlns="http://www.w3.org/2000/svg"
-                    />
+                  <div className="flex justify-center">
+                    <button className="duration-400 inline-flex transform place-items-end rounded-lg border bg-indigo-50 px-10 py-3.5 font-semibold text-indigo-500 shadow-md transition hover:-translate-y-1 hover:bg-indigo-100 focus:shadow-none active:bg-indigo-300">
+                      Invite Our Bots
+                    </button>
                   </div>
                 </Link>
               </div>
@@ -109,17 +101,16 @@ export default async function Ourbot() {
       </div>
 
       <div className="py-20" />
-      <div className="max-w-xl">
-        <h3 className="text-3xl font-semibold text-white sm:text-4xl">
-          PARTICULAR
-        </h3>
+      <h3 className="text-center text-3xl font-semibold text-white sm:text-4xl">
+        PARTICULAR
+      </h3>
 
-        <div className="mx-auto mt-2">
-          <span className="inline-block h-1 w-40 rounded-full bg-blue-500" />
-          <span className="mx-1 inline-block h-1 w-3 rounded-full bg-blue-500" />
-          <span className="inline-block h-1 w-1 rounded-full bg-blue-500" />
-        </div>
+      <div className="mx-auto mb-[4rem] mt-6 flex justify-center">
+        <span className="inline-block h-1 w-40 rounded-full bg-blue-500" />
+        <span className="mx-1 inline-block h-1 w-3 rounded-full bg-blue-500" />
+        <span className="inline-block h-1 w-1 rounded-full bg-blue-500" />
       </div>
+
       <div className="place-content-center pb-2">
         <div className="mt-5 grid h-auto grid-cols-1 place-content-center items-center justify-evenly justify-items-center gap-5 rounded-lg duration-300 ease-out md:grid-cols-2 lg:mt-0 lg:grid-cols-3 lg:items-start">
           {userBot.map(({ name, description, image, invite: link }, index) => {
@@ -128,7 +119,7 @@ export default async function Ourbot() {
             return (
               <div
                 key={index}
-                className="w-auto place-content-center justify-evenly rounded-lg bg-zinc-600/10 p-4 shadow-lg transition-all duration-200 hover:bg-neutral-800/20 hover:shadow-xl vm:w-[19rem] md:w-[22rem] lg:w-[19rem] xl:w-[25rem] 2xl:w-[28rem]"
+                className="w-auto place-content-center justify-evenly rounded-lg bg-gradient-to-br from-neutral-900 to-neutral-900 p-4 shadow-lg transition-all duration-200 hover:shadow-xl vm:w-[19rem] md:w-[22rem] lg:w-[19rem] xl:w-[25rem] 2xl:w-[28rem]"
               >
                 <Link
                   href={link}
@@ -159,16 +150,10 @@ export default async function Ourbot() {
                 </p>
 
                 <Link target="_blank" rel="norefferer" href={link}>
-                  <div className="pointer-events-none mt-2 flex cursor-pointer items-center justify-between rounded-lg bg-gradient-to-r from-cyan-500 to-blue-500 px-4 py-2 text-center text-sm font-medium text-white transition-all duration-200 hover:bg-gradient-to-bl focus:outline-none focus:ring-4 focus:ring-cyan-300 dark:focus:ring-cyan-800">
-                    <BsBoxArrowRight className="mr-3" />
-                    Invite Our Bots
-                    <IconCustom
-                      aria-hidden="true"
-                      className="-mr-1 ml-2 h-4 w-4"
-                      fill="currentColor"
-                      viewBox="0 0 20 20"
-                      xmlns="http://www.w3.org/2000/svg"
-                    />
+                  <div className="flex justify-center">
+                    <button className="duration-400 inline-flex transform place-items-end rounded-lg border bg-indigo-50 px-10 py-3.5 font-semibold text-indigo-500 shadow-md transition hover:-translate-y-1 hover:bg-indigo-100 focus:shadow-none active:bg-indigo-300">
+                      Invite Our Bots
+                    </button>
                   </div>
                 </Link>
               </div>
