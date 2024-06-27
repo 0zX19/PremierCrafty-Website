@@ -49,7 +49,7 @@ export default function Product() {
 
         <div className="mt-10 grid h-auto w-full grid-cols-1 place-content-center items-center justify-evenly justify-items-center gap-10 rounded-lg duration-300 ease-out sm:grid-cols-2 md:grid-cols-2 lg:mt-0 lg:grid-cols-2 lg:items-start xl:grid-cols-2">
           {/* Public Bot */}
-          <div className="w-full max-w-lg overflow-hidden rounded bg-gradient-to-br from-neutral-900 to-neutral-900 shadow-lg">
+          <div className="w-full max-w-lg overflow-hidden bg-gradient-to-br from-neutral-900 to-neutral-900 shadow-lg rounded-lg">
             <div className="h-66 relative mx-4 mt-4 overflow-hidden rounded-xl">
               <Image
                 src="/img/cloudvps.png"
@@ -93,7 +93,7 @@ export default function Product() {
           {/* Akhir Public Bot */}
 
           {/* Private Bot */}
-          <div className="w-full max-w-lg overflow-hidden rounded bg-gradient-to-br from-neutral-900 to-neutral-900 shadow-lg">
+          <div className="w-full max-w-lg overflow-hidden rounded-lg bg-gradient-to-br from-neutral-900 to-neutral-900 shadow-lg">
             <div className="h-66 relative mx-4 mt-4 overflow-hidden rounded-xl drop-shadow-xl">
               <Image
                 src="/img/cloudvps.png"
@@ -158,7 +158,7 @@ export default function Product() {
         </div>
       </div>
       <div className="grid grid-cols-1 gap-3 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-3">
-        <div className="flex aspect-square h-fit flex-col rounded bg-gradient-to-br from-neutral-900 to-neutral-900 bg-clip-border text-white shadow-md">
+        <div className="flex aspect-square h-fit flex-col rounded-lg bg-gradient-to-br from-neutral-900 to-neutral-900 bg-clip-border text-white shadow-md">
           <div className="h-90 relative mx-4 mt-4 overflow-hidden rounded-xl bg-gradient-to-br from-neutral-900 to-neutral-900 bg-clip-border text-white shadow-xl drop-shadow-md">
             <Image
               src="/img/productserverbuilder.jpg"
@@ -191,7 +191,7 @@ export default function Product() {
           </div>
         </div>
 
-        <div className="relative flex aspect-square flex-col rounded bg-gradient-to-br from-neutral-900 to-neutral-900 bg-clip-border text-white shadow-md">
+        <div className="relative flex aspect-square flex-col rounded-lg bg-gradient-to-br from-neutral-900 to-neutral-900 bg-clip-border text-white shadow-md">
           <div className="h-90 relative mx-4 mt-4 overflow-hidden rounded-xl bg-gradient-to-br from-neutral-900 to-neutral-900 bg-clip-border text-white shadow-xl drop-shadow-md">
             <Image
               src="/img/welcomeimage.jpg"
@@ -227,7 +227,7 @@ export default function Product() {
           </div>
         </div>
 
-        <div className="relative flex aspect-square flex-col rounded bg-gradient-to-br from-neutral-900 to-neutral-900 bg-clip-border text-white shadow-md">
+        <div className="relative flex aspect-square flex-col rounded-lg bg-gradient-to-br from-neutral-900 to-neutral-900 bg-clip-border text-white shadow-md">
           <div className="h-90 relative mx-4 mt-4 overflow-hidden rounded-xl bg-gradient-to-br from-neutral-900 to-neutral-900 bg-clip-border text-white shadow-xl drop-shadow-md">
             <Image
               src="/img/invitetracker.jpg"
@@ -263,7 +263,7 @@ export default function Product() {
           </div>
         </div>
 
-        <div className="relative flex aspect-square flex-col rounded bg-gradient-to-br from-neutral-900 to-neutral-900 bg-clip-border text-white shadow-md">
+        <div className="relative flex aspect-square flex-col rounded-lg bg-gradient-to-br from-neutral-900 to-neutral-900 bg-clip-border text-white shadow-md">
           <div className="h-90 relative mx-4 mt-4 overflow-hidden rounded-xl bg-gradient-to-br from-neutral-900 to-neutral-900 bg-clip-border text-white shadow-xl drop-shadow-md">
             <Image
               src="/img/levelingbot.jpg"
@@ -296,7 +296,7 @@ export default function Product() {
           </div>
         </div>
 
-        <div className="relative flex aspect-square flex-col rounded bg-gradient-to-br from-neutral-900 to-neutral-900 bg-clip-border text-white shadow-md">
+        <div className="relative flex aspect-square flex-col rounded-lg bg-gradient-to-br from-neutral-900 to-neutral-900 bg-clip-border text-white shadow-md">
           <div className="h-90 relative mx-4 mt-4 overflow-hidden rounded-xl bg-gradient-to-br from-neutral-900 to-neutral-900 bg-clip-border text-white shadow-xl drop-shadow-md">
             <Image
               src="/img/owocash.jpg"
@@ -329,7 +329,7 @@ export default function Product() {
           </div>
         </div>
 
-        <div className="relative flex aspect-square flex-col rounded bg-gradient-to-br from-neutral-900 to-neutral-900 bg-clip-border text-white shadow-md">
+        <div className="relative flex aspect-square flex-col rounded-lg bg-gradient-to-br from-neutral-900 to-neutral-900 bg-clip-border text-white shadow-md">
           <div className="h-90 relative mx-4 mt-4 overflow-hidden rounded-xl bg-gradient-to-br from-neutral-900 to-neutral-900 bg-clip-border text-white shadow-xl drop-shadow-md">
             <Image
               src="/img/giveawaysbot.jpg"

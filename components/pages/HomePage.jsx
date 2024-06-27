@@ -113,7 +113,7 @@ export default function HomePage() {
                   2. Open{" "}
                   <Link
                     target="_blank"
-                    href="https://discord.com/channels/921023335356313600/921033756209451018"
+                    href="https://discord.com/channels/921023335356313600/1254993120383467561"
                   >
                     <span className="text-indigo-500">⁠⠇🎫.ticket</span>{" "}
                   </Link>
@@ -123,7 +123,7 @@ export default function HomePage() {
                   3. If you Open{" "}
                   <Link
                     target="_blank"
-                    href="https://discord.com/channels/921023335356313600/921033756209451018"
+                    href="https://discord.com/channels/921023335356313600/1254993120383467561"
                   >
                     <span className="text-indigo-500">⁠⠇🎫.ticket</span>{" "}
                   </Link>

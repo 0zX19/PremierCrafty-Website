@@ -158,7 +158,7 @@ export default function Footer({ userBot, userCreateBy }) {
               Social Media
             </span>
 
-            <div className="grid h-full w-full grid-cols-5 items-center justify-center gap-2 sm:grid-cols-7">
+            <div className="grid h-full w-full grid-cols-3 items-center justify-center gap-2 sm:grid-cols-7">
               {SocialMedia.map(({ content2, image, link }, index) => {
                 return (
                   <div
