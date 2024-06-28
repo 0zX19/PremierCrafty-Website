@@ -13,6 +13,7 @@ module.exports = {
   important: true,
   darkMode: ["media"],
   content: [
+    "./node_modules/versoly-ui/**/*.js",
     "./pages/**/*.{js,jsx}",
     "./components/**/*.{js,jsx}",
     "./app/**/*.{js,jsx}",

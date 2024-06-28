@@ -42,7 +42,7 @@ const BackToTopButton = () => {
                 xmlns="http://www.w3.org/2000/svg"
                 viewBox="0 0 24 24"
                 fill="currentColor"
-                className="duration-400 h-8 w-8 transform animate-bounce rounded-full shadow-md shadow-blue-600 drop-shadow-md transition hover:-translate-y-1 lg:h-9 lg:w-9"
+                className="duration-400 h-8 w-8 transform animate-bounce rounded-full shadow-blue-600 transition hover:-translate-y-1 lg:h-9 lg:w-9"
               >
                 <path
                   fillRule="evenodd"

@@ -2,6 +2,9 @@
 @tailwind components;
 @tailwind utilities;
 
+@layer components {
+}
+
 .link_underline_animation {
   @apply relative duration-300;
 }

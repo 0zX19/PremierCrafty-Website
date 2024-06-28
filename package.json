@@ -52,6 +52,7 @@
     "tailwind-merge": "^2.2.1",
     "typewriter-effect": "^2.21.0",
     "unfetch": "^5.0.0",
+    "versoly-ui": "^2.1.1",
     "zod": "^3.22.4"
   },
   "devDependencies": {

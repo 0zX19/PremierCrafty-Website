@@ -140,13 +140,7 @@ export default function Footer({ userBot, userCreateBy }) {
                     key={i}
                     className="flex aspect-video items-center justify-center rounded-lg bg-blue-100 p-2 hover:bg-indigo-300"
                   >
-                    <Tippy
-                      content={content}
-                      animation="shift-away"
-                      arrow={true}
-                    >
-                      <Image alt="" height="128" width="128" src={image} />
-                    </Tippy>
+                    <Image alt="" height="128" width="128" src={image} />
                   </div>
                 );
               })}

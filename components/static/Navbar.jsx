@@ -48,7 +48,7 @@ export default function Navbar() {
 
   return (
     <header className="drop-blur-md fixed top-0 z-50 w-full bg-black/20 shadow-md backdrop-blur-md">
-      <div className="mx-auto flex max-w-7xl items-center justify-between px-5 py-2">
+      <div className="mx-auto flex max-w-7xl items-center justify-between px-5 py-3">
         <div className="flex items-center space-x-6">
           <div className="flex items-center space-x-2">
             <Link href="/" className="flex items-center space-x-3 text-center">
@@ -86,28 +86,49 @@ export default function Navbar() {
 
         <div className="relative flex items-center space-x-1">
           <ul className="relative flex flex-row items-center gap-1 space-x-3 pr-2">
+            <Tippy content="Contact Us" animation="fade" arrow={false}>
+              <li className="relative hidden h-11 w-11 cursor-pointer items-center justify-center gap-x-2 rounded-xl bg-gradient-to-tl from-color_custom-500 to-color_custom-700 py-2.5 font-medium text-white shadow-lg shadow-color_custom-600/20 drop-shadow-md transition-all duration-200 custom_navbar_3:flex">
+                <Link href="/contactus">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    fill="none"
+                    viewBox="0 0 24 24"
+                    strokeWidth={1.5}
+                    stroke="currentColor"
+                    className={`h-6 w-6 cursor-pointer`}
+                  >
+                    <path d="M8.625 9.75a.375.375 0 1 1-.75 0 .375.375 0 0 1 .75 0Zm0 0H8.25m4.125 0a.375.375 0 1 1-.75 0 .375.375 0 0 1 .75 0Zm0 0H12m4.125 0a.375.375 0 1 1-.75 0 .375.375 0 0 1 .75 0Zm0 0h-.375m-13.5 3.01c0 1.6 1.123 2.994 2.707 3.227 1.087.16 2.185.283 3.293.369V21l4.184-4.183a1.14 1.14 0 0 1 .778-.332 48.294 48.294 0 0 0 5.83-.498c1.585-.233 2.708-1.626 2.708-3.228V6.741c0-1.602-1.123-2.995-2.707-3.228A48.394 48.394 0 0 0 12 3c-2.392 0-4.744.175-7.043.513C3.373 3.746 2.25 5.14 2.25 6.741v6.018Z" />
+                  </svg>
+                </Link>
+              </li>
+            </Tippy>
+
             <li className="relative hidden h-11 w-11 cursor-pointer items-center justify-center gap-x-2 rounded-xl bg-gradient-to-tl from-color_custom-500 to-color_custom-700 py-2.5 font-medium text-white shadow-lg shadow-color_custom-600/20 drop-shadow-md transition-all duration-200 custom_navbar_3:flex">
-              <Link href="https://discord.gg/jTCTEWncAD">
-                <Image
-                  alt=""
-                  width="24"
-                  height="24"
-                  src="/img/discord.webp"
-                  className={`h-6 w-6 cursor-pointer`}
-                />
-              </Link>
+              <Tippy content="Premier Crafty" animation="fade" arrow={false}>
+                <Link href="https://discord.gg/jTCTEWncAD">
+                  <Image
+                    alt=""
+                    width="24"
+                    height="24"
+                    src="/img/discord.webp"
+                    className={`h-6 w-6 cursor-pointer`}
+                  />
+                </Link>
+              </Tippy>
             </li>
 
             <li className="relative hidden h-11 w-11 cursor-pointer items-center justify-center gap-x-2 rounded-xl bg-gradient-to-tl from-color_custom-500 to-color_custom-700 py-2.5 font-medium text-white shadow-lg shadow-color_custom-600/20 drop-shadow-md transition-all duration-200 hover:opacity-80 custom_navbar_1:flex">
-              <Link href="/faq">
-                <Image
-                  alt=""
-                  width="24"
-                  height="24"
-                  src="/img/question.webp"
-                  className={`h-6 w-6 cursor-pointer`}
-                />
-              </Link>
+              <Tippy content="FAQS" animation="fade" arrow={false}>
+                <Link href="/faq">
+                  <Image
+                    alt=""
+                    width="24"
+                    height="24"
+                    src="/img/question.webp"
+                    className={`h-6 w-6 cursor-pointer`}
+                  />
+                </Link>
+              </Tippy>
             </li>
           </ul>
 
@@ -120,8 +141,12 @@ export default function Navbar() {
           >
             <DropdownMenuTrigger className="relative min-w-3 text-left transition-all duration-200">
               <div className="relative h-11 w-11 flex-none rounded-xl bg-gradient-to-tl from-color_custom-500 to-color_custom-700 text-white hover:opacity-80">
-              <Tippy content="changes color theme" animation="fade" arrow={false}>
-                <div className="flex h-full w-full items-center justify-center">
+                <Tippy
+                  content="changes color theme"
+                  animation="fade"
+                  arrow={false}
+                >
+                  <div className="flex h-full w-full items-center justify-center">
                     <svg
                       xmlns="http://www.w3.org/2000/svg"
                       viewBox="0 0 24 24"
@@ -136,7 +161,7 @@ export default function Navbar() {
                       <path d="M10.719 21.75h9.156c1.036 0 1.875-.84 1.875-1.875v-5.25c0-1.036-.84-1.875-1.875-1.875h-.14l-8.742 8.743c-.09.089-.18.175-.274.257ZM12.738 17.625l6.474-6.474a1.875 1.875 0 0 0 0-2.651L15.5 4.787a1.875 1.875 0 0 0-2.651 0l-.1.099V17.25c0 .126-.003.251-.01.375Z" />
                     </svg>
                   </div>
-              </Tippy>
+                </Tippy>
               </div>
             </DropdownMenuTrigger>
 

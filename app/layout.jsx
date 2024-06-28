@@ -86,6 +86,8 @@ export default async function RootLayout({ children }) {
           async
         />
         <Script src="https://unpkg.com/tippy.js@4" async />
+        <Script src="../path/to/versoly-ui/dist/versoly-ui.js" />
+        <Script src="https://unpkg.com/versoly-ui@1.0.6/dist/versoly-ui.js" />
         <Script
           src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js"
           async
