@@ -138,7 +138,7 @@ export default function Footer({ userBot, userCreateBy }) {
                 return (
                   <div
                     key={i}
-                    className="flex aspect-video items-center justify-center rounded-lg bg-blue-100 p-2 hover:bg-indigo-300"
+                    className="flex aspect-video items-center justify-center rounded-lg bg-blue-200 p-2 hover:bg-indigo-100"
                   >
                     <Image alt="" height="128" width="128" src={image} />
                   </div>
@@ -157,7 +157,7 @@ export default function Footer({ userBot, userCreateBy }) {
                 return (
                   <div
                     key={index}
-                    className="flex aspect-video items-center justify-center rounded-lg bg-blue-100 p-2 hover:bg-indigo-300"
+                    className="flex aspect-video items-center justify-center rounded-lg bg-blue-200 p-2 hover:bg-indigo-100"
                   >
                     <Link target="_blank" href={link} key={index}>
                       <Tippy

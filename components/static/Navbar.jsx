@@ -48,15 +48,28 @@ export default function Navbar() {
 
   return (
     <header className="drop-blur-md fixed top-0 z-50 w-full bg-black/20 shadow-md backdrop-blur-md">
-      {/* <div className="bg-blue-900 text-center py-1 lg:px-4">
-      <Link href="/product" target="_blank">
-          <div className="p-2 bg-blue-800 items-center text-indigo-100 leading-none lg:rounded-full flex lg:inline-flex" role="alert">
-            <span className="flex rounded-full bg-blue-500 uppercase px-2 py-1 text-xs font-bold mr-3">New</span>
-            <span className="font-semibold mr-2 text-left flex-auto">Get the coolest premium app products from our store</span>
-            <svg className="fill-current opacity-75 h-4 w-4" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20"><path d="M12.95 10.707l.707-.707L8 4.343 6.586 5.757 10.828 10l-4.242 4.243L8 15.657l4.95-4.95z"/></svg>
+      <div className="bg-blue-900 py-1 text-center lg:px-4">
+        <Link href="/product" target="_blank">
+          <div
+            className="flex items-center bg-blue-800 p-2 leading-none text-indigo-100 lg:inline-flex lg:rounded-full"
+            role="alert"
+          >
+            <span className="mr-3 flex rounded-full bg-blue-500 px-2 py-1 text-xs font-bold uppercase">
+              New
+            </span>
+            <span className="mr-2 flex-auto text-left font-semibold">
+              Restricted stock! Buy now before it runs out!
+            </span>
+            <svg
+              className="h-4 w-4 fill-current opacity-75"
+              xmlns="http://www.w3.org/2000/svg"
+              viewBox="0 0 20 20"
+            >
+              <path d="M12.95 10.707l.707-.707L8 4.343 6.586 5.757 10.828 10l-4.242 4.243L8 15.657l4.95-4.95z" />
+            </svg>
           </div>
-      </Link>
-      </div> */}
+        </Link>
+      </div>
       <div className="mx-auto flex max-w-7xl items-center justify-between px-5 py-3">
         <div className="flex items-center space-x-6">
           <div className="flex items-center space-x-2">
@@ -65,12 +78,12 @@ export default function Navbar() {
                 alt=""
                 src="/img/crafty.webp"
                 className="h-12 w-12 rounded-full"
-                width="1000"
-                height="1000"
+                width="500"
+                height="500"
                 href="/"
               />
-              <div className="flex lg:hidden">
-                <h1 className="leading-tighter md:text-md text-lg font-extrabold tracking-tighter text-white md:text-white lg:text-white">
+              <div className="flex">
+                <h1 className="leading-tighter font-extrabold tracking-tighter text-white md:text-lg md:text-white lg:text-3xl lg:text-white">
                   Premier{" "}
                   <span className="bg-gradient-to-r from-blue-500 to-teal-400 bg-clip-text text-transparent">
                     Crafty
@@ -79,7 +92,7 @@ export default function Navbar() {
               </div>
             </Link>
 
-            <nav className="hidden items-center space-x-4 pl-4 lg:flex">
+            {/* <nav className="hidden items-center space-x-4 pl-4 lg:flex">
               {NavItems.filter((a) => a.link).map((item, itemIndex) => (
                 <Link
                   key={itemIndex}
@@ -89,14 +102,14 @@ export default function Navbar() {
                   {item.name}
                 </Link>
               ))}
-            </nav>
+            </nav> */}
           </div>
         </div>
 
         <div className="relative flex items-center space-x-1">
           <ul className="relative flex flex-row items-center gap-1 space-x-3 pr-2">
             <Tippy content="Contact Us" animation="fade" arrow={false}>
-              <li className="relative hidden h-11 w-11 cursor-pointer items-center justify-center gap-x-2 rounded-xl bg-gradient-to-tl from-color_custom-500 to-color_custom-700 py-2.5 font-medium text-white shadow-lg shadow-color_custom-600/20 drop-shadow-md transition-all duration-200 custom_navbar_3:flex">
+              <li className="relative hidden h-10 w-10 cursor-pointer items-center justify-center gap-x-2 rounded-xl bg-gradient-to-tl from-color_custom-500 to-color_custom-700 py-2.5 font-medium text-white shadow-lg shadow-color_custom-600/20 drop-shadow-md transition-all duration-200 custom_navbar_3:flex">
                 <Link href="/contactus" target="_blank">
                   <svg
                     xmlns="http://www.w3.org/2000/svg"
@@ -112,7 +125,7 @@ export default function Navbar() {
               </li>
             </Tippy>
 
-            <li className="relative hidden h-11 w-11 cursor-pointer items-center justify-center gap-x-2 rounded-xl bg-gradient-to-tl from-color_custom-500 to-color_custom-700 py-2.5 font-medium text-white shadow-lg shadow-color_custom-600/20 drop-shadow-md transition-all duration-200 custom_navbar_3:flex">
+            <li className="relative hidden h-10 w-10 cursor-pointer items-center justify-center gap-x-2 rounded-xl bg-gradient-to-tl from-color_custom-500 to-color_custom-700 py-2.5 font-medium text-white shadow-lg shadow-color_custom-600/20 drop-shadow-md transition-all duration-200 custom_navbar_3:flex">
               <Tippy content="Premier Crafty" animation="fade" arrow={false}>
                 <Link href="https://discord.gg/jTCTEWncAD" target="_blank">
                   <Image
@@ -126,7 +139,7 @@ export default function Navbar() {
               </Tippy>
             </li>
 
-            <li className="relative hidden h-11 w-11 cursor-pointer items-center justify-center gap-x-2 rounded-xl bg-gradient-to-tl from-color_custom-500 to-color_custom-700 py-2.5 font-medium text-white shadow-lg shadow-color_custom-600/20 drop-shadow-md transition-all duration-200 hover:opacity-80 custom_navbar_1:flex">
+            <li className="relative hidden h-10 w-10 cursor-pointer items-center justify-center gap-x-2 rounded-xl bg-gradient-to-tl from-color_custom-500 to-color_custom-700 py-2.5 font-medium text-white shadow-lg shadow-color_custom-600/20 drop-shadow-md transition-all duration-200 hover:opacity-80 custom_navbar_1:flex">
               <Tippy content="FAQS" animation="fade" arrow={false}>
                 <Link href="/faq" target="_blank">
                   <Image
@@ -149,7 +162,7 @@ export default function Navbar() {
             }}
           >
             <DropdownMenuTrigger className="relative min-w-3 text-left transition-all duration-200">
-              <div className="relative h-11 w-11 flex-none rounded-xl bg-gradient-to-tl from-color_custom-500 to-color_custom-700 text-white hover:opacity-80">
+              <div className="relative h-10 w-10 flex-none rounded-xl bg-gradient-to-tl from-color_custom-500 to-color_custom-700 text-white hover:opacity-80">
                 <Tippy
                   content="changes color theme"
                   animation="fade"
@@ -214,7 +227,7 @@ export default function Navbar() {
               setOpen(value);
             }}
           >
-            <SheetTrigger className="text-semibold flex items-center pl-6 lg:hidden">
+            <SheetTrigger className="text-semibold flex items-center pl-6">
               <div className="relative flex h-11 w-11 cursor-pointer items-center justify-center gap-x-2 rounded-xl bg-gradient-to-tl from-color_custom-500 to-color_custom-700 py-2.5 font-medium text-white shadow-lg shadow-color_custom-600/20 drop-shadow-md transition-all duration-200 hover:opacity-80">
                 <div className="rounded-md bg-transparent px-2 py-2 text-center text-white">
                   {open ? (

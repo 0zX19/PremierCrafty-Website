@@ -179,7 +179,7 @@ export default function HomePage() {
 
       <div className="wrapper">
         <div className="wrapper container mx-auto">
-          <div className="content pt-30 lg:pt-53 relative mx-auto">
+          <div className="content pt-31 lg:pt-53 relative mx-auto">
             {icons.map(({ title, image, description }, i) => {
               const alt = title.toLowerCase().replace(" ", "_") + "_image";
               const isEven = i % 2 === 0;
@@ -193,7 +193,7 @@ export default function HomePage() {
                     opacity: 1,
                     transition: { duration: 0.7, delay: 0.6 },
                   }}
-                  className="image-alignment 3xl:px-0 lg:pb-50 gap-25 flex grid-flow-row-dense grid-cols-12 flex-col px-6 pb-32 selection:animate-fade-up selection:animate-delay-1000 md:px-10 lg:grid lg:items-center "
+                  className="image-alignment 3xl:px-0 lg:pb-50 pb-30 flex grid-flow-row-dense grid-cols-12 flex-col gap-20 px-8 selection:animate-fade-up selection:animate-delay-1000 md:px-10 lg:grid lg:items-center "
                 >
                   <div
                     className={cn(
@@ -232,7 +232,7 @@ export default function HomePage() {
       </div>
 
       <section className="relative py-20">
-        <div className="relative z-10 mx-auto max-w-screen-xl px-4 md:px-8">
+        <div className="relative z-10 mx-auto max-w-screen-xl px-4 md:px-8 rounded-xl bg-gradient-to-br from-neutral-900 to-neutral-900 p-5 ring-4 ring-blue-500">
           <h2 className="mb-[2rem] mt-[3rem] text-center text-4xl font-semibold capitalize text-white shadow-black lg:text-7xl">
             public testifying about{" "}
             <span className="bg-gradient-to-r from-blue-500 to-teal-400 bg-clip-text text-transparent">
@@ -288,64 +288,6 @@ export default function HomePage() {
           </div>
         </div>
       </section>
-
-      {/* <section className="mb-[22rem] mt-[17rem]">
-        <div className="mx-auto max-w-screen-2xl px-4 md:px-20">
-          <div className="mx-auto max-w-4xl text-center">
-            <h2 className="mb-[2rem] mt-[3rem] text-center text-4xl font-semibold capitalize text-white shadow-black lg:text-7xl">
-              public testifying about{" "}
-              <span className="bg-gradient-to-r from-blue-500 to-teal-400 bg-clip-text text-transparent">
-                our works
-              </span>
-            </h2>
-            <ul>
-              {testimonials.map((item, idx) =>
-                currentTestimonial == idx ? (
-                  <li key={idx}>
-                    <figure>
-                      <blockquote>
-                        <p className="text-xl font-semibold text-white sm:text-2xl">
-                          “{item.quote}“
-                        </p>
-                      </blockquote>
-                      <div className="mt-6">
-                        <Image
-                          alt={" "}
-                          height={500}
-                          width={500}
-                          draggable="false"
-                          loading="lazy"
-                          src={item.avatar}
-                          className="mx-auto h-16 w-16 rounded-full"
-                        />
-                        <div className="mt-3">
-                          <span className="block font-semibold text-gray-500">
-                            {item.name}
-                          </span>
-                        </div>
-                      </div>
-                    </figure>
-                  </li>
-                ) : (
-                  ""
-                ),
-              )}
-            </ul>
-          </div>
-          <div className="mt-9">
-            <ul className="flex justify-center gap-x-3">
-              {testimonials.map((item, idx) => (
-                <li key={idx}>
-                  <button
-                    className={`h-2.5 w-2.5 rounded-full ring-indigo-600 ring-offset-2 duration-150 focus:ring ${currentTestimonial == idx ? "bg-indigo-600" : "bg-gray-300"}`}
-                    onClick={() => setCurrentTestimonial(idx)}
-                  ></button>
-                </li>
-              ))}
-            </ul>
-          </div>
-        </div>
-      </section> */}
 
       <motion.div
         initial={{ y: 30, opacity: 0 }}
@@ -430,7 +372,7 @@ export default function HomePage() {
         <div className="flex w-full flex-col items-center justify-center py-5 text-center lg:mx-4 lg:w-auto lg:flex-none lg:p-7 lg:py-16 lg:text-left">
           <iframe
             src="https://discord.com/widget?id=921023335356313600&theme=dark"
-            width="430"
+            width="400"
             height="500"
             allowtransparency="true"
             sandbox="allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts"
