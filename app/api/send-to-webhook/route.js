@@ -44,11 +44,11 @@ export async function POST(request) {
     });
 
     if (response.ok) {
-      return NextResponse.json({ message: "Message sent successfully" });
+      return NextResponse.json({ message: "Message send successfully" });
     } else {
       const errorText = await response.text();
       return NextResponse.json(
-        { error: errorText },
+        { error: "Message not send" },
         { status: response.status },
       );
     }
