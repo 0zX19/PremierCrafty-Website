@@ -37,9 +37,9 @@ export default function Feedback() {
         <span className="inline-block h-1 w-1 rounded-full bg-blue-500"></span>
       </div>
 
-      <p className="mx-auto mb-[6rem] mt-6 max-w-2xl animate-flip-up text-center text-2xl font-semibold text-white animate-normal animate-once animate-ease-in lg:text-3xl dark:text-white">
-        public testifying about our works
-      </p>
+      <div className="mx-auto mb-[6rem] mt-6 max-w-2xl animate-flip-up text-center text-2xl font-semibold text-white animate-normal animate-once animate-ease-in lg:text-3xl dark:text-white">
+        Public testifying about our works
+      </div>
 
       <section className="mt-[5rem] rounded-t-lg">
         <div className="container mx-auto px-6 py-20">

@@ -22,6 +22,7 @@ const nextConfig = withPWA({
   images: {
     remotePatterns: [
       { hostname: "cdn.discordapp.com", protocol: "https" },
+      { hostname: "discord.com", protocol: "https" },
       { hostname: "media.discordapp.net", protocol: "https" },
       { hostname: "api.uifaces.co", protocol: "https" },
       { hostname: "randomuser.me", protocol: "https" },
@@ -30,10 +31,11 @@ const nextConfig = withPWA({
   },
 
   env: {
-    KEY_SITE: process.env.HCAPTCHA_KEY_SITE,
-    ACCESS_KEY: process.env.ACCESS_KEY,
+    SITE_KEY: process.env.HCAPTCHA_SITE_KEY,
+    SECRET_KEY: process.env.HCAPTCHA_SECRET_KEY,
     WEBHOOK_KEY: process.env.WEBHOOK_CONTACTUS,
     BOT_TOKEN: process.env.BOT_TOKEN,
+    VERIFY_URL: process.env.VERIFY_URL,
   },
 });
 export default nextConfig;

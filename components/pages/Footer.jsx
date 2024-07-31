@@ -1,3 +1,5 @@
+"use client";
+
 import paymentMethods from "@/lib/ListFooter/list_payment_method";
 import SocialMedia from "@/lib/ListFooter/list_social_media";
 import NavItems from "@/lib/list_menu";
@@ -7,7 +9,7 @@ import Link from "next/link";
 
 const NavItemsFilter = NavItems.filter((a) => a.name !== "Home");
 
-export default function Footer({ userBot, userCreateBy }) {
+export default function FooterClient({ userBot, userCreateBy }) {
   return (
     <footer className="pb-15 drop-blur-md lg:pb-15 sm:pb-15 mx-auto w-full bg-gradient-to-br from-neutral-900 to-neutral-900 p-3 py-10 pt-10 backdrop-blur-md sm:pt-10 md:pb-10 md:pt-10 lg:pt-10">
       <div className="mx-auto pt-5 md:mx-auto">
@@ -65,7 +67,7 @@ export default function Footer({ userBot, userCreateBy }) {
 
             <ul className="mt-4 space-y-2">
               <Link href="/privacy">
-                <li className="text-lg  font-medium text-white opacity-75">
+                <li className="text-lg font-medium text-white opacity-75">
                   <span>Privacy Policy</span>
                 </li>
               </Link>

@@ -3,12 +3,17 @@ import "@/public/css/global.css";
 import "@/public/css/tailwind.css";
 import "@/public/css/tippy.css";
 
-import Layout from "@/components/static/Layout";
 import Script from "next/script";
-import { getDataBot, Ourbots } from "@/lib/list_ourbot";
 
 import config from "@/company.config.mjs";
-import { CreateBy, getDataCreateBy } from "@/lib/ListFooter/list_create_by";
+import { Suspense } from "react";
+import LayoutServer from "./_components/Layout";
+
+import React from "react";
+import Loadingscreenn from "@/components/LoadingScreen";
+
+const LazyLayout = React.lazy(() => import("./_components/Layout"));
+
 const {
   company: { description, thumnail, images, name, sortDescription },
 } = config;
@@ -56,15 +61,7 @@ export const metadata = {
   },
 };
 
-async function getData() {
-  const userBot = await getDataBot(Ourbots);
-  const userCreateBy = await getDataCreateBy(CreateBy);
-  return { userBot, userCreateBy };
-}
-
 export default async function RootLayout({ children }) {
-  const { userBot, userCreateBy } = await getData();
-
   return (
     <html lang="id">
       <head>
@@ -78,7 +75,7 @@ export default async function RootLayout({ children }) {
         />
       </head>
       <body>
-        <Layout footer={{ userBot, userCreateBy }}>{children}</Layout>
+        <LayoutServer>{children}</LayoutServer>
 
         {/* Script */}
         <Script
@@ -86,8 +83,10 @@ export default async function RootLayout({ children }) {
           async
         />
         <Script src="https://unpkg.com/tippy.js@4" async />
-        <Script src="../path/to/versoly-ui/dist/versoly-ui.js" />
-        <Script src="https://unpkg.com/versoly-ui@1.0.6/dist/versoly-ui.js" />
+        <Script
+          src="https://unpkg.com/versoly-ui@1.0.6/dist/versoly-ui.js"
+          async
+        />
         <Script
           src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js"
           async

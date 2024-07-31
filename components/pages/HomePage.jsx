@@ -1,26 +1,24 @@
 "use client";
 
-import icons from "@/lib/list_icons";
-import stats from "@/lib/list_stats";
-import Image from "next/image";
-import testimonials from "@/lib/testimonials";
-import Link from "next/link";
-import Type from "../Type";
-import { cn } from "@/lib/utils";
-import { useState } from "react";
 import {
   Accordion,
   AccordionContent,
   AccordionItem,
   AccordionTrigger,
 } from "@/components/ui/accordion";
-import { motion, useAnimation } from "framer-motion";
+import icons from "@/lib/list_icons";
+import testimonials from "@/lib/testimonials";
+import { cn } from "@/lib/utils";
+import { motion } from "framer-motion";
+import Image from "next/image";
+import Link from "next/link";
+import Type from "../Type";
 
-export default function HomePage() {
-  const [currentTestimonial, setCurrentTestimonial] = useState(0);
+export default function HomeClient({ rolesCustomers, rolesGuest }) {
+  const stats = [rolesCustomers, rolesGuest];
 
   return (
-    <div className="mb-[16rem] mt-[8rem]">
+    <>
       <div className="relative mx-auto mb-[7rem] grid grid-flow-row grid-cols-1 flex-col items-center py-6 sm:grid-flow-col sm:grid-cols-1 sm:py-5 md:grid-rows-1 md:flex-row md:px-5">
         <div className="container relative mx-auto flex flex-col-reverse gap-5 px-5 py-6 lg:grid lg:grid-cols-2">
           <div className="mt-5 flex animate-fade-right flex-col animate-alternate animate-fill-backwards animate-once animate-ease-in-out">
@@ -161,17 +159,21 @@ export default function HomePage() {
           </div>
           <div className="mt-12">
             <ul className="flex flex-col items-center justify-center gap-6 sm:flex-row">
-              {stats.map((item, idx) => (
-                <li
-                  key={idx}
-                  className="duration-400 relative w-full transform rounded-lg bg-indigo-50 px-10 py-4 text-center transition hover:-translate-y-1 hover:bg-indigo-100 active:bg-indigo-300 sm:w-auto"
-                >
-                  <h4 className="text-4xl font-semibold text-indigo-500">
-                    {item.data}
-                  </h4>
-                  <p className="mt-3 font-medium text-gray-500">{item.title}</p>
-                </li>
-              ))}
+              {stats.map((item, i) => {
+                return (
+                  <li
+                    key={i}
+                    className="duration-400 relative w-full transform rounded-lg bg-indigo-50 px-10 py-4 text-center transition hover:-translate-y-1 hover:bg-indigo-100 active:bg-indigo-300 sm:w-auto"
+                  >
+                    <h4 className="text-4xl font-semibold text-indigo-500">
+                      {item.total}
+                    </h4>
+                    <p className="mt-3 font-medium text-gray-500">
+                      {item.title}
+                    </p>
+                  </li>
+                );
+              })}
             </ul>
           </div>
         </motion.div>
@@ -193,7 +195,7 @@ export default function HomePage() {
                     opacity: 1,
                     transition: { duration: 0.7, delay: 0.6 },
                   }}
-                  className="image-alignment 3xl:px-0 lg:pb-50 pb-30 flex grid-flow-row-dense grid-cols-12 flex-col gap-20 px-8 selection:animate-fade-up selection:animate-delay-1000 md:px-10 lg:grid lg:items-center "
+                  className="image-alignment 3xl:px-0 lg:pb-50 pb-30 flex grid-flow-row-dense grid-cols-12 flex-col gap-20 px-8 selection:animate-fade-up selection:animate-delay-1000 md:px-10 lg:grid lg:items-center"
                 >
                   <div
                     className={cn(
@@ -212,9 +214,7 @@ export default function HomePage() {
                     />
                   </div>
 
-                  <div
-                    className={`order-0 relative col-span-7 mt-7 flex flex-col lg:mt-1`}
-                  >
+                  <div className="order-0 relative col-span-7 mt-7 flex flex-col lg:mt-1">
                     <div className="relative flex items-center">
                       <h2 className="bg-gradient-to-r from-blue-500 to-teal-400 bg-clip-text text-3xl font-semibold text-transparent md:text-3xl lg:text-6xl">
                         {title}
@@ -232,7 +232,7 @@ export default function HomePage() {
       </div>
 
       <section className="relative py-20">
-        <div className="relative z-10 mx-auto max-w-screen-xl px-4 md:px-8 rounded-xl bg-gradient-to-br from-neutral-900 to-neutral-900 p-5 ring-4 ring-blue-500">
+        <div className="relative z-10 mx-auto max-w-screen-xl rounded-xl bg-gradient-to-br from-neutral-900 to-neutral-900 p-5 px-4 ring-4 ring-blue-500 md:px-8">
           <h2 className="mb-[2rem] mt-[3rem] text-center text-4xl font-semibold capitalize text-white shadow-black lg:text-7xl">
             public testifying about{" "}
             <span className="bg-gradient-to-r from-blue-500 to-teal-400 bg-clip-text text-transparent">
@@ -425,6 +425,6 @@ export default function HomePage() {
           className="perspective-right pointer-events-auto mx-auto hidden w-auto rounded-xl shadow-xl shadow-blue-500 ring-4 ring-blue-300 md:max-w-[500px] lg:block lg:w-full"
         ></iframe>
       </div>
-    </div>
+    </>
   );
 }

@@ -7,6 +7,7 @@
 .yarn/install-state.gz
 package-lock.json
 yarn.lock
+pnpm-lock.yaml
 
 
 # testing
@@ -31,8 +32,7 @@ yarn-debug.log*
 yarn-error.log*
 
 # local env files
-.env*.local
-.env
+.env.*
 
 # vercel
 .vercel
@@ -42,8 +42,8 @@ yarn-error.log*
 next-env.d.ts
 
 # Build
-sw.js
-sw.js.map
-workbox-e43f5367.js
-workbox-e43f5367.js.map
 trash
+sw.js
+sw.js.*
+workbox-*.js
+workbox-*.js.*

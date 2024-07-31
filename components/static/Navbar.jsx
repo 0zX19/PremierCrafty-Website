@@ -1,13 +1,14 @@
 "use client";
 
 import NavItems from "@/lib/list_menu";
+import { cn } from "@/lib/utils";
+import Tippy from "@tippyjs/react";
 import { useTheme } from "next-themes";
 import Image from "next/image";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useState } from "react";
 import { FaBars, FaCircle, FaTimes } from "react-icons/fa";
-import { FaSwatchbook } from "react-icons/fa6";
 import {
   DropdownMenu,
   DropdownMenuContent,
@@ -22,8 +23,8 @@ import {
   SheetTitle,
   SheetTrigger,
 } from "../ui/sheet";
-import { cn } from "@/lib/utils";
-import Tippy from "@tippyjs/react";
+import { XIcon } from "lucide-react";
+import News from "./News";
 
 const colorsThemes = [
   { id: "violet", color: "violet", label: "Violet" },
@@ -46,15 +47,22 @@ export default function Navbar() {
     setTheme(id);
   };
 
+  const [disableNews, setDisableNews] = useState(false);
+  const [disableAnimationNews, setDisableAnimationNews] = useState(false);
+
   return (
-    <header className="drop-blur-md fixed top-0 z-50 w-full bg-black/20 shadow-md backdrop-blur-md">
-      <div className="bg-blue-900 py-1 text-center lg:px-4">
-        <Link href="/product" target="_blank">
+    <header className="drop-blur-md fixed top-0 z-50 my-auto mb-2 w-full bg-black/20 shadow-md backdrop-blur-md">
+      <News id="-d-1-" disableAnimation={disableAnimationNews}>
+        <Link
+          href="/product"
+          onMouseEnter={() => setDisableAnimationNews(true)}
+          onMouseLeave={() => setDisableAnimationNews(false)}
+        >
           <div
-            className="flex items-center bg-blue-800 p-2 leading-none text-indigo-100 lg:inline-flex lg:rounded-full"
+            className="inline-flex items-center rounded-full bg-color_custom-800 p-2 leading-none text-gray-50 hover:bg-color_custom-700"
             role="alert"
           >
-            <span className="mr-3 flex rounded-full bg-blue-500 px-2 py-1 text-xs font-bold uppercase">
+            <span className="mr-3 flex rounded-full bg-color_custom-500 px-2 py-1 text-xs font-bold uppercase">
               New
             </span>
             <span className="mr-2 flex-auto text-left font-semibold">
@@ -69,7 +77,7 @@ export default function Navbar() {
             </svg>
           </div>
         </Link>
-      </div>
+      </News>
       <div className="mx-auto flex max-w-7xl items-center justify-between px-5 py-3">
         <div className="flex items-center space-x-6">
           <div className="flex items-center space-x-2">
@@ -110,7 +118,7 @@ export default function Navbar() {
           <ul className="relative flex flex-row items-center gap-1 space-x-3 pr-2">
             <Tippy content="Contact Us" animation="fade" arrow={false}>
               <li className="relative hidden h-10 w-10 cursor-pointer items-center justify-center gap-x-2 rounded-xl bg-gradient-to-tl from-color_custom-500 to-color_custom-700 py-2.5 font-medium text-white shadow-lg shadow-color_custom-600/20 drop-shadow-md transition-all duration-200 custom_navbar_3:flex">
-                <Link href="/contactus" target="_blank">
+                <Link href="/contactus">
                   <svg
                     xmlns="http://www.w3.org/2000/svg"
                     fill="none"
@@ -127,7 +135,7 @@ export default function Navbar() {
 
             <li className="relative hidden h-10 w-10 cursor-pointer items-center justify-center gap-x-2 rounded-xl bg-gradient-to-tl from-color_custom-500 to-color_custom-700 py-2.5 font-medium text-white shadow-lg shadow-color_custom-600/20 drop-shadow-md transition-all duration-200 custom_navbar_3:flex">
               <Tippy content="Premier Crafty" animation="fade" arrow={false}>
-                <Link href="https://discord.gg/jTCTEWncAD" target="_blank">
+                <Link href="https://discord.gg/jTCTEWncAD">
                   <Image
                     alt=""
                     width="24"
@@ -141,7 +149,7 @@ export default function Navbar() {
 
             <li className="relative hidden h-10 w-10 cursor-pointer items-center justify-center gap-x-2 rounded-xl bg-gradient-to-tl from-color_custom-500 to-color_custom-700 py-2.5 font-medium text-white shadow-lg shadow-color_custom-600/20 drop-shadow-md transition-all duration-200 hover:opacity-80 custom_navbar_1:flex">
               <Tippy content="FAQS" animation="fade" arrow={false}>
-                <Link href="/faq" target="_blank">
+                <Link href="/faq">
                   <Image
                     alt=""
                     width="24"
@@ -163,11 +171,7 @@ export default function Navbar() {
           >
             <DropdownMenuTrigger className="relative min-w-3 text-left transition-all duration-200">
               <div className="relative h-10 w-10 flex-none rounded-xl bg-gradient-to-tl from-color_custom-500 to-color_custom-700 text-white hover:opacity-80">
-                <Tippy
-                  content="changes color theme"
-                  animation="fade"
-                  arrow={false}
-                >
+                <Tippy animation="fade" content={"Change Colors"} arrow={true}>
                   <div className="flex h-full w-full items-center justify-center">
                     <svg
                       xmlns="http://www.w3.org/2000/svg"
@@ -188,8 +192,12 @@ export default function Navbar() {
             </DropdownMenuTrigger>
 
             <DropdownMenuContent
-              onMouseLeave={() => setDropDownSelecting(false)}
-              onMouseEnter={() => setDropDownSelecting(true)}
+              onMouseLeave={() =>
+                dropDownSelecting && setDropDownSelecting(false)
+              }
+              onMouseEnter={() =>
+                !dropDownSelecting && setDropDownSelecting(true)
+              }
               className="border-gray-800 bg-gray-950 text-gray-50"
             >
               <div className="w-52 space-y-1 px-1 py-2">

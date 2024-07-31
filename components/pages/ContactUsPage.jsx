@@ -5,7 +5,7 @@ import HCaptcha from "@hcaptcha/react-hcaptcha";
 import { Alert } from "@mui/material";
 import { Label } from "@radix-ui/react-label";
 import { CheckIcon, XIcon } from "lucide-react";
-import { useEffect, useRef, useState } from "react";
+import { useRef, useState } from "react";
 import { useForm } from "react-hook-form";
 import { Input } from "../ui/input";
 import { Textarea } from "../ui/textarea";
@@ -14,69 +14,37 @@ import Link from "next/link";
 import SocialMedia from "@/lib/ListFooter/list_social_media";
 import Tippy from "@tippyjs/react";
 
-const getWindowDimensions = () => {
-  const { innerWidth: width, innerHeight: height } =
-    typeof window !== "undefined"
-      ? window
-      : {
-          innerWidth: 0,
-          innerHeight: 0,
-        };
-  return {
-    width,
-    height,
-  };
-};
-
-const useWindowDimensions = () => {
-  const [windowDimensions, setWindowDimensions] = useState(
-    getWindowDimensions(),
-  );
-  useEffect(() => {
-    function handleResize() {
-      setWindowDimensions(getWindowDimensions());
-    }
-    window.addEventListener("resize", handleResize);
-    return () => window.removeEventListener("resize", handleResize);
-  }, []);
-  return windowDimensions;
-};
-
 export default function PageContactUs() {
   const defaultSendMessage = {
     icon: undefined,
-    severity: "success",
+    severity: "unknown",
     message: "",
+    available: false,
   };
+
   const defaultTimeout = 5000;
 
   const { register, handleSubmit, reset } = useForm();
 
-  const [token, setToken] = useState(null);
-  const captchaRef = useRef(null);
-
-  const [valid, setValid] = useState(false);
   const [alertCaptcha, setAlertCaptcha] = useState(false);
 
-  const [sendTimeout, setSendTimeout] = useState(false);
-
   const [sendMessage, setSendMessage] = useState(defaultSendMessage);
+
+  const [loading, setLoading] = useState(false);
+
+  /**
+   * @type {React.MutableRefObject<HCaptcha | null>}
+   */
+  const captchaRef = useRef(null);
 
   const handlerCleanUp = () => {
     reset();
     setAlertCaptcha(false);
-    setToken(null);
-    setValid(false);
     captchaRef.current?.resetCaptcha();
   };
 
-  const handlerTimeoutSendMessage = (valueFirst) => {
-    if (valueFirst) {
-      setSendTimeout(valueFirst);
-      setTimeout(() => {
-        setSendTimeout((prev) => !prev);
-      }, defaultTimeout);
-    }
+  const handlerCleanUpSet = () => {
+    setAlertCaptcha(false);
   };
 
   const handlerSendMessage = ({
@@ -85,15 +53,20 @@ export default function PageContactUs() {
     message,
     available = false,
   }) => {
-    setSendMessage({ icon, severity, message });
-    handlerTimeoutSendMessage(available);
+    setSendMessage({ icon, severity, message, available });
   };
 
   const onSubmitForm = async (data) => {
-    if (!valid) {
+    handlerCleanUpSet();
+
+    const token = captchaRef.current?.getResponse();
+
+    if (!token) {
       setAlertCaptcha(true);
       return;
     }
+
+    setLoading(true);
 
     const {
       email,
@@ -103,8 +76,8 @@ export default function PageContactUs() {
       discord_id,
       message,
     } = data;
-    const fullname = `${first_name} ${last_name}`;
 
+    const fullname = `${first_name} ${last_name}`;
     const profileUser = {
       name: fullname,
       avatar:
@@ -112,46 +85,21 @@ export default function PageContactUs() {
     };
 
     const fields = [
-      {
-        name: "Email",
-        value: email,
-        inline: false,
-      },
-      {
-        name: "Full Name",
-        value: fullname,
-        inline: false,
-      },
-      {
-        name: "Discord Username",
-        value: discord_username,
-        inline: false,
-      },
-      {
-        name: "Discord ID",
-        value: discord_id,
-        inline: false,
-      },
-      {
-        name: "Message",
-        value: message,
-        inline: false,
-      },
+      { name: "Email", value: email, inline: false },
+      { name: "Full Name", value: fullname, inline: false },
+      { name: "Discord Username", value: discord_username, inline: false },
+      { name: "Discord ID", value: discord_id, inline: false },
+      { name: "Message", value: message, inline: false },
     ];
 
     const webhookBody = {
       username: "Cathy Notification",
-      avatar_url:
-        "https://media.discordapp.net/attachments/922681442885054565/1208951265720274984/cattyyy.png?ex=6600d61a&is=65ee611a&hm=181483f56c2528c0725d93290c6edbd680f714e48dfeeb7ab466d64ca9553503&=&format=webp&quality=lossless&width=314&height=314",
-      content:
-        "`Ping!🚨`||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||||​||",
+      avatar_url: profileUser.avatar,
+      content: "`Ping!🚨`",
       embeds: [
         {
           color: 2094335,
-          author: {
-            name: profileUser.name,
-            icon_url: profileUser.avatar,
-          },
+          author: { name: profileUser.name, icon_url: profileUser.avatar },
           fields: fields,
           title: "🚨 Hey ada pesan masuk",
         },
@@ -159,13 +107,17 @@ export default function PageContactUs() {
     };
 
     try {
-      const response = await fetch(process.env.WEBHOOK_KEY, {
+      const response = await fetch(`/api/send-to-webhook`, {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
         },
-        body: JSON.stringify(webhookBody),
+        body: JSON.stringify({
+          "-webhook-": JSON.stringify(webhookBody),
+          "-h-token-": token,
+        }),
       });
+
       if (response.ok) {
         handlerSendMessage({
           icon: <CheckIcon fontSize="inherit" />,
@@ -175,10 +127,15 @@ export default function PageContactUs() {
         });
         handlerCleanUp();
       } else {
-        throw new Error(await response.text());
+        const { error } = await response.json();
+        handlerSendMessage({
+          icon: <XIcon fontSize="inherit" />,
+          severity: "error",
+          message: error || "Internal Error",
+          available: true,
+        });
       }
     } catch (error) {
-      // console.error(error);
       handlerSendMessage({
         icon: <XIcon fontSize="inherit" />,
         severity: "error",
@@ -187,13 +144,15 @@ export default function PageContactUs() {
       });
     }
 
+    setLoading(false);
+
     setTimeout(() => {
-      handlerSendMessage({ ...defaultSendMessage, available: false });
+      handlerSendMessage(defaultSendMessage);
     }, defaultTimeout);
   };
 
   return (
-    <div className="mb-[10rem] mt-[15rem]">
+    <div className="mb-[10rem] mt-[13rem]">
       <div className="mb-12 flex w-full flex-col text-center">
         <h1 className="animate-flip-up text-center text-3xl font-semibold capitalize text-white animate-normal animate-once animate-ease-in lg:text-5xl dark:text-white">
           Contact Us
@@ -221,12 +180,11 @@ export default function PageContactUs() {
                             </Label>
                             <Input
                               type="text"
-                              required
                               autoComplete="off"
                               name="name"
                               id="first_name"
                               placeholder="e.g.,Andri"
-                              className="w-full rounded-lg border-2 border-blue-300 p-2 px-3 py-2 text-black focus:border-transparent focus:outline-none focus:ring-2 focus:ring-indigo-500 dark:border-blue-300  dark:bg-white"
+                              className="w-full rounded-lg border-2 border-blue-300 p-2 px-3 py-2 text-black focus:border-transparent focus:outline-none focus:ring-2 focus:ring-indigo-500 dark:border-blue-300 dark:bg-white"
                               {...register("first_name", {
                                 required: true,
                               })}
@@ -241,7 +199,6 @@ export default function PageContactUs() {
                             </Label>
                             <Input
                               type="text"
-                              required
                               autoComplete="off"
                               name="last_name"
                               id="lname"
@@ -260,12 +217,11 @@ export default function PageContactUs() {
                           </Label>
                           <Input
                             type="text"
-                            required
                             autoComplete="off"
                             name="email"
                             id="email"
                             placeholder="chevlax.ab@gmail.com"
-                            className="w-full rounded-lg border-2 border-blue-300 p-2 px-3 py-2 text-black focus:border-transparent focus:outline-none focus:ring-2 focus:ring-indigo-500 dark:border-blue-300  dark:bg-white"
+                            className="w-full rounded-lg border-2 border-blue-300 p-2 px-3 py-2 text-black focus:border-transparent focus:outline-none focus:ring-2 focus:ring-indigo-500 dark:border-blue-300 dark:bg-white"
                             {...register("email", {
                               required: true,
                             })}
@@ -280,7 +236,6 @@ export default function PageContactUs() {
                           </Label>
                           <Input
                             type="text"
-                            required
                             autoComplete="off"
                             name="discord_username"
                             id="discord_username"
@@ -300,7 +255,6 @@ export default function PageContactUs() {
                           </Label>
                           <Input
                             type="text"
-                            required
                             autoComplete="off"
                             name="discord_id"
                             id="discord_id"
@@ -324,7 +278,6 @@ export default function PageContactUs() {
                           id="message"
                           placeholder="Type here..."
                           className="w-full rounded-lg border-2 border-blue-300 bg-white p-2 px-3 py-2 text-black focus:border-transparent focus:outline-none focus:ring-2 focus:ring-indigo-500 dark:border-blue-300 dark:bg-white"
-                          required
                           {...register("message", { required: true })}
                         />
                       </div>
@@ -333,36 +286,17 @@ export default function PageContactUs() {
                         <HCaptcha
                           custom
                           reCaptchaCompat
-                          sitekey={process.env.KEY_SITE}
+                          sitekey={process.env.SITE_KEY}
                           ref={captchaRef}
-                          onError={(err) => {
-                            setToken(null);
-                            setValid(false);
-                            setAlertCaptcha(true);
-                          }}
-                          onChalExpired={() => {
-                            setToken(null);
-                            setValid(false);
-                            setAlertCaptcha(true);
-                          }}
                           onVerify={(token) => {
-                            setToken(token);
-                            setValid(true);
                             setAlertCaptcha(false);
-                          }}
-                          onExpire={() => {
-                            setToken(null);
-                            setValid(false);
-                            setAlertCaptcha(true);
+                            return token;
                           }}
                           size="normal"
                         />
                       </div>
 
-                      <div
-                        className="flex justify-center"
-                        hidden={!alertCaptcha}
-                      >
+                      <div className="flex justify-center">
                         {alertCaptcha && (
                           <Alert
                             icon={<XIcon />}
@@ -374,7 +308,7 @@ export default function PageContactUs() {
                         )}
                       </div>
                       <div className="flex justify-center">
-                        {sendTimeout && (
+                        {sendMessage.available && (
                           <Alert
                             icon={sendMessage.icon}
                             severity={sendMessage.severity}
@@ -385,11 +319,19 @@ export default function PageContactUs() {
                         )}
                       </div>
 
-                      <div className={cn("mb-6 mt-6", !alertCaptcha && "mt-3")}>
+                      <div className={cn("my-10")}>
                         <div className="flex justify-end">
                           <button
                             type="submit"
-                            className="duration-400 inline-flex transform place-items-end rounded-lg border bg-indigo-50 px-10 py-3.5 text-indigo-500 shadow-md transition hover:-translate-y-1 hover:bg-indigo-100 focus:shadow-none active:bg-indigo-300"
+                            disabled={loading}
+                            className={cn(
+                              "duration-400 inline-flex transform place-items-end justify-between rounded-lg border bg-indigo-50 px-10 py-3.5 text-indigo-500 shadow-md transition hover:-translate-y-1 hover:bg-indigo-100 focus:shadow-none active:bg-indigo-300",
+                              {
+                                "bg-indigo-50": !loading,
+                                "transition-none hover:transform-none hover:bg-indigo-50 focus:bg-indigo-50 focus:shadow-none active:bg-indigo-50":
+                                  loading,
+                              },
+                            )}
                           >
                             Send Message
                             <svg

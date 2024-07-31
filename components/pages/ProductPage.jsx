@@ -1,10 +1,107 @@
 "use client";
 
-import Tippy from "@tippyjs/react";
+import { products, productsHosting } from "@/lib/list_product";
 import Image from "next/image";
 import Link from "next/link";
 
 export default function Product() {
+  const Card = ({ items }) => {
+    return items.map((item, id) => {
+      const { description, image } = item;
+
+      const alt = image.toLowerCase().replace(" ", "_") + "_image";
+
+      return (
+        <div
+          key={id}
+          className="w-auto place-content-center justify-evenly rounded-lg bg-gradient-to-br from-neutral-900 to-neutral-900 p-4 shadow-lg transition-all duration-200 hover:shadow-xl vm:w-[19rem] md:w-[22rem] lg:w-[19rem] xl:w-[25rem] 2xl:w-[28rem]"
+        >
+          <div>
+            <Image
+              src={image}
+              alt={alt}
+              width={500}
+              height={500}
+              className="pointer-events-none mx-auto h-auto w-full cursor-pointer rounded-lg object-cover"
+            />
+          </div>
+
+          <div className="mt-4 flex flex-col gap-1 px-4">
+            <h2
+              className="text-lg font-semibold text-indigo-500"
+              style={{ overflow: "auto" }}
+            >
+              {description}
+            </h2>
+          </div>
+
+          <div className="mt-4 border-t border-gray-200 p-4 dark:border-gray-500">
+            <Link href="/contactus">
+              <button className="flex w-full cursor-pointer items-center justify-between font-bold text-gray-800 dark:text-gray-50">
+                <span className="text-base">Add to Cart</span>
+              </button>
+            </Link>
+          </div>
+        </div>
+      );
+    });
+  };
+
+  const CardHosting = ({ items }) => {
+    return items.map((item, id) => {
+      const { description, image, prices } = item;
+
+      const alt = image.toLowerCase().replace(" ", "_") + "_image";
+
+      return (
+        <div
+          key={id}
+          className="mb-24 mt-10 flex w-auto items-center justify-center"
+        >
+          <article className="w-full max-w-sm overflow-hidden rounded-lg bg-gradient-to-br from-neutral-900 to-neutral-900 shadow-lg">
+            <div>
+              <Image
+                src={image}
+                alt={alt}
+                width={500}
+                height={500}
+                className="h-59 w-59 object-cover"
+              />
+            </div>
+
+            <div className="mt-4 flex flex-col gap-1 px-4">
+              <h2
+                className="text-lg font-semibold text-indigo-500"
+                style={{ overflow: "auto" }}
+              >
+                {description}
+              </h2>
+
+              {prices.map(({ amount, period }, i) => {
+                return (
+                  <span className="text-lg font-semibold">
+                    {amount}
+                    <span className="text-sm font-semibold text-gray-400 dark:text-gray-400">
+                      /{period}
+                    </span>
+                  </span>
+                );
+              })}
+            </div>
+
+            <div className="mt-4 border-t border-gray-200 p-4 dark:border-gray-500">
+              <Link href="/contactus">
+                <button className="flex w-full cursor-pointer items-center justify-between font-bold text-gray-800 dark:text-gray-50">
+                  <span className="text-base">Add to Cart</span>
+                </button>
+              </Link>
+            </div>
+          </article>
+        </div>
+      );
+    });
+  };
+
   return (
     <div className="mb-[16rem] mt-[15rem]">
       <div className="my-[10rem]">
@@ -22,13 +119,15 @@ export default function Product() {
           We guarantee and protect the privacy and security of your data by
           using the latest and best technology.
         </div>
+      </div>
 
-        <div className="mx-auto mt-10 max-w-3xl py-20">
-          <div className="my-11 w-full">
+      <>
+        <div className="mt-15 mx-auto max-w-3xl">
+          <div className="w-full">
             <div className="w-full justify-center md:flex">
               <Image
                 src="/img/hosting.png"
-                alt="Hosting Image"
+                alt="hosting_image"
                 width={500}
                 height={500}
                 className="h-59 w-59 object-cover"
@@ -47,297 +146,48 @@ export default function Product() {
           </div>
         </div>
 
-        <div className="mt-10 grid h-auto w-full grid-cols-1 place-content-center items-center justify-evenly justify-items-center rounded-lg duration-300 ease-out sm:grid-cols-2 md:grid-cols-2 lg:mt-0 lg:grid-cols-2 lg:items-start xl:grid-cols-2">
-          {/* Public Bot */}
-          <div className="flex h-screen w-full items-center justify-center">
-            <article className="w-full max-w-sm overflow-hidden rounded-lg bg-gradient-to-br from-neutral-900 to-neutral-900 shadow-lg">
-              <div>
-                <Image
-                  src="/img/cloudvps.png"
-                  alt="Card Image"
-                  width={500}
-                  height={500}
-                  className="h-59 w-59 object-cover"
-                />
-              </div>
-
-              <div className="mt-4 flex flex-col gap-1 px-4">
-                <h2 className="text-lg font-semibold text-indigo-500">
-                  Public Bot
-                </h2>
-                <span className="text-lg font-semibold">
-                  Rp50.000
-                  <span className="text-sm font-semibold text-gray-400 dark:text-gray-400">
-                    /month
-                  </span>
-                </span>
-                <span className="text-lg font-semibold">
-                  Rp100.000
-                  <span className="text-sm font-semibold text-gray-400 dark:text-gray-400">
-                    /2 month
-                  </span>
-                </span>
-              </div>
-
-              <div className="mt-4 border-t border-gray-200 p-4 dark:border-gray-500">
-                <Link target="_blank" href="/contactus">
-                  <button className="flex w-full cursor-pointer items-center justify-between font-bold text-gray-800 dark:text-gray-50">
-                    <span className="text-base">Add to Cart</span>
-                  </button>
-                </Link>
-              </div>
-            </article>
+        <section className="rounded-t-lg">
+          <div className="container mx-auto px-6">
+            <div className="mt-8 grid grid-cols-1 gap-8 md:grid-cols-2 xl:mt-16 xl:grid-cols-2">
+              <CardHosting items={productsHosting} />
+            </div>
           </div>
-          {/* Akhir Public Bot */}
+        </section>
+      </>
 
-          {/* Private Bot */}
-          <div className="flex h-screen w-full items-center justify-center">
-            <article className="w-full max-w-sm overflow-hidden rounded-lg bg-gradient-to-br from-neutral-900 to-neutral-900 shadow-lg">
-              <div>
-                <Image
-                  src="/img/cloudvps.png"
-                  alt="Card Image"
-                  width={500}
-                  height={500}
-                  className="h-59 w-59 object-cover"
-                />
-              </div>
-
-              <div className="mt-4 flex flex-col gap-1 px-4">
-                <h2 className="text-lg font-semibold text-indigo-500">
-                  Private Bot
-                </h2>
-                <span className="text-lg font-semibold">
-                  Rp35.000
-                  <span className="text-sm font-semibold text-gray-400 dark:text-gray-400">
-                    /month
-                  </span>
-                </span>
-                <span className="text-lg font-semibold">
-                  Rp60.000
-                  <span className="text-sm font-semibold text-gray-400 dark:text-gray-400">
-                    /2 month
-                  </span>
-                </span>
-              </div>
-
-              <div className="mt-4 border-t border-gray-200 p-4 dark:border-gray-500">
-                <Link target="_blank" href="/contactus">
-                  <button className="flex w-full cursor-pointer items-center justify-between font-bold text-gray-800 dark:text-gray-50">
-                    <span className="text-base">Add to Cart</span>
-                  </button>
-                </Link>
-              </div>
-            </article>
+      <>
+        <div className="mt-15 mx-auto max-w-3xl py-20">
+          <div className="my-11 w-full">
+            <div className="w-full justify-center md:flex">
+              <Image
+                src="/img/keranjang2.png"
+                alt="card_image"
+                width={500}
+                height={500}
+                className="h-50 w-50 object-cover"
+              />
+            </div>
           </div>
-          {/* Akhir Private Bot */}
-        </div>
-      </div>
-      <div className="mt-15 mx-auto max-w-3xl py-20">
-        <div className="my-11 w-full">
-          <div className="w-full justify-center md:flex">
-            <Image
-              src="/img/keranjang2.png"
-              alt="Card Image"
-              width={400}
-              height={400}
-              className="h-50 w-50 object-cover"
-            />
+
+          <h1 className="text-center text-2xl font-semibold capitalize text-white lg:text-3xl dark:text-white">
+            Shop Showcase
+          </h1>
+
+          <div className="mx-auto mt-6 flex justify-center">
+            <span className="inline-block h-1 w-40 rounded-full bg-blue-500" />
+            <span className="mx-1 inline-block h-1 w-3 rounded-full bg-blue-500" />
+            <span className="inline-block h-1 w-1 rounded-full bg-blue-500" />
           </div>
         </div>
 
-        <h1 className="text-center text-2xl font-semibold capitalize text-white lg:text-3xl dark:text-white">
-          Shop Showcase
-        </h1>
-
-        <div className="mx-auto mt-6 flex justify-center">
-          <span className="inline-block h-1 w-40 rounded-full bg-blue-500" />
-          <span className="mx-1 inline-block h-1 w-3 rounded-full bg-blue-500" />
-          <span className="inline-block h-1 w-1 rounded-full bg-blue-500" />
-        </div>
-      </div>
-
-      <div className="grid grid-cols-1 gap-3 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-3">
-        {/* BUILDER SERVER DISCORD */}
-        <div className="flex h-screen w-full items-center justify-center">
-          <article className="w-full max-w-sm overflow-hidden rounded-lg bg-gradient-to-br from-neutral-900 to-neutral-900 shadow-lg">
-            <div>
-              <Image
-                src="/img/productserverbuilder.jpg"
-                alt="Card Image"
-                width={500}
-                height={500}
-                className="h-59 w-59 object-cover"
-              />
+        <section className="mt-4 rounded-t-lg">
+          <div className="container mx-auto px-6">
+            <div className="mt-8 grid grid-cols-1 gap-8 md:grid-cols-2 xl:mt-16 xl:grid-cols-3">
+              <Card items={products} />
             </div>
-
-            <div className="mt-4 flex flex-col gap-1 px-4">
-              <h2 className="text-lg font-semibold text-indigo-500">
-                SERVER BUILDER DISCORD
-              </h2>
-            </div>
-
-            <div className="mt-4 border-t border-gray-200 p-4 dark:border-gray-500">
-              <Link target="_blank" href="/contactus">
-                <button className="flex w-full cursor-pointer items-center justify-between font-bold text-gray-800 dark:text-gray-50">
-                  <span className="text-base">Add to Cart</span>
-                </button>
-              </Link>
-            </div>
-          </article>
-        </div>
-        {/* AKHIR BUILDER SERVER DISCORD */}
-
-        {/* DISCORD WELCOMER BOT */}
-        <div className="flex h-screen w-full items-center justify-center">
-          <article className="w-full max-w-sm overflow-hidden rounded-lg bg-gradient-to-br from-neutral-900 to-neutral-900 shadow-lg">
-            <div>
-              <Image
-                src="/img/welcomeimage.jpg"
-                alt="Card Image"
-                width={500}
-                height={500}
-                className="h-59 w-59 object-cover"
-              />
-            </div>
-
-            <div className="mt-4 flex flex-col gap-1 px-4">
-              <h2 className="text-lg font-semibold text-indigo-500">
-                DISCORD WELCOMER BOT
-              </h2>
-            </div>
-
-            <div className="mt-4 border-t border-gray-200 p-4 dark:border-gray-500">
-              <Link target="_blank" href="/contactus">
-                <button className="flex w-full cursor-pointer items-center justify-between font-bold text-gray-800 dark:text-gray-50">
-                  <span className="text-base">Add to Cart</span>
-                </button>
-              </Link>
-            </div>
-          </article>
-        </div>
-        {/* AKHIR DISCORD WELCOMER BOT */}
-
-        {/* DISCORD INVITE TRACKER BOT */}
-        <div className="flex h-screen w-full items-center justify-center">
-          <article className="w-full max-w-sm overflow-hidden rounded-lg bg-gradient-to-br from-neutral-900 to-neutral-900 shadow-lg">
-            <div>
-              <Image
-                src="/img/invitetracker.jpg"
-                alt="Card Image"
-                width={500}
-                height={500}
-                className="h-59 w-59 object-cover"
-              />
-            </div>
-
-            <div className="mt-4 flex flex-col gap-1 px-4">
-              <h2 className="text-lg font-semibold text-indigo-500">
-                DISCORD INVITE TRACKER BOT
-              </h2>
-            </div>
-
-            <div className="mt-4 border-t border-gray-200 p-4 dark:border-gray-500">
-              <Link target="_blank" href="/contactus">
-                <button className="flex w-full cursor-pointer items-center justify-between font-bold text-gray-800 dark:text-gray-50">
-                  <span className="text-base">Add to Cart</span>
-                </button>
-              </Link>
-            </div>
-          </article>
-        </div>
-        {/* AKHIR DISCORD INVITE TRACKER BOT */}
-
-        {/* DISCORD LEVELING BOT */}
-        <div className="flex h-screen w-full items-center justify-center">
-          <article className="w-full max-w-sm overflow-hidden rounded-lg bg-gradient-to-br from-neutral-900 to-neutral-900 shadow-lg">
-            <div>
-              <Image
-                src="/img/levelingbot.jpg"
-                alt="Card Image"
-                width={500}
-                height={500}
-                className="h-59 w-59 object-cover"
-              />
-            </div>
-
-            <div className="mt-4 flex flex-col gap-1 px-4">
-              <h2 className="text-lg font-semibold text-indigo-500">
-                DISCORD LEVELING BOT
-              </h2>
-            </div>
-
-            <div className="mt-4 border-t border-gray-200 p-4 dark:border-gray-500">
-              <Link target="_blank" href="/contactus">
-                <button className="flex w-full cursor-pointer items-center justify-between font-bold text-gray-800 dark:text-gray-50">
-                  <span className="text-base">Add to Cart</span>
-                </button>
-              </Link>
-            </div>
-          </article>
-        </div>
-        {/* AKHIR DISCORD LEVELING BOT */}
-
-        {/* DISCORD BOT OWO - Cowoncy */}
-        <div className="flex h-screen w-full items-center justify-center">
-          <article className="w-full max-w-sm overflow-hidden rounded-lg bg-gradient-to-br from-neutral-900 to-neutral-900 shadow-lg">
-            <div>
-              <Image
-                src="/img/owocash.jpg"
-                alt="Card Image"
-                width={500}
-                height={500}
-                className="h-59 w-59 object-cover"
-              />
-            </div>
-
-            <div className="mt-4 flex flex-col gap-1 px-4">
-              <h2 className="text-lg font-semibold text-indigo-500">
-                DISCORD BOT OWO - Cowoncy
-              </h2>
-            </div>
-
-            <div className="mt-4 border-t border-gray-200 p-4 dark:border-gray-500">
-              <Link target="_blank" href="/contactus">
-                <button className="flex w-full cursor-pointer items-center justify-between font-bold text-gray-800 dark:text-gray-50">
-                  <span className="text-base">Add to Cart</span>
-                </button>
-              </Link>
-            </div>
-          </article>
-        </div>
-        {/* AKHIR DISCORD BOT OWO - Cowoncy */}
-
-        {/* DISCORD GIVEAWAY BOT */}
-        <div className="flex h-screen w-full items-center justify-center">
-          <article className="w-full max-w-sm overflow-hidden rounded-lg bg-gradient-to-br from-neutral-900 to-neutral-900 shadow-lg">
-            <div>
-              <Image
-                src="/img/giveawaysbot.jpg"
-                alt="Card Image"
-                width={500}
-                height={500}
-                className="h-59 w-59 object-cover"
-              />
-            </div>
-
-            <div className="mt-4 flex flex-col gap-1 px-4">
-              <h2 className="text-lg font-semibold text-indigo-500">
-                DISCORD GIVEAWAY BOT
-              </h2>
-            </div>
-
-            <div className="mt-4 border-t border-gray-200 p-4 dark:border-gray-500">
-              <Link target="_blank" href="/contactus">
-                <button className="flex w-full cursor-pointer items-center justify-between font-bold text-gray-800 dark:text-gray-50">
-                  <span className="text-base">Add to Cart</span>
-                </button>
-              </Link>
-            </div>
-          </article>
-        </div>
-        {/* AKHIR DISCORD GIVEAWAY BOT */}
-      </div>
+          </div>
+        </section>
+      </>
     </div>
   );
 }
