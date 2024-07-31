@@ -50,7 +50,10 @@ export default function FooterClient({ userBot, userCreateBy }) {
             <ul className="mt-4 space-y-2">
               {NavItemsFilter.filter((a) => a.link).map(({ href, name }, i) => {
                 return (
-                  <li className="text-lg font-semibold text-white opacity-75">
+                  <li
+                    key={i}
+                    className="text-lg font-semibold text-white opacity-75"
+                  >
                     <Link href={href} key={i}>
                       <span>{name}</span>
                     </Link>
@@ -86,10 +89,13 @@ export default function FooterClient({ userBot, userCreateBy }) {
             </span>
 
             <ul className="mt-4 space-y-2">
-              {userBot.map((bot, index) => {
+              {userBot.map((bot, i) => {
                 return (
-                  <li className="text-lg font-semibold text-white opacity-75">
-                    <Link href={bot.invite} target="_blank" key={index}>
+                  <li
+                    key={i}
+                    className="text-lg font-semibold text-white opacity-75"
+                  >
+                    <Link href={bot.invite} target="_blank">
                       <span>{bot.name}</span>
                     </Link>
                   </li>
