@@ -79,7 +79,7 @@ export default function Product() {
 
               {prices.map(({ amount, period }, i) => {
                 return (
-                  <span className="text-lg font-semibold">
+                  <span key={i} className="text-lg font-semibold">
                     {amount}
                     <span className="text-sm font-semibold text-gray-400 dark:text-gray-400">
                       /{period}
