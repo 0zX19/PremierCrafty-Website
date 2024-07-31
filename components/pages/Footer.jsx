@@ -50,11 +50,11 @@ export default function FooterClient({ userBot, userCreateBy }) {
             <ul className="mt-4 space-y-2">
               {NavItemsFilter.filter((a) => a.link).map(({ href, name }, i) => {
                 return (
-                  <Link href={href} key={i}>
-                    <li className="text-lg font-semibold text-white opacity-75">
+                  <li className="text-lg font-semibold text-white opacity-75">
+                    <Link href={href} key={i}>
                       <span>{name}</span>
-                    </li>
-                  </Link>
+                    </Link>
+                  </li>
                 );
               })}
             </ul>
@@ -66,17 +66,17 @@ export default function FooterClient({ userBot, userCreateBy }) {
             </span>
 
             <ul className="mt-4 space-y-2">
-              <Link href="/privacy">
-                <li className="text-lg font-medium text-white opacity-75">
+              <li className="text-lg font-medium text-white opacity-75">
+                <Link href="/privacy">
                   <span>Privacy Policy</span>
-                </li>
-              </Link>
+                </Link>
+              </li>
 
-              <Link href="/tos">
-                <li className="text-lg font-medium text-white opacity-75">
+              <li className="text-lg font-medium text-white opacity-75">
+                <Link href="/tos">
                   <span>Terms Of Service</span>
-                </li>
-              </Link>
+                </Link>
+              </li>
             </ul>
           </div>
 
@@ -88,11 +88,11 @@ export default function FooterClient({ userBot, userCreateBy }) {
             <ul className="mt-4 space-y-2">
               {userBot.map((bot, index) => {
                 return (
-                  <Link href={bot.invite} target="_blank" key={index}>
-                    <li className="text-lg font-semibold text-white opacity-75">
+                  <li className="text-lg font-semibold text-white opacity-75">
+                    <Link href={bot.invite} target="_blank" key={index}>
                       <span>{bot.name}</span>
-                    </li>
-                  </Link>
+                    </Link>
+                  </li>
                 );
               })}
             </ul>
@@ -104,16 +104,16 @@ export default function FooterClient({ userBot, userCreateBy }) {
             </span>
 
             <ul className="mt-4 space-y-2">
-              <Link href="/contactus">
-                <li className="text-lg font-semibold text-white opacity-75">
+              <li className="text-lg font-semibold text-white opacity-75">
+                <Link href="/contactus">
                   <span>Contact Us</span>
-                </li>
-              </Link>
-              <Link href="/faq">
-                <li className="text-lg font-semibold text-white opacity-75">
+                </Link>
+              </li>
+              <li className="text-lg font-semibold text-white opacity-75">
+                <Link href="/faq">
                   <span>FAQs</span>
-                </li>
-              </Link>
+                </Link>
+              </li>
             </ul>
           </div>
 

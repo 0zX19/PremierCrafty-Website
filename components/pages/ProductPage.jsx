@@ -13,7 +13,7 @@ export default function Product() {
 
       return (
         <div
-          key={id}
+          key={"product-" + id}
           className="w-auto place-content-center justify-evenly rounded-lg bg-gradient-to-br from-neutral-900 to-neutral-900 p-4 shadow-lg transition-all duration-200 hover:shadow-xl vm:w-[19rem] md:w-[22rem] lg:w-[19rem] xl:w-[25rem] 2xl:w-[28rem]"
         >
           <div>
@@ -55,7 +55,7 @@ export default function Product() {
 
       return (
         <div
-          key={id}
+          key={"hosting-" + id}
           className="mb-24 mt-10 flex w-auto items-center justify-center"
         >
           <article className="w-full max-w-sm overflow-hidden rounded-lg bg-gradient-to-br from-neutral-900 to-neutral-900 shadow-lg">
