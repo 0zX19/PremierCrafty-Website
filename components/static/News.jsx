@@ -53,7 +53,7 @@ export default function News({
         clearTimeout(timeoutIdRef.current);
       }
     };
-  }, [disable, disableAnimation, controls]);
+  }, [disable, disableAnimation, controls, times]);
 
   return !disable ? (
     <motion.div
