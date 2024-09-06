@@ -8,8 +8,8 @@ import {
 } from "@/components/ui/accordion";
 import icons from "@/lib/list_icons";
 import testimonials from "@/lib/testimonials";
-import { cn } from "@/lib/utils";
-import { motion } from "framer-motion";
+import React, { useEffect } from "react";
+import { motion, useAnimation, useInView } from "framer-motion";
 import Image from "next/image";
 import Link from "next/link";
 import Type from "../Type";
@@ -186,22 +186,34 @@ export default function HomeClient({ rolesCustomers, rolesGuest }) {
               const alt = title.toLowerCase().replace(" ", "_") + "_image";
               const isEven = i % 2 === 0;
 
+                // Create a control and view hook for animation
+                // eslint-disable-next-line react-hooks/rules-of-hooks
+                const controls = useAnimation();
+                // eslint-disable-next-line react-hooks/rules-of-hooks
+                const ref = React.useRef(null);
+                // eslint-disable-next-line react-hooks/rules-of-hooks
+                const inView = useInView(ref, { once: true });
+
+                // eslint-disable-next-line react-hooks/rules-of-hooks
+                useEffect(() => {
+                  if (inView) {
+                    controls.start({ opacity: 1, x: 0 });
+                  } else {
+                    controls.start({ opacity: 0, x: isEven ? -100 : 100 });
+                  }
+                }, [inView, controls, isEven]);
+
               return (
-                <motion.div
+                <div
                   key={i}
-                  initial={{ y: 30, opacity: 0 }}
-                  whileInView={{
-                    y: 0,
-                    opacity: 1,
-                    transition: { duration: 0.7, delay: 0.6 },
-                  }}
-                  className="image-alignment 3xl:px-0 lg:pb-50 pb-30 flex grid-flow-row-dense grid-cols-12 flex-col gap-20 px-8 selection:animate-fade-up selection:animate-delay-1000 md:px-10 lg:grid lg:items-center"
+                  className="image-alignment 3xl:px-0 lg:pb-50 pb-30 flex grid-flow-row-dense grid-cols-12 flex-col gap-20 px-8 md:px-10 lg:grid lg:items-center"
                 >
-                  <div
-                    className={cn(
-                      "col-span-5",
-                      `${isEven ? "" : "lg:order-1"}`,
-                    )}
+                  <motion.div
+                    ref={ref}
+                    className={`col-span-5 ${isEven ? "" : "lg:order-1"}`}
+                    initial={{ opacity: 0, x: isEven ? -100 : 100 }}
+                    animate={controls}
+                    transition={{ duration: 0.6, ease: "easeOut" }}
                   >
                     <Image
                       alt={alt}
@@ -210,21 +222,19 @@ export default function HomeClient({ rolesCustomers, rolesGuest }) {
                       draggable="false"
                       loading="lazy"
                       src={image}
-                      className="pointer-events-auto mx-auto w-auto md:max-w-[500px] lg:w-full"
+                      className="pointer-events-auto mx-auto w-auto rounded-xldrop-shadow-lg md:max-w-[500px] lg:w-full"
                     />
-                  </div>
+                  </motion.div>
 
                   <div className="order-0 relative col-span-7 mt-7 flex flex-col lg:mt-1">
-                    <div className="relative flex items-center">
-                      <h2 className="bg-gradient-to-r from-blue-500 to-teal-400 bg-clip-text text-3xl font-semibold text-transparent md:text-3xl lg:text-6xl">
-                        {title}
-                      </h2>
-                    </div>
+                    <h2 className="bg-gradient-to-r from-blue-500 to-teal-400 bg-clip-text text-3xl font-semibold text-transparent md:text-3xl lg:text-6xl">
+                      {title}
+                    </h2>
                     <p className="mt-2 text-xl font-semibold text-white opacity-75">
                       {description}
                     </p>
                   </div>
-                </motion.div>
+                </div>
               );
             })}
           </div>

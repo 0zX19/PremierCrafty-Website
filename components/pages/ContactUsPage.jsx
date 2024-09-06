@@ -325,7 +325,7 @@ export default function PageContactUs() {
                             type="submit"
                             disabled={loading}
                             className={cn(
-                              "duration-400 inline-flex transform place-items-end justify-between rounded-lg border bg-indigo-50 px-10 py-3.5 text-indigo-500 shadow-md transition hover:-translate-y-1 hover:bg-indigo-100 focus:shadow-none active:bg-indigo-300",
+                              "duration-400 inline-flex transform place-items-end justify-between rounded-lg border bg-indigo-50 px-10 py-3.5 font-semibold text-indigo-500 shadow-md transition hover:-translate-y-1 hover:bg-indigo-100 focus:shadow-none active:bg-indigo-300",
                               {
                                 "bg-indigo-50": !loading,
                                 "transition-none hover:transform-none hover:bg-indigo-50 focus:bg-indigo-50 focus:shadow-none active:bg-indigo-50":
@@ -340,7 +340,7 @@ export default function PageContactUs() {
                               viewBox="0 0 24 24"
                               strokeWidth={1.5}
                               stroke="currentColor"
-                              className="h-6 w-6"
+                              className="h-6 w-6 font-semibold"
                             >
                               <path
                                 strokeLinecap="round"

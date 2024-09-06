@@ -111,7 +111,7 @@ export default async function Staff() {
       <div className="py-20 pt-20" />
 
       {/* OWNER SECTION */}
-      <div className="container mx-auto px-6 py-10">
+      <div className="container mx-auto px-10 py-10">
         <div className="max-w-xl">
           <h3 className="text-3xl font-semibold text-white sm:text-4xl">
             Owner
@@ -122,7 +122,7 @@ export default async function Staff() {
             <span className="inline-block h-1 w-1 rounded-full bg-blue-500" />
           </div>
         </div>
-        <div className="mt-8 grid grid-cols-1 grid-rows-1 gap-8 md:grid-cols-1 xl:mt-16 xl:grid-cols-1">
+        <div className="mt-8 grid grid-cols-1 gap-8 md:grid-cols-1 xl:mt-16 xl:grid-cols-1">
           <Card items={owner} originalData={Owner} />
         </div>
       </div>

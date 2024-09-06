@@ -21,6 +21,7 @@ export default function News({
   disableAnimation,
 }) {
   const controls = useAnimation();
+  // eslint-disable-next-line react-hooks/exhaustive-deps
   const times = [30000];
   const timeoutIdRef = useRef(null);
 

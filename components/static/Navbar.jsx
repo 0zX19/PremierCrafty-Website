@@ -51,7 +51,7 @@ export default function Navbar() {
   const [disableAnimationNews, setDisableAnimationNews] = useState(false);
 
   return (
-    <header className="drop-blur-md fixed top-0 z-50 my-auto mb-2 w-full bg-black/20 shadow-md backdrop-blur-md">
+    <header className="drop-blur-md fixed top-0 z-50 my-auto mb-1 w-full bg-black/20 shadow-md backdrop-blur-md">
       <News id="-d-1-" disableAnimation={disableAnimationNews}>
         <Link
           href="/product"
@@ -59,10 +59,10 @@ export default function Navbar() {
           onMouseLeave={() => setDisableAnimationNews(false)}
         >
           <div
-            className="inline-flex items-center rounded-full bg-color_custom-800 p-2 leading-none text-gray-50 hover:bg-color_custom-700"
+            className="inline-flex items-center rounded-full bg-color_custom-800 p-1 leading-none text-gray-50 hover:bg-color_custom-700"
             role="alert"
           >
-            <span className="mr-3 flex rounded-full bg-color_custom-500 px-2 py-1 text-xs font-bold uppercase">
+            <span className="-py-1 mr-3 flex rounded-full bg-color_custom-500 px-1 text-xs font-bold uppercase">
               New
             </span>
             <span className="mr-2 flex-auto text-left font-semibold">
@@ -99,18 +99,6 @@ export default function Navbar() {
                 </h1>
               </div>
             </Link>
-
-            {/* <nav className="hidden items-center space-x-4 pl-4 lg:flex">
-              {NavItems.filter((a) => a.link).map((item, itemIndex) => (
-                <Link
-                  key={itemIndex}
-                  href={item.href}
-                  className="link_underline_animation font-sans font-semibold tracking-[0.4px] text-gray-200 after:bg-color_custom-800 hover:text-blue-500 dark:text-gray-200"
-                >
-                  {item.name}
-                </Link>
-              ))}
-            </nav> */}
           </div>
         </div>
 
