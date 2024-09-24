@@ -6,13 +6,9 @@ import "@/public/css/tippy.css";
 import Script from "next/script";
 
 import config from "@/company.config.mjs";
-import { Suspense } from "react";
-import LayoutServer from "./_components/Layout";
-
-import React from "react";
-import Loadingscreenn from "@/components/LoadingScreen";
-
-const LazyLayout = React.lazy(() => import("./_components/Layout"));
+import Providers from "@/components/provider/Providers";
+import LayoutServer from "./_components/LayoutServer";
+import { fetchGuildChannelById } from "@/lib/discord/get_channels";
 
 const {
   company: { description, thumnail, images, name, sortDescription },
@@ -63,19 +59,21 @@ export const metadata = {
 
 export default async function RootLayout({ children }) {
   return (
-    <html lang="id">
+    <html data-theme={"blue"}>
       <head>
         <link
           rel="stylesheet"
           href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css"
         />
         <link
-          href="https://pro.fontawesome.com/releases/v6.0.0-beta1/css/all.css"
           rel="stylesheet"
+          href="https://pro.fontawesome.com/releases/v6.0.0-beta1/css/all.css"
         />
       </head>
       <body>
-        <LayoutServer>{children}</LayoutServer>
+        <Providers theme={{ defaultTheme: "blue" }}>
+          <LayoutServer>{children}</LayoutServer>
+        </Providers>
 
         {/* Script */}
         <Script

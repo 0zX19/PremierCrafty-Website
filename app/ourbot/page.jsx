@@ -1,4 +1,4 @@
-import { getDataBot } from "@/lib/discord/getMemByIds";
+import { fetchBotData } from "@/lib/discord/get_members";
 import { OfficialBots } from "@/lib/list_officialbots";
 import { Ourbots } from "@/lib/list_ourbot";
 import Image from "next/image";
@@ -9,7 +9,7 @@ export const metadata = {
 };
 
 async function getData() {
-  const particularBots = await getDataBot(Ourbots.map((x) => x.id)).then(
+  const particularBots = await fetchBotData(Ourbots.map((x) => x.id)).then(
     (members) => {
       return members.map((member) => {
         const data = Ourbots.find((x) => x.id === member.user.id);
@@ -21,7 +21,7 @@ async function getData() {
     },
   );
 
-  const officialBots = await getDataBot(OfficialBots.map((x) => x.id)).then(
+  const officialBots = await fetchBotData(OfficialBots.map((x) => x.id)).then(
     (members) => {
       return members.map((member) => {
         const data = OfficialBots.find((x) => x.id === member.user.id);
@@ -89,8 +89,8 @@ export default async function Ourbot() {
   };
 
   return (
-    <div className="mb-[20rem] mt-[13rem]">
-      <h1 className="animate-flip-up text-center text-4xl font-semibold capitalize text-white animate-normal animate-once animate-ease-in lg:text-5xl dark:text-white">
+    <div className="py-12">
+      <h1 className="animate-flip-up text-center text-3xl font-semibold capitalize text-white animate-normal animate-once animate-ease-in lg:text-5xl dark:text-white">
         Our Bots
       </h1>
 
@@ -145,39 +145,6 @@ export default async function Ourbot() {
           </div>
         </div>
       </section>
-
-      {/* <div className="container mx-auto px-6 py-10">
-        <h3 className="text-center text-3xl font-semibold text-white sm:text-4xl">
-          OFFICIAL BOTS
-        </h3>
-
-        <div className="mx-auto mb-[4rem] mt-6 flex justify-center">
-          <span className="inline-block h-1 w-40 rounded-full bg-blue-500" />
-          <span className="mx-1 inline-block h-1 w-3 rounded-full bg-blue-500" />
-          <span className="inline-block h-1 w-1 rounded-full bg-blue-500" />
-        </div>
-
-        <div className="mt-5 grid h-auto grid-cols-1 place-content-center items-center justify-evenly justify-items-center gap-5 rounded-lg duration-300 ease-out md:grid-cols-2 lg:mt-0 lg:grid-cols-3 lg:items-start">
-          <Card items={officialBots} />
-        </div>
-      </div> */}
-
-      {/* <div className="py-20" />
-      <h3 className="text-center text-3xl font-semibold text-white sm:text-4xl">
-        PARTICULAR
-      </h3>
-
-      <div className="mx-auto mb-[4rem] mt-6 flex justify-center">
-        <span className="inline-block h-1 w-40 rounded-full bg-blue-500" />
-        <span className="mx-1 inline-block h-1 w-3 rounded-full bg-blue-500" />
-        <span className="inline-block h-1 w-1 rounded-full bg-blue-500" />
-      </div>
-
-      <div className="place-content-center pb-2">
-        <div className="mt-5 grid h-auto grid-cols-1 place-content-center items-center justify-evenly justify-items-center gap-5 rounded-lg duration-300 ease-out md:grid-cols-2 lg:mt-0 lg:grid-cols-3 lg:items-start">
-          <Card items={ourbots} />
-        </div>
-      </div> */}
     </div>
   );
 }

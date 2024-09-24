@@ -531,3 +531,15 @@ code.embed-code {
     background-size: 30%;
   }
 }
+
+.news_content {
+  transform: scale(1);
+  transition: transform 0.3s;
+}
+/* .news_scale_on {
+  transform: scale(1.1);
+}
+
+.news_scale_off {
+  transform: scale(1);
+} */

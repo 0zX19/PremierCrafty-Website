@@ -1,95 +1,135 @@
 import { cn } from "@/lib/utils";
-import { motion, useAnimation } from "framer-motion";
-import { useEffect, useRef } from "react";
+import { XIcon } from "lucide-react";
+import { useEffect, useRef, useState } from "react";
 
 /**
  * @param {{
  *   id: string;
  *   className?: string;
  *   children: JSX.Element;
- *   leading?: JSX.Element;
- *   disableAnimation?: boolean;
- *   disable?: boolean;
- * }} param0
+ *   animationClick?: boolean
+ *   onClose?: () => void;
+ * }} props
  */
-export default function News({
+export default function NewsBanner({
   children,
   id,
   className,
-  leading,
   disable,
-  disableAnimation,
+  animationClick,
+  onClose,
 }) {
-  const controls = useAnimation();
-  // eslint-disable-next-line react-hooks/exhaustive-deps
-  const times = [30000];
-  const timeoutIdRef = useRef(null);
+  const timeoutRef = useRef(null);
+  const [isPressed, setIsPressed] = useState(false);
+  const [isHovered, setIsHovered] = useState(false);
+  const [isRendered, setIsRendered] = useState(false);
+
+  const [isAnimating, setIsAnimating] = useState(false);
+
+  const [isVisible, setIsVisible] = useState(true);
+
+  const [currentDelayIndex, setCurrentDelayIndex] = useState(0);
+
+  const handleClose = () => {
+    setIsVisible(false);
+    if (onClose) onClose();
+  };
+
+  const handlerPress = (value) => {
+    setIsPressed(value);
+  };
 
   useEffect(() => {
-    if (disable || disableAnimation) {
-      return () => {
-        if (timeoutIdRef.current) {
-          clearTimeout(timeoutIdRef.current);
-        }
-      };
-    }
+    const animationDelays = [45000, 30000, 50000];
 
-    let currentIndex = 0;
+    setTimeout(() => setIsRendered(true), 100);
 
-    const animate = async () => {
-      await controls.start({ scale: 1.2 });
-      await controls.start({ scale: 1 });
+    const triggerAnimation = () => {
+      if (!isVisible) {
+        return () => {
+          if (timeoutRef.current) {
+            clearTimeout(timeoutRef.current);
+          }
+        };
+      }
+      if (disable || isHovered) return;
+
+      setCurrentDelayIndex((currentDelayIndex + 1) % animationDelays.length);
+
+      setIsAnimating(true);
+      setTimeout(() => setIsAnimating(false), 200);
     };
 
-    const startLoop = () => {
-      animate();
-      currentIndex = (currentIndex + 1) % times.length;
-      timeoutIdRef.current = setTimeout(startLoop, times[currentIndex]);
+    const startAnimationLoop = () => {
+      triggerAnimation();
+      timeoutRef.current = setTimeout(
+        startAnimationLoop,
+        animationDelays[currentDelayIndex],
+      );
     };
 
-    timeoutIdRef.current = setTimeout(startLoop, times[currentIndex]);
+    timeoutRef.current = setTimeout(
+      startAnimationLoop,
+      animationDelays[currentDelayIndex],
+    );
 
     return () => {
-      if (timeoutIdRef.current) {
-        clearTimeout(timeoutIdRef.current);
+      if (timeoutRef.current) {
+        clearTimeout(timeoutRef.current);
       }
     };
-  }, [disable, disableAnimation, controls, times]);
+  }, [disable, isHovered, isVisible, currentDelayIndex]);
 
-  return !disable ? (
-    <motion.div
-      initial={{ opacity: 0.5 }}
-      whileInView={{
-        y: 0,
-        opacity: 1,
-        transition: { duration: 0.7, delay: 0.4 },
-      }}
-      className={cn(
-        id,
-        "relative z-50 flex w-full items-center justify-center bg-color_custom-900/70 p-4 shadow-2xl",
-        className,
-      )}
-    >
-      <div className="flex items-center text-sm font-bold opacity-80 md:text-base lg:text-lg">
-        <motion.div
-          initial={{ opacity: 0.2, y: 8 }}
-          whileInView={{
-            y: 0,
-            opacity: 1,
-            transition: { duration: 0.7, delay: 0.4 },
-          }}
-          onMouseEnter={() => controls.start({ scale: 1.1 })}
-          onMouseLeave={() => controls.start({ scale: 1 })}
-          animate={controls}
-        >
-          {children}
-        </motion.div>
-        {leading && (
-          <div className="absolute right-6 cursor-pointer text-xl opacity-50 transition hover:opacity-100">
-            {leading}
-          </div>
+  return (
+    isVisible && (
+      <div
+        id={id}
+        className={cn(
+          className,
+          "news relative z-50 items-center bg-color_custom-900/70 p-4 shadow-2xl",
         )}
+      >
+        <div className="flex items-center justify-between">
+          <div className="wrapper container mx-auto">
+            <div className="flex justify-center">
+              <span
+                className={
+                  animationClick
+                    ? cn(
+                        "transition-transform duration-300 ease-in-out",
+                        isHovered
+                          ? cn(
+                              isRendered
+                                ? "translate-y-0 opacity-[1]"
+                                : "-translate-y-1 opacity-[0.5]",
+                              isPressed
+                                ? "scale-[0.96]"
+                                : "scale-[1] hover:scale-[1.1]",
+                            )
+                          : isAnimating
+                            ? "scale-[1.2]"
+                            : "scale-[1]",
+                      )
+                    : ""
+                }
+                onMouseUp={() => handlerPress(false)}
+                onMouseDown={() => handlerPress(true)}
+                onMouseEnter={() => setIsHovered(true)}
+                onMouseLeave={() => {
+                  handlerPress(false);
+                  setIsHovered(false);
+                }}
+              >
+                {children}
+              </span>
+            </div>
+          </div>
+          <XIcon
+            className="cursor-pointer text-color_custom-500 hover:text-color_custom-300"
+            onClick={handleClose}
+          />
+        </div>
       </div>
-    </motion.div>
-  ) : null;
+    )
+  );
 }

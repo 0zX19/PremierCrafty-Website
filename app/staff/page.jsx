@@ -1,24 +1,23 @@
-import { getDataUser, getMemberByIds } from "@/lib/discord/getMemByIds";
-import { Developers, StaffUsers, Owner } from "@/lib/list_ourteam";
+import { fetchUserData } from "@/lib/discord/get_members";
+import { Developers, Owner, StaffUsers } from "@/lib/list_ourteam";
 import Image from "next/image";
 import Link from "next/link";
-import React from "react";
 
 export const metadata = {
   title: "Staff & Teams",
 };
 
 async function getData() {
-  const owner = await getDataUser(Owner.map((x) => x.id)).then((members) =>
+  const owner = await fetchUserData(Owner.map((x) => x.id)).then((members) =>
     members.map((member) => member.user),
   );
 
-  const dev = await getDataUser(Developers.map((x) => x.id)).then((members) =>
+  const dev = await fetchUserData(Developers.map((x) => x.id)).then((members) =>
     members.map((member) => member.user),
   );
 
-  const staff = await getDataUser(StaffUsers.map((x) => x.id)).then((members) =>
-    members.map((member) => member.user),
+  const staff = await fetchUserData(StaffUsers.map((x) => x.id)).then(
+    (members) => members.map((member) => member.user),
   );
 
   return {
@@ -92,8 +91,8 @@ export default async function Staff() {
   };
 
   return (
-    <div className="mb-[20rem] mt-[14rem]">
-      <h1 className="animate-flip-up text-center text-3xl font-semibold capitalize text-white animate-normal animate-once animate-ease-in lg:text-5xl dark:text-white">
+    <div className="py-12">
+      <h1 className="animate-flip-up text-center text-5xl font-semibold capitalize text-white animate-normal animate-once animate-ease-in dark:text-white">
         Staff & Teams
       </h1>
 
@@ -103,7 +102,7 @@ export default async function Staff() {
         <span className="inline-block h-1 w-1 rounded-full bg-blue-500"></span>
       </div>
 
-      <p className="mx-auto mt-6 max-w-2xl animate-flip-up text-center text-2xl font-semibold text-white animate-normal animate-once animate-ease-in lg:text-3xl dark:text-white">
+      <p className="mx-auto mt-6 max-w-2xl animate-flip-up text-center text-3xl font-semibold text-white animate-normal animate-once animate-ease-in lg:text-3xl dark:text-white">
         These are our staff and developers who work hard in their respective
         fields
       </p>

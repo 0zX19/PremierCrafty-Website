@@ -1,17 +1,21 @@
 "use client";
 
-import paymentMethods from "@/lib/ListFooter/list_payment_method";
-import SocialMedia from "@/lib/ListFooter/list_social_media";
+import paymentMethods from "@/lib/list_footer/list_payment_method";
+import SocialMedia from "@/lib/list_footer/list_social_media";
 import NavItems from "@/lib/list_menu";
 import Tippy from "@tippyjs/react";
 import Image from "next/image";
 import Link from "next/link";
 
-const NavItemsFilter = NavItems.filter((a) => a.name !== "Home");
+const Navitemsfilter = NavItems.filter((a) => a.main !== true);
 
+/**
+ * @param {{userBot:{}[];userCreateBy:{}[]}} param0
+ * @returns
+ */
 export default function FooterClient({ userBot, userCreateBy }) {
   return (
-    <footer className="pb-15 drop-blur-md lg:pb-15 sm:pb-15 mx-auto w-full bg-gradient-to-br from-neutral-900 to-neutral-900 p-3 py-10 pt-10 backdrop-blur-md sm:pt-10 md:pb-10 md:pt-10 lg:pt-10">
+    <footer className="pb-15 drop-blur-md lg:pb-15 sm:pb-15 mx-auto w-full bg-gradient-to-br from-neutral-900 to-neutral-900 p-3 px-8 py-10 pt-10 backdrop-blur-md sm:pt-10 md:pb-10 md:pt-10 lg:pt-10">
       <div className="mx-auto pt-5 md:mx-auto">
         <div className="mx-auto grid grid-cols-1 gap-x-11 gap-y-11 md:mx-auto md:grid-cols-6 lg:grid-cols-4">
           <div className="col-span-2">
@@ -37,7 +41,7 @@ export default function FooterClient({ userBot, userCreateBy }) {
                 target="_blank"
                 className="text-blue-400"
               >
-                Premier Crafty
+                Premier Crafty{" "}
               </Link>
               . All rights reserved.
             </div>
@@ -48,7 +52,7 @@ export default function FooterClient({ userBot, userCreateBy }) {
               Company
             </span>
             <ul className="mt-4 space-y-2">
-              {NavItemsFilter.filter((a) => a.link).map(({ href, name }, i) => {
+              {Navitemsfilter.filter((a) => a.link).map(({ href, name }, i) => {
                 return (
                   <li
                     key={i}
@@ -161,7 +165,7 @@ export default function FooterClient({ userBot, userCreateBy }) {
             </span>
 
             <div className="grid h-full w-full grid-cols-3 items-center justify-center gap-2 sm:grid-cols-7">
-              {SocialMedia.map(({ content2, image, link }, index) => {
+              {SocialMedia.map(({ content: content2, image, link }, index) => {
                 return (
                   <div
                     key={index}

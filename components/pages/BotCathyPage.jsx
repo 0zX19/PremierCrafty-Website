@@ -1,15 +1,67 @@
 "use client";
 
-import Image from "next/image";
 import fitur from "@/lib/fiturbot";
+import { cn } from "@/lib/utils";
+import { useInView } from "framer-motion";
+import Image from "next/image";
 import Link from "next/link";
-import React, { useEffect } from "react";
-import { motion, useAnimation, useInView } from "framer-motion";
+import React from "react";
+
+function Card(data, i) {
+  const { title, image, description } = data;
+
+  const iconsRef = React.useRef(null);
+  const inViewRef = useInView(iconsRef, { once: true });
+
+  const alt = title.toLowerCase().replace(" ", "_") + "_image";
+  const isEven = i % 2 === 0;
+
+  return (
+    <div
+      ref={iconsRef}
+      key={i}
+      className="image-alignment 3xl:px-0 pb-30 flex grid-flow-row-dense grid-cols-12 flex-col gap-20 px-8 pb-32 md:px-10 lg:grid lg:items-center lg:pb-48"
+    >
+      <div
+        className={cn(
+          `col-span-5 ${isEven ? "" : "lg:order-1"}`,
+          "transition-transform duration-500 ease-in-out",
+          inViewRef ? `visible translate-y-0` : `invisible translate-y-[100px]`,
+        )}
+      >
+        <Image
+          alt={alt}
+          width={500}
+          height={500}
+          draggable="false"
+          loading="lazy"
+          src={image}
+          className="pointer-events-auto mx-auto w-auto rounded-xl drop-shadow-lg md:max-w-[500px] lg:w-full"
+        />
+      </div>
+
+      <div
+        className={cn(
+          "relative col-span-7 mt-7 flex flex-col lg:mt-1",
+          "transition-transform duration-500 ease-in-out",
+          inViewRef ? `visible translate-y-0` : `invisible translate-y-[100px]`,
+        )}
+      >
+        <h2 className="bg-gradient-to-r from-blue-500 to-teal-400 bg-clip-text text-3xl font-semibold text-transparent md:text-3xl lg:text-6xl">
+          {title}
+        </h2>
+        <p className="mt-2 text-xl font-semibold text-white opacity-75">
+          {description}
+        </p>
+      </div>
+    </div>
+  );
+}
 
 export default function BotCathy() {
   return (
-    <div className="mb-[16rem] mt-[9rem]">
-      <div className="relative mx-auto mb-[7rem] grid grid-flow-row grid-cols-1 items-center py-6 sm:grid-flow-col sm:grid-cols-1 sm:py-5 md:grid-rows-1 md:px-5">
+    <div className="py-12">
+      <div className="relative mx-auto grid grid-flow-row grid-cols-1 items-center sm:grid-flow-col sm:grid-cols-1 md:grid-rows-1 md:px-5">
         <div className="container relative mx-auto flex flex-col-reverse gap-5 px-5 py-6 lg:grid lg:grid-cols-2">
           <div className="mt-5 flex flex-col">
             <h1 className="leading-tighter mb-3 text-4xl font-extrabold tracking-tighter text-white md:text-5xl lg:text-7xl">
@@ -65,81 +117,29 @@ export default function BotCathy() {
           </div>
         </div>
       </div>
-      <section className="py-12 sm:py-12 lg:py-16">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <div className="mx-auto max-w-xl text-center xl:max-w-2xl">
-            <h2 className="mb-6 text-3xl font-bold leading-tight text-gray-50 sm:text-4xl xl:text-5xl">
-              Features
-            </h2>
-          </div>
 
-          <div className="mx-auto mt-6 flex justify-center">
-            <span className="inline-block h-1 w-40 rounded-full bg-blue-500" />
-            <span className="mx-1 inline-block h-1 w-3 rounded-full bg-blue-500" />
-            <span className="inline-block h-1 w-1 rounded-full bg-blue-500" />
-          </div>
+      <div className="pt-[10rem]">
+        <div className="rounded-sm bg-black/20 pt-20">
+          <div className="mx-auto max-w-7xl px-4 pb-20 sm:px-6 lg:px-8">
+            <div className="mx-auto max-w-xl text-center xl:max-w-2xl">
+              <h2 className="mb-6 text-3xl font-bold leading-tight text-gray-50 sm:text-4xl xl:text-5xl">
+                Features
+              </h2>
+            </div>
 
+            <div className="mx-auto mt-6 flex justify-center">
+              <span className="inline-block h-1 w-40 rounded-full bg-blue-500" />
+              <span className="mx-1 inline-block h-1 w-3 rounded-full bg-blue-500" />
+              <span className="inline-block h-1 w-1 rounded-full bg-blue-500" />
+            </div>
+          </div>
           <div className="wrapper container mx-auto">
             <div className="content pt-31 lg:pt-53 relative mx-auto">
-              {fitur.map(({ title, image, description }, i) => {
-                const alt = title.toLowerCase().replace(" ", "_") + "_image";
-                const isEven = i % 2 === 0;
-
-                // Create a control and view hook for animation
-                // eslint-disable-next-line react-hooks/rules-of-hooks
-                const controls = useAnimation();
-                // eslint-disable-next-line react-hooks/rules-of-hooks
-                const ref = React.useRef(null);
-                // eslint-disable-next-line react-hooks/rules-of-hooks
-                const inView = useInView(ref, { once: true });
-
-                // eslint-disable-next-line react-hooks/rules-of-hooks
-                useEffect(() => {
-                  if (inView) {
-                    controls.start({ opacity: 1, x: 0 });
-                  } else {
-                    controls.start({ opacity: 0, x: isEven ? -100 : 100 });
-                  }
-                }, [inView, controls, isEven]);
-
-                return (
-                  <div
-                    key={i}
-                    className="image-alignment 3xl:px-0 lg:pb-50 pb-30 flex grid-flow-row-dense grid-cols-12 flex-col gap-20 px-8 md:px-10 lg:grid lg:items-center"
-                  >
-                    <motion.div
-                      ref={ref}
-                      className={`col-span-5 ${isEven ? "" : "lg:order-1"}`}
-                      initial={{ opacity: 0, x: isEven ? -100 : 100 }}
-                      animate={controls}
-                      transition={{ duration: 0.6, ease: "easeOut" }}
-                    >
-                      <Image
-                        alt={alt}
-                        width={500}
-                        height={500}
-                        draggable="false"
-                        loading="lazy"
-                        src={image}
-                        className="pointer-events-auto mx-auto w-auto rounded-xl shadow-lg shadow-blue-500/50 drop-shadow-lg md:max-w-[500px] lg:w-full"
-                      />
-                    </motion.div>
-
-                    <div className="order-0 relative col-span-7 mt-7 flex flex-col lg:mt-1">
-                      <h2 className="bg-gradient-to-r from-blue-500 to-teal-400 bg-clip-text text-3xl font-semibold text-transparent md:text-3xl lg:text-6xl">
-                        {title}
-                      </h2>
-                      <p className="mt-2 text-xl font-semibold text-white opacity-75">
-                        {description}
-                      </p>
-                    </div>
-                  </div>
-                );
-              })}
+              {fitur.map(Card)}
             </div>
           </div>
         </div>
-      </section>
+      </div>
     </div>
   );
 }

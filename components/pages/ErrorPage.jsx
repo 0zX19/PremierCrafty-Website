@@ -1,7 +1,7 @@
 "use client";
 
 import Image from "next/image";
-import { useRouter } from "next/navigation";
+import { useRouter, usePathname } from "next/navigation";
 import { useState } from "react";
 import { FaArrowLeft, FaSpinner } from "react-icons/fa";
 
@@ -14,7 +14,7 @@ const ErrorPage = ({ code, message }) => {
   const router = useRouter();
 
   return (
-    <div className="mx-auto my-20 mb-24 max-w-7xl text-center">
+    <div className="mx-auto mb-[20rem] max-w-7xl text-center">
       <div className="flex w-full justify-center">
         <Image height="400" width="400" src="/img/bck3.png" alt="bck-img" />
       </div>

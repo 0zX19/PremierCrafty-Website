@@ -1,33 +1,28 @@
-import BGLayout from "@/components/cosmetic/BGLayout";
+"use server";
+
+import BGLayout from "@/components/cosmetic/Bglayout";
 import LayoutClient from "@/components/pages/LayoutClient";
 import Analystics from "@/components/static/Analystic";
-import Navbar from "@/components/static/Navbar";
 import WidgedPage from "@/components/static/Widget";
 
-import FooterServer from "./Footer";
+import FooterServer from "./FooterServer";
 
 export default async function LayoutServer({ children }) {
   return (
-    <LayoutClient>
+    <main className="relative z-50 w-full overflow-hidden border-t-2 border-color_custom-800 bg-[#0f0f0f] sm:z-50 md:z-50 lg:z-50">
       {/* Background Component */}
       <BGLayout />
       {/* End Background Component */}
 
       {/* Pages Component */}
-      <Navbar />
-
-      <section className="z-20 mx-auto mt-[10rem] w-full scroll-smooth px-5 transition-all duration-200">
-        {children}
-      </section>
-
+      <LayoutClient>{children}</LayoutClient>
       <FooterServer />
-
-      <WidgedPage />
+      <WidgedPage color="red" />
       {/* End Pages Component */}
 
       {/* Analytics Component */}
       {process.env.NODE_ENV === "development" && <Analystics />}
       {/* End Analytics Component */}
-    </LayoutClient>
+    </main>
   );
 }

@@ -28,12 +28,14 @@ export async function POST(request) {
     });
 
     const data = await responseCaptcha.json();
-
-    if (!data.success) {
-      return NextResponse.json({ error: "Unauthorized" }, { status: 400 });
-    }
-
+    /**
+     * @type {string}
+     */
     const bodyWebhook = body["-webhook-"];
+
+    if (!data.success || !bodyWebhook) {
+      return NextResponse.json({ message: "Bad Request" }, { status: 502 });
+    }
 
     const response = await fetch(process.env.WEBHOOK_KEY, {
       method: "POST",
@@ -46,7 +48,7 @@ export async function POST(request) {
     if (response.ok) {
       return NextResponse.json({ message: "Message send successfully" });
     } else {
-      const errorText = await response.text();
+      // const errorText = await response.text();
       return NextResponse.json(
         { error: "Message not send" },
         { status: response.status },

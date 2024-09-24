@@ -1,32 +1,32 @@
 import Image from "next/image";
 import { Testi } from "@/lib/list_testimoni";
 
-export default function Feedback() {
-  const Card = ({ items }) => {
-    return (items || []).map(({ avatar, description, name }, i) => {
-      return (
-        <div
-          key={i}
-          className="group flex flex-col items-center rounded-xl bg-gradient-to-r from-neutral-800 to-neutral-800 p-8 shadow-lg hover:shadow-xl"
-        >
-          <Image
-            height={1000}
-            width={1000}
-            className="rounded-lg transition duration-700 ease-in-out"
-            src={avatar}
-            alt={name + "_avatar"}
-          />
-          <h1 className="mt-4 text-2xl font-semibold capitalize text-indigo-500">
-            {name}
-          </h1>
-          <p className="mt-2 capitalize text-white/90">{description}</p>
-        </div>
-      );
-    });
-  };
+const Card = ({ items }) => {
+  return (items || []).map(({ avatar, description, name }, i) => {
+    return (
+      <div
+        key={i}
+        className="group flex flex-col items-center rounded-xl bg-gradient-to-r from-neutral-800 to-neutral-800 p-8 shadow-lg hover:shadow-xl"
+      >
+        <Image
+          height={1000}
+          width={1000}
+          className="rounded-lg transition duration-700 ease-in-out"
+          src={avatar}
+          alt={name + "_avatar"}
+        />
+        <h1 className="mt-4 text-2xl font-semibold capitalize text-indigo-500">
+          {name}
+        </h1>
+        <p className="mt-2 capitalize text-white/90">{description}</p>
+      </div>
+    );
+  });
+};
 
+export default function Testimonial() {
   return (
-    <div className="mb-[20rem] mt-[15rem]">
+    <div className="py-12">
       <h1 className="animate-flip-up text-center text-3xl font-semibold capitalize text-white animate-normal animate-once animate-ease-in lg:text-5xl dark:text-white">
         Testimonial
       </h1>

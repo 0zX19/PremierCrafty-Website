@@ -33,6 +33,7 @@ yarn-error.log*
 
 # local env files
 .env.*
+!/.env.example
 
 # vercel
 .vercel
@@ -47,3 +48,6 @@ sw.js
 sw.js.*
 workbox-*.js
 workbox-*.js.*
+
+# Any
+prettier

@@ -1,28 +1,23 @@
 "use client";
 
-import Providers from "@/components/provider/Providers";
-import { useEffect } from "react";
+import { cn } from "@/lib/utils";
+import Navbar from "../static/Navbar";
 import { useState } from "react";
 
 export default function LayoutClient({ children }) {
-  const [_, setIsLoading] = useState(true);
-
-  useEffect(() => {
-    const timer = setTimeout(() => {
-      setIsLoading(false);
-    }, 1500);
-    return () => clearTimeout(timer);
-  }, []);
+  const [news, setNews] = useState(false);
 
   return (
-    <Providers
-      theme={{
-        defaultTheme: "blue",
-      }}
-    >
-      <main className="relative z-50 w-full min-w-[23rem] scroll-smooth border-t-2 border-color_custom-800 bg-[#0f0f0f] sm:z-50 md:z-50 lg:z-50">
+    <>
+      <Navbar disableNews={setNews} />
+      <section
+        className={cn(
+          "z-20 mx-auto w-full scroll-smooth transition-all duration-200",
+          news ? "mt-[8rem]" : "mt-[14rem]",
+        )}
+      >
         {children}
-      </main>
-    </Providers>
+      </section>
+    </>
   );
 }
