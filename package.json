@@ -12,6 +12,7 @@
     "check": "npm run lint && npm run prettier || echo 'Linting and Prettier check passed!'"
   },
   "dependencies": {
+    "@emotion/react": "^11.13.3",
     "@hcaptcha/react-hcaptcha": "^1.11.0",
     "@headlessui/react": "^2.1.8",
     "@heroicons/react": "^2.1.5",
@@ -46,6 +47,7 @@
     "react-dom": "^18.3.1",
     "react-hook-form": "^7.53.0",
     "react-icons": "^5.3.0",
+    "sharp": "^0.33.5",
     "tailwind-merge": "^2.5.2",
     "typewriter-effect": "^2.21.0",
     "versoly-ui": "^2.1.1",
