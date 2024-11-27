@@ -8,7 +8,6 @@ import Script from "next/script";
 import config from "@/company.config.mjs";
 import Providers from "@/components/provider/Providers";
 import LayoutServer from "./_components/LayoutServer";
-import { fetchGuildChannelById } from "@/lib/discord/get_channels";
 
 const {
   company: { description, thumnail, images, name, sortDescription },

@@ -7,7 +7,7 @@
     "build": "next build",
     "start": "next start",
     "lint": "next lint",
-    "prettier": "npx prettier --write . && npx eslint --fix .",
+    "prettier": "npx prettier --write .",
     "update": "ncu --upgrade && pnpm install",
     "check": "npm run lint && npm run prettier || echo 'Linting and Prettier check passed!'"
   },
@@ -64,6 +64,7 @@
     "postcss": "^8.4.47",
     "prettier": "^3.3.3",
     "prettier-eslint": "^16.3.0",
+    "prettier-plugin-multiline-arrays": "^3.0.6",
     "prettier-plugin-tailwindcss": "^0.6.7",
     "tailwindcss": "^3.4.13",
     "tailwindcss-animate": "^1.0.7",
