@@ -194,7 +194,7 @@ export default function FooterClient({ userBot, userCreateBy }) {
         </div>
       </div>
       <div className="mt-10 grid grid-cols-1 content-center sm:grid-cols-2">
-        <div className="justify-items-center">
+        <div className="justify-items-start">
           <h1 className="mt-4 bg-gradient-to-r from-blue-500 to-teal-400 bg-clip-text text-xl font-bold text-transparent sm:mb-3 sm:mt-0">
             Created by our team{" "}
           </h1>

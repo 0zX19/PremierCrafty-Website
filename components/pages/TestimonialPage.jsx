@@ -1,5 +1,5 @@
-import Image from "next/image";
 import { Testi } from "@/lib/list_testimoni";
+import Image from "next/image";
 
 const Card = ({ items }) => {
   return (items || []).map(({ avatar, description, name }, i) => {

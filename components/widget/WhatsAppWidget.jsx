@@ -1,11 +1,11 @@
 "use client";
 
-import { useTransition, animated } from "@react-spring/web";
-import { useState, useEffect } from "react";
+import Merta from "@/public/img/merta2.png";
+import { animated, useTransition } from "@react-spring/web";
+import Image from "next/image";
+import { useState } from "react";
 import { useForm } from "react-hook-form";
 import { FaWhatsapp } from "react-icons/fa";
-import Image from "next/image";
-import Merta from "@/public/img/merta2.png";
 
 const WhatsAppWidget = () => {
   const [open, setOpen] = useState(false);

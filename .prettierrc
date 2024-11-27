@@ -2,7 +2,6 @@
   "plugins": [
     "prettier-plugin-svelte",
     "prettier-plugin-organize-imports",
-    "prettier-plugin-tailwindcss" 
-  ],
-  "pluginSearchDirs": false
+    "prettier-plugin-tailwindcss"
+  ]
 }

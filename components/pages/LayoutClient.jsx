@@ -1,8 +1,8 @@
 "use client";
 
 import { cn } from "@/lib/utils";
-import Navbar from "../static/Navbar";
 import { useState } from "react";
+import Navbar from "../static/Navbar";
 
 export default function LayoutClient({ children }) {
   const [news, setNews] = useState(false);

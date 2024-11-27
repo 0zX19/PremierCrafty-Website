@@ -1,5 +1,5 @@
-import runtimeCaching from "next-pwa/cache.js";
 import PWA from "next-pwa";
+import runtimeCaching from "next-pwa/cache.js";
 
 const withPWA = PWA({
   dest: "public",

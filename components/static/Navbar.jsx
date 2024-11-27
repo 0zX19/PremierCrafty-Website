@@ -7,7 +7,7 @@ import Tippy from "@tippyjs/react";
 import { useTheme } from "next-themes";
 import Image from "next/image";
 import Link from "next/link";
-import { useRouter, usePathname, useParams } from "next/navigation";
+import { usePathname, useRouter } from "next/navigation";
 import { useState } from "react";
 import { FaBars, FaCircle, FaTimes } from "react-icons/fa";
 import {

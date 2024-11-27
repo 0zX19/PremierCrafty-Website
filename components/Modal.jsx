@@ -1,6 +1,6 @@
+import { cn } from "@/lib/utils";
 import { useEffect, useRef, useState } from "react";
 import { X } from "./Icon";
-import { cn } from "@/lib/utils";
 
 /**
  *
