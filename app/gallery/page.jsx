@@ -1,5 +1,8 @@
 import GalleryPage from "@/components/pages/GaleryPage";
 
+/**
+ * @type {import('next').Metadata}
+ */
 export const metadata = {
   title: "Gallery",
 };

@@ -1,7 +1,7 @@
 "use client";
 
-import colorsThemes from "@/lib/list_colors";
-import NavItems from "@/lib/list_menu";
+import colorsThemes from "@/lib/list/list_colors";
+import NavItems from "@/lib/list/list_menu";
 import { cn } from "@/lib/utils";
 import Tippy from "@tippyjs/react";
 import { useTheme } from "next-themes";

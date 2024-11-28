@@ -1,6 +1,6 @@
 "use client";
 
-import { products, productsHosting } from "@/lib/list_product";
+import { products, productsHosting } from "@/lib/list/list_product";
 import Image from "next/image";
 import Link from "next/link";
 

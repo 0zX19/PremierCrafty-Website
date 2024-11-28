@@ -29,13 +29,13 @@ const nextConfig = withPWA({
       { hostname: "imgur.com" },
     ],
   },
-
   env: {
     SITE_KEY: process.env.HCAPTCHA_SITE_KEY,
     SECRET_KEY: process.env.HCAPTCHA_SECRET_KEY,
     WEBHOOK_KEY: process.env.WEBHOOK_CONTACTUS,
     BOT_TOKEN: process.env.BOT_TOKEN,
     VERIFY_URL: process.env.VERIFY_URL,
+    PHONE_WA: process.env.PHONE_WA,
   },
 });
 export default nextConfig;

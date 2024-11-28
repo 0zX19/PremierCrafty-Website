@@ -1,6 +1,6 @@
 "use client";
 
-import Images from "@/lib/list_galery";
+import Images from "@/lib/list/list_galery";
 import FsLightbox from "fslightbox-react";
 import Image from "next/image";
 import Link from "next/link";

@@ -1,6 +1,6 @@
 "use client";
 
-import fitur from "@/lib/fiturbot";
+import fitur from "@/lib/list/list_fitur_bot";
 import { cn } from "@/lib/utils";
 import { useInView } from "framer-motion";
 import Image from "next/image";

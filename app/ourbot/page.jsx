@@ -1,9 +1,12 @@
 import { fetchBotData } from "@/lib/discord/get_members";
-import { OfficialBots } from "@/lib/list_officialbots";
-import { Ourbots } from "@/lib/list_ourbot";
+import { OfficialBots } from "@/lib/list/list_officialbots";
+import { Ourbots } from "@/lib/list/list_ourbot";
 import Image from "next/image";
 import Link from "next/link";
 
+/**
+ * @type {import('next').Metadata}
+ */
 export const metadata = {
   title: "Our Bots",
 };
@@ -47,8 +50,14 @@ export default async function Ourbot() {
       return (
         <div
           key={index}
-          className="group flex flex-col items-center rounded-xl bg-gradient-to-r from-neutral-800 to-neutral-800 p-8 shadow-lg hover:shadow-xl"
+          className="group flex flex-col items-center rounded-xl bg-gradient-to-br from-neutral-900 to-neutral-800 p-8 shadow-lg transition-transform duration-300 hover:scale-105 hover:shadow-2xl hover:ring-4 hover:ring-color_custom-400"
         >
+          {/* Gradient Highlight */}
+          <div className="absolute inset-0 -z-10 opacity-0 blur-xl group-hover:opacity-30">
+            <div className="absolute -left-10 -top-10 h-32 w-32 rounded-full bg-gradient-to-r from-blue-500 via-teal-400 to-green-300"></div>
+            <div className="absolute -bottom-10 -right-10 h-40 w-40 rounded-full bg-gradient-to-r from-pink-500 via-red-400 to-orange-300"></div>
+          </div>
+
           <Link
             href={link}
             target="_blank"
@@ -78,7 +87,7 @@ export default async function Ourbot() {
 
           <Link target="_blank" rel="norefferer" href={link}>
             <div className="mt-10 flex gap-4">
-              <button className="duration-400 inline-flex transform place-items-end rounded-lg border bg-indigo-50 px-10 py-3.5 font-semibold text-indigo-500 shadow-md transition hover:-translate-y-1 hover:bg-indigo-100 focus:shadow-none active:bg-indigo-300">
+              <button className="duration-400 inline-flex transform place-items-end rounded-lg border bg-color_custom-50 px-10 py-3.5 font-semibold text-indigo-500 shadow-md transition hover:-translate-y-1 hover:bg-color_custom-100 focus:shadow-none">
                 Invite Our Bots
               </button>
             </div>

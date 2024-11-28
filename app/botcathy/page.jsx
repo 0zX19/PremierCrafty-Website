@@ -1,5 +1,8 @@
 import BotCathy from "@/components/pages/BotCathyPage";
 
+/**
+ * @type {import('next').Metadata}
+ */
 export const metadata = {
   title: "Cathy",
   description:

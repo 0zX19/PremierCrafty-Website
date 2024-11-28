@@ -58,7 +58,7 @@ export const metadata = {
 
 export default async function RootLayout({ children }) {
   return (
-    <html data-theme={"blue"}>
+    <html data-theme="blue" suppressHydrationWarning>
       <head>
         <link
           rel="stylesheet"
@@ -74,21 +74,20 @@ export default async function RootLayout({ children }) {
           <LayoutServer>{children}</LayoutServer>
         </Providers>
 
-        {/* Script */}
         <Script
           src="https://unpkg.com/@lottiefiles/lottie-player@latest/dist/lottie-player.js"
-          async
+          async="true"
         />
-        <Script src="https://unpkg.com/tippy.js@4" async />
+        <Script src="https://unpkg.com/tippy.js@4" async="true" />
         <Script
           src="https://unpkg.com/versoly-ui@1.0.6/dist/versoly-ui.js"
-          async
+          async="true"
         />
         <Script
           src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js"
-          async
+          async="true"
         />
-        <Script src="https://unpkg.com/aos@2.3.1/dist/aos.js" async />
+        <Script src="https://unpkg.com/aos@2.3.1/dist/aos.js" async="true" />
       </body>
     </html>
   );

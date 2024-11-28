@@ -7,9 +7,9 @@ import { useState } from "react";
 import { useForm } from "react-hook-form";
 import { FaWhatsapp } from "react-icons/fa";
 
-const WhatsAppWidget = () => {
+const WhatsAppWidget = ({ userMerta }) => {
   const [open, setOpen] = useState(false);
-  const { register, handleSubmit } = useForm({
+  const { register, handleSubmit, resetField } = useForm({
     defaultValues: {
       message: "",
     },
@@ -25,24 +25,25 @@ const WhatsAppWidget = () => {
   });
 
   const onClick = () => {
+    resetField("message", { defaultValue: "" });
     return setOpen((a) => !a);
   };
 
   const isMobileDevice = () => {
     var mobileRegex =
       /Android|webOS|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i;
-
     return mobileRegex.test(navigator.userAgent);
   };
 
   const onSubmit = handleSubmit((data) => {
     if (isMobileDevice()) {
       window.open(
-        `whatsapp://send?phone=6283114398015&text=${data?.message ?? "Hello i want to ask you something"}&type=phone_number&app_absent=0`,
+        `whatsapp://send?phone=${process.env.PHONE_WA}&text=${data?.message ?? "Hello i want to ask you something"}&type=phone_number&app_absent=0`,
       );
     }
+
     window.open(
-      `https://web.whatsapp.com/send/?phone=6283114398015&text=${data?.message ?? "Hello i want to ask you something"}&type=phone_number&app_absent=0`,
+      `https://web.whatsapp.com/send/?phone=${process.env.PHONE_WA}&text=${data?.message ?? "Hello i want to ask you something"}&type=phone_number&app_absent=0`,
       "mypopuptitle",
       "width=600,height=400",
     );
@@ -67,11 +68,14 @@ const WhatsAppWidget = () => {
                     <Image
                       alt="merta"
                       className="h-12 w-12 rounded-full bg-black"
-                      src={Merta}
+                      width={500}
+                      height={500}
+                      unoptimized={true}
+                      src={userMerta.avatar ?? Merta}
                     />
                     <div>
                       <p className="text-xl font-semibold text-black">
-                        ! ☠ | mer.
+                        {userMerta.name ?? "! ☠ | mer."}
                       </p>
                       <div className="flex items-center gap-1">
                         <div className="h-2 w-2 rounded-full bg-green-400" />

@@ -5,6 +5,9 @@ import { useRouter } from "next/navigation";
 import { useState } from "react";
 import { FaArrowLeft, FaSpinner } from "react-icons/fa";
 
+/**
+ * @type {import('next').Metadata}
+ */
 export const metadata = {
   title: "404: Page Not Found",
 };

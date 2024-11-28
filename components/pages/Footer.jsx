@@ -1,8 +1,8 @@
 "use client";
 
+import NavItems from "@/lib/list/list_menu";
 import paymentMethods from "@/lib/list_footer/list_payment_method";
 import SocialMedia from "@/lib/list_footer/list_social_media";
-import NavItems from "@/lib/list_menu";
 import Tippy from "@tippyjs/react";
 import Image from "next/image";
 import Link from "next/link";
