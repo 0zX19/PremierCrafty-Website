@@ -26,7 +26,8 @@ export default function StaffClient({ dev, owner, staff }) {
             width={1000}
             className="pointer-events-none h-40 w-40 rounded-full object-cover ring-4 ring-blue-500"
             src={avatar}
-            unoptimized={true}
+            unoptimized
+            priority
             alt={name + "_avatar"}
           />
           <h1 className="mt-4 text-2xl font-semibold capitalize text-white group-hover:text-white dark:text-white">

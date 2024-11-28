@@ -256,7 +256,7 @@ export default function HomeClient({
                 {/* Quote Content */}
                 <blockquote className="mt-4">
                   <p className="text-lg font-medium italic text-white">
-                    {`"${processContent(item.content)}"`}
+                    {'"'} {processContent(item.content)} {'"'}
                   </p>
                 </blockquote>
 
@@ -267,6 +267,8 @@ export default function HomeClient({
                     src={item.author.avatar}
                     width={64}
                     height={64}
+                    unoptimized
+                    priority
                     className="h-16 w-16 rounded-full ring-4 ring-color_custom-400"
                   />
                   <div className="ml-4">

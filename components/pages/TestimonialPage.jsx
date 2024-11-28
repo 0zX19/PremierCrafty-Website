@@ -25,6 +25,8 @@ const Card = ({ item }) => {
           className="pointer-events-none rounded-full object-cover ring-4 ring-color_custom-400"
           width={100}
           height={100}
+          unoptimized
+          priority
         />
         <div className="absolute -bottom-2 -right-2 rounded-full bg-color_custom-400 p-1 text-xs text-white shadow">
           ✔️
@@ -38,7 +40,7 @@ const Card = ({ item }) => {
 
       {/* Content */}
       <p className="mt-2 text-center italic text-white/90 group-hover:text-white">
-        {`"${processContent(item.content)}"`}
+        {'"'} {processContent(item.content)} {'"'}
       </p>
 
       {/* Separator */}

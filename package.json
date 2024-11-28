@@ -9,7 +9,7 @@
     "lint": "next lint",
     "prettier": "npx prettier --write . && npx prettier --check .",
     "update": "ncu --upgrade && pnpm install",
-    "check": "npm run lint && npm run prettier || echo 'Linting and Prettier check passed!'"
+    "check": "pnpm run lint && pnpm run prettier && pnpm run build  && pnpm run start || echo 'Linting and Prettier check passed!'"
   },
   "dependencies": {
     "@emotion/react": "^11.13.5",

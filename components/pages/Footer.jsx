@@ -208,6 +208,8 @@ export default function FooterClient({ userBot, userCreateBy }) {
                       width="428"
                       height="128"
                       src={avatar}
+                      unoptimized
+                      priority
                       className="lg:max-w-22 w-12 rounded-full"
                     />
                   </Tippy>

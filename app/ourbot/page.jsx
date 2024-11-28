@@ -70,6 +70,7 @@ export default async function Ourbot() {
               className="pointer-events-none h-80 w-80 rounded-md object-cover"
               src={image}
               unoptimized={true}
+              priority
               alt={alt}
             />
           </Link>
