@@ -18,7 +18,8 @@ const nextConfig = withPWA({
   experimental: {
     typedRoutes: true,
   },
-  swcMinify: true,
+  cleanDistDir: true,
+  crossOrigin: "anonymous",
   images: {
     remotePatterns: [
       { hostname: "cdn.discordapp.com", protocol: "https" },

@@ -12,30 +12,26 @@ export const metadata = {
 };
 
 async function getData() {
-  const particularBots = await fetchBotData(Ourbots.map((x) => x.id)).then(
-    (members) => {
-      return members.map((member) => {
-        const data = Ourbots.find((x) => x.id === member.user.id);
-        return {
-          ...member.user,
-          ...data,
-        };
-      });
-    },
+  const dataBots = [...Ourbots, ...OfficialBots];
+
+  const bots = await fetchBotData(dataBots.map((x) => x.id)).then((members) => {
+    return members.map((member) => {
+      const data = dataBots.find((data) => data.id === member.user.id);
+      return {
+        ...member.user,
+        ...data,
+      };
+    });
+  });
+
+  const particularBots = bots.filter((bot) =>
+    Ourbots.some((x) => x.id === bot.id),
   );
 
-  const officialBots = await fetchBotData(OfficialBots.map((x) => x.id)).then(
-    (members) => {
-      return members.map((member) => {
-        const data = OfficialBots.find((x) => x.id === member.user.id);
-
-        return {
-          ...member.user,
-          ...data,
-        };
-      });
-    },
+  const officialBots = bots.filter((bot) =>
+    OfficialBots.some((x) => x.id === bot.id),
   );
+
   return { particularBots, officialBots };
 }
 
