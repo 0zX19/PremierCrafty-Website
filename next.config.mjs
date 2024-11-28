@@ -36,7 +36,6 @@ const nextConfig = withPWA({
     WEBHOOK_KEY: process.env.WEBHOOK_CONTACTUS,
     BOT_TOKEN: process.env.BOT_TOKEN,
     VERIFY_URL: process.env.VERIFY_URL,
-    PHONE_WA: process.env.PHONE_WA,
   },
 });
 export default nextConfig;
