@@ -1,6 +1,6 @@
 "use client";
 
-import { processContent } from "@/lib/discord/fetch_and_change_message";
+import { processContentMentions } from "@/lib/discord/fetch_and_change_message";
 import { AnimatePresence, motion } from "framer-motion";
 import Image from "next/image";
 import { useState } from "react";
@@ -40,7 +40,7 @@ const Card = ({ item }) => {
 
       {/* Content */}
       <p className="mt-2 text-center italic text-white/90 group-hover:text-white">
-        {'"'} {processContent(item.content)} {'"'}
+        {'"'} {processContentMentions(item.content)} {'"'}
       </p>
 
       {/* Separator */}

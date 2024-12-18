@@ -10,30 +10,29 @@ const tones = Array.from({ length: 10 }).reduce((obj, val, index) => {
 
 /** @type {import('tailwindcss').Config} */
 module.exports = {
-  important: true,
-  darkMode: ["media", "class"],
+  darkMode: ["class", "class"],
   content: [
-    "./node_modules/versoly-ui/**/*.js",
-    "./pages/**/*.{js,jsx}",
-    "./components/**/*.{js,jsx}",
-    "./app/**/*.{js,jsx}",
-    "./src/**/*.{js,jsx}",
-    "node_modules/flowbite-react/lib/esm/**/*.js",
+    "./pages/**/*.{js,jsx,ts,tsx}",
+    "./components/**/*.{js,jsx,ts,tsx}",
+    "./app/**/*.{js,jsx,ts,tsx}",
+    "./src/**/*.{js,jsx,ts,tsx}",
   ],
-  prefix: "",
   theme: {
     screens: {
-      vm: "320px",
-      xs: "375px",
-      sm: "640px",
-      md: "768px",
-      lg: "1024px",
-      xl: "1280px",
+      "vm": "320px",
+      "xs": "375px",
+      "sm": "640px",
+      "md": "768px",
+      "lg": "1024px",
+      "xl": "1280px",
       "2xl": "1536px",
-      custom_navbar_1: "420px",
-      custom_navbar_2: "484px",
-      custom_navbar_3: "536px",
-      bg_image_1: "1120px",
+      "mobile": "375px",
+      "tablet": "640px",
+      "desktop": "1024px",
+      "custom_navbar_1": "420px",
+      "custom_navbar_2": "484px",
+      "custom_navbar_3": "536px",
+      "bg_image_1": "1120px",
     },
     container: {
       center: "true",
@@ -60,45 +59,11 @@ module.exports = {
             height: "0",
           },
         },
-        goyang: {
-          "0%, 100%": {
-            transform: "rotate(-3deg)",
-          },
-          "50%": {
-            transform: "rotate(3deg)",
-          },
-        },
-        shimmer: {
-          from: {
-            backgroundPosition: "0 0",
-          },
-          to: {
-            backgroundPosition: "-200% 0",
-          },
-        },
-        "accordion-down": {
-          from: {
-            height: "0",
-          },
-          to: {
-            height: "var(--radix-accordion-content-height)",
-          },
-        },
-        "accordion-up": {
-          from: {
-            height: "var(--radix-accordion-content-height)",
-          },
-          to: {
-            height: "0",
-          },
-        },
       },
       animation: {
-        "accordion-down": "accordion-down 0.2s ease-out",
-        "accordion-up": "accordion-up 0.2s ease-out",
         "spin-slow": "spin 3s linear infinite",
-        goyang: "goyang 1s ease-in-out infinite",
-        shimmer: "shimmer 2s linear infinite",
+        "goyang": "goyang 1s ease-in-out infinite",
+        "shimmer": "shimmer 2s linear infinite",
         "accordion-down": "accordion-down 0.2s ease-out",
         "accordion-up": "accordion-up 0.2s ease-out",
       },
@@ -152,6 +117,18 @@ module.exports = {
           DEFAULT: "hsl(var(--card))",
           foreground: "hsl(var(--card-foreground))",
         },
+        chart: {
+          1: "hsl(var(--chart-1))",
+          2: "hsl(var(--chart-2))",
+          3: "hsl(var(--chart-3))",
+          4: "hsl(var(--chart-4))",
+          5: "hsl(var(--chart-5))",
+        },
+      },
+      borderRadius: {
+        lg: "var(--radius)",
+        md: "calc(var(--radius) - 2px)",
+        sm: "calc(var(--radius) - 4px)",
       },
     },
   },

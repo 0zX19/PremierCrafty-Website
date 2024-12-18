@@ -1,9 +1,7 @@
 import "@/public/css/customColors.css";
 import "@/public/css/global.css";
-import "@/public/css/tailwind.css";
 import "@/public/css/tippy.css";
-
-import Script from "next/script";
+import "./globals.css";
 
 import config from "@/company.config.mjs";
 import Providers from "@/components/provider/Providers";
@@ -58,36 +56,20 @@ export const metadata = {
 
 export default async function RootLayout({ children }) {
   return (
-    <html data-theme="blue" suppressHydrationWarning>
-      <head>
-        <link
-          rel="stylesheet"
-          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css"
-        />
-        <link
-          rel="stylesheet"
-          href="https://pro.fontawesome.com/releases/v6.0.0-beta1/css/all.css"
-        />
-      </head>
+    <html
+      lang="en"
+      suppressHydrationWarning
+    >
       <body>
-        <Providers theme={{ defaultTheme: "blue" }}>
+        <Providers
+          theme={{
+            defaultTheme: "blue",
+            disableTransitionOnChange: true,
+            enableSystem: false,
+          }}
+        >
           <LayoutServer>{children}</LayoutServer>
         </Providers>
-
-        <Script
-          src="https://unpkg.com/@lottiefiles/lottie-player@latest/dist/lottie-player.js"
-          async="true"
-        />
-        <Script src="https://unpkg.com/tippy.js@4" async="true" />
-        <Script
-          src="https://unpkg.com/versoly-ui@1.0.6/dist/versoly-ui.js"
-          async="true"
-        />
-        <Script
-          src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js"
-          async="true"
-        />
-        <Script src="https://unpkg.com/aos@2.3.1/dist/aos.js" async="true" />
       </body>
     </html>
   );

@@ -24,13 +24,9 @@ import {
   SheetTitle,
   SheetTrigger,
 } from "../ui/sheet";
-import NewsBanner from "./News";
+import NewsBannerClient from "./News";
 
-/**
- * @param {{disableNews:function}} param0
- * @returns
- */
-export default function Navbar({ disableNews }) {
+export default function Navbar() {
   const router = useRouter();
   const path = usePathname();
 
@@ -47,10 +43,9 @@ export default function Navbar({ disableNews }) {
 
   return (
     <header className="drop-blur-md fixed top-0 z-50 my-auto mb-1 w-full bg-black/20 shadow-md backdrop-blur-md">
-      <NewsBanner
+      <NewsBannerClient
         id="-d-1-"
-        animationClick={true}
-        onClose={() => disableNews(true)}
+        animationClick
       >
         <Link href="/product">
           <div
@@ -72,12 +67,15 @@ export default function Navbar({ disableNews }) {
             </svg>
           </div>
         </Link>
-      </NewsBanner>
+      </NewsBannerClient>
 
       <div className="mx-auto flex max-w-7xl items-center justify-between px-5 py-3">
         <div className="flex items-center space-x-6">
           <div className="flex items-center space-x-2">
-            <Link href="/" className="flex items-center space-x-3 text-center">
+            <Link
+              href="/"
+              className="flex items-center space-x-3 text-center"
+            >
               <Image
                 alt=""
                 src="/img/crafty.webp"
@@ -100,7 +98,11 @@ export default function Navbar({ disableNews }) {
 
         <div className="relative flex items-center space-x-1">
           <ul className="relative flex flex-row items-center gap-1 space-x-3 pr-2">
-            <Tippy content="Contact Us" animation="fade" arrow={false}>
+            <Tippy
+              content="Contact Us"
+              animation="fade"
+              arrow={false}
+            >
               <li className="relative hidden h-10 w-10 cursor-pointer items-center justify-center gap-x-2 rounded-xl bg-gradient-to-tl from-color_custom-500 to-color_custom-700 py-2.5 font-medium text-white shadow-lg shadow-color_custom-600/20 drop-shadow-md transition-all duration-200 custom_navbar_3:flex">
                 <Link href="/contactus">
                   <svg
@@ -118,8 +120,15 @@ export default function Navbar({ disableNews }) {
             </Tippy>
 
             <li className="relative hidden h-10 w-10 cursor-pointer items-center justify-center gap-x-2 rounded-xl bg-gradient-to-tl from-color_custom-500 to-color_custom-700 py-2.5 font-medium text-white shadow-lg shadow-color_custom-600/20 drop-shadow-md transition-all duration-200 custom_navbar_3:flex">
-              <Tippy content="Premier Crafty" animation="fade" arrow={false}>
-                <Link target="_blank" href="https://discord.gg/jTCTEWncAD">
+              <Tippy
+                content="Premier Crafty"
+                animation="fade"
+                arrow={false}
+              >
+                <Link
+                  target="_blank"
+                  href="https://discord.gg/jTCTEWncAD"
+                >
                   <Image
                     alt=""
                     width="24"
@@ -132,7 +141,11 @@ export default function Navbar({ disableNews }) {
             </li>
 
             <li className="relative hidden h-10 w-10 cursor-pointer items-center justify-center gap-x-2 rounded-xl bg-gradient-to-tl from-color_custom-500 to-color_custom-700 py-2.5 font-medium text-white shadow-lg shadow-color_custom-600/20 drop-shadow-md transition-all duration-200 hover:opacity-80 custom_navbar_1:flex">
-              <Tippy content="FAQS" animation="fade" arrow={false}>
+              <Tippy
+                content="FAQS"
+                animation="fade"
+                arrow={false}
+              >
                 <Link href="/faq">
                   <Image
                     alt=""
@@ -219,7 +232,12 @@ export default function Navbar({ disableNews }) {
             </li>
 
             <li>
-              <Sheet open={open} modal onOpenChange={setOpen} key={"top"}>
+              <Sheet
+                open={open}
+                modal
+                onOpenChange={setOpen}
+                key={"top"}
+              >
                 <SheetTrigger
                   className="text-semibold ml-2 items-center"
                   asChild
@@ -235,7 +253,10 @@ export default function Navbar({ disableNews }) {
                   </div>
                 </SheetTrigger>
 
-                <SheetContent className="border-0" side={"left"}>
+                <SheetContent
+                  className="border-gray-900 bg-gray-900 text-white"
+                  side={"left"}
+                >
                   <SheetHeader>
                     <SheetTitle className="flex border-b-4 border-white/20 px-5 py-4">
                       <div className="flex items-center">
@@ -248,7 +269,7 @@ export default function Navbar({ disableNews }) {
                           src="/img/crafty.webp"
                         />
 
-                        <h1 className="ml-1 text-lg font-extrabold">
+                        <h1 className="ml-1 text-lg font-extrabold text-white">
                           Premier{" "}
                           <span className="bg-gradient-to-r from-blue-500 to-teal-400 bg-clip-text text-transparent">
                             Crafty
@@ -258,7 +279,7 @@ export default function Navbar({ disableNews }) {
                     </SheetTitle>
 
                     <SheetDescription className="rounded-lg text-lg">
-                      <div className="relative h-full w-full">
+                      <div className="h-full w-full space-y-2">
                         {NavItems.filter((a) => a.link).map(
                           (item, itemIndex) => {
                             return (

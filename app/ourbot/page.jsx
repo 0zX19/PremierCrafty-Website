@@ -1,4 +1,4 @@
-import { fetchBotData } from "@/lib/discord/get_members";
+import { fetchUserData } from "@/lib/discord/get_members";
 import { OfficialBots } from "@/lib/list/list_officialbots";
 import { Ourbots } from "@/lib/list/list_ourbot";
 import Image from "next/image";
@@ -14,7 +14,10 @@ export const metadata = {
 async function getData() {
   const dataBots = [...Ourbots, ...OfficialBots];
 
-  const bots = await fetchBotData(dataBots.map((x) => x.id)).then((members) => {
+  const bots = await fetchUserData(
+    dataBots.map((x) => x.id),
+    true,
+  ).then((members) => {
     return members.map((member) => {
       const data = dataBots.find((data) => data.id === member.user.id);
       return {
@@ -65,7 +68,7 @@ export default async function Ourbot() {
               width={1000}
               className="pointer-events-none h-80 w-80 rounded-md object-cover"
               src={image}
-              unoptimized={true}
+              unoptimized
               priority
               alt={alt}
             />
@@ -82,7 +85,11 @@ export default async function Ourbot() {
             {description}
           </div>
 
-          <Link target="_blank" rel="norefferer" href={link}>
+          <Link
+            target="_blank"
+            rel="norefferer"
+            href={link}
+          >
             <div className="mt-10 flex gap-4">
               <button className="duration-400 inline-flex transform place-items-end rounded-lg border bg-color_custom-50 px-10 py-3.5 font-semibold text-indigo-500 shadow-md transition hover:-translate-y-1 hover:bg-color_custom-100 focus:shadow-none">
                 Invite Our Bots
@@ -96,7 +103,7 @@ export default async function Ourbot() {
 
   return (
     <div className="py-12">
-      <h1 className="animate-flip-up text-center text-3xl font-semibold capitalize text-white animate-normal animate-once animate-ease-in lg:text-5xl dark:text-white">
+      <h1 className="animate-flip-up text-center text-3xl font-semibold capitalize text-white animate-normal animate-once animate-ease-in dark:text-white lg:text-5xl">
         Our Bots
       </h1>
 

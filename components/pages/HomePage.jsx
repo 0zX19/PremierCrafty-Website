@@ -6,14 +6,24 @@ import {
   AccordionItem,
   AccordionTrigger,
 } from "@/components/ui/accordion";
-import { processContent } from "@/lib/discord/fetch_and_change_message";
+import {
+  Pagination,
+  PaginationContent,
+  PaginationEllipsis,
+  PaginationItem,
+  PaginationLink,
+} from "@/components/ui/pagination";
+import { processContentMentions } from "@/lib/discord/fetch_and_change_message";
 import icons from "@/lib/list/list_icons";
 import { cn } from "@/lib/utils";
+import Autoplay from "embla-carousel-autoplay";
 import { useInView } from "framer-motion";
+import { ChevronLeft, ChevronRight } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
-import { useRef } from "react";
+import React, { useEffect, useRef, useState } from "react";
 import Type from "../Type";
+import { Carousel, CarouselContent, CarouselItem } from "../ui/carousel";
 
 function Card(data, i) {
   const { title, image, description } = data;
@@ -80,6 +90,50 @@ export default function HomeClient({
   const stats = [rolesCustomers, rolesGuest];
   const urlChannel = `https://discord.com/channels/${channelTicket.guild_id}/${channelTicket.id}`;
 
+  /**
+   * @type {[import("@/types/shadcn").CarouselContextProps['api'] | null, React.Dispatch<React.SetStateAction<import("@/types/shadcn").CarouselContextProps['api']>>]}
+   */
+  const [api, setApi] = useState(null);
+  const [currentPage, setCurrentPage] = useState(1);
+  const [totalPages, setTotalPages] = useState(processedMessages.length);
+  const [isFocused, setIsFocused] = React.useState(false);
+
+  const visiblePages = 3;
+
+  const handlePageChange = (page) => {
+    if (api) api.scrollTo(page);
+    setCurrentPage(page);
+  };
+
+  const generatePagination = (current, total, visible = visiblePages) => {
+    const half = Math.floor(visible / 2);
+
+    let start = Math.max(1, current - half);
+    let end = Math.min(total, start + visible - 1);
+
+    if (end - start + 1 < visible) {
+      start = Math.max(1, end - visible + 1);
+    }
+
+    return Array.from({ length: end - start + 1 }, (_, i) => start + i);
+  };
+
+  const pages = generatePagination(currentPage, totalPages);
+
+  useEffect(() => {
+    if (!api) return;
+
+    const updatePages = () => {
+      setTotalPages(api.scrollSnapList().length);
+      setCurrentPage(api.selectedScrollSnap() + 1);
+    };
+
+    api.on("select", updatePages);
+    updatePages();
+
+    return () => api.off("select", updatePages);
+  }, [api]);
+
   return (
     <div className="relative items-center py-12">
       <div className="wrapper container flex flex-col-reverse gap-5 lg:grid lg:grid-cols-2">
@@ -90,7 +144,7 @@ export default function HomeClient({
               Crafty{" "}
             </span>
           </div>
-          <div className="leading-tighter mb-2 w-max rounded-lg bg-white bg-gradient-to-r from-blue-500 to-teal-400 bg-cover px-3 text-2xl font-extrabold tracking-tighter text-white shadow-lg drop-shadow-lg hover:text-white md:text-4xl dark:bg-white">
+          <div className="leading-tighter mb-2 w-max rounded-lg bg-white bg-gradient-to-r from-blue-500 to-teal-400 bg-cover px-3 text-2xl font-extrabold tracking-tighter text-white shadow-lg drop-shadow-lg hover:text-white dark:bg-white md:text-4xl">
             <Type />
           </div>
           <div className="leading-tighter mb-4 mt-4 text-xl tracking-tighter text-gray-300 antialiased">
@@ -157,14 +211,20 @@ export default function HomeClient({
               <p className="py-2">1. Store open from 9 a.m to 10 p.m (GMT+7)</p>
               <p className="py-2">
                 2. Open{" "}
-                <Link target="_blank" href={urlChannel}>
+                <Link
+                  target="_blank"
+                  href={urlChannel}
+                >
                   <span className="text-indigo-500">{channelTicket.name}</span>{" "}
                 </Link>
                 to ask about product or ordered.
               </p>
               <p className="py-2">
                 3. If you Open{" "}
-                <Link target="_blank" href={urlChannel}>
+                <Link
+                  target="_blank"
+                  href={urlChannel}
+                >
                   <span className="text-indigo-500">{channelTicket.name}</span>{" "}
                 </Link>
                 outside working hours, our staff wil reply in next day or on
@@ -207,6 +267,7 @@ export default function HomeClient({
           </ul>
         </div>
       </section>
+
       <div className="rounded-sm bg-black/20 pt-20">
         <div className="wrapper container mx-auto">
           <div className="content pt-31 lg:pt-53 relative mx-auto pt-20">
@@ -215,83 +276,184 @@ export default function HomeClient({
         </div>
       </div>
 
-      <section className="relative px-3 lg:px-20">
-        <div className="bg-color_custom relative z-10 mx-auto rounded-xl bg-gradient-to-br from-neutral-800 to-gray-900 p-5 px-8 ring-4 ring-blue-500">
-          <h2 className="mt-12 text-left text-3xl font-semibold capitalize text-white shadow-black lg:text-5xl">
-            public testifying about{" "}
-            <span className="bg-gradient-to-r from-blue-500 to-teal-400 bg-clip-text text-transparent">
-              our works
-            </span>
-          </h2>
-          <div className="mx-auto mb-20 mt-6 flex justify-start">
-            <span className="inline-block h-1 w-40 rounded-full bg-blue-500"></span>
-            <span className="mx-1 inline-block h-1 w-3 rounded-full bg-blue-500"></span>
-            <span className="inline-block h-1 w-1 rounded-full bg-blue-500"></span>
-          </div>
+      <div className="wrapper">
+        <div className="container mx-auto">
+          <Carousel
+            plugins={[
+              Autoplay({
+                delay: 10000,
+                stopOnFocusIn: true,
+                stopOnMouseEnter: true,
+                active: isFocused,
+              }),
+            ]}
+            setApi={setApi}
+            className="my-auto"
+          >
+            <div className="bg-color_custom relative z-10 rounded-xl bg-gradient-to-br from-neutral-800 to-gray-900 p-5 px-8 ring-4 ring-blue-500">
+              <CarouselContent className="-ml-2 md:-ml-4">
+                {processedMessages.map((item, index) => {
+                  return (
+                    <CarouselItem
+                      key={index}
+                      className="pl-2 md:pl-4"
+                    >
+                      <div className="group relative flex flex-col justify-between overflow-hidden rounded-xl bg-gradient-to-br from-neutral-800 to-neutral-700 p-6 shadow-lg transition-transform duration-300 hover:shadow-2xl hover:ring-color_custom-400">
+                        {/* Upper Section */}
+                        <div className="flex items-center justify-between">
+                          <svg
+                            className="h-9 w-9 text-color_custom-400 opacity-70 group-hover:text-color_custom-500"
+                            viewBox="0 0 35 35"
+                            fill="none"
+                            xmlns="http://www.w3.org/2000/svg"
+                          >
+                            <path
+                              d="M9.47895 14.5833C9.15374 14.5833 8.84166 14.6329 8.53103 14.6781C8.63166 14.3398 8.7352 13.9956 8.90145 13.6865C9.0677 13.2373 9.32728 12.8479 9.58541 12.4556C9.80124 12.0312 10.1819 11.7439 10.4619 11.3808C10.755 11.0279 11.1546 10.7931 11.471 10.5C11.7817 10.1937 12.1885 10.0406 12.5123 9.82478C12.8506 9.63082 13.1452 9.41645 13.4602 9.31437L14.2462 8.99062L14.9375 8.70332L14.2302 5.87708L13.3596 6.08707C13.081 6.15707 12.7412 6.23874 12.3548 6.33645C11.9596 6.40937 11.5381 6.60916 11.0685 6.79145C10.6048 6.99853 10.0681 7.13853 9.56937 7.47103C9.0677 7.78895 8.48874 8.05437 7.97833 8.4802C7.48395 8.91916 6.88749 9.29978 6.44708 9.85833C5.96583 10.3804 5.49041 10.9287 5.12145 11.5529C4.69416 12.1479 4.40395 12.8012 4.0977 13.4473C3.82062 14.0933 3.59749 14.754 3.4152 15.3956C3.06958 16.6819 2.91499 17.904 2.8552 18.9496C2.80562 19.9967 2.83478 20.8673 2.89603 21.4973C2.91791 21.7948 2.95874 22.0835 2.98791 22.2833L3.02437 22.5283L3.06228 22.5196C3.32167 23.7312 3.91877 24.8446 4.78452 25.7311C5.65028 26.6175 6.7493 27.2408 7.95447 27.5287C9.15963 27.8166 10.4217 27.7575 11.5946 27.3581C12.7676 26.9587 13.8035 26.2354 14.5825 25.2719C15.3616 24.3083 15.8519 23.1439 15.9969 21.9133C16.1418 20.6828 15.9353 19.4363 15.4014 18.3181C14.8675 17.2 14.028 16.2558 12.9799 15.5949C11.9318 14.934 10.718 14.5832 9.47895 14.5833ZM25.5206 14.5833C25.1954 14.5833 24.8833 14.6329 24.5727 14.6781C24.6733 14.3398 24.7769 13.9956 24.9431 13.6865C25.1094 13.2373 25.369 12.8479 25.6271 12.4556C25.8429 12.0312 26.2235 11.7439 26.5035 11.3808C26.7967 11.0279 27.1962 10.7931 27.5127 10.5C27.8233 10.1937 28.2302 10.0406 28.554 9.82478C28.8923 9.63082 29.1869 9.41645 29.5019 9.31437L30.2879 8.99062L30.9792 8.70332L30.2719 5.87708L29.4012 6.08707C29.1227 6.15707 28.7829 6.23874 28.3965 6.33645C28.0012 6.40937 27.5798 6.60916 27.1102 6.79145C26.6479 6.99999 26.1098 7.13853 25.611 7.47249C25.1094 7.79041 24.5304 8.05582 24.02 8.48166C23.5256 8.92062 22.9292 9.30124 22.4887 9.85833C22.0075 10.3804 21.5321 10.9287 21.1631 11.5529C20.7358 12.1479 20.4456 12.8012 20.1394 13.4473C19.8623 14.0933 19.6392 14.754 19.4569 15.3956C19.1112 16.6819 18.9567 17.904 18.8969 18.9496C18.8473 19.9967 18.8765 20.8673 18.9377 21.4973C18.9596 21.7948 19.0004 22.0835 19.0296 22.2833L19.066 22.5283L19.104 22.5196C19.3633 23.7312 19.9604 24.8446 20.8262 25.7311C21.6919 26.6175 22.791 27.2408 23.9961 27.5287C25.2013 27.8166 26.4634 27.7575 27.6363 27.3581C28.8093 26.9587 29.8452 26.2354 30.6242 25.2719C31.4033 24.3083 31.8936 23.1439 32.0385 21.9133C32.1834 20.6828 31.977 19.4363 31.4431 18.3181C30.9092 17.2 30.0697 16.2558 29.0216 15.5949C27.9735 14.934 26.7597 14.5832 25.5206 14.5833Z"
+                              fill="currentColor"
+                            />
+                          </svg>
+                          <span className="rounded-full bg-color_custom-600/20 px-3 py-1 text-sm font-semibold text-white group-hover:bg-color_custom-700/40">
+                            {"Customer"}
+                          </span>
+                        </div>
 
-          <ul className="mt-12 grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
-            {processedMessages.map((item, index) => (
-              <li
-                key={index}
-                className="group relative flex flex-col justify-between overflow-hidden rounded-xl bg-gradient-to-br from-neutral-800 to-neutral-700 p-6 shadow-lg transition-transform duration-300 hover:scale-105 hover:shadow-2xl hover:ring-4 hover:ring-color_custom-400"
-              >
-                {/* Upper Section */}
-                <div className="flex items-center justify-between">
-                  <svg
-                    className="h-9 w-9 text-color_custom-400 opacity-70 group-hover:text-color_custom-500"
-                    viewBox="0 0 35 35"
-                    fill="none"
-                    xmlns="http://www.w3.org/2000/svg"
+                        {/* Quote Content */}
+                        <blockquote className="mt-4">
+                          <p className="text-lg font-medium italic text-white">
+                            {'"'} {processContentMentions(item.content)} {'"'}
+                          </p>
+                        </blockquote>
+
+                        {/* Author Information */}
+                        <div className="mt-6 flex items-center">
+                          <Image
+                            alt="Author Avatar"
+                            src={item.author.avatar}
+                            width={64}
+                            height={64}
+                            unoptimized
+                            priority
+                            className="h-16 w-16 rounded-full ring-4 ring-color_custom-400"
+                          />
+                          <div className="ml-4">
+                            <h4 className="text-lg font-semibold text-color_custom-400 group-hover:text-color_custom-500">
+                              {item.author.name}
+                            </h4>
+                            <span className="text-sm text-white/80">
+                              {item.title}
+                            </span>
+                          </div>
+                        </div>
+
+                        {/* Gradient Decoration */}
+                        <div className="absolute inset-0 -z-10 opacity-0 blur-xl group-hover:opacity-30">
+                          <div className="absolute -left-10 -top-10 h-32 w-32 rounded-full bg-gradient-to-r from-blue-500 via-teal-400 to-green-300"></div>
+                          <div className="absolute -bottom-10 -right-10 h-40 w-40 rounded-full bg-gradient-to-r from-pink-500 via-red-400 to-orange-300"></div>
+                        </div>
+                      </div>
+                    </CarouselItem>
+                  );
+                })}
+              </CarouselContent>
+            </div>
+          </Carousel>
+          <div className="wrapper">
+            <div className="container mx-auto">
+              <div className="flex justify-center pt-10">
+                <Pagination className="cursor-pointer select-none">
+                  <PaginationContent
+                    onMouseEnter={() => setIsFocused(false)}
+                    onMouseLeave={() => setIsFocused(true)}
                   >
-                    <path
-                      d="M9.47895 14.5833C9.15374 14.5833 8.84166 14.6329 8.53103 14.6781C8.63166 14.3398 8.7352 13.9956 8.90145 13.6865C9.0677 13.2373 9.32728 12.8479 9.58541 12.4556C9.80124 12.0312 10.1819 11.7439 10.4619 11.3808C10.755 11.0279 11.1546 10.7931 11.471 10.5C11.7817 10.1937 12.1885 10.0406 12.5123 9.82478C12.8506 9.63082 13.1452 9.41645 13.4602 9.31437L14.2462 8.99062L14.9375 8.70332L14.2302 5.87708L13.3596 6.08707C13.081 6.15707 12.7412 6.23874 12.3548 6.33645C11.9596 6.40937 11.5381 6.60916 11.0685 6.79145C10.6048 6.99853 10.0681 7.13853 9.56937 7.47103C9.0677 7.78895 8.48874 8.05437 7.97833 8.4802C7.48395 8.91916 6.88749 9.29978 6.44708 9.85833C5.96583 10.3804 5.49041 10.9287 5.12145 11.5529C4.69416 12.1479 4.40395 12.8012 4.0977 13.4473C3.82062 14.0933 3.59749 14.754 3.4152 15.3956C3.06958 16.6819 2.91499 17.904 2.8552 18.9496C2.80562 19.9967 2.83478 20.8673 2.89603 21.4973C2.91791 21.7948 2.95874 22.0835 2.98791 22.2833L3.02437 22.5283L3.06228 22.5196C3.32167 23.7312 3.91877 24.8446 4.78452 25.7311C5.65028 26.6175 6.7493 27.2408 7.95447 27.5287C9.15963 27.8166 10.4217 27.7575 11.5946 27.3581C12.7676 26.9587 13.8035 26.2354 14.5825 25.2719C15.3616 24.3083 15.8519 23.1439 15.9969 21.9133C16.1418 20.6828 15.9353 19.4363 15.4014 18.3181C14.8675 17.2 14.028 16.2558 12.9799 15.5949C11.9318 14.934 10.718 14.5832 9.47895 14.5833ZM25.5206 14.5833C25.1954 14.5833 24.8833 14.6329 24.5727 14.6781C24.6733 14.3398 24.7769 13.9956 24.9431 13.6865C25.1094 13.2373 25.369 12.8479 25.6271 12.4556C25.8429 12.0312 26.2235 11.7439 26.5035 11.3808C26.7967 11.0279 27.1962 10.7931 27.5127 10.5C27.8233 10.1937 28.2302 10.0406 28.554 9.82478C28.8923 9.63082 29.1869 9.41645 29.5019 9.31437L30.2879 8.99062L30.9792 8.70332L30.2719 5.87708L29.4012 6.08707C29.1227 6.15707 28.7829 6.23874 28.3965 6.33645C28.0012 6.40937 27.5798 6.60916 27.1102 6.79145C26.6479 6.99999 26.1098 7.13853 25.611 7.47249C25.1094 7.79041 24.5304 8.05582 24.02 8.48166C23.5256 8.92062 22.9292 9.30124 22.4887 9.85833C22.0075 10.3804 21.5321 10.9287 21.1631 11.5529C20.7358 12.1479 20.4456 12.8012 20.1394 13.4473C19.8623 14.0933 19.6392 14.754 19.4569 15.3956C19.1112 16.6819 18.9567 17.904 18.8969 18.9496C18.8473 19.9967 18.8765 20.8673 18.9377 21.4973C18.9596 21.7948 19.0004 22.0835 19.0296 22.2833L19.066 22.5283L19.104 22.5196C19.3633 23.7312 19.9604 24.8446 20.8262 25.7311C21.6919 26.6175 22.791 27.2408 23.9961 27.5287C25.2013 27.8166 26.4634 27.7575 27.6363 27.3581C28.8093 26.9587 29.8452 26.2354 30.6242 25.2719C31.4033 24.3083 31.8936 23.1439 32.0385 21.9133C32.1834 20.6828 31.977 19.4363 31.4431 18.3181C30.9092 17.2 30.0697 16.2558 29.0216 15.5949C27.9735 14.934 26.7597 14.5832 25.5206 14.5833Z"
-                      fill="currentColor"
-                    />
-                  </svg>
-                  <span className="rounded-full bg-color_custom-600/20 px-3 py-1 text-sm font-semibold text-white group-hover:bg-color_custom-700/40">
-                    {"Customer"}
-                  </span>
-                </div>
+                    {/* Tombol Previous */}
+                    <PaginationItem>
+                      {/* <PaginationPrevious
+                        className={cn(currentPage === 1 && "text-opacity-55")}
+                        onClick={() => {
+                          if (currentPage > 1) {
+                            handlePageChange(currentPage - 1);
+                          }
+                        }}
+                      /> */}
 
-                {/* Quote Content */}
-                <blockquote className="mt-4">
-                  <p className="text-lg font-medium italic text-white">
-                    {'"'} {processContent(item.content)} {'"'}
-                  </p>
-                </blockquote>
+                      <PaginationLink
+                        aria-label="Go to next page"
+                        onClick={() => {
+                          if (currentPage > 1) {
+                            handlePageChange(currentPage - 1);
+                          }
+                        }}
+                      >
+                        <ChevronLeft
+                          size={28}
+                          className="h-4 w-4"
+                        />
+                      </PaginationLink>
+                    </PaginationItem>
 
-                {/* Author Information */}
-                <div className="mt-6 flex items-center">
-                  <Image
-                    alt="Author Avatar"
-                    src={item.author.avatar}
-                    width={64}
-                    height={64}
-                    unoptimized
-                    priority
-                    className="h-16 w-16 rounded-full ring-4 ring-color_custom-400"
-                  />
-                  <div className="ml-4">
-                    <h4 className="text-lg font-semibold text-color_custom-400 group-hover:text-color_custom-500">
-                      {item.author.name}
-                    </h4>
-                    <span className="text-sm text-white/80">{item.title}</span>
-                  </div>
-                </div>
+                    {/* Tampilkan ellipsis jika halaman pertama tidak terlihat */}
+                    {currentPage >= visiblePages && (
+                      <PaginationItem>
+                        <PaginationEllipsis />
+                      </PaginationItem>
+                    )}
 
-                {/* Gradient Decoration */}
-                <div className="absolute inset-0 -z-10 opacity-0 blur-xl group-hover:opacity-30">
-                  <div className="absolute -left-10 -top-10 h-32 w-32 rounded-full bg-gradient-to-r from-blue-500 via-teal-400 to-green-300"></div>
-                  <div className="absolute -bottom-10 -right-10 h-40 w-40 rounded-full bg-gradient-to-r from-pink-500 via-red-400 to-orange-300"></div>
-                </div>
-              </li>
-            ))}
-          </ul>
-        </div>
-      </section>
+                    {/* Render halaman */}
+                    {pages.map((page) => {
+                      return (
+                        <PaginationItem key={page}>
+                          <PaginationLink
+                            onClick={() => {
+                              handlePageChange(page);
+                            }}
+                            isActive={currentPage === page}
+                          >
+                            {page}
+                          </PaginationLink>
+                        </PaginationItem>
+                      );
+                    })}
+
+                    {/* Tampilkan ellipsis jika halaman terakhir tidak terlihat */}
+                    {totalPages - 1 > currentPage && (
+                      <PaginationItem>
+                        <PaginationEllipsis />
+                      </PaginationItem>
+                    )}
+
+                    {/* Tombol Next */}
+                    <PaginationItem>
+                      {/* <PaginationNext
+                        onClick={() => {
+                          if (currentPage < totalPages) {
+                            handlePageChange(currentPage + 1);
+                          }
+                        }}
+                      /> */}
+                      <PaginationLink
+                        aria-label="Go to next page"
+                        onClick={() => {
+                          if (currentPage < totalPages) {
+                            handlePageChange(currentPage + 1);
+                          }
+                        }}
+                      >
+                        <ChevronRight
+                          size={28}
+                          className="h-4 w-4"
+                        />
+                      </PaginationLink>
+                    </PaginationItem>
+                  </PaginationContent>
+                </Pagination>
+              </div>
+            </div>
+          </div>
+        </div>{" "}
+      </div>
 
       <section className="mb-[22rem] mt-[17rem]">
-        <h2 className="animate-flip-up text-center text-3xl font-semibold capitalize text-white shadow-black animate-normal animate-once animate-ease-in lg:text-5xl dark:text-white">
+        <h2 className="animate-flip-up text-center text-3xl font-semibold capitalize text-white shadow-black animate-normal animate-once animate-ease-in dark:text-white lg:text-5xl">
           Frequently Asked{" "}
           <span className="bg-gradient-to-r from-blue-500 to-teal-400 bg-clip-text text-transparent">
             Questions
@@ -312,9 +474,15 @@ export default function HomeClient({
               </p>
 
               <div className="space-y-4">
-                <Accordion type="single" collapsible={true} className="w-full">
+                <Accordion
+                  type="single"
+                  collapsible={true}
+                  className="w-full"
+                >
                   <AccordionItem value="item-1">
-                    <AccordionTrigger>What is Source Code?</AccordionTrigger>
+                    <AccordionTrigger>
+                      <span className="text-white">What is Source Code?</span>
+                    </AccordionTrigger>
                     <AccordionContent>
                       <p className="text-white/70">
                         Source Code is a pure code that has been made in such a
@@ -332,7 +500,9 @@ export default function HomeClient({
                   </AccordionItem>
                   <AccordionItem value="item-2">
                     <AccordionTrigger>
-                      Can I get a source code?
+                      <span className="text-white">
+                        Can I get a source code?
+                      </span>
                     </AccordionTrigger>
                     <AccordionContent>
                       <p className="text-white/70">
@@ -345,7 +515,9 @@ export default function HomeClient({
                   </AccordionItem>
                   <AccordionItem value="item-3">
                     <AccordionTrigger>
-                      Are there additional costs if you take the source code?
+                      <span className="text-white">
+                        Are there additional costs if you take the source code?
+                      </span>
                     </AccordionTrigger>
                     <AccordionContent>
                       <p className="text-white/70">
@@ -371,7 +543,7 @@ export default function HomeClient({
               allowtransparency="true"
               sandbox="allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts"
               className="mb-5 rounded-xl shadow-xl shadow-black lg:hidden"
-            ></iframe>
+            />
             <div className="line-clamp-5 text-3xl font-semibold text-white lg:text-2xl">
               Join Our Discord and get informations about Our Products.
             </div>
@@ -379,7 +551,10 @@ export default function HomeClient({
               Craft Your Creativity, Cheap, Choosen, Accurately
             </p>
             <div className="mt-5 flex flex-col justify-start space-y-5 sm:flex-row sm:space-x-4 sm:space-y-0">
-              <Link target="_blank" href="https://discord.gg/GYNcxGSQ4B">
+              <Link
+                target="_blank"
+                href="https://discord.gg/GYNcxGSQ4B"
+              >
                 <button className="duration-400 inline-flex transform items-center justify-center rounded-lg border bg-indigo-50 px-6 py-3.5 font-semibold text-indigo-500 shadow-md transition hover:-translate-y-1 hover:bg-indigo-100 focus:shadow-none active:bg-indigo-300">
                   <Image
                     alt=""
@@ -417,7 +592,7 @@ export default function HomeClient({
             allowtransparency="true"
             sandbox="allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts"
             className="perspective-right pointer-events-auto mx-auto hidden w-auto rounded-xl shadow-xl shadow-blue-500 ring-4 ring-blue-300 md:max-w-[500px] lg:block lg:w-full"
-          ></iframe>
+          />
         </div>
       </section>
     </div>

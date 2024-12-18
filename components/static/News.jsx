@@ -1,39 +1,36 @@
+"use client";
+
 import { cn } from "@/lib/utils";
 import { XIcon } from "lucide-react";
-import { useEffect, useRef, useState } from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
 
 /**
- * @param {{
- *   id: string;
- *   className?: string;
- *   children: JSX.Element;
- *   animationClick?: boolean
- *   onClose?: () => void;
- * }} props
+ * @param {Object} props
+ * @param {string} props.id
+ * @param {string} [props.className]
+ * @param {JSX.Element} props.children
+ * @param {boolean} [props.animationClick]
+ * @param {boolean} [props.disable]
+ * @param {Function} [props.onClose]
+ * @param {ReturnType<typeof import("next/headers").cookies>} [props.cookies]
  */
-export default function NewsBanner({
+export default function NewsBannerClient({
   children,
   id,
   className,
   disable,
+  cookies,
   animationClick,
   onClose,
 }) {
-  const timeoutRef = useRef(null);
   const [isPressed, setIsPressed] = useState(false);
   const [isHovered, setIsHovered] = useState(false);
   const [isRendered, setIsRendered] = useState(false);
+  const [isVisible, setIsVisible] = useState(!disable);
 
+  const timeoutRef = useRef(null);
   const [isAnimating, setIsAnimating] = useState(false);
-
-  const [isVisible, setIsVisible] = useState(true);
-
   const [currentDelayIndex, setCurrentDelayIndex] = useState(0);
-
-  const handleClose = () => {
-    setIsVisible(false);
-    if (onClose) onClose();
-  };
 
   const handlerPress = (value) => {
     setIsPressed(value);
@@ -44,41 +41,40 @@ export default function NewsBanner({
 
     setTimeout(() => setIsRendered(true), 100);
 
-    const triggerAnimation = () => {
-      if (!isVisible) {
-        return () => {
-          if (timeoutRef.current) {
-            clearTimeout(timeoutRef.current);
-          }
-        };
-      }
-      if (disable || isHovered) return;
-
-      setCurrentDelayIndex((currentDelayIndex + 1) % animationDelays.length);
+    const startAnimation = () => {
+      if (disable || isHovered || !isVisible) return;
 
       setIsAnimating(true);
       setTimeout(() => setIsAnimating(false), 200);
-    };
 
-    const startAnimationLoop = () => {
-      triggerAnimation();
+      setCurrentDelayIndex(
+        (prevIndex) => (prevIndex + 1) % animationDelays.length,
+      );
       timeoutRef.current = setTimeout(
-        startAnimationLoop,
+        startAnimation,
         animationDelays[currentDelayIndex],
       );
     };
 
-    timeoutRef.current = setTimeout(
-      startAnimationLoop,
-      animationDelays[currentDelayIndex],
-    );
+    if (isVisible) {
+      timeoutRef.current = setTimeout(
+        startAnimation,
+        animationDelays[currentDelayIndex],
+      );
+    }
 
     return () => {
-      if (timeoutRef.current) {
-        clearTimeout(timeoutRef.current);
-      }
+      clearTimeout(timeoutRef.current);
     };
   }, [disable, isHovered, isVisible, currentDelayIndex]);
+
+  const handleClose = useCallback(() => {
+    if (timeoutRef.current) {
+      clearTimeout(timeoutRef.current);
+    }
+    setIsVisible(false);
+    if (onClose) onClose();
+  }, [onClose]);
 
   return (
     isVisible && (

@@ -48,7 +48,7 @@ export default function FooterClient({ userBot, userCreateBy }) {
           </div>
 
           <div className="col-span-1">
-            <span className="mt-3 bg-gradient-to-r from-blue-500 to-teal-400 bg-clip-text text-lg font-bold text-transparent sm:mb-3 sm:mt-0">
+            <span className="mt-3 bg-gradient-to-r from-blue-500 to-teal-400 bg-clip-text text-xl font-bold text-transparent sm:mb-3 sm:mt-0">
               Company
             </span>
             <ul className="mt-4 space-y-2">
@@ -58,7 +58,10 @@ export default function FooterClient({ userBot, userCreateBy }) {
                     key={i}
                     className="text-lg font-semibold text-white opacity-75"
                   >
-                    <Link href={href} key={i}>
+                    <Link
+                      href={href}
+                      key={i}
+                    >
                       <span>{name}</span>
                     </Link>
                   </li>
@@ -68,7 +71,7 @@ export default function FooterClient({ userBot, userCreateBy }) {
           </div>
 
           <div className="col-span-1">
-            <span className="mt-3 bg-gradient-to-r from-blue-500 to-teal-400 bg-clip-text text-lg font-bold text-transparent sm:mb-3 sm:mt-0">
+            <span className="mt-3 bg-gradient-to-r from-blue-500 to-teal-400 bg-clip-text text-xl font-bold text-transparent sm:mb-3 sm:mt-0">
               Legal
             </span>
 
@@ -88,7 +91,7 @@ export default function FooterClient({ userBot, userCreateBy }) {
           </div>
 
           <div className="col-span-1">
-            <span className="mb-4 mt-3 bg-gradient-to-r from-blue-500 to-teal-400 bg-clip-text text-lg font-bold text-transparent sm:mb-3 sm:mt-0">
+            <span className="mb-4 mt-3 bg-gradient-to-r from-blue-500 to-teal-400 bg-clip-text text-xl font-bold text-transparent sm:mb-3 sm:mt-0">
               Our Bots
             </span>
 
@@ -99,7 +102,10 @@ export default function FooterClient({ userBot, userCreateBy }) {
                     key={i}
                     className="text-lg font-semibold text-white opacity-75"
                   >
-                    <Link href={bot.invite} target="_blank">
+                    <Link
+                      href={bot.invite}
+                      target="_blank"
+                    >
                       <span>{bot.name}</span>
                     </Link>
                   </li>
@@ -109,7 +115,7 @@ export default function FooterClient({ userBot, userCreateBy }) {
           </div>
 
           <div className="col-span-1">
-            <span className="mb-4 mt-3 bg-gradient-to-r from-blue-500 to-teal-400 bg-clip-text text-lg font-bold text-transparent sm:mb-3 sm:mt-0">
+            <span className="mb-4 mt-3 bg-gradient-to-r from-blue-500 to-teal-400 bg-clip-text text-xl font-bold text-transparent sm:mb-3 sm:mt-0">
               Help And Support
             </span>
 
@@ -128,7 +134,7 @@ export default function FooterClient({ userBot, userCreateBy }) {
           </div>
 
           <div className="col-span-2">
-            <span className="mb-4 mt-3 bg-gradient-to-r from-blue-500 to-teal-400 bg-clip-text text-lg font-bold text-transparent sm:mb-3 sm:mt-0">
+            <span className="mb-4 mt-3 bg-gradient-to-r from-blue-500 to-teal-400 bg-clip-text text-xl font-bold text-transparent sm:mb-3 sm:mt-0">
               About Premier Crafty
             </span>
 
@@ -141,7 +147,7 @@ export default function FooterClient({ userBot, userCreateBy }) {
           </div>
 
           <div className="col-span-2">
-            <span className="mt-3 bg-gradient-to-r from-blue-500 to-teal-400 bg-clip-text text-lg font-bold text-transparent sm:mb-3 sm:mt-0">
+            <span className="mt-3 bg-gradient-to-r from-blue-500 to-teal-400 bg-clip-text text-xl font-bold text-transparent sm:mb-3 sm:mt-0">
               Accepted Payment Method
             </span>
 
@@ -152,7 +158,12 @@ export default function FooterClient({ userBot, userCreateBy }) {
                     key={i}
                     className="flex aspect-video items-center justify-center rounded-lg bg-blue-200 p-2 hover:bg-indigo-100"
                   >
-                    <Image alt="" height="128" width="128" src={image} />
+                    <Image
+                      alt={image + "_image"}
+                      height="128"
+                      width="128"
+                      src={image}
+                    />
                   </div>
                 );
               })}
@@ -160,33 +171,35 @@ export default function FooterClient({ userBot, userCreateBy }) {
           </div>
 
           <div className="col-span-2">
-            <span className="mt-3 bg-gradient-to-r from-blue-500 to-teal-400 bg-clip-text text-lg font-bold text-transparent sm:mb-3 sm:mt-0">
+            <span className="mt-3 bg-gradient-to-r from-blue-500 to-teal-400 bg-clip-text text-xl font-bold text-transparent sm:mb-3 sm:mt-0">
               Social Media
             </span>
 
             <div className="grid h-full w-full grid-cols-3 items-center justify-center gap-2 sm:grid-cols-7">
               {SocialMedia.map(({ content: content2, image, link }, index) => {
                 return (
-                  <div
+                  <Tippy
                     key={index}
-                    className="flex aspect-video items-center justify-center rounded-lg bg-blue-200 p-2 hover:bg-indigo-100"
+                    content={content2}
+                    animation="shift-away"
+                    arrow={true}
                   >
-                    <Link target="_blank" href={link} key={index}>
-                      <Tippy
-                        content={content2}
-                        animation="shift-away"
-                        arrow={true}
+                    <div className="flex aspect-video items-center justify-center rounded-lg bg-blue-200 p-2 hover:bg-indigo-100">
+                      <Link
+                        target="_blank"
+                        href={link}
+                        key={index}
                       >
                         <Image
-                          alt=""
+                          alt="content"
                           width={128}
                           height={128}
                           src={image}
                           className={`fa-lg h-10 w-10 text-white`}
                         />
-                      </Tippy>
-                    </Link>
-                  </div>
+                      </Link>
+                    </div>
+                  </Tippy>
                 );
               })}
             </div>
@@ -201,8 +214,16 @@ export default function FooterClient({ userBot, userCreateBy }) {
           <div className="relative mt-3 flex gap-4 space-x-1">
             {userCreateBy.map(({ link, name, avatar }, i) => {
               return (
-                <Link target="_blank" href={link} key={i}>
-                  <Tippy content={name} animation="shift-away" arrow={true}>
+                <Link
+                  target="_blank"
+                  href={link}
+                  key={i}
+                >
+                  <Tippy
+                    content={name}
+                    animation="shift-away"
+                    arrow={true}
+                  >
                     <Image
                       alt=""
                       width="428"

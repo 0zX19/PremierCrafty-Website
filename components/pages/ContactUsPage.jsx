@@ -152,7 +152,7 @@ export default function PageContactUs() {
   return (
     <div className="py-12">
       <div className="flex w-full flex-col pb-20 text-center">
-        <h1 className="animate-flip-up text-center text-3xl font-semibold capitalize text-white animate-once animate-ease-in lg:text-5xl dark:text-white">
+        <h1 className="animate-flip-up text-center text-3xl font-semibold capitalize text-white animate-once animate-ease-in dark:text-white lg:text-5xl">
           Contact Us
         </h1>
 
@@ -162,7 +162,7 @@ export default function PageContactUs() {
           <span className="inline-block h-1 w-1 rounded-full bg-blue-500" />
         </div>
 
-        <p className="mx-auto animate-flip-up pt-4 text-base leading-relaxed animate-once animate-ease-in lg:w-2/3">
+        <p className="mx-auto animate-flip-up pt-4 text-base leading-relaxed text-white animate-once animate-ease-in lg:w-2/3">
           Fill up the form below to send us a message.
         </p>
       </div>
@@ -174,7 +174,10 @@ export default function PageContactUs() {
               <div className="mx-auto mb-10 w-full max-w-xl">
                 <div className="rounded-md bg-white py-1 text-white shadow-sm">
                   <div className="m-5 lg:m-7">
-                    <form id="form" onSubmit={handleSubmit(handleFormSubmit)}>
+                    <form
+                      id="form"
+                      onSubmit={handleSubmit(handleFormSubmit)}
+                    >
                       <div className="mb-6 grid w-full gap-5">
                         <div className="grid w-full grid-rows-1 gap-5 md:grid-cols-2">
                           <div className="w-full">
@@ -424,7 +427,7 @@ export default function PageContactUs() {
           </div>
 
           <div className="flex animate-fade-right flex-col animate-alternate animate-fill-backwards animate-once animate-ease-in-out">
-            <h1 className="animate-flip-up text-center text-3xl font-semibold text-white animate-normal animate-once animate-ease-in lg:text-4xl dark:text-white">
+            <h1 className="animate-flip-up text-center text-3xl font-semibold text-white animate-normal animate-once animate-ease-in dark:text-white lg:text-4xl">
               How can we assist you?
             </h1>
 
@@ -438,8 +441,14 @@ export default function PageContactUs() {
               <div className="mb-10 flex items-center justify-center gap-20 md:mb-0">
                 {SocialMedia.map(({ content, image, link }, i) => {
                   return (
-                    <div key={i} className="flex justify-center">
-                      <Link href={link} passHref>
+                    <div
+                      key={i}
+                      className="flex justify-center"
+                    >
+                      <Link
+                        href={link}
+                        passHref
+                      >
                         <Tippy
                           content={content}
                           animation="shift-away"
@@ -493,7 +502,11 @@ export default function PageContactUs() {
         </div>
       </div>
 
-      <script src="https://web3forms.com/client/script.js" async defer />
+      <script
+        src="https://web3forms.com/client/script.js"
+        async
+        defer
+      />
     </div>
   );
 }

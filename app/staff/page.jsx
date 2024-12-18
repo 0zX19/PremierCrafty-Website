@@ -10,11 +10,9 @@ export const metadata = {
 };
 
 async function getData() {
-  const usersData = [...Developers, ...Owner, ...StaffUsers];
-
-  const users = await fetchUserData(usersData.map((x) => x.id)).then(
-    (members) => members.map((member) => member.user),
-  );
+  const users = await fetchUserData(
+    [...Developers, ...Owner, ...StaffUsers].map((x) => x.id),
+  ).then((members) => members.map((member) => member.user));
 
   const dev = users.filter((user) => Developers.some((x) => x.id === user.id));
   const owner = users.filter((user) => Owner.some((x) => x.id === user.id));

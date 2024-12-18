@@ -62,64 +62,70 @@ export default function BotCathy() {
   return (
     <div className="py-12">
       <div className="relative mx-auto grid grid-flow-row grid-cols-1 items-center sm:grid-flow-col sm:grid-cols-1 md:grid-rows-1 md:px-5">
-        <div className="container relative mx-auto flex flex-col-reverse gap-5 px-5 py-6 lg:grid lg:grid-cols-2">
-          <div className="mt-5 flex flex-col">
-            <h1 className="leading-tighter mb-3 text-4xl font-extrabold tracking-tighter text-white md:text-5xl lg:text-7xl">
-              Time to add Cathy to{" "}
-              <span className="bg-gradient-to-r from-blue-500 to-teal-400 bg-clip-text text-transparent">
-                your server
-              </span>
-              .
-            </h1>
-            <p className="leading-tighter mb-3 mt-2 text-lg font-semibold tracking-tighter text-gray-300 antialiased">
-              Multipurpose discord bot using English, helpful for your server
-              events and daily activities
-            </p>
+        <div className="container mx-auto">
+          <div className="flex flex-col-reverse items-center justify-center gap-5 px-5 py-6 lg:grid lg:grid-cols-2">
+            <div className="relative mt-5 flex flex-col">
+              <h1 className="leading-tighter mb-3 text-5xl font-extrabold tracking-tighter text-white">
+                Time to add Cathy to{" "}
+                <span className="bg-gradient-to-r from-blue-500 to-teal-400 bg-clip-text text-transparent">
+                  your server
+                </span>
+                .
+              </h1>
 
-            <div className="flex flex-col justify-start space-y-5 sm:flex-row sm:space-x-4 sm:space-y-0">
-              <Link
-                target="_blank"
-                href="https://discord.com/api/oauth2/authorize?client_id=909383364555988993&permissions=1618568661073&scope=bot"
-              >
-                <button className="duration-400 inline-flex transform place-items-end rounded-lg border bg-indigo-50 px-10 py-3.5 font-semibold text-indigo-500 shadow-md transition hover:-translate-y-1 hover:bg-indigo-100 focus:shadow-none active:bg-indigo-300">
-                  <Image
-                    alt=""
-                    width={50}
-                    height={50}
-                    src="/img/discord.png"
-                    className="mr-2 h-5 w-5"
-                  />
-                  Add to Discord
-                </button>
-              </Link>
-              <Link target="_blank" href="https://discord.gg/CV5WQuWf9G">
-                <button className="duration-400 inline-flex transform place-items-end rounded-lg border bg-indigo-50 px-10 py-3.5 font-semibold text-indigo-500 shadow-md transition hover:-translate-y-1 hover:bg-indigo-100 focus:shadow-none active:bg-indigo-300">
-                  <Image
-                    alt=""
-                    width={50}
-                    height={50}
-                    src="/img/share.png"
-                    className="mr-2 h-5 w-5"
-                  />
-                  Support Discord
-                </button>
-              </Link>
+              <p className="leading-tighter mb-3 mt-2 text-lg font-semibold tracking-tighter text-gray-300 antialiased">
+                Multipurpose discord bot using English, helpful for your server
+                events and daily activities
+              </p>
+
+              <div className="flex flex-col justify-start space-y-5 sm:flex-row sm:space-x-4 sm:space-y-0">
+                <Link
+                  target="_blank"
+                  href="https://discord.com/api/oauth2/authorize?client_id=909383364555988993&permissions=1618568661073&scope=bot"
+                >
+                  <button className="duration-400 inline-flex transform place-items-end rounded-lg border bg-indigo-50 px-10 py-3.5 font-semibold text-indigo-500 shadow-md transition hover:-translate-y-1 hover:bg-indigo-100 focus:shadow-none active:bg-indigo-300">
+                    <Image
+                      alt=""
+                      width={50}
+                      height={50}
+                      src="/img/discord.png"
+                      className="mr-2 h-5 w-5"
+                    />
+                    Add to Discord
+                  </button>
+                </Link>
+                <Link
+                  target="_blank"
+                  href="https://discord.gg/CV5WQuWf9G"
+                >
+                  <button className="duration-400 inline-flex transform place-items-end rounded-lg border bg-indigo-50 px-10 py-3.5 font-semibold text-indigo-500 shadow-md transition hover:-translate-y-1 hover:bg-indigo-100 focus:shadow-none active:bg-indigo-300">
+                    <Image
+                      alt=""
+                      width={50}
+                      height={50}
+                      src="/img/share.png"
+                      className="mr-2 h-5 w-5"
+                    />
+                    Support Discord
+                  </button>
+                </Link>
+              </div>
             </div>
-          </div>
-          <div className="flex w-full justify-center">
-            <Image
-              height="320"
-              width="320"
-              alt="cathy-img"
-              src="/img/cattyyy.png"
-              className="rounded-lg drop-shadow-xl"
-            />
+            <div className="flex w-full justify-center">
+              <Image
+                height="320"
+                width="320"
+                alt="cathy-img"
+                src="/img/cattyyy.png"
+                className="rounded-lg drop-shadow-xl"
+              />
+            </div>
           </div>
         </div>
       </div>
 
-      <div className="pt-[10rem]">
-        <div className="rounded-sm bg-black/20 pt-20">
+      <div className="h-auto bg-black/20">
+        <div className="rounded-sm pt-20">
           <div className="mx-auto max-w-7xl px-4 pb-20 sm:px-6 lg:px-8">
             <div className="mx-auto max-w-xl text-center xl:max-w-2xl">
               <h2 className="mb-6 text-3xl font-bold leading-tight text-gray-50 sm:text-4xl xl:text-5xl">

@@ -42,7 +42,10 @@ export default function StaffClient({ dev, owner, staff }) {
             <span className="mx-1 inline-block h-1 w-3 rounded-full bg-blue-500" />
             <span className="inline-block h-1 w-1 rounded-full bg-blue-500" />
           </div>
-          <div className="mt-3 flex gap-4" aria-disabled={IfSMNotFound}>
+          <div
+            className="mt-3 flex gap-4"
+            aria-disabled={IfSMNotFound}
+          >
             {!IfSMNotFound &&
               socialMedia.map(({ icon, url }, i) => {
                 return (
@@ -82,7 +85,7 @@ export default function StaffClient({ dev, owner, staff }) {
         <span className="inline-block h-1 w-1 rounded-full bg-blue-500"></span>
       </div>
 
-      <p className="mx-auto mt-6 max-w-2xl animate-flip-up text-center text-3xl font-semibold text-white animate-normal animate-once animate-ease-in lg:text-3xl dark:text-white">
+      <p className="mx-auto mt-6 max-w-2xl animate-flip-up text-center text-3xl font-semibold text-white animate-normal animate-once animate-ease-in dark:text-white lg:text-3xl">
         These are our staff and developers who work hard in their respective
         fields
       </p>
@@ -102,7 +105,10 @@ export default function StaffClient({ dev, owner, staff }) {
           </div>
         </div>
         <div className="mt-8 grid grid-cols-1 gap-8 md:grid-cols-1 xl:mt-16 xl:grid-cols-1">
-          <Card items={owner} originalData={Owner} />
+          <Card
+            items={owner}
+            originalData={Owner}
+          />
         </div>
       </div>
 
@@ -120,7 +126,10 @@ export default function StaffClient({ dev, owner, staff }) {
             </div>
           </div>
           <div className="mt-8 grid grid-cols-1 gap-8 md:grid-cols-2 xl:mt-16 xl:grid-cols-3">
-            <Card items={dev} originalData={Developers} />
+            <Card
+              items={dev}
+              originalData={Developers}
+            />
           </div>
         </div>
       </section>
@@ -138,7 +147,10 @@ export default function StaffClient({ dev, owner, staff }) {
             </div>
           </div>
           <div className="mt-8 grid grid-cols-1 gap-8 md:grid-cols-2 xl:mt-16 xl:grid-cols-3">
-            <Card items={staff} originalData={StaffUsers} />
+            <Card
+              items={staff}
+              originalData={StaffUsers}
+            />
           </div>
         </div>
       </section>

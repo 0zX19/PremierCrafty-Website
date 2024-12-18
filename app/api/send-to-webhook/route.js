@@ -1,6 +1,12 @@
 import { NextRequest, NextResponse } from "next/server";
 
-export const dynamic = "force-dynamic";
+/**
+ * @param {NextRequest} request
+ * @returns
+ */
+export async function GET(request) {
+  return NextResponse.json({ message: "Bad Request" }, { status: 502 });
+}
 
 /**
  * @param {NextRequest} request
@@ -46,7 +52,10 @@ export async function POST(request) {
     });
 
     if (response.ok) {
-      return NextResponse.json({ message: "Message send successfully" });
+      return NextResponse.json(
+        { message: "Message send successfully" },
+        { status: 200, headers: { "Content-Type": "application/json" } },
+      );
     } else {
       // const errorText = await response.text();
       return NextResponse.json(

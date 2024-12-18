@@ -30,7 +30,7 @@ const WhatsAppWidget = ({ userMerta }) => {
   };
 
   const isMobileDevice = () => {
-    var mobileRegex =
+    const mobileRegex =
       /Android|webOS|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i;
     return mobileRegex.test(navigator.userAgent);
   };
@@ -84,7 +84,10 @@ const WhatsAppWidget = ({ userMerta }) => {
                       </div>
                     </div>
                   </div>
-                  <button type="button" onClick={onClick}>
+                  <button
+                    type="button"
+                    onClick={onClick}
+                  >
                     <svg
                       xmlns="http://www.w3.org/2000/svg"
                       fill="none"

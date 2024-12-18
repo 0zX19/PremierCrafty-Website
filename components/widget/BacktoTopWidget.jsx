@@ -35,7 +35,7 @@ const BackToTopButton = () => {
         <div className="fixed bottom-4 right-20 z-[99999] shadow-sm">
           <div className="flex flex-col items-end gap-5">
             <button
-              className="duration-400 transform rounded-full bg-blue-500 p-2 text-white shadow-blue-500 transition animate-duration-500 hover:-translate-y-1 hover:bg-blue-600 lg:p-2 dark:bg-blue-500"
+              className="duration-400 transform rounded-full bg-blue-500 p-2 text-white shadow-blue-500 transition animate-duration-500 hover:-translate-y-1 hover:bg-blue-600 dark:bg-blue-500 lg:p-2"
               onClick={scrollToTop}
             >
               <svg

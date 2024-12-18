@@ -21,7 +21,7 @@ const Card = ({ items }) => {
             alt={alt}
             width={500}
             height={500}
-            className="Staff & Teamscursor-pointer pointer-events-none mx-auto h-auto w-full rounded-lg object-cover"
+            className="pointer-events-none mx-auto h-auto w-full rounded-lg object-cover"
           />
         </div>
 
@@ -77,7 +77,10 @@ const CardHosting = ({ items }) => {
             </h2>
 
             {prices.map(({ amount, period }, i) => (
-              <span key={i} className="text-lg font-semibold">
+              <span
+                key={i}
+                className="text-lg font-semibold text-gray-200 dark:text-gray-200"
+              >
                 {amount}
                 <span className="text-sm font-semibold text-gray-400 dark:text-gray-400">
                   /{period}
@@ -102,7 +105,7 @@ const CardHosting = ({ items }) => {
 export default function Product() {
   return (
     <div className="py-12">
-      <h1 className="animate-flip-up text-center text-3xl font-semibold capitalize text-white animate-normal animate-once animate-ease-in lg:text-5xl dark:text-white">
+      <h1 className="animate-flip-up text-center text-3xl font-semibold capitalize text-white animate-normal animate-once animate-ease-in dark:text-white lg:text-5xl">
         Our Products
       </h1>
 
@@ -129,7 +132,7 @@ export default function Product() {
             />
           </div>
 
-          <h1 className="mt-4 text-center text-2xl font-semibold capitalize text-white lg:text-3xl dark:text-white">
+          <h1 className="mt-4 text-center text-2xl font-semibold capitalize text-white dark:text-white lg:text-3xl">
             Hosting Bot
           </h1>
 
@@ -161,7 +164,7 @@ export default function Product() {
             />
           </div>
 
-          <h1 className="text-center text-2xl font-semibold capitalize text-white lg:text-3xl dark:text-white">
+          <h1 className="text-center text-2xl font-semibold capitalize text-white dark:text-white lg:text-3xl">
             Shop Showcase
           </h1>
 

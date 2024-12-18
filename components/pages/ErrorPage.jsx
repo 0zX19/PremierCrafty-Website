@@ -19,7 +19,12 @@ const ErrorPage = ({ code, message }) => {
   return (
     <div className="mx-auto mb-[20rem] max-w-7xl text-center">
       <div className="flex w-full justify-center">
-        <Image height="400" width="400" src="/img/bck3.png" alt="bck-img" />
+        <Image
+          height="400"
+          width="400"
+          src="/img/bck3.png"
+          alt="bck-img"
+        />
       </div>
 
       <div className="mb-8 mt-3">

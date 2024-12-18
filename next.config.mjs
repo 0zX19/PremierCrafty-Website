@@ -15,11 +15,26 @@ const withPWA = PWA({
  */
 const nextConfig = withPWA({
   reactStrictMode: true,
-  experimental: {
-    typedRoutes: true,
-  },
   cleanDistDir: true,
-  crossOrigin: "anonymous",
+  experimental: {
+    turbo: {
+      rules: {
+        "*.svg": {
+          loaders: ["@svgr/webpack"],
+          as: "*.js",
+        },
+      },
+      resolveExtensions: [
+        ".mdx",
+        ".tsx",
+        ".ts",
+        ".jsx",
+        ".js",
+        ".mjs",
+        ".json",
+      ],
+    },
+  },
   images: {
     remotePatterns: [
       { hostname: "cdn.discordapp.com", protocol: "https" },
@@ -30,13 +45,6 @@ const nextConfig = withPWA({
       { hostname: "randomuser.me", protocol: "https" },
       { hostname: "imgur.com" },
     ],
-  },
-  env: {
-    SITE_KEY: process.env.HCAPTCHA_SITE_KEY,
-    SECRET_KEY: process.env.HCAPTCHA_SECRET_KEY,
-    WEBHOOK_KEY: process.env.WEBHOOK_CONTACTUS,
-    BOT_TOKEN: process.env.BOT_TOKEN,
-    VERIFY_URL: process.env.VERIFY_URL,
   },
 });
 export default nextConfig;

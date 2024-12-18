@@ -12,7 +12,7 @@ export default function GalleryPage() {
 
   return (
     <div className="px-5 py-20">
-      <h1 className="animate-flip-up text-center text-3xl font-semibold capitalize text-white animate-normal animate-once animate-ease-in lg:text-5xl dark:text-white">
+      <h1 className="animate-flip-up text-center text-3xl font-semibold capitalize text-white animate-normal animate-once animate-ease-in dark:text-white lg:text-5xl">
         Gallery
       </h1>
 
@@ -60,7 +60,11 @@ export default function GalleryPage() {
         </button>
       </div>
 
-      <FsLightbox toggler={toggler} sources={Images} slide={select} />
+      <FsLightbox
+        toggler={toggler}
+        sources={Images}
+        slide={select}
+      />
     </div>
   );
 }
