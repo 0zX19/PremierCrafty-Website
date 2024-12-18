@@ -6,55 +6,44 @@ import { statsCustomers, statsGuest } from "@/lib/list/list_stats";
 
 async function getData() {
   const rolesData = [statsCustomers, statsGuest];
-
   const roles = await fetchUserDataByRoles(rolesData.map((item) => item.id));
 
-  const rolesGuestFilter = roles.filter((user) =>
+  const rolesGuest = roles.filter((user) =>
     user.roles.some((role) => role.id === statsGuest.id),
   );
-
-  const rolesGuest = {
-    ...statsGuest,
-    members: rolesGuestFilter,
-    total: rolesGuestFilter.length,
-  };
-
-  const rolesCustomersFilter = roles.filter((user) =>
+  const rolesCustomers = roles.filter((user) =>
     user.roles.some((role) => role.id === statsCustomers.id),
   );
-  const rolesCustomers = {
-    ...statsCustomers,
-    members: rolesCustomersFilter,
-    total: rolesCustomersFilter.length,
-  };
+
+  const formattedRoles = [
+    { ...statsGuest, members: rolesGuest, total: rolesGuest.length },
+    {
+      ...statsCustomers,
+      members: rolesCustomers,
+      total: rolesCustomers.length,
+    },
+  ];
 
   const channelTicket = await fetchGuildChannelById("1254993120383467561");
-
-  const getMessage = await fetchAndFormatMentionsMessage(
+  const messages = await fetchAndFormatMentionsMessage(
     "987706095780921444",
-  ).then((item) => {
-    return item
+  ).then((items) =>
+    items
       .sort(() => Math.random() - 0.5)
       .reverse()
-      .slice(0, 9);
-  });
+      .slice(0, 9),
+  );
 
-  return {
-    rolesGuest,
-    rolesCustomers,
-    channelTicket,
-    messages: getMessage,
-  };
+  return { roles: formattedRoles, channelTicket, messages };
 }
 
 export default async function Page() {
-  const { rolesCustomers, rolesGuest, channelTicket, messages } =
-    await getData();
+  const { channelTicket, messages, roles } = await getData();
 
   return (
     <HomeClient
-      rolesCustomers={rolesCustomers}
-      rolesGuest={rolesGuest}
+      rolesCustomers={roles[1]}
+      rolesGuest={roles[0]}
       channelTicket={channelTicket}
       processedMessages={messages}
     />
