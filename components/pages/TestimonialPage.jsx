@@ -9,8 +9,13 @@ import { useState } from "react";
  * @param {{ content: string }} item
  */
 const Card = ({ item }) => {
+  const { author = {}, content = "" } = item;
+
   return (
-    <div className="group relative flex select-none flex-col items-center rounded-xl bg-gradient-to-br from-neutral-800 to-neutral-700 p-8 shadow-lg transition-transform duration-300 hover:scale-105 hover:shadow-2xl hover:ring-4 hover:ring-color_custom-400">
+    <article
+      aria-label={`Testimonial from ${author.name || "User"}`}
+      className="group relative flex select-none flex-col items-center rounded-xl bg-gradient-to-br from-neutral-800 to-neutral-700 p-8 shadow-lg transition-transform duration-300 hover:scale-105 hover:shadow-2xl hover:ring-4 hover:ring-color_custom-400"
+    >
       {/* Gradient Highlight */}
       <div className="absolute inset-0 -z-10 opacity-0 blur-xl group-hover:opacity-30">
         <div className="absolute -left-10 -top-10 h-32 w-32 rounded-full bg-gradient-to-r from-blue-500 via-teal-400 to-green-300"></div>
@@ -20,27 +25,30 @@ const Card = ({ item }) => {
       {/* Avatar Section */}
       <div className="relative mb-4">
         <Image
-          alt={item.author.name}
-          src={item.author.avatar}
+          alt={author.name || "User Avatar"}
+          src={author.avatar || "/default-avatar.png"} // Fallback avatar
           className="pointer-events-none rounded-full object-cover ring-4 ring-color_custom-400"
           width={100}
           height={100}
           unoptimized
-          priority
+          priority={false}
         />
-        <div className="absolute -bottom-2 -right-2 rounded-full bg-color_custom-400 p-1 text-xs text-white shadow">
+        <div
+          aria-label="Verified badge"
+          className="absolute -bottom-2 -right-2 rounded-full bg-color_custom-400 p-1 text-xs text-white shadow"
+        >
           ✔️
         </div>
       </div>
 
       {/* Author Name */}
       <span className="text-xl font-semibold text-color_custom-400 group-hover:text-color_custom-500">
-        {item.author.name}
+        {author.name || "Anonymous"}
       </span>
 
       {/* Content */}
       <p className="mt-2 text-center italic text-white/90 group-hover:text-white">
-        {'"'} {processContentMentions(item.content)} {'"'}
+        {'"'} {processContentMentions(content)} {'"'}
       </p>
 
       {/* Separator */}
@@ -50,14 +58,13 @@ const Card = ({ item }) => {
       <span className="text-sm text-color_custom-300 group-hover:text-color_custom-400">
         {"Customer"}
       </span>
-    </div>
+    </article>
   );
 };
 
 /**
  * @param {{ dataMessage: any[] }} param0
  */
-
 const cardVariants = {
   hidden: { opacity: 0, y: 50 },
   visible: { opacity: 1, y: 0, transition: { duration: 0.4 } },
@@ -106,6 +113,7 @@ export default function Testimonial({ dataMessage }) {
               whileHover={{ scale: 1.05 }}
               whileTap={{ scale: 0.95 }}
               className="rounded-lg bg-color_custom-400 px-6 py-2 text-white transition-transform"
+              aria-label={showAll ? "Show less testimonials" : "Show more testimonials"}
             >
               {showAll ? "Show Less" : "Show More"}
             </motion.button>
