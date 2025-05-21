@@ -1,5 +1,5 @@
 function Loadingscreenn() {
-  return <div className="preloader_img" />;
+	return <div className="preloader_img" />;
 }
 
 export default Loadingscreenn;

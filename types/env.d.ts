@@ -1,12 +1,11 @@
 declare namespace NodeJS {
-  interface ProcessEnv {
-    WEBHOOK_CONTACTUS: string;
-    BOT_TOKEN: string;
-    GUILD_ID: string;
-    HCAPTCHA_SITE_KEY: string;
-    HCAPTCHA_SECRET_KEY: string;
-    VERIFY_URL: string;
-    PHONE_WA: string;
-    BASE_URL_API_DISCORD: string;
-  }
+	interface ProcessEnv {
+		NEXT_PRIVATE_BOT_TOKEN: string;
+		NEXT_PUBLIC_WEBHOOK_CONTACTUS: string;
+		NEXT_PUBLIC_GUILD_ID: string;
+
+		NEXT_PUBLIC_HCAPTCHA_SITE_KEY: string;
+		NEXT_PRIVATE_HCAPTCHA_SECRET_KEY: string;
+		NEXT_PUBLIC_HCAPTCHA_VERIFY_URL: string;
+	}
 }

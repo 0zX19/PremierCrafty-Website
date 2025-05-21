@@ -3,11 +3,11 @@ import { SpeedInsights } from "@vercel/speed-insights/next";
 import { WebVitals } from "../NextAnalystic";
 
 export default function Analystics() {
-  return (
-    <>
-      <WebVitals />
-      <SpeedInsights />
-      <Analytics debug />
-    </>
-  );
+	return (
+		<>
+			<WebVitals />
+			<SpeedInsights />
+			<Analytics debug />
+		</>
+	);
 }

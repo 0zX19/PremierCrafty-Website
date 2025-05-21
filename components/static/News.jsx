@@ -1,6 +1,7 @@
 "use client";
 
 import { cn } from "@/lib/utils";
+import Cookies from "js-cookie";
 import { XIcon } from "lucide-react";
 import { useCallback, useEffect, useRef, useState } from "react";
 
@@ -11,121 +12,104 @@ import { useCallback, useEffect, useRef, useState } from "react";
  * @param {JSX.Element} props.children
  * @param {boolean} [props.animationClick]
  * @param {boolean} [props.disable]
- * @param {Function} [props.onClose]
- * @param {ReturnType<typeof import("next/headers").cookies>} [props.cookies]
+ * @param {(visible: boolean) => void} [props.onChange]
+ * @param {Cookies.CookieAttributes} [props.cookieOptions]
  */
-export default function NewsBannerClient({
-  children,
-  id,
-  className,
-  disable,
-  cookies,
-  animationClick,
-  onClose,
-}) {
-  const [isPressed, setIsPressed] = useState(false);
-  const [isHovered, setIsHovered] = useState(false);
-  const [isRendered, setIsRendered] = useState(false);
-  const [isVisible, setIsVisible] = useState(!disable);
+export default function NewsBanner({ children, id, className, disable, animationClick, cookieOptions, onChange }) {
+	const [isPressed, setIsPressed] = useState(false);
+	const [isHovered, setIsHovered] = useState(false);
+	const [isRendered, setIsRendered] = useState(false);
+	const [isVisible, setIsVisible] = useState(false);
 
-  const timeoutRef = useRef(null);
-  const [isAnimating, setIsAnimating] = useState(false);
-  const [currentDelayIndex, setCurrentDelayIndex] = useState(0);
+	id = `news-banner-${id}`.replace(" ", "-");
 
-  const handlerPress = (value) => {
-    setIsPressed(value);
-  };
+	const timeoutRef = useRef(null);
+	const [isAnimating, setIsAnimating] = useState(false);
+	const [currentDelayIndex, setCurrentDelayIndex] = useState(0);
 
-  useEffect(() => {
-    const animationDelays = [45000, 30000, 50000];
+	useEffect(() => {
+		if (Cookies.get(id) !== "true") {
+			setIsVisible(true);
+		}
+	}, [id]);
 
-    setTimeout(() => setIsRendered(true), 100);
+	useEffect(() => {
+		if (onChange) {
+			onChange(isVisible);
+		}
+	}, [isVisible, onChange]);
 
-    const startAnimation = () => {
-      if (disable || isHovered || !isVisible) return;
+	useEffect(() => {
+		const animationDelays = [45000, 30000, 50000];
 
-      setIsAnimating(true);
-      setTimeout(() => setIsAnimating(false), 200);
+		setTimeout(() => setIsRendered(true), 100);
 
-      setCurrentDelayIndex(
-        (prevIndex) => (prevIndex + 1) % animationDelays.length,
-      );
-      timeoutRef.current = setTimeout(
-        startAnimation,
-        animationDelays[currentDelayIndex],
-      );
-    };
+		const startAnimation = () => {
+			if (disable || isHovered || !isVisible) return;
 
-    if (isVisible) {
-      timeoutRef.current = setTimeout(
-        startAnimation,
-        animationDelays[currentDelayIndex],
-      );
-    }
+			setIsAnimating(true);
+			setTimeout(() => setIsAnimating(false), 200);
 
-    return () => {
-      clearTimeout(timeoutRef.current);
-    };
-  }, [disable, isHovered, isVisible, currentDelayIndex]);
+			setCurrentDelayIndex((prevIndex) => (prevIndex + 1) % animationDelays.length);
+			timeoutRef.current = setTimeout(startAnimation, animationDelays[currentDelayIndex]);
+		};
 
-  const handleClose = useCallback(() => {
-    if (timeoutRef.current) {
-      clearTimeout(timeoutRef.current);
-    }
-    setIsVisible(false);
-    if (onClose) onClose();
-  }, [onClose]);
+		if (isVisible) {
+			timeoutRef.current = setTimeout(startAnimation, animationDelays[currentDelayIndex]);
+		}
 
-  return (
-    isVisible && (
-      <div
-        id={id}
-        className={cn(
-          className,
-          "news relative z-50 items-center bg-color_custom-900/70 p-4 shadow-2xl",
-        )}
-      >
-        <div className="flex items-center justify-between">
-          <div className="wrapper container mx-auto">
-            <div className="flex justify-center">
-              <span
-                className={
-                  animationClick
-                    ? cn(
-                        "transition-transform duration-300 ease-in-out",
-                        isHovered
-                          ? cn(
-                              isRendered
-                                ? "translate-y-0 opacity-[1]"
-                                : "-translate-y-1 opacity-[0.5]",
-                              isPressed
-                                ? "scale-[0.96]"
-                                : "scale-[1] hover:scale-[1.1]",
-                            )
-                          : isAnimating
-                            ? "scale-[1.2]"
-                            : "scale-[1]",
-                      )
-                    : ""
-                }
-                onMouseUp={() => handlerPress(false)}
-                onMouseDown={() => handlerPress(true)}
-                onMouseEnter={() => setIsHovered(true)}
-                onMouseLeave={() => {
-                  handlerPress(false);
-                  setIsHovered(false);
-                }}
-              >
-                {children}
-              </span>
-            </div>
-          </div>
-          <XIcon
-            className="cursor-pointer text-color_custom-500 hover:text-color_custom-300"
-            onClick={handleClose}
-          />
-        </div>
-      </div>
-    )
-  );
+		return () => clearTimeout(timeoutRef.current);
+	}, [disable, isHovered, isVisible, currentDelayIndex]);
+
+	const handleClose = useCallback(() => {
+		if (timeoutRef.current) {
+			clearTimeout(timeoutRef.current);
+		}
+
+		Cookies.set(id, "true", { ...(cookieOptions || {}) });
+
+		setIsVisible(false);
+	}, [id, cookieOptions]);
+
+	if (!isRendered || !isVisible) {
+		return null;
+	}
+
+	return (
+		<div id={id} className={cn(className, "news bg-custom_color-900/70 relative z-50 items-center p-4 shadow-2xl")}>
+			<div className="flex items-center justify-between">
+				<div className="wrapper container mx-auto">
+					<div className="flex justify-center">
+						<span
+							className={
+								animationClick
+									? cn(
+											"transition-transform duration-300 ease-in-out",
+											isHovered
+												? cn(
+														isRendered ? "translate-y-0 opacity-[1]" : "-translate-y-1 opacity-[0.5]",
+														isPressed ? "scale-[0.96]" : "scale-[1] hover:scale-[1.1]",
+													)
+												: isAnimating
+													? "scale-[1.2]"
+													: "scale-[1]",
+										)
+									: undefined
+							}
+							onMouseUp={() => setIsPressed(false)}
+							onMouseDown={() => setIsPressed(true)}
+							onMouseEnter={() => setIsHovered(true)}
+							onMouseLeave={() => {
+								setIsPressed(false);
+								setIsHovered(false);
+							}}
+						>
+							{children}
+						</span>
+					</div>
+				</div>
+				<XIcon className="text-custom_color-500 hover:text-custom_color-300 cursor-pointer" onClick={handleClose} />
+			</div>
+		</div>
+	);
 }
