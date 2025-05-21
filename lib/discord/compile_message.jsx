@@ -149,14 +149,24 @@ export function processContentMentions(content) {
 			const channelname = match.match(/name="(.*?)"/)?.[1] || channel.replace("#", "");
 
 			elements.push(
-				<Tippy key={offset} content={channelname} animation="shift-away" arrow={true}>
-					<span
-						style={{ color: "#FFFFFF", backgroundColor: "#3c4270", padding: "0.1rem 0.4rem", borderRadius: "0.25rem" }}
-						className="cursor-pointer"
-					>
-						{channel}
-					</span>
-				</Tippy>,
+				<Tooltip>
+					<TooltipTrigger>
+						<span
+							style={{
+								color: "#FFFFFF",
+								backgroundColor: "#3c4270",
+								padding: "0.1rem 0.4rem",
+								borderRadius: "0.25rem",
+							}}
+							className="cursor-pointer"
+						>
+							{channel}
+						</span>
+					</TooltipTrigger>
+					<TooltipContent>
+						<span className="text-sm">{channelname}</span>
+					</TooltipContent>
+				</Tooltip>,
 			);
 		}
 		// Handle role mention
@@ -165,14 +175,19 @@ export function processContentMentions(content) {
 			const rolename = match.match(/roleName="(.*?)"/)?.[1] || role.replace("@", "");
 
 			elements.push(
-				<Tippy key={offset} content={rolename} animation="shift-away" arrow={true} className="cursor-pointer">
-					<span
-						style={{ color: color, backgroundColor: color + "1A", padding: "0.1rem 0.4rem", borderRadius: "0.25rem" }}
-						className={cn("cursor-pointer")}
-					>
-						{role}
-					</span>
-				</Tippy>,
+				<Tooltip key={offset} content={rolename} animation="shift-away" arrow={true} className="cursor-pointer">
+					<TooltipTrigger>
+						<span
+							style={{ color: color, backgroundColor: color + "1A", padding: "0.1rem 0.4rem", borderRadius: "0.25rem" }}
+							className={cn("cursor-pointer")}
+						>
+							{role}
+						</span>
+					</TooltipTrigger>
+					<TooltipContent>
+						<span className="text-sm">{rolename}</span>
+					</TooltipContent>
+				</Tooltip>,
 			);
 		}
 		// Handle special role mention
@@ -180,14 +195,25 @@ export function processContentMentions(content) {
 			const rolename = match.match(/roleName="(.*?)"/)?.[1] || role.replace("@", "");
 
 			elements.push(
-				<Tippy key={offset} content={rolename} animation="shift-away" arrow={true}>
-					<span
-						style={{ color: "#FFFFFF", backgroundColor: "#3c4270", padding: "0.1rem 0.4rem", borderRadius: "0.25rem" }}
-						className="cursor-pointer"
-					>
-						{specialRole}
-					</span>
-				</Tippy>,
+				<Tooltip key={offset} content={rolename} animation="shift-away" arrow={true}>
+					<TooltipTrigger>
+						<span
+							style={{
+								color: "#FFFFFF",
+								backgroundColor: "#3c4270",
+								padding: "0.1rem 0.4rem",
+								borderRadius: "0.25rem",
+							}}
+							className="cursor-pointer"
+						>
+							{specialRole}
+						</span>
+					</TooltipTrigger>
+
+					<TooltipContent>
+						<span className="text-sm">{rolename}</span>
+					</TooltipContent>
+				</Tooltip>,
 			);
 		}
 	});
