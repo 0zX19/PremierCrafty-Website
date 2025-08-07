@@ -28,7 +28,7 @@
 		"@hcaptcha/react-hcaptcha": "^1.12.0",
 		"@hookform/resolvers": "^3.10.0",
 		"@material-tailwind/react": "^2.1.10",
-		"@mui/material": "^6.4.11",
+		"@mui/material": "^7.3.1",
 		"@mui/styled-engine-sc": "6.1.1",
 		"@radix-ui/react-accordion": "^1.2.11",
 		"@radix-ui/react-alert-dialog": "^1.1.14",
